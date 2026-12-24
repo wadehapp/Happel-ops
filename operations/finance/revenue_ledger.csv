@@ -1,0 +1,1 @@
+txn_id,date,venture,client_id,client_name,revenue_type,gross_amount_usd,processor_fee_usd,net_cash_usd,invoice_id,payment_source,bank_reconciled,contract_term_months,auto_renew,source_ref

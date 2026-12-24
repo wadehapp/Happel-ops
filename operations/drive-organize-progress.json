@@ -1,0 +1,617 @@
+{
+  "folders": {
+    "01_Business & Ventures": "1yYue0ZBuZRlgBbhDz83OYu89cboBGFfU",
+    "02_Career & Recruiting": "1VQ6JaPnS4Lyj_JihnBP0eWSUxRpPIw2P",
+    "03_Legal & Finance": "1pYw23YLg3Fk_ZqcsaggNkjcreQO_JLrB",
+    "04_SMU & Academics": "1RGYkbAzjXK1t9LhSmDnHP_ZnW744fyRx",
+    "05_Greek Life (Sigma Nu)": "1IDPlDZUnvcZS-hq9w6PXjeS4BzYf9tgw",
+    "06_Travel & Personal": "1Cre8PzrJAadWJvs0UVZWOlQ9GVcPB2VS",
+    "07_High School Archive": "1p3PI7yV4O2GJH2HGScnVXKq2zqytEPOy",
+    "08_Media & Gaming": "1kL0EIs5CHeI9tSwNkvkjYCD5fEieX62a",
+    "09_Cleanup & Untitled": "1ikQTQC9r2MRGItaD1QeSUTrmyVCpQplL"
+  },
+  "files": [
+    {
+      "id": "1JUQMpFWuafhjiEwUS5rgGCb-bs-l40_T7RSIPVUOacA",
+      "name": "12/23",
+      "target": "09_Cleanup & Untitled",
+      "targetFolderId": "1ikQTQC9r2MRGItaD1QeSUTrmyVCpQplL",
+      "moved": true
+    },
+    {
+      "id": "1BR4Gqs6PP8vclgj6DsLVM70rr-zu0_pLk8FK59XDyuc",
+      "name": "616 Media Management™",
+      "target": "01_Business & Ventures",
+      "targetFolderId": "1yYue0ZBuZRlgBbhDz83OYu89cboBGFfU",
+      "moved": true
+    },
+    {
+      "id": "1R2hGpIJCGunsqqS15n_tBJ1NHamIQbQgHMxfDiRpvO4",
+      "name": "616_Media ",
+      "target": "01_Business & Ventures",
+      "targetFolderId": "1yYue0ZBuZRlgBbhDz83OYu89cboBGFfU",
+      "moved": true
+    },
+    {
+      "id": "1s3_jaPTLEJ6RLSNb69S2ikkcYK_xkxCh1_93cbwdVAo",
+      "name": "CLAUDE-CODE-IAN-SCHOOL-CONTEXT.md",
+      "target": "04_SMU & Academics",
+      "targetFolderId": "1RGYkbAzjXK1t9LhSmDnHP_ZnW744fyRx",
+      "moved": true
+    },
+    {
+      "id": "1Fyisq4hhzQiGwajXD6enPibLDMkjQY2997NLzOf0SQ8",
+      "name": "College Essay:",
+      "target": "04_SMU & Academics",
+      "targetFolderId": "1RGYkbAzjXK1t9LhSmDnHP_ZnW744fyRx",
+      "moved": true
+    },
+    {
+      "id": "1dU3v09iYGi2Ogd0yjCmdgIjVfLkWbkG2vIuf6f-t5bk",
+      "name": "Copy of  What's the Risk?",
+      "target": "07_High School Archive",
+      "targetFolderId": "1p3PI7yV4O2GJH2HGScnVXKq2zqytEPOy",
+      "moved": true
+    },
+    {
+      "id": "1xEFE_mQM3zBUTZt9txWkOeBs7T5fS9T_lvlVoB1rn1k",
+      "name": "Copy of \"Factors to Consider\" Quiz",
+      "target": "07_High School Archive",
+      "targetFolderId": "1p3PI7yV4O2GJH2HGScnVXKq2zqytEPOy",
+      "moved": true
+    },
+    {
+      "id": "1LQVo5OPw-YEmSQ3HoNeohoGh5UPRucFUYs9_sOxQUHQ",
+      "name": "Copy of 1A Template: Romeo and Juliet Act 3-5 Digital Journal 2023",
+      "target": "07_High School Archive",
+      "targetFolderId": "1p3PI7yV4O2GJH2HGScnVXKq2zqytEPOy",
+      "moved": true
+    },
+    {
+      "id": "1OnFTNqHJYioCx-ogOMdaSUmu0psaOFouZfM7E19Gb80",
+      "name": "Copy of Brag Sheet Template",
+      "target": "02_Career & Recruiting",
+      "targetFolderId": "1VQ6JaPnS4Lyj_JihnBP0eWSUxRpPIw2P",
+      "moved": true
+    },
+    {
+      "id": "1Vxm2vjFzF7BIz_E7YYbjUwajZepMKprX67YRcBpdU8s",
+      "name": "Copy of Sigma Nu PC 2026",
+      "target": "05_Greek Life (Sigma Nu)",
+      "targetFolderId": "1IDPlDZUnvcZS-hq9w6PXjeS4BzYf9tgw",
+      "moved": true
+    },
+    {
+      "id": "13QkFOyoWZax7MldCG9SnWUFaGopK5jFJ_qek3Zf1mx0",
+      "name": "Copy of SNU x Pi Beta Phi Dinners ",
+      "target": "05_Greek Life (Sigma Nu)",
+      "targetFolderId": "1IDPlDZUnvcZS-hq9w6PXjeS4BzYf9tgw",
+      "moved": true
+    },
+    {
+      "id": "1uBcVrcIiAGAjQe7HQ5n8LHweUbQ9_uiokSC0XCo8TVY",
+      "name": "CrossFit Gym",
+      "target": "01_Business & Ventures",
+      "targetFolderId": "1yYue0ZBuZRlgBbhDz83OYu89cboBGFfU",
+      "moved": true
+    },
+    {
+      "id": "1pl8Br7x-qHY1_NP28k4atRWODWudf-8L_ftFJHToCE4",
+      "name": "Demand_Letter_Bouchard_DRAFT",
+      "target": "03_Legal & Finance",
+      "targetFolderId": "1pYw23YLg3Fk_ZqcsaggNkjcreQO_JLrB",
+      "moved": true
+    },
+    {
+      "id": "1raKtFaVci1kAueJl4hGvw_SjNwEFE6eLK_P4QwBmMkU",
+      "name": "East Grand Rapids to Cabo Road Trip",
+      "target": "06_Travel & Personal",
+      "targetFolderId": "1Cre8PzrJAadWJvs0UVZWOlQ9GVcPB2VS",
+      "moved": true
+    },
+    {
+      "id": "1OMcWUSytuL06PDFAVFYaX7FIU5dHZF47P5H4KKUWpy4",
+      "name": "East Grand Rapids to Cabo Road Trip - Dec 27 to Jan 2",
+      "target": "06_Travel & Personal",
+      "targetFolderId": "1Cre8PzrJAadWJvs0UVZWOlQ9GVcPB2VS",
+      "moved": true
+    },
+    {
+      "id": "1vHs35tTBnMFnAMrSAisz9fJ3TaHyO6RGh8fWr0jhuc4",
+      "name": "East Grand Rapids to Cabo Road Trip - Vegas version",
+      "target": "06_Travel & Personal",
+      "targetFolderId": "1Cre8PzrJAadWJvs0UVZWOlQ9GVcPB2VS",
+      "moved": true
+    },
+    {
+      "id": "1b15i8HRvS7dnJJqA-5ANEDQTiBdTEeZY",
+      "name": "federal_reserve_podcast.pptx",
+      "target": "04_SMU & Academics",
+      "targetFolderId": "1RGYkbAzjXK1t9LhSmDnHP_ZnW744fyRx",
+      "moved": true
+    },
+    {
+      "id": "1boptSzyfgibnl8L0FLNMc31O7Y1XjsbZdq_apzwXFcI",
+      "name": "Formal Dinner Groups ",
+      "target": "05_Greek Life (Sigma Nu)",
+      "targetFolderId": "1IDPlDZUnvcZS-hq9w6PXjeS4BzYf9tgw",
+      "moved": true
+    },
+    {
+      "id": "1ZTUZpWn0mjYh2SuUAAyykZ4mJ2WvWaNFMCJtm8TKl4k",
+      "name": "Freshman scholarship application ",
+      "target": "02_Career & Recruiting",
+      "targetFolderId": "1VQ6JaPnS4Lyj_JihnBP0eWSUxRpPIw2P",
+      "moved": true
+    },
+    {
+      "id": "1u74uTBfhx2n85vYLmi2RpBr9nb7xFhvOs5iFoq_sgoA",
+      "name": "GP TEACHER",
+      "target": "07_High School Archive",
+      "targetFolderId": "1p3PI7yV4O2GJH2HGScnVXKq2zqytEPOy",
+      "moved": true
+    },
+    {
+      "id": "1PPDenQsqsljA_IKpaU8bAbmz-dYtPkvd5RCbpNFwUDA",
+      "name": "Gull Lake Boat Detailing ",
+      "target": "01_Business & Ventures",
+      "targetFolderId": "1yYue0ZBuZRlgBbhDz83OYu89cboBGFfU",
+      "moved": true
+    },
+    {
+      "id": "1WeaE8rfbpWD5Z0eYqeSPENHCyvaqJPuS",
+      "name": "Happel_Digital_GR_Leads.xlsx",
+      "target": "01_Business & Ventures",
+      "targetFolderId": "1yYue0ZBuZRlgBbhDz83OYu89cboBGFfU",
+      "moved": true
+    },
+    {
+      "id": "1BeUMrOQdVa79OpJWpLBaIGIPg3Jmt83N",
+      "name": "IMG_0806.PNG",
+      "target": "09_Cleanup & Untitled",
+      "targetFolderId": "1ikQTQC9r2MRGItaD1QeSUTrmyVCpQplL",
+      "moved": true
+    },
+    {
+      "id": "1xRcyAL6a4j3c6AmPnMGr-4RHrbmTQskHHDJ0abltpjI",
+      "name": "Info",
+      "target": "09_Cleanup & Untitled",
+      "targetFolderId": "1ikQTQC9r2MRGItaD1QeSUTrmyVCpQplL",
+      "moved": true
+    },
+    {
+      "id": "1hURYKT4cXCZnxCkabHw35OBsoI-LH4DQkUC3SgBbHe4",
+      "name": "Intellectual Traditions - Utah",
+      "target": "04_SMU & Academics",
+      "targetFolderId": "1RGYkbAzjXK1t9LhSmDnHP_ZnW744fyRx",
+      "moved": true
+    },
+    {
+      "id": "19Nep9a2h7GY5T8yEw45dXG4IblOEoeyzzyd94bOJi74",
+      "name": "Josh_Meeting_Agenda_and_Goals",
+      "target": "01_Business & Ventures",
+      "targetFolderId": "1yYue0ZBuZRlgBbhDz83OYu89cboBGFfU",
+      "moved": true
+    },
+    {
+      "id": "1H_7kGuoN1tbQIPP7P9U1NzoHt3gV6Pde_TbxQII3DoM",
+      "name": "Josh_Meeting_Agenda_and_Goals",
+      "target": "01_Business & Ventures",
+      "targetFolderId": "1yYue0ZBuZRlgBbhDz83OYu89cboBGFfU",
+      "moved": true
+    },
+    {
+      "id": "1mZIT3A7hNYKaLnr7sMTNdNfvwIDT5_4qmCheQeuAKDs",
+      "name": "LearnSync Commands",
+      "target": "01_Business & Ventures",
+      "targetFolderId": "1yYue0ZBuZRlgBbhDz83OYu89cboBGFfU",
+      "moved": true
+    },
+    {
+      "id": "1U2PrbxSDNGXBDTHxRRXFjdnR0-mfyqTMzEMNBC0uAuw",
+      "name": "Marshal Slides",
+      "target": "05_Greek Life (Sigma Nu)",
+      "targetFolderId": "1IDPlDZUnvcZS-hq9w6PXjeS4BzYf9tgw",
+      "moved": true
+    },
+    {
+      "id": "16uzeakSbXTi4KCSOM_O4BRcIWxeDqavAvD23vdLqdq8",
+      "name": "Name Game - Sigma Nu PC 2026",
+      "target": "05_Greek Life (Sigma Nu)",
+      "targetFolderId": "1IDPlDZUnvcZS-hq9w6PXjeS4BzYf9tgw",
+      "moved": true
+    },
+    {
+      "id": "1CRl67fFwFgZgr30ft-mE0mCr_RwPjwwO-AgbuRxdgL4",
+      "name": "Ole Miss Honors College ",
+      "target": "04_SMU & Academics",
+      "targetFolderId": "1RGYkbAzjXK1t9LhSmDnHP_ZnW744fyRx",
+      "moved": true
+    },
+    {
+      "id": "1DdRyhs3IkLqYvKVljdnaQz-sg32OSKVwFv5d1kHSkTg",
+      "name": "PHIL1300-Practice-Test",
+      "target": "04_SMU & Academics",
+      "targetFolderId": "1RGYkbAzjXK1t9LhSmDnHP_ZnW744fyRx",
+      "moved": true
+    },
+    {
+      "id": "1hL8BHbil-S97xdVFyj_Q3AU5IQ7wtdNF7M3tp_pUryE",
+      "name": "Plan for Bonds 2025",
+      "target": "03_Legal & Finance",
+      "targetFolderId": "1pYw23YLg3Fk_ZqcsaggNkjcreQO_JLrB",
+      "moved": true
+    },
+    {
+      "id": "1lREntlGfGs7DD-ViR5fYOYM93NMxakWyoB5SgKXFPpw",
+      "name": "PLSC1360_Exegesis_Study_Guide.md",
+      "target": "04_SMU & Academics",
+      "targetFolderId": "1RGYkbAzjXK1t9LhSmDnHP_ZnW744fyRx",
+      "moved": true
+    },
+    {
+      "id": "18FWtorPSlw1nOLNA11PY2CTfa1AP_xLw93_w-ZnXIdk",
+      "name": "Project Accent ",
+      "target": "01_Business & Ventures",
+      "targetFolderId": "1yYue0ZBuZRlgBbhDz83OYu89cboBGFfU",
+      "moved": true
+    },
+    {
+      "id": "1ekBOXJWEfUkxuFaS8BgmPqK0Sw_YUxq1n1MbOrzDiqs",
+      "name": "QUANT AI ",
+      "target": "01_Business & Ventures",
+      "targetFolderId": "1yYue0ZBuZRlgBbhDz83OYu89cboBGFfU",
+      "moved": true
+    },
+    {
+      "id": "1zXsngmrHUhkeRIwNuemEnvyefBhF3pYPJcr9mslzyvE",
+      "name": "QUANT AI (+REAL TIME DATA)",
+      "target": "01_Business & Ventures",
+      "targetFolderId": "1yYue0ZBuZRlgBbhDz83OYu89cboBGFfU",
+      "moved": true
+    },
+    {
+      "id": "1XN9SkNO-NCDsq17WmV5cTE34A3jzyYQGUYqSFLJDR0Q",
+      "name": "Resume ",
+      "target": "02_Career & Recruiting",
+      "targetFolderId": "1VQ6JaPnS4Lyj_JihnBP0eWSUxRpPIw2P",
+      "moved": true
+    },
+    {
+      "id": "1GNAYD2nkaz8RXXS58CKJsCroKolVt3H09TMWtwJJu5I",
+      "name": "resume-v7",
+      "target": "02_Career & Recruiting",
+      "targetFolderId": "1VQ6JaPnS4Lyj_JihnBP0eWSUxRpPIw2P",
+      "moved": true
+    },
+    {
+      "id": "1uscaU98t86LJOl1HPpecFEWr9Zx4_rg1",
+      "name": "rust 1000x - Made with Clipchamp_1672116714878.mp4",
+      "target": "08_Media & Gaming",
+      "targetFolderId": "1kL0EIs5CHeI9tSwNkvkjYCD5fEieX62a",
+      "moved": true
+    },
+    {
+      "id": "1D_YaWHYYBN9rhyBCHoF7FRr0DWy3imue",
+      "name": "rust#1 - Made with Clipchamp_1671951502667.mp4",
+      "target": "08_Media & Gaming",
+      "targetFolderId": "1kL0EIs5CHeI9tSwNkvkjYCD5fEieX62a",
+      "moved": true
+    },
+    {
+      "id": "1ZBvtaKc79Z_q_HHKkedPtKrMWfYGJeIs",
+      "name": "rust#1 - Made with Clipchamp_1671951502667.mp4",
+      "target": "08_Media & Gaming",
+      "targetFolderId": "1kL0EIs5CHeI9tSwNkvkjYCD5fEieX62a",
+      "moved": true
+    },
+    {
+      "id": "13kZRF1zGBak2fTKvmDbkCg8TjJ1RWfRc6QK_x67DdhY",
+      "name": "Shirky_Rhetorical_Analysis_Reference_Draft",
+      "target": "04_SMU & Academics",
+      "targetFolderId": "1RGYkbAzjXK1t9LhSmDnHP_ZnW744fyRx",
+      "moved": true
+    },
+    {
+      "id": "1tu__j-_UmNnIkdqT6dQSnmQNM6XxnI2qyfXhzZrIKDk",
+      "name": "Shirky_Rhetorical_Analysis_Reference_Draft",
+      "target": "04_SMU & Academics",
+      "targetFolderId": "1RGYkbAzjXK1t9LhSmDnHP_ZnW744fyRx",
+      "moved": true
+    },
+    {
+      "id": "1b3ZpXbt8JMVJ2ikhoUfhra68Hrw1iG1bSo21g7tDpLg",
+      "name": "SMU",
+      "target": "04_SMU & Academics",
+      "targetFolderId": "1RGYkbAzjXK1t9LhSmDnHP_ZnW744fyRx",
+      "moved": true
+    },
+    {
+      "id": "1w-G10bTkYn4HhOnWdXnoqHGuIMOhmn2mA7doMBggxbI",
+      "name": "SMU_Year_One_Financial_Plan",
+      "target": "03_Legal & Finance",
+      "targetFolderId": "1pYw23YLg3Fk_ZqcsaggNkjcreQO_JLrB",
+      "moved": true
+    },
+    {
+      "id": "1FkOuImZAyXA-4IXkMwZxSFLueeil-zB74j16glY2l7w",
+      "name": "Sophmores - Fall 2026",
+      "target": "05_Greek Life (Sigma Nu)",
+      "targetFolderId": "1IDPlDZUnvcZS-hq9w6PXjeS4BzYf9tgw",
+      "moved": true
+    },
+    {
+      "id": "1dgvBhpR-xCsxmh50McApfVvQqaDV2J8yNAhrSYIGCcE",
+      "name": "Spanish Extra Credit ",
+      "target": "07_High School Archive",
+      "targetFolderId": "1p3PI7yV4O2GJH2HGScnVXKq2zqytEPOy",
+      "moved": true
+    },
+    {
+      "id": "1XONfA_00FtsRXJJ5rj7YUmeUhYxtkSlGV8JAkD1Q0-A",
+      "name": "Supplemental Essay - U of M",
+      "target": "04_SMU & Academics",
+      "targetFolderId": "1RGYkbAzjXK1t9LhSmDnHP_ZnW744fyRx",
+      "moved": true
+    },
+    {
+      "id": "1OvvSyCYtKW4vG_fPLzULUUl1PlUSR8GYGuD4HkMPz18",
+      "name": "Unit 1 Reflection",
+      "target": "04_SMU & Academics",
+      "targetFolderId": "1RGYkbAzjXK1t9LhSmDnHP_ZnW744fyRx",
+      "moved": true
+    },
+    {
+      "id": "1yIh6auHDpTMg9fdrJBwmGnUBS5M8c-rZceIJ5aVDAH0",
+      "name": "Unit 2 Reflection  ",
+      "target": "04_SMU & Academics",
+      "targetFolderId": "1RGYkbAzjXK1t9LhSmDnHP_ZnW744fyRx",
+      "moved": true
+    },
+    {
+      "id": "1vSiNx7Xmno2WpSe88wlE0eug1TP_19eH04LX2tYYvk8",
+      "name": "Unit 8 Reflection",
+      "target": "04_SMU & Academics",
+      "targetFolderId": "1RGYkbAzjXK1t9LhSmDnHP_ZnW744fyRx",
+      "moved": true
+    },
+    {
+      "id": "1aohsVGRJVe9heHGpb8AvQ4xoVjZCU3O9",
+      "name": "Untitled (2).mp4",
+      "target": "09_Cleanup & Untitled",
+      "targetFolderId": "1ikQTQC9r2MRGItaD1QeSUTrmyVCpQplL",
+      "moved": true
+    },
+    {
+      "id": "13NU18PET-cLuJcbudarczQKp4haKwN718Pe_hiterA0",
+      "name": "Untitled document",
+      "target": "09_Cleanup & Untitled",
+      "targetFolderId": "1ikQTQC9r2MRGItaD1QeSUTrmyVCpQplL",
+      "moved": false
+    },
+    {
+      "id": "1pkQvX2AZnJ_wxiwizq86Mkna3aaCOw4h-8ijx4kRgo0",
+      "name": "Untitled document",
+      "target": "09_Cleanup & Untitled",
+      "targetFolderId": "1ikQTQC9r2MRGItaD1QeSUTrmyVCpQplL",
+      "moved": false
+    },
+    {
+      "id": "1vQtChEZrsQqDd_WB4ZUeId_JcQn9_8zcj6_hRS5lryU",
+      "name": "Untitled document",
+      "target": "09_Cleanup & Untitled",
+      "targetFolderId": "1ikQTQC9r2MRGItaD1QeSUTrmyVCpQplL",
+      "moved": false
+    },
+    {
+      "id": "1PzJB1o0q8WN71ez2GjEdXhKxYcgTXEFlEhbv7sbgff8",
+      "name": "Untitled document",
+      "target": "09_Cleanup & Untitled",
+      "targetFolderId": "1ikQTQC9r2MRGItaD1QeSUTrmyVCpQplL",
+      "moved": false
+    },
+    {
+      "id": "1KkvPRJpyttbHnK6CKqID1xPEgbF-hwdk_fJyIrHyk_c",
+      "name": "Untitled document",
+      "target": "09_Cleanup & Untitled",
+      "targetFolderId": "1ikQTQC9r2MRGItaD1QeSUTrmyVCpQplL",
+      "moved": false
+    },
+    {
+      "id": "1fgkNu4dUn4vCWRzcJVM3BDASe_GO1kyVWQ7tCu71fzU",
+      "name": "Untitled document",
+      "target": "09_Cleanup & Untitled",
+      "targetFolderId": "1ikQTQC9r2MRGItaD1QeSUTrmyVCpQplL",
+      "moved": false
+    },
+    {
+      "id": "1OrtJg0AJrulvviGTdE5fwXExen6BH2rhuGIQrcLmLls",
+      "name": "Untitled document",
+      "target": "09_Cleanup & Untitled",
+      "targetFolderId": "1ikQTQC9r2MRGItaD1QeSUTrmyVCpQplL",
+      "moved": false
+    },
+    {
+      "id": "1JCzdJdjqOEa0QVRAu9dWWFVzIVgNpu8hi7iCwZdf3PA",
+      "name": "Untitled document",
+      "target": "09_Cleanup & Untitled",
+      "targetFolderId": "1ikQTQC9r2MRGItaD1QeSUTrmyVCpQplL",
+      "moved": false
+    },
+    {
+      "id": "1UmUHG73qLK8OhNtYeDWT-jAaErtIoRmdapZhRQtCnX0",
+      "name": "Untitled document",
+      "target": "09_Cleanup & Untitled",
+      "targetFolderId": "1ikQTQC9r2MRGItaD1QeSUTrmyVCpQplL",
+      "moved": false
+    },
+    {
+      "id": "1uAhOOUV9V7P-JYk1b5cHCqbLuXqRyXSQxoX4fXl87W0",
+      "name": "Untitled document",
+      "target": "09_Cleanup & Untitled",
+      "targetFolderId": "1ikQTQC9r2MRGItaD1QeSUTrmyVCpQplL",
+      "moved": false
+    },
+    {
+      "id": "1wUrhVDAQgresy1p-lxW1C9C9TDH3XrAd1sN0-O94QsU",
+      "name": "Untitled document",
+      "target": "09_Cleanup & Untitled",
+      "targetFolderId": "1ikQTQC9r2MRGItaD1QeSUTrmyVCpQplL",
+      "moved": false
+    },
+    {
+      "id": "15-TZF2ORevJEI3d863o3CmxpDTE8Je-W2qDWnF12F3M",
+      "name": "Untitled document",
+      "target": "09_Cleanup & Untitled",
+      "targetFolderId": "1ikQTQC9r2MRGItaD1QeSUTrmyVCpQplL",
+      "moved": false
+    },
+    {
+      "id": "1Li1iDtsdMbLiwL4FmoxVmEMjuYR_VvlfN4gtQx0WDBM",
+      "name": "Untitled document",
+      "target": "09_Cleanup & Untitled",
+      "targetFolderId": "1ikQTQC9r2MRGItaD1QeSUTrmyVCpQplL",
+      "moved": false
+    },
+    {
+      "id": "1Dphh5h2458JehtbcTbFfofcy6FTNtdXx2mR9Hzmx6Jo",
+      "name": "Untitled document",
+      "target": "09_Cleanup & Untitled",
+      "targetFolderId": "1ikQTQC9r2MRGItaD1QeSUTrmyVCpQplL",
+      "moved": false
+    },
+    {
+      "id": "1_PQGIR4gMDUiN5CUoqMGNW00D1x8B0GXrtWT342WmXE",
+      "name": "Untitled presentation",
+      "target": "09_Cleanup & Untitled",
+      "targetFolderId": "1ikQTQC9r2MRGItaD1QeSUTrmyVCpQplL",
+      "moved": false
+    },
+    {
+      "id": "1P2BWjQl8z-6FyE7cTsMqZPfK3yh1J4IkWL2da7h5e8c",
+      "name": "Untitled presentation",
+      "target": "09_Cleanup & Untitled",
+      "targetFolderId": "1ikQTQC9r2MRGItaD1QeSUTrmyVCpQplL",
+      "moved": false
+    },
+    {
+      "id": "1QQmwZm0EmloKVkuTm8XFbp--JWR7CjFzkiPipKmyrhs",
+      "name": "Untitled spreadsheet",
+      "target": "09_Cleanup & Untitled",
+      "targetFolderId": "1ikQTQC9r2MRGItaD1QeSUTrmyVCpQplL",
+      "moved": false
+    },
+    {
+      "id": "1HX9h6r41mLQfx8lInHT1psd7_11mF7wY",
+      "name": "Untitled video - Made with Clipchamp (1).mp4",
+      "target": "09_Cleanup & Untitled",
+      "targetFolderId": "1ikQTQC9r2MRGItaD1QeSUTrmyVCpQplL",
+      "moved": false
+    },
+    {
+      "id": "1uvp2DhxlqmGesT1Gj5kBcowq2wyNUJtV",
+      "name": "Untitled video - Made with Clipchamp (3).mp4",
+      "target": "09_Cleanup & Untitled",
+      "targetFolderId": "1ikQTQC9r2MRGItaD1QeSUTrmyVCpQplL",
+      "moved": false
+    },
+    {
+      "id": "1Y_087i8rPqRAik69GKskDn6205anK7pU",
+      "name": "Untitled video - Made with Clipchamp (4).mp4",
+      "target": "09_Cleanup & Untitled",
+      "targetFolderId": "1ikQTQC9r2MRGItaD1QeSUTrmyVCpQplL",
+      "moved": false
+    },
+    {
+      "id": "1-UnWfcR8Vv88UuyaOkAReEbtLwdSoPAC",
+      "name": "Untitled video - Made with Clipchamp_1692519423696.mp4",
+      "target": "09_Cleanup & Untitled",
+      "targetFolderId": "1ikQTQC9r2MRGItaD1QeSUTrmyVCpQplL",
+      "moved": false
+    },
+    {
+      "id": "1qJG0t8W3uPQv_jTmxXw2iA6Dpd79FbIL",
+      "name": "Untitled video - Made with Clipchamp_1692521940717.mp4",
+      "target": "09_Cleanup & Untitled",
+      "targetFolderId": "1ikQTQC9r2MRGItaD1QeSUTrmyVCpQplL",
+      "moved": false
+    },
+    {
+      "id": "1W9QSdPgAFzuIhlmtFuajNmgA4s4RtbkB",
+      "name": "Untitled.mp4",
+      "target": "09_Cleanup & Untitled",
+      "targetFolderId": "1ikQTQC9r2MRGItaD1QeSUTrmyVCpQplL",
+      "moved": false
+    },
+    {
+      "id": "1Gbq8BAHRhAVOXSAw-O-PvjVl5Gvt3Eb4qbq_67P_VtA",
+      "name": "UTAH",
+      "target": "06_Travel & Personal",
+      "targetFolderId": "1Cre8PzrJAadWJvs0UVZWOlQ9GVcPB2VS",
+      "moved": false
+    },
+    {
+      "id": "1K01TFyJ0XVYKYuKlBBXMzOe0vsv__tqivCPe1EvrZco",
+      "name": "Wade Happel Resume",
+      "target": "02_Career & Recruiting",
+      "targetFolderId": "1VQ6JaPnS4Lyj_JihnBP0eWSUxRpPIw2P",
+      "moved": false
+    },
+    {
+      "id": "1kew0HAfEldYPtblysc9l-8EAq7dUkMYrZ5bjsAbXtRc",
+      "name": "Wade – Internship Leads (Law, Consulting, Real Estate)",
+      "target": "02_Career & Recruiting",
+      "targetFolderId": "1VQ6JaPnS4Lyj_JihnBP0eWSUxRpPIw2P",
+      "moved": false
+    },
+    {
+      "id": "1JAhX4GgmRuUfBRIoAXPsCNnBEF8TgOjIpbY8zhgoUTA",
+      "name": "Wage_Claim_Research_Memo_Bouchard",
+      "target": "03_Legal & Finance",
+      "targetFolderId": "1pYw23YLg3Fk_ZqcsaggNkjcreQO_JLrB",
+      "moved": false
+    },
+    {
+      "id": "1AXf300w_fEs96R0l_qryDOS-xThl-ELacON6uYNOpfo",
+      "name": "Weeks-2012-Study-Notes",
+      "target": "04_SMU & Academics",
+      "targetFolderId": "1RGYkbAzjXK1t9LhSmDnHP_ZnW744fyRx",
+      "moved": false
+    },
+    {
+      "id": "1k6gB8GY47mdJ3bDTFcpp2dfd_XRP_HPHVeZKz9rVb9s",
+      "name": "Weeks-2012-Study-Notes",
+      "target": "04_SMU & Academics",
+      "targetFolderId": "1RGYkbAzjXK1t9LhSmDnHP_ZnW744fyRx",
+      "moved": false
+    },
+    {
+      "id": "1yDYlEaJYCBm2lIG0UrOTphxTO01yTIbxdOEw_pAKKGs",
+      "name": "Weeks-2012-Study-Notes-Plain",
+      "target": "04_SMU & Academics",
+      "targetFolderId": "1RGYkbAzjXK1t9LhSmDnHP_ZnW744fyRx",
+      "moved": false
+    },
+    {
+      "id": "1QXRJnWHu-D_ecdP1qcCGy8frR-KGFS517_aCohedjiM",
+      "name": "Work Put In",
+      "target": "01_Business & Ventures",
+      "targetFolderId": "1yYue0ZBuZRlgBbhDz83OYu89cboBGFfU",
+      "moved": false
+    },
+    {
+      "id": "1Jrc7ztfhYZFemyCOHCIX682fQ4M4JO2C",
+      "name": "WRTR1312_Unit2_Study_Guide.pdf",
+      "target": "04_SMU & Academics",
+      "targetFolderId": "1RGYkbAzjXK1t9LhSmDnHP_ZnW744fyRx",
+      "moved": false
+    },
+    {
+      "id": "1Gv2eGSoEKy65qaArbMyT-LS3IZBylY77IsafHjj0qMk",
+      "name": "⚖️",
+      "target": "03_Legal & Finance",
+      "targetFolderId": "1pYw23YLg3Fk_ZqcsaggNkjcreQO_JLrB",
+      "moved": false
+    }
+  ]
+}

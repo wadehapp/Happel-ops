@@ -1,0 +1,953 @@
+{
+  "capturedAt": "2026-12-24T21:57:59.422Z",
+  "location": "Google Drive My Drive root",
+  "rootItemCount": 86,
+  "items": [
+    {
+      "id": "1JUQMpFWuafhjiEwUS5rgGCb-bs-l40_T7RSIPVUOacA",
+      "name": "12/23",
+      "mimeType": "application/vnd.google-apps.document",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2025-12-30T17:02:04.403Z",
+      "webViewLink": "https://docs.google.com/document/d/1JUQMpFWuafhjiEwUS5rgGCb-bs-l40_T7RSIPVUOacA/edit?usp=drivesdk"
+    },
+    {
+      "id": "1BR4Gqs6PP8vclgj6DsLVM70rr-zu0_pLk8FK59XDyuc",
+      "name": "616 Media Management™",
+      "mimeType": "application/vnd.google-apps.presentation",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2025-04-04T19:53:36.969Z",
+      "webViewLink": "https://docs.google.com/presentation/d/1BR4Gqs6PP8vclgj6DsLVM70rr-zu0_pLk8FK59XDyuc/edit?usp=drivesdk"
+    },
+    {
+      "id": "1R2hGpIJCGunsqqS15n_tBJ1NHamIQbQgHMxfDiRpvO4",
+      "name": "616_Media ",
+      "mimeType": "application/vnd.google-apps.document",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2025-04-04T19:50:09.374Z",
+      "webViewLink": "https://docs.google.com/document/d/1R2hGpIJCGunsqqS15n_tBJ1NHamIQbQgHMxfDiRpvO4/edit?usp=drivesdk"
+    },
+    {
+      "id": "1s3_jaPTLEJ6RLSNb69S2ikkcYK_xkxCh1_93cbwdVAo",
+      "name": "CLAUDE-CODE-IAN-SCHOOL-CONTEXT.md",
+      "mimeType": "application/vnd.google-apps.document",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2026-09-24T21:57:14.557Z",
+      "webViewLink": "https://docs.google.com/document/d/1s3_jaPTLEJ6RLSNb69S2ikkcYK_xkxCh1_93cbwdVAo/edit?usp=drivesdk"
+    },
+    {
+      "id": "1Fyisq4hhzQiGwajXD6enPibLDMkjQY2997NLzOf0SQ8",
+      "name": "College Essay:",
+      "mimeType": "application/vnd.google-apps.document",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2025-10-09T00:43:52.823Z",
+      "webViewLink": "https://docs.google.com/document/d/1Fyisq4hhzQiGwajXD6enPibLDMkjQY2997NLzOf0SQ8/edit?usp=drivesdk"
+    },
+    {
+      "id": "1dU3v09iYGi2Ogd0yjCmdgIjVfLkWbkG2vIuf6f-t5bk",
+      "name": "Copy of  What's the Risk?",
+      "mimeType": "application/vnd.google-apps.document",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2023-04-11T16:46:07.904Z",
+      "webViewLink": "https://docs.google.com/document/d/1dU3v09iYGi2Ogd0yjCmdgIjVfLkWbkG2vIuf6f-t5bk/edit?usp=drivesdk"
+    },
+    {
+      "id": "1xEFE_mQM3zBUTZt9txWkOeBs7T5fS9T_lvlVoB1rn1k",
+      "name": "Copy of \"Factors to Consider\" Quiz",
+      "mimeType": "application/vnd.google-apps.document",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2024-10-17T15:28:25.074Z",
+      "webViewLink": "https://docs.google.com/document/d/1xEFE_mQM3zBUTZt9txWkOeBs7T5fS9T_lvlVoB1rn1k/edit?usp=drivesdk"
+    },
+    {
+      "id": "1LQVo5OPw-YEmSQ3HoNeohoGh5UPRucFUYs9_sOxQUHQ",
+      "name": "Copy of 1A Template: Romeo and Juliet Act 3-5 Digital Journal 2023",
+      "mimeType": "application/vnd.google-apps.presentation",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2023-05-17T17:30:36.185Z",
+      "webViewLink": "https://docs.google.com/presentation/d/1LQVo5OPw-YEmSQ3HoNeohoGh5UPRucFUYs9_sOxQUHQ/edit?usp=drivesdk"
+    },
+    {
+      "id": "1OnFTNqHJYioCx-ogOMdaSUmu0psaOFouZfM7E19Gb80",
+      "name": "Copy of Brag Sheet Template",
+      "mimeType": "application/vnd.google-apps.document",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2024-10-17T15:28:19.093Z",
+      "webViewLink": "https://docs.google.com/document/d/1OnFTNqHJYioCx-ogOMdaSUmu0psaOFouZfM7E19Gb80/edit?usp=drivesdk"
+    },
+    {
+      "id": "1Vxm2vjFzF7BIz_E7YYbjUwajZepMKprX67YRcBpdU8s",
+      "name": "Copy of Sigma Nu PC 2026",
+      "mimeType": "application/vnd.google-apps.presentation",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2026-11-18T07:52:53.943Z",
+      "webViewLink": "https://docs.google.com/presentation/d/1Vxm2vjFzF7BIz_E7YYbjUwajZepMKprX67YRcBpdU8s/edit?usp=drivesdk"
+    },
+    {
+      "id": "13QkFOyoWZax7MldCG9SnWUFaGopK5jFJ_qek3Zf1mx0",
+      "name": "Copy of SNU x Pi Beta Phi Dinners ",
+      "mimeType": "application/vnd.google-apps.spreadsheet",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2026-10-15T21:05:55.310Z",
+      "webViewLink": "https://docs.google.com/spreadsheets/d/13QkFOyoWZax7MldCG9SnWUFaGopK5jFJ_qek3Zf1mx0/edit?usp=drivesdk"
+    },
+    {
+      "id": "1uBcVrcIiAGAjQe7HQ5n8LHweUbQ9_uiokSC0XCo8TVY",
+      "name": "CrossFit Gym",
+      "mimeType": "application/vnd.google-apps.spreadsheet",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2022-07-02T15:46:14.683Z",
+      "webViewLink": "https://docs.google.com/spreadsheets/d/1uBcVrcIiAGAjQe7HQ5n8LHweUbQ9_uiokSC0XCo8TVY/edit?usp=drivesdk"
+    },
+    {
+      "id": "1pl8Br7x-qHY1_NP28k4atRWODWudf-8L_ftFJHToCE4",
+      "name": "Demand_Letter_Bouchard_DRAFT",
+      "mimeType": "application/vnd.google-apps.document",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2026-07-15T18:15:55.746Z",
+      "webViewLink": "https://docs.google.com/document/d/1pl8Br7x-qHY1_NP28k4atRWODWudf-8L_ftFJHToCE4/edit?usp=drivesdk"
+    },
+    {
+      "id": "1raKtFaVci1kAueJl4hGvw_SjNwEFE6eLK_P4QwBmMkU",
+      "name": "East Grand Rapids to Cabo Road Trip",
+      "mimeType": "application/vnd.google-apps.presentation",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2026-12-22T20:11:09.309Z",
+      "webViewLink": "https://docs.google.com/presentation/d/1raKtFaVci1kAueJl4hGvw_SjNwEFE6eLK_P4QwBmMkU/edit?usp=drivesdk"
+    },
+    {
+      "id": "1OMcWUSytuL06PDFAVFYaX7FIU5dHZF47P5H4KKUWpy4",
+      "name": "East Grand Rapids to Cabo Road Trip - Dec 27 to Jan 2",
+      "mimeType": "application/vnd.google-apps.presentation",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2026-12-22T20:51:13.641Z",
+      "webViewLink": "https://docs.google.com/presentation/d/1OMcWUSytuL06PDFAVFYaX7FIU5dHZF47P5H4KKUWpy4/edit?usp=drivesdk"
+    },
+    {
+      "id": "1vHs35tTBnMFnAMrSAisz9fJ3TaHyO6RGh8fWr0jhuc4",
+      "name": "East Grand Rapids to Cabo Road Trip - Vegas version",
+      "mimeType": "application/vnd.google-apps.presentation",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2026-12-22T20:52:24.067Z",
+      "webViewLink": "https://docs.google.com/presentation/d/1vHs35tTBnMFnAMrSAisz9fJ3TaHyO6RGh8fWr0jhuc4/edit?usp=drivesdk"
+    },
+    {
+      "id": "1b15i8HRvS7dnJJqA-5ANEDQTiBdTEeZY",
+      "name": "federal_reserve_podcast.pptx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2026-03-13T14:22:51.614Z",
+      "webViewLink": "https://docs.google.com/presentation/d/1b15i8HRvS7dnJJqA-5ANEDQTiBdTEeZY/edit?usp=drivesdk&ouid=103622753500041408174&rtpof=true&sd=true"
+    },
+    {
+      "id": "1boptSzyfgibnl8L0FLNMc31O7Y1XjsbZdq_apzwXFcI",
+      "name": "Formal Dinner Groups ",
+      "mimeType": "application/vnd.google-apps.spreadsheet",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2026-12-05T21:00:25.108Z",
+      "webViewLink": "https://docs.google.com/spreadsheets/d/1boptSzyfgibnl8L0FLNMc31O7Y1XjsbZdq_apzwXFcI/edit?usp=drivesdk"
+    },
+    {
+      "id": "1ZTUZpWn0mjYh2SuUAAyykZ4mJ2WvWaNFMCJtm8TKl4k",
+      "name": "Freshman scholarship application ",
+      "mimeType": "application/vnd.google-apps.document",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2025-12-28T20:13:57.519Z",
+      "webViewLink": "https://docs.google.com/document/d/1ZTUZpWn0mjYh2SuUAAyykZ4mJ2WvWaNFMCJtm8TKl4k/edit?usp=drivesdk"
+    },
+    {
+      "id": "1u74uTBfhx2n85vYLmi2RpBr9nb7xFhvOs5iFoq_sgoA",
+      "name": "GP TEACHER",
+      "mimeType": "application/vnd.google-apps.document",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2024-01-10T21:58:34.719Z",
+      "webViewLink": "https://docs.google.com/document/d/1u74uTBfhx2n85vYLmi2RpBr9nb7xFhvOs5iFoq_sgoA/edit?usp=drivesdk"
+    },
+    {
+      "id": "1PPDenQsqsljA_IKpaU8bAbmz-dYtPkvd5RCbpNFwUDA",
+      "name": "Gull Lake Boat Detailing ",
+      "mimeType": "application/vnd.google-apps.document",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2025-11-28T18:55:49.590Z",
+      "webViewLink": "https://docs.google.com/document/d/1PPDenQsqsljA_IKpaU8bAbmz-dYtPkvd5RCbpNFwUDA/edit?usp=drivesdk"
+    },
+    {
+      "id": "1WeaE8rfbpWD5Z0eYqeSPENHCyvaqJPuS",
+      "name": "Happel_Digital_GR_Leads.xlsx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2026-04-07T19:46:36.685Z",
+      "webViewLink": "https://docs.google.com/spreadsheets/d/1WeaE8rfbpWD5Z0eYqeSPENHCyvaqJPuS/edit?usp=drivesdk&ouid=103622753500041408174&rtpof=true&sd=true"
+    },
+    {
+      "id": "1BeUMrOQdVa79OpJWpLBaIGIPg3Jmt83N",
+      "name": "IMG_0806.PNG",
+      "mimeType": "image/png",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2024-10-26T19:20:44.000Z",
+      "webViewLink": "https://drive.google.com/file/d/1BeUMrOQdVa79OpJWpLBaIGIPg3Jmt83N/view?usp=drivesdk"
+    },
+    {
+      "id": "1xRcyAL6a4j3c6AmPnMGr-4RHrbmTQskHHDJ0abltpjI",
+      "name": "Info",
+      "mimeType": "application/vnd.google-apps.document",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2022-11-04T21:02:55.646Z",
+      "webViewLink": "https://docs.google.com/document/d/1xRcyAL6a4j3c6AmPnMGr-4RHrbmTQskHHDJ0abltpjI/edit?usp=drivesdk"
+    },
+    {
+      "id": "1hURYKT4cXCZnxCkabHw35OBsoI-LH4DQkUC3SgBbHe4",
+      "name": "Intellectual Traditions - Utah",
+      "mimeType": "application/vnd.google-apps.document",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2025-10-06T18:16:20.578Z",
+      "webViewLink": "https://docs.google.com/document/d/1hURYKT4cXCZnxCkabHw35OBsoI-LH4DQkUC3SgBbHe4/edit?usp=drivesdk"
+    },
+    {
+      "id": "19Nep9a2h7GY5T8yEw45dXG4IblOEoeyzzyd94bOJi74",
+      "name": "Josh_Meeting_Agenda_and_Goals",
+      "mimeType": "application/vnd.google-apps.document",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2026-07-15T16:08:35.385Z",
+      "webViewLink": "https://docs.google.com/document/d/19Nep9a2h7GY5T8yEw45dXG4IblOEoeyzzyd94bOJi74/edit?usp=drivesdk"
+    },
+    {
+      "id": "1H_7kGuoN1tbQIPP7P9U1NzoHt3gV6Pde_TbxQII3DoM",
+      "name": "Josh_Meeting_Agenda_and_Goals",
+      "mimeType": "application/vnd.google-apps.document",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2026-07-15T16:03:08.818Z",
+      "webViewLink": "https://docs.google.com/document/d/1H_7kGuoN1tbQIPP7P9U1NzoHt3gV6Pde_TbxQII3DoM/edit?usp=drivesdk"
+    },
+    {
+      "id": "1mZIT3A7hNYKaLnr7sMTNdNfvwIDT5_4qmCheQeuAKDs",
+      "name": "LearnSync Commands",
+      "mimeType": "application/vnd.google-apps.document",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2024-01-11T02:44:53.527Z",
+      "webViewLink": "https://docs.google.com/document/d/1mZIT3A7hNYKaLnr7sMTNdNfvwIDT5_4qmCheQeuAKDs/edit?usp=drivesdk"
+    },
+    {
+      "id": "1U2PrbxSDNGXBDTHxRRXFjdnR0-mfyqTMzEMNBC0uAuw",
+      "name": "Marshal Slides",
+      "mimeType": "application/vnd.google-apps.presentation",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2026-11-16T02:17:45.746Z",
+      "webViewLink": "https://docs.google.com/presentation/d/1U2PrbxSDNGXBDTHxRRXFjdnR0-mfyqTMzEMNBC0uAuw/edit?usp=drivesdk"
+    },
+    {
+      "id": "16uzeakSbXTi4KCSOM_O4BRcIWxeDqavAvD23vdLqdq8",
+      "name": "Name Game - Sigma Nu PC 2026",
+      "mimeType": "application/vnd.google-apps.presentation",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2026-11-09T14:54:29.936Z",
+      "webViewLink": "https://docs.google.com/presentation/d/16uzeakSbXTi4KCSOM_O4BRcIWxeDqavAvD23vdLqdq8/edit?usp=drivesdk"
+    },
+    {
+      "id": "1CRl67fFwFgZgr30ft-mE0mCr_RwPjwwO-AgbuRxdgL4",
+      "name": "Ole Miss Honors College ",
+      "mimeType": "application/vnd.google-apps.document",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2025-12-28T19:26:32.027Z",
+      "webViewLink": "https://docs.google.com/document/d/1CRl67fFwFgZgr30ft-mE0mCr_RwPjwwO-AgbuRxdgL4/edit?usp=drivesdk"
+    },
+    {
+      "id": "1DdRyhs3IkLqYvKVljdnaQz-sg32OSKVwFv5d1kHSkTg",
+      "name": "PHIL1300-Practice-Test",
+      "mimeType": "application/vnd.google-apps.document",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2026-09-21T21:21:43.447Z",
+      "webViewLink": "https://docs.google.com/document/d/1DdRyhs3IkLqYvKVljdnaQz-sg32OSKVwFv5d1kHSkTg/edit?usp=drivesdk"
+    },
+    {
+      "id": "1hL8BHbil-S97xdVFyj_Q3AU5IQ7wtdNF7M3tp_pUryE",
+      "name": "Plan for Bonds 2025",
+      "mimeType": "application/vnd.google-apps.document",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2025-07-23T20:08:29.405Z",
+      "webViewLink": "https://docs.google.com/document/d/1hL8BHbil-S97xdVFyj_Q3AU5IQ7wtdNF7M3tp_pUryE/edit?usp=drivesdk"
+    },
+    {
+      "id": "1lREntlGfGs7DD-ViR5fYOYM93NMxakWyoB5SgKXFPpw",
+      "name": "PLSC1360_Exegesis_Study_Guide.md",
+      "mimeType": "application/vnd.google-apps.document",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2026-09-20T17:53:17.349Z",
+      "webViewLink": "https://docs.google.com/document/d/1lREntlGfGs7DD-ViR5fYOYM93NMxakWyoB5SgKXFPpw/edit?usp=drivesdk"
+    },
+    {
+      "id": "18FWtorPSlw1nOLNA11PY2CTfa1AP_xLw93_w-ZnXIdk",
+      "name": "Project Accent ",
+      "mimeType": "application/vnd.google-apps.document",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2025-06-15T19:14:46.647Z",
+      "webViewLink": "https://docs.google.com/document/d/18FWtorPSlw1nOLNA11PY2CTfa1AP_xLw93_w-ZnXIdk/edit?usp=drivesdk"
+    },
+    {
+      "id": "1ekBOXJWEfUkxuFaS8BgmPqK0Sw_YUxq1n1MbOrzDiqs",
+      "name": "QUANT AI ",
+      "mimeType": "application/vnd.google-apps.document",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2024-09-24T15:50:37.482Z",
+      "webViewLink": "https://docs.google.com/document/d/1ekBOXJWEfUkxuFaS8BgmPqK0Sw_YUxq1n1MbOrzDiqs/edit?usp=drivesdk"
+    },
+    {
+      "id": "1zXsngmrHUhkeRIwNuemEnvyefBhF3pYPJcr9mslzyvE",
+      "name": "QUANT AI (+REAL TIME DATA)",
+      "mimeType": "application/vnd.google-apps.document",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2024-09-24T15:51:04.321Z",
+      "webViewLink": "https://docs.google.com/document/d/1zXsngmrHUhkeRIwNuemEnvyefBhF3pYPJcr9mslzyvE/edit?usp=drivesdk"
+    },
+    {
+      "id": "1XN9SkNO-NCDsq17WmV5cTE34A3jzyYQGUYqSFLJDR0Q",
+      "name": "Resume ",
+      "mimeType": "application/vnd.google-apps.document",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2026-01-06T18:46:24.286Z",
+      "webViewLink": "https://docs.google.com/document/d/1XN9SkNO-NCDsq17WmV5cTE34A3jzyYQGUYqSFLJDR0Q/edit?usp=drivesdk"
+    },
+    {
+      "id": "1GNAYD2nkaz8RXXS58CKJsCroKolVt3H09TMWtwJJu5I",
+      "name": "resume-v7",
+      "mimeType": "application/vnd.google-apps.document",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2026-08-20T17:38:41.842Z",
+      "webViewLink": "https://docs.google.com/document/d/1GNAYD2nkaz8RXXS58CKJsCroKolVt3H09TMWtwJJu5I/edit?usp=drivesdk"
+    },
+    {
+      "id": "1uscaU98t86LJOl1HPpecFEWr9Zx4_rg1",
+      "name": "rust 1000x - Made with Clipchamp_1672116714878.mp4",
+      "mimeType": "video/mp4",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2022-12-27T14:55:14.735Z",
+      "webViewLink": "https://drive.google.com/file/d/1uscaU98t86LJOl1HPpecFEWr9Zx4_rg1/view?usp=drivesdk"
+    },
+    {
+      "id": "1D_YaWHYYBN9rhyBCHoF7FRr0DWy3imue",
+      "name": "rust#1 - Made with Clipchamp_1671951502667.mp4",
+      "mimeType": "video/mp4",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2022-12-25T17:06:22.186Z",
+      "webViewLink": "https://drive.google.com/file/d/1D_YaWHYYBN9rhyBCHoF7FRr0DWy3imue/view?usp=drivesdk"
+    },
+    {
+      "id": "1ZBvtaKc79Z_q_HHKkedPtKrMWfYGJeIs",
+      "name": "rust#1 - Made with Clipchamp_1671951502667.mp4",
+      "mimeType": "video/mp4",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2022-12-25T17:01:36.610Z",
+      "webViewLink": "https://drive.google.com/file/d/1ZBvtaKc79Z_q_HHKkedPtKrMWfYGJeIs/view?usp=drivesdk"
+    },
+    {
+      "id": "13kZRF1zGBak2fTKvmDbkCg8TjJ1RWfRc6QK_x67DdhY",
+      "name": "Shirky_Rhetorical_Analysis_Reference_Draft",
+      "mimeType": "application/vnd.google-apps.document",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2026-09-27T20:07:27.976Z",
+      "webViewLink": "https://docs.google.com/document/d/13kZRF1zGBak2fTKvmDbkCg8TjJ1RWfRc6QK_x67DdhY/edit?usp=drivesdk"
+    },
+    {
+      "id": "1tu__j-_UmNnIkdqT6dQSnmQNM6XxnI2qyfXhzZrIKDk",
+      "name": "Shirky_Rhetorical_Analysis_Reference_Draft",
+      "mimeType": "application/vnd.google-apps.document",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2026-09-27T20:06:50.940Z",
+      "webViewLink": "https://docs.google.com/document/d/1tu__j-_UmNnIkdqT6dQSnmQNM6XxnI2qyfXhzZrIKDk/edit?usp=drivesdk"
+    },
+    {
+      "id": "1b3ZpXbt8JMVJ2ikhoUfhra68Hrw1iG1bSo21g7tDpLg",
+      "name": "SMU",
+      "mimeType": "application/vnd.google-apps.document",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2025-12-24T16:30:08.534Z",
+      "webViewLink": "https://docs.google.com/document/d/1b3ZpXbt8JMVJ2ikhoUfhra68Hrw1iG1bSo21g7tDpLg/edit?usp=drivesdk"
+    },
+    {
+      "id": "1w-G10bTkYn4HhOnWdXnoqHGuIMOhmn2mA7doMBggxbI",
+      "name": "SMU_Year_One_Financial_Plan",
+      "mimeType": "application/vnd.google-apps.document",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2026-07-15T15:46:09.556Z",
+      "webViewLink": "https://docs.google.com/document/d/1w-G10bTkYn4HhOnWdXnoqHGuIMOhmn2mA7doMBggxbI/edit?usp=drivesdk"
+    },
+    {
+      "id": "1FkOuImZAyXA-4IXkMwZxSFLueeil-zB74j16glY2l7w",
+      "name": "Sophmores - Fall 2026",
+      "mimeType": "application/vnd.google-apps.presentation",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2026-11-23T20:20:19.160Z",
+      "webViewLink": "https://docs.google.com/presentation/d/1FkOuImZAyXA-4IXkMwZxSFLueeil-zB74j16glY2l7w/edit?usp=drivesdk"
+    },
+    {
+      "id": "1dgvBhpR-xCsxmh50McApfVvQqaDV2J8yNAhrSYIGCcE",
+      "name": "Spanish Extra Credit ",
+      "mimeType": "application/vnd.google-apps.presentation",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2024-05-23T12:29:48.903Z",
+      "webViewLink": "https://docs.google.com/presentation/d/1dgvBhpR-xCsxmh50McApfVvQqaDV2J8yNAhrSYIGCcE/edit?usp=drivesdk"
+    },
+    {
+      "id": "1XONfA_00FtsRXJJ5rj7YUmeUhYxtkSlGV8JAkD1Q0-A",
+      "name": "Supplemental Essay - U of M",
+      "mimeType": "application/vnd.google-apps.document",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2025-09-21T21:05:19.694Z",
+      "webViewLink": "https://docs.google.com/document/d/1XONfA_00FtsRXJJ5rj7YUmeUhYxtkSlGV8JAkD1Q0-A/edit?usp=drivesdk"
+    },
+    {
+      "id": "1OvvSyCYtKW4vG_fPLzULUUl1PlUSR8GYGuD4HkMPz18",
+      "name": "Unit 1 Reflection",
+      "mimeType": "application/vnd.google-apps.document",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2026-01-09T13:24:41.691Z",
+      "webViewLink": "https://docs.google.com/document/d/1OvvSyCYtKW4vG_fPLzULUUl1PlUSR8GYGuD4HkMPz18/edit?usp=drivesdk"
+    },
+    {
+      "id": "1yIh6auHDpTMg9fdrJBwmGnUBS5M8c-rZceIJ5aVDAH0",
+      "name": "Unit 2 Reflection  ",
+      "mimeType": "application/vnd.google-apps.document",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2026-01-09T15:38:20.396Z",
+      "webViewLink": "https://docs.google.com/document/d/1yIh6auHDpTMg9fdrJBwmGnUBS5M8c-rZceIJ5aVDAH0/edit?usp=drivesdk"
+    },
+    {
+      "id": "1vSiNx7Xmno2WpSe88wlE0eug1TP_19eH04LX2tYYvk8",
+      "name": "Unit 8 Reflection",
+      "mimeType": "application/vnd.google-apps.document",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2026-05-05T13:57:29.540Z",
+      "webViewLink": "https://docs.google.com/document/d/1vSiNx7Xmno2WpSe88wlE0eug1TP_19eH04LX2tYYvk8/edit?usp=drivesdk"
+    },
+    {
+      "id": "1aohsVGRJVe9heHGpb8AvQ4xoVjZCU3O9",
+      "name": "Untitled (2).mp4",
+      "mimeType": "video/mp4",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2024-04-28T21:20:34.910Z",
+      "webViewLink": "https://drive.google.com/file/d/1aohsVGRJVe9heHGpb8AvQ4xoVjZCU3O9/view?usp=drivesdk"
+    },
+    {
+      "id": "13NU18PET-cLuJcbudarczQKp4haKwN718Pe_hiterA0",
+      "name": "Untitled document",
+      "mimeType": "application/vnd.google-apps.document",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2026-04-07T16:26:16.673Z",
+      "webViewLink": "https://docs.google.com/document/d/13NU18PET-cLuJcbudarczQKp4haKwN718Pe_hiterA0/edit?usp=drivesdk"
+    },
+    {
+      "id": "1pkQvX2AZnJ_wxiwizq86Mkna3aaCOw4h-8ijx4kRgo0",
+      "name": "Untitled document",
+      "mimeType": "application/vnd.google-apps.document",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2026-01-21T17:21:02.862Z",
+      "webViewLink": "https://docs.google.com/document/d/1pkQvX2AZnJ_wxiwizq86Mkna3aaCOw4h-8ijx4kRgo0/edit?usp=drivesdk"
+    },
+    {
+      "id": "1vQtChEZrsQqDd_WB4ZUeId_JcQn9_8zcj6_hRS5lryU",
+      "name": "Untitled document",
+      "mimeType": "application/vnd.google-apps.document",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2025-12-24T05:21:16.041Z",
+      "webViewLink": "https://docs.google.com/document/d/1vQtChEZrsQqDd_WB4ZUeId_JcQn9_8zcj6_hRS5lryU/edit?usp=drivesdk"
+    },
+    {
+      "id": "1PzJB1o0q8WN71ez2GjEdXhKxYcgTXEFlEhbv7sbgff8",
+      "name": "Untitled document",
+      "mimeType": "application/vnd.google-apps.document",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2025-07-12T00:22:31.544Z",
+      "webViewLink": "https://docs.google.com/document/d/1PzJB1o0q8WN71ez2GjEdXhKxYcgTXEFlEhbv7sbgff8/edit?usp=drivesdk"
+    },
+    {
+      "id": "1KkvPRJpyttbHnK6CKqID1xPEgbF-hwdk_fJyIrHyk_c",
+      "name": "Untitled document",
+      "mimeType": "application/vnd.google-apps.document",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2025-07-06T20:20:10.816Z",
+      "webViewLink": "https://docs.google.com/document/d/1KkvPRJpyttbHnK6CKqID1xPEgbF-hwdk_fJyIrHyk_c/edit?usp=drivesdk"
+    },
+    {
+      "id": "1fgkNu4dUn4vCWRzcJVM3BDASe_GO1kyVWQ7tCu71fzU",
+      "name": "Untitled document",
+      "mimeType": "application/vnd.google-apps.document",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2025-05-29T01:01:02.520Z",
+      "webViewLink": "https://docs.google.com/document/d/1fgkNu4dUn4vCWRzcJVM3BDASe_GO1kyVWQ7tCu71fzU/edit?usp=drivesdk"
+    },
+    {
+      "id": "1OrtJg0AJrulvviGTdE5fwXExen6BH2rhuGIQrcLmLls",
+      "name": "Untitled document",
+      "mimeType": "application/vnd.google-apps.document",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2025-05-27T01:08:57.640Z",
+      "webViewLink": "https://docs.google.com/document/d/1OrtJg0AJrulvviGTdE5fwXExen6BH2rhuGIQrcLmLls/edit?usp=drivesdk"
+    },
+    {
+      "id": "1JCzdJdjqOEa0QVRAu9dWWFVzIVgNpu8hi7iCwZdf3PA",
+      "name": "Untitled document",
+      "mimeType": "application/vnd.google-apps.document",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2025-04-17T21:20:03.117Z",
+      "webViewLink": "https://docs.google.com/document/d/1JCzdJdjqOEa0QVRAu9dWWFVzIVgNpu8hi7iCwZdf3PA/edit?usp=drivesdk"
+    },
+    {
+      "id": "1UmUHG73qLK8OhNtYeDWT-jAaErtIoRmdapZhRQtCnX0",
+      "name": "Untitled document",
+      "mimeType": "application/vnd.google-apps.document",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2024-06-27T00:21:44.497Z",
+      "webViewLink": "https://docs.google.com/document/d/1UmUHG73qLK8OhNtYeDWT-jAaErtIoRmdapZhRQtCnX0/edit?usp=drivesdk"
+    },
+    {
+      "id": "1uAhOOUV9V7P-JYk1b5cHCqbLuXqRyXSQxoX4fXl87W0",
+      "name": "Untitled document",
+      "mimeType": "application/vnd.google-apps.document",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2024-05-30T02:03:39.551Z",
+      "webViewLink": "https://docs.google.com/document/d/1uAhOOUV9V7P-JYk1b5cHCqbLuXqRyXSQxoX4fXl87W0/edit?usp=drivesdk"
+    },
+    {
+      "id": "1wUrhVDAQgresy1p-lxW1C9C9TDH3XrAd1sN0-O94QsU",
+      "name": "Untitled document",
+      "mimeType": "application/vnd.google-apps.document",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2024-01-10T21:50:02.308Z",
+      "webViewLink": "https://docs.google.com/document/d/1wUrhVDAQgresy1p-lxW1C9C9TDH3XrAd1sN0-O94QsU/edit?usp=drivesdk"
+    },
+    {
+      "id": "15-TZF2ORevJEI3d863o3CmxpDTE8Je-W2qDWnF12F3M",
+      "name": "Untitled document",
+      "mimeType": "application/vnd.google-apps.document",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2023-09-17T17:37:47.180Z",
+      "webViewLink": "https://docs.google.com/document/d/15-TZF2ORevJEI3d863o3CmxpDTE8Je-W2qDWnF12F3M/edit?usp=drivesdk"
+    },
+    {
+      "id": "1Li1iDtsdMbLiwL4FmoxVmEMjuYR_VvlfN4gtQx0WDBM",
+      "name": "Untitled document",
+      "mimeType": "application/vnd.google-apps.document",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2023-04-16T17:42:03.941Z",
+      "webViewLink": "https://docs.google.com/document/d/1Li1iDtsdMbLiwL4FmoxVmEMjuYR_VvlfN4gtQx0WDBM/edit?usp=drivesdk"
+    },
+    {
+      "id": "1Dphh5h2458JehtbcTbFfofcy6FTNtdXx2mR9Hzmx6Jo",
+      "name": "Untitled document",
+      "mimeType": "application/vnd.google-apps.document",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2022-12-26T22:49:42.072Z",
+      "webViewLink": "https://docs.google.com/document/d/1Dphh5h2458JehtbcTbFfofcy6FTNtdXx2mR9Hzmx6Jo/edit?usp=drivesdk"
+    },
+    {
+      "id": "1_PQGIR4gMDUiN5CUoqMGNW00D1x8B0GXrtWT342WmXE",
+      "name": "Untitled presentation",
+      "mimeType": "application/vnd.google-apps.presentation",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2025-04-16T21:54:23.279Z",
+      "webViewLink": "https://docs.google.com/presentation/d/1_PQGIR4gMDUiN5CUoqMGNW00D1x8B0GXrtWT342WmXE/edit?usp=drivesdk"
+    },
+    {
+      "id": "1P2BWjQl8z-6FyE7cTsMqZPfK3yh1J4IkWL2da7h5e8c",
+      "name": "Untitled presentation",
+      "mimeType": "application/vnd.google-apps.presentation",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2024-06-27T00:37:05.512Z",
+      "webViewLink": "https://docs.google.com/presentation/d/1P2BWjQl8z-6FyE7cTsMqZPfK3yh1J4IkWL2da7h5e8c/edit?usp=drivesdk"
+    },
+    {
+      "id": "1QQmwZm0EmloKVkuTm8XFbp--JWR7CjFzkiPipKmyrhs",
+      "name": "Untitled spreadsheet",
+      "mimeType": "application/vnd.google-apps.spreadsheet",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2026-01-02T20:05:28.174Z",
+      "webViewLink": "https://docs.google.com/spreadsheets/d/1QQmwZm0EmloKVkuTm8XFbp--JWR7CjFzkiPipKmyrhs/edit?usp=drivesdk"
+    },
+    {
+      "id": "1HX9h6r41mLQfx8lInHT1psd7_11mF7wY",
+      "name": "Untitled video - Made with Clipchamp (1).mp4",
+      "mimeType": "video/mp4",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2024-12-10T16:30:41.137Z",
+      "webViewLink": "https://drive.google.com/file/d/1HX9h6r41mLQfx8lInHT1psd7_11mF7wY/view?usp=drivesdk"
+    },
+    {
+      "id": "1uvp2DhxlqmGesT1Gj5kBcowq2wyNUJtV",
+      "name": "Untitled video - Made with Clipchamp (3).mp4",
+      "mimeType": "video/mp4",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2023-08-20T18:24:19.313Z",
+      "webViewLink": "https://drive.google.com/file/d/1uvp2DhxlqmGesT1Gj5kBcowq2wyNUJtV/view?usp=drivesdk"
+    },
+    {
+      "id": "1Y_087i8rPqRAik69GKskDn6205anK7pU",
+      "name": "Untitled video - Made with Clipchamp (4).mp4",
+      "mimeType": "video/mp4",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2023-08-20T19:06:14.189Z",
+      "webViewLink": "https://drive.google.com/file/d/1Y_087i8rPqRAik69GKskDn6205anK7pU/view?usp=drivesdk"
+    },
+    {
+      "id": "1-UnWfcR8Vv88UuyaOkAReEbtLwdSoPAC",
+      "name": "Untitled video - Made with Clipchamp_1692519423696.mp4",
+      "mimeType": "video/mp4",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2023-08-20T18:22:53.741Z",
+      "webViewLink": "https://drive.google.com/file/d/1-UnWfcR8Vv88UuyaOkAReEbtLwdSoPAC/view?usp=drivesdk"
+    },
+    {
+      "id": "1qJG0t8W3uPQv_jTmxXw2iA6Dpd79FbIL",
+      "name": "Untitled video - Made with Clipchamp_1692521940717.mp4",
+      "mimeType": "video/mp4",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2023-08-20T19:04:49.070Z",
+      "webViewLink": "https://drive.google.com/file/d/1qJG0t8W3uPQv_jTmxXw2iA6Dpd79FbIL/view?usp=drivesdk"
+    },
+    {
+      "id": "1W9QSdPgAFzuIhlmtFuajNmgA4s4RtbkB",
+      "name": "Untitled.mp4",
+      "mimeType": "video/mp4",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2024-04-28T21:01:54.871Z",
+      "webViewLink": "https://drive.google.com/file/d/1W9QSdPgAFzuIhlmtFuajNmgA4s4RtbkB/view?usp=drivesdk"
+    },
+    {
+      "id": "1Gbq8BAHRhAVOXSAw-O-PvjVl5Gvt3Eb4qbq_67P_VtA",
+      "name": "UTAH",
+      "mimeType": "application/vnd.google-apps.document",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2025-12-11T14:38:14.916Z",
+      "webViewLink": "https://docs.google.com/document/d/1Gbq8BAHRhAVOXSAw-O-PvjVl5Gvt3Eb4qbq_67P_VtA/edit?usp=drivesdk"
+    },
+    {
+      "id": "1K01TFyJ0XVYKYuKlBBXMzOe0vsv__tqivCPe1EvrZco",
+      "name": "Wade Happel Resume",
+      "mimeType": "application/vnd.google-apps.document",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2026-07-20T20:19:45.461Z",
+      "webViewLink": "https://docs.google.com/document/d/1K01TFyJ0XVYKYuKlBBXMzOe0vsv__tqivCPe1EvrZco/edit?usp=drivesdk"
+    },
+    {
+      "id": "1kew0HAfEldYPtblysc9l-8EAq7dUkMYrZ5bjsAbXtRc",
+      "name": "Wade – Internship Leads (Law, Consulting, Real Estate)",
+      "mimeType": "application/vnd.google-apps.spreadsheet",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2026-10-13T16:31:50.554Z",
+      "webViewLink": "https://docs.google.com/spreadsheets/d/1kew0HAfEldYPtblysc9l-8EAq7dUkMYrZ5bjsAbXtRc/edit?usp=drivesdk"
+    },
+    {
+      "id": "1JAhX4GgmRuUfBRIoAXPsCNnBEF8TgOjIpbY8zhgoUTA",
+      "name": "Wage_Claim_Research_Memo_Bouchard",
+      "mimeType": "application/vnd.google-apps.document",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2026-07-15T17:43:11.427Z",
+      "webViewLink": "https://docs.google.com/document/d/1JAhX4GgmRuUfBRIoAXPsCNnBEF8TgOjIpbY8zhgoUTA/edit?usp=drivesdk"
+    },
+    {
+      "id": "1AXf300w_fEs96R0l_qryDOS-xThl-ELacON6uYNOpfo",
+      "name": "Weeks-2012-Study-Notes",
+      "mimeType": "application/vnd.google-apps.document",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2026-09-21T19:41:01.422Z",
+      "webViewLink": "https://docs.google.com/document/d/1AXf300w_fEs96R0l_qryDOS-xThl-ELacON6uYNOpfo/edit?usp=drivesdk"
+    },
+    {
+      "id": "1k6gB8GY47mdJ3bDTFcpp2dfd_XRP_HPHVeZKz9rVb9s",
+      "name": "Weeks-2012-Study-Notes",
+      "mimeType": "application/vnd.google-apps.document",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2026-09-21T19:40:38.496Z",
+      "webViewLink": "https://docs.google.com/document/d/1k6gB8GY47mdJ3bDTFcpp2dfd_XRP_HPHVeZKz9rVb9s/edit?usp=drivesdk"
+    },
+    {
+      "id": "1yDYlEaJYCBm2lIG0UrOTphxTO01yTIbxdOEw_pAKKGs",
+      "name": "Weeks-2012-Study-Notes-Plain",
+      "mimeType": "application/vnd.google-apps.document",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2026-09-21T19:52:30.018Z",
+      "webViewLink": "https://docs.google.com/document/d/1yDYlEaJYCBm2lIG0UrOTphxTO01yTIbxdOEw_pAKKGs/edit?usp=drivesdk"
+    },
+    {
+      "id": "1QXRJnWHu-D_ecdP1qcCGy8frR-KGFS517_aCohedjiM",
+      "name": "Work Put In",
+      "mimeType": "application/vnd.google-apps.spreadsheet",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2024-01-30T23:03:34.181Z",
+      "webViewLink": "https://docs.google.com/spreadsheets/d/1QXRJnWHu-D_ecdP1qcCGy8frR-KGFS517_aCohedjiM/edit?usp=drivesdk"
+    },
+    {
+      "id": "1Jrc7ztfhYZFemyCOHCIX682fQ4M4JO2C",
+      "name": "WRTR1312_Unit2_Study_Guide.pdf",
+      "mimeType": "application/pdf",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2026-11-02T03:04:30.596Z",
+      "webViewLink": "https://drive.google.com/file/d/1Jrc7ztfhYZFemyCOHCIX682fQ4M4JO2C/view?usp=drivesdk"
+    },
+    {
+      "id": "1Gv2eGSoEKy65qaArbMyT-LS3IZBylY77IsafHjj0qMk",
+      "name": "⚖️",
+      "mimeType": "application/vnd.google-apps.form",
+      "parents": [
+        "0AER48Q6rKoIHUk9PVA"
+      ],
+      "trashed": false,
+      "modifiedTime": "2022-12-25T17:02:10.422Z",
+      "webViewLink": "https://docs.google.com/forms/d/1Gv2eGSoEKy65qaArbMyT-LS3IZBylY77IsafHjj0qMk/edit?usp=drivesdk"
+    }
+  ]
+}
