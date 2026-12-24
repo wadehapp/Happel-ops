@@ -20,11 +20,20 @@ __pycache__/
 *.pyc
 node_modules/
 
-# Secrets
+# Secrets & credentials (never commit)
 .env
 .env.*
 *.pem
 *.key
+*.p12
+*.pfx
+*.jks
+id_rsa*
+id_ed25519*
+.netrc
+*credentials*.json
+*secret*.json
+*token*.json
 
 # Large raw datasets (>10MB GIS/parcel blobs kept out of git)
 builder-research/*.zip
