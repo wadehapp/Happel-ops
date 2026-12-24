@@ -4,7 +4,7 @@ set -euo pipefail
 DRY_RUN=0
 DO_COMMIT=0
 DO_PUSH=0
-REMOTE_URL="${OPS_BACKUP_REMOTE_URL:-https://github.com/wadehapp/happel-ops.git}"
+REMOTE_URL="${OPS_BACKUP_REMOTE_URL:-https://github.com/wadehapp/Happel-ops.git}"
 
 for arg in "$@"; do
   case "$arg" in
