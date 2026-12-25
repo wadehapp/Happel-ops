@@ -162,8 +162,8 @@ Sprint 2 Messenger links are now verified by Facebook Agent. FB audit is no long
 
 | Slot (EST) | lead_id | Business | Messenger | Unlock |
 |---|---|---|---|---|
-| 9:30 AM | `gr-uniquecutz-barbershop` | UniqueCutz Barbershop | https://m.me/UniqueCutz12 | **ACTIVE_PAGE** (last post Nov 9, 2026). Sample site https://uniquecutz-barbershop.apps.grok.bot. [HOLD — SAMPLE SITE LIVE, PENDING MARKETING BOT VISUAL QA + PUBLIC CHECK / ZERO SENDS] |
-| 9:35 AM | `dfw-dream-cut-barber-shop` | The Dream Cut Barber Shop | https://m.me/thedreamcutbarbershop | **DORMANT_PAGE** since Oct 11, 2023 — pair with email `thedreamcut@gmail.com` / phone. Sample site https://dream-cut-barber-shop.apps.grok.bot. [HOLD — SAMPLE SITE LIVE, PENDING MARKETING BOT VISUAL QA + PUBLIC CHECK / ZERO SENDS]. Dallas yes/no also applies. |
+| 9:30 AM | `gr-uniquecutz-barbershop` | UniqueCutz Barbershop | https://m.me/UniqueCutz12 | **ACTIVE_PAGE** (last post Nov 9, 2026). Sample site https://uniquecutz-barbershop.apps.grok.bot. [READY FOR WADE APPROVAL — VISUAL QA & PUBLIC CHECK PASSED / ZERO SENDS] |
+| 9:35 AM | `dfw-dream-cut-barber-shop` | The Dream Cut Barber Shop | https://m.me/thedreamcutbarbershop | **DORMANT_PAGE** since Oct 11, 2023 — pair with email `thedreamcut@gmail.com` / phone. Sample site https://dream-cut-barber-shop.apps.grok.bot. [READY FOR WADE APPROVAL — VISUAL QA & PUBLIC CHECK PASSED / ZERO SENDS]. Dallas yes/no also applies. |
 | 9:40 AM | `gr-taquero-mucho` | Taquero Mucho | https://m.me/taqueromuchogr | **ACTIVE_PAGE** (last post Nov 20). [HOLD — PENDING SAMPLE SITE + VISUAL QA] |
 | 9:45 AM | `gr-fabulous-nails` | Fabulous Nails | https://m.me/fabnailsgr | **DORMANT_PAGE** since May 29, 2021 — pair with email `fabnailsgr@gmail.com` / phone. [HOLD — PENDING SAMPLE SITE + VISUAL QA] |
 | 9:50 AM | `gr-vl-nail-spa` | V & L Nail Spa | https://m.me/100043020384851 | **ACTIVE_PAGE** — posted Dec 24, 2026. Promoted into the slot vacated by `dfw-taqueria-pinocho`. [HOLD — PENDING SAMPLE SITE + VISUAL QA] |
@@ -175,7 +175,7 @@ If any row is still locked Tuesday morning, do not fill the slot with an unverif
 
 ### `gr-uniquecutz-barbershop` — UniqueCutz Barbershop
 
-[HOLD — SAMPLE SITE LIVE, PENDING MARKETING BOT VISUAL QA + PUBLIC CHECK / ZERO SENDS]
+[READY FOR WADE APPROVAL — VISUAL QA & PUBLIC CHECK PASSED / ZERO SENDS]
 
 - 144 Burton St SW, Grand Rapids, MI 49507 · (616) 808-5962
 - Sample site: https://uniquecutz-barbershop.apps.grok.bot (`demo_status=live`)
@@ -195,7 +195,7 @@ Take a quick look and let me know if anything's off — if you like where it's h
 
 ### `dfw-dream-cut-barber-shop` — The Dream Cut Barber Shop
 
-[HOLD — SAMPLE SITE LIVE, PENDING MARKETING BOT VISUAL QA + PUBLIC CHECK / ZERO SENDS]
+[READY FOR WADE APPROVAL — VISUAL QA & PUBLIC CHECK PASSED / ZERO SENDS]
 
 - Sample site: https://dream-cut-barber-shop.apps.grok.bot (`demo_status=live`)
 

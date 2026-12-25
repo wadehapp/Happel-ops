@@ -2,7 +2,7 @@
 
 **Parent:** ARTEX Data | **Venture:** Happel Digital (`happel_digital`) | **Owner:** Accountant
 **Prepared:** December 24, 2026 (America/Detroit)
-**Status:** **DRAFT — Pending Wade's Approval** (plain-English business terms template for Monday, Dec 28 launch; have a licensed attorney review if expanding to larger contracts)
+**Status:** **APPROVED — Locked Dec 24, 2026 by Wade Happel** (plain-English business terms for Monday, Dec 28 launch; have a licensed attorney review if expanding to larger contracts)
 
 ---
 
@@ -12,7 +12,7 @@
 
 ### Happel Digital — Website Build & Care Plan Terms
 
-**Provider:** Happel Digital (an ARTEX Data venture) · **Contact:** Wade Happel (`wadehapp10@gmail.com`)
+**Provider:** Happel Digital (an ARTEX Data venture) · **Contact:** Wade Happel (`wade@artexdata.co`)
 
 #### 1. Scope & Packages
 - **Starter — `$1,500` setup + `$90/mo` Care Plan:** Mobile-first 1-page site (up to 5 sections), click-to-call/SMS, Google Maps embed, verified local copy, custom domain setup, SSL & managed hosting.

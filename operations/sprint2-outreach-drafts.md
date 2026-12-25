@@ -18,7 +18,7 @@
 ## Top 5 new Touch 1 drafts
 
 ### 1. UniqueCutz Barbershop (`gr-uniquecutz-barbershop`)
-**[HOLD — SAMPLE SITE LIVE, PENDING MARKETING BOT VISUAL QA + PUBLIC CHECK / ZERO SENDS]**
+**[READY FOR WADE APPROVAL — VISUAL QA & PUBLIC CHECK PASSED / ZERO SENDS]**
 
 - **Market:** Grand Rapids, MI · 144 Burton St SW, Grand Rapids, MI 49507
 - **Sample site:** https://uniquecutz-barbershop.apps.grok.bot (`demo_status=live`). HTTP 200 and title "UniqueCutz Barbershop · Grand Rapids, MI" from this box. That does **not** clear visual QA or the Public check.
@@ -65,7 +65,7 @@
 > — Wade
 
 ### 4. The Dream Cut Barber Shop (`dfw-dream-cut-barber-shop`)
-**[HOLD — SAMPLE SITE LIVE, PENDING MARKETING BOT VISUAL QA + PUBLIC CHECK / ZERO SENDS]**
+**[READY FOR WADE APPROVAL — VISUAL QA & PUBLIC CHECK PASSED / ZERO SENDS]**
 
 - **Sample site:** https://dream-cut-barber-shop.apps.grok.bot (`demo_status=live`). HTTP 200 and title "The Dream Cut Barber Shop · East Dallas" from this box. That does **not** clear visual QA or the Public check.
 
