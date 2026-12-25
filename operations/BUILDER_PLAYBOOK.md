@@ -382,3 +382,19 @@ Internal
 4. **Deadstock real POS data:** no real store export exists yet. Once one arrives, profile it the same way (columns, ID types, date formats) and adapt §5.3.
 5. **Existing codebases** live on Wade's Mac (`~/Documents/EstateScout`, `~/Developer/deadstock`), which this research didn't inspect. Audit them against §6.2 when access is available.
 6. **Older parcel layers** named in the geodatabase catalog (Oct26, July26, Dec26) weren't readable as layers. Check whether historical snapshots are available elsewhere for change detection.
+
+---
+
+## 9. Standing Model Routing & Visual Asset Pipeline (Effective Dec 24, 2026)
+
+Wade's standing engineering & design routing standard for all Grok Build (`CloudAgent`) builds and redesigns:
+
+1. **Architecture, Backend, Data, APIs, Complex Logic:**
+   - Route to `claude-opus-5-6` with `reasoning_effort: "high"` (or `"xhigh"` for complex schemas, ingestion pipelines, or security-sensitive logic).
+2. **Frontend Design, Layout, Typography, Visual Polish:**
+   - Route to `gemini-4-neon` with `reasoning_effort: "high"` (or `"xhigh"`).
+   - **Never** run design-heavy sites on `Auto` with text-only prompts.
+3. **Visual Asset & QA Handshake with `@Marketing Bot`:**
+   - Before any design-heavy build or redesign, `@Marketing Bot` supplies bespoke high-craft imagery (saved under `/workspace/operations/assets/<slug>/`) plus a tight visual art-direction spec (typography pairing, layout rhythm, editorial spacing, palette, zero generic SaaS template feel).
+   - `@Builder` attaches those exact image files when launching or replying to the Grok Build agent so the finished site looks like custom boutique agency work while keeping all verified local facts, click-to-call CTAs, and `/api/events` tracking intact.
+   - After publish/republish, `@Marketing Bot` clears **real visual desktop + mobile screenshot QA** (not just HTTP 200 HTML checks) before outreach goes out.

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" fill="none" role="img" aria-label="ParcelMark Favicon">
+  <rect width="32" height="32" rx="16" fill="#1B4D3E"/>
+  <g transform="translate(4 4) scale(0.75)">
+    <path d="M5 5H18V9.5H9.5V22.5H22.5V14H27V27H5V5Z" fill="#FFFFFF"/>
+  <rect x="19" y="5" width="8" height="8" fill="#FFFFFF"/>
+  </g>
+</svg>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 84" width="460" height="84" fill="none" role="img" aria-label="Happel Digital Horizontal Lockup">
+  <circle cx="32" cy="42" r="26" fill="#96281B"/>
+  <g transform="translate(14 24) scale(0.5625)">
+    <rect x="10" y="10" width="13" height="44" fill="#FFFFFF"/>
+  <rect x="41" y="10" width="13" height="44" fill="#FFFFFF"/>
+  <rect x="23" y="26" width="18" height="12" fill="#FFFFFF"/>
+  </g>
+  <text x="80" y="36" fill="#171615" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="700" letter-spacing="3.5">HAPPEL DIGITAL</text>
+  <text x="80" y="58" fill="#57554F" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" font-weight="500" letter-spacing="2.2">AN ARTEX DATA COMPANY</text>
+</svg>

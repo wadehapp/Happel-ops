@@ -1,0 +1,105 @@
+/* ARTEX Data — Drop-In Semantic Brand Tokens (Approved Dec 24, 2026) */
+/* Portfolio Parent: ARTEX Data | WCAG 2.1/2.2 AA/AAA Verified */
+
+:root {
+  /* Light Mode Surfaces & Ink */
+  --brand-surface-base: #F7F6F2;
+  --brand-surface-base-oklch: oklch(97.3% 0.005 95.1);
+  --brand-surface-elevated: #FFFFFF;
+  --brand-ink-primary: #141413;
+  --brand-ink-primary-oklch: oklch(19.1% 0.002 0);
+  --brand-ink-muted: #57554F;
+  --brand-ink-muted-oklch: oklch(44.9% 0.010 91.6);
+  --brand-border-default: #D6D3CB;
+
+  /* Light Mode Accent */
+  --brand-accent-primary: #8C1D18;
+  --brand-accent-primary-oklch: oklch(42.0% 0.147 28.1);
+  --brand-accent-on-primary: #FFFFFF;
+
+  /* Typography */
+  --brand-font-display: "Barlow Condensed", "Arial Narrow", sans-serif;
+  --brand-font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --brand-font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Layout & Industrial Grammar */
+  --brand-nav-height: 64px;
+  --brand-radius-control: 0px;
+  --brand-radius-card: 2px;
+  --brand-radius-badge: 9999px;
+  --brand-touch-min: 44px;
+  --brand-wordmark-tracking: 0.12em;
+}
+
+[data-theme="dark"] {
+  /* Dark Mode Surfaces & Ink */
+  --brand-surface-base: #141413;
+  --brand-surface-base-oklch: oklch(19.1% 0.002 0);
+  --brand-surface-elevated: #201F1D;
+  --brand-ink-primary: #F7F6F2;
+  --brand-ink-primary-oklch: oklch(97.3% 0.005 95.1);
+  --brand-ink-muted: #A8A59C;
+  --brand-ink-muted-oklch: oklch(72.2% 0.013 91.6);
+  --brand-border-default: #34332F;
+
+  /* Dark Mode Accent */
+  --brand-accent-primary: #E0524B;
+  --brand-accent-primary-oklch: oklch(62.8% 0.179 26.4);
+  --brand-accent-on-primary: #141413;
+}
+
+/* Drop-in Industrial Header & Rectangular CTA Helpers */
+.brand-header {
+  height: var(--brand-nav-height);
+  background: #FFFFFF;
+  color: #141413;
+  border-bottom: 1px solid #D6D3CB;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+}
+
+.brand-wordmark {
+  font-family: var(--brand-font-sans);
+  font-weight: 700;
+  font-size: 13px;
+  letter-spacing: var(--brand-wordmark-tracking);
+  text-transform: uppercase;
+}
+
+.brand-btn-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--brand-touch-min);
+  padding: 0 18px;
+  border: 1.5px solid var(--brand-ink-primary);
+  border-radius: var(--brand-radius-control);
+  background: transparent;
+  color: var(--brand-ink-primary);
+  font-family: var(--brand-font-sans);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+.brand-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--brand-touch-min);
+  padding: 0 22px;
+  border: 1.5px solid var(--brand-accent-primary);
+  border-radius: var(--brand-radius-control);
+  background: var(--brand-accent-primary);
+  color: var(--brand-accent-on-primary);
+  font-family: var(--brand-font-sans);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  text-decoration: none;
+}

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none" role="img" aria-label="Deadstock Badge">
+  <circle cx="64" cy="64" r="64" fill="#9C430E"/>
+  <g transform="translate(24 24) scale(1.25)">
+    <path d="M8 12H56V22H16V44H56V54H8V12Z" fill="#FFFFFF"/>
+  <path d="M26 38L48 16L55 23L33 45L26 38Z" fill="#FFFFFF"/>
+  </g>
+</svg>

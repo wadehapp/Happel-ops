@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" fill="none" role="img" aria-label="ARTEX Data Favicon">
+  <rect width="32" height="32" rx="16" fill="#8C1D18"/>
+  <g transform="translate(4 4) scale(0.75)">
+    <path d="M16 4L27 28H21.2L18.8 22.5H13.2L10.8 28H5L16 4ZM16 12.2L14.3 17H17.7L16 12.2Z" fill="#FFFFFF"/>
+  </g>
+</svg>

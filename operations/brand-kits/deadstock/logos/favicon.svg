@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" fill="none" role="img" aria-label="Deadstock Favicon">
+  <rect width="32" height="32" rx="16" fill="#9C430E"/>
+  <g transform="translate(4 4) scale(0.75)">
+    <path d="M4 6H28V11.5H9V20.5H28V26H4V6Z" fill="#FFFFFF"/>
+  <path d="M13 19L23.5 8.5L27 12L16.5 22.5L13 19Z" fill="#FFFFFF"/>
+  </g>
+</svg>

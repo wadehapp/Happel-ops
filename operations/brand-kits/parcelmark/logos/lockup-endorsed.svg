@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 84" width="460" height="84" fill="none" role="img" aria-label="ParcelMark Horizontal Lockup">
+  <circle cx="32" cy="42" r="26" fill="#1B4D3E"/>
+  <g transform="translate(14 24) scale(0.5625)">
+    <path d="M10 10H36V18H18V46H46V28H54V54H10V10Z" fill="#FFFFFF"/>
+  <rect x="38" y="10" width="16" height="16" fill="#FFFFFF"/>
+  <rect x="24" y="32" width="12" height="8" fill="#FFFFFF"/>
+  </g>
+  <text x="80" y="36" fill="#111816" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="700" letter-spacing="3.5">PARCELMARK</text>
+  <text x="80" y="58" fill="#57554F" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" font-weight="500" letter-spacing="2.2">AN ARTEX DATA COMPANY</text>
+</svg>
