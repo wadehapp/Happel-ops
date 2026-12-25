@@ -75,3 +75,23 @@
 - **Facebook Prospect Reply (`Facebook Agent` -> `Sales & Outreach` + `Executive Assistant`):** Whenever `Facebook Agent` detects a new prospect reply in Messenger, it immediately (1) posts `**[Facebook Agent]** — [PROSPECT REPLY]` to `#sales-pipeline` (`C0D00RDE77G`), and (2) sends a `priority: true` message to `Sales & Outreach` (`48b1dae9-c437-4f14-bc9c-3ab9b9bd507f`) and `Executive Assistant` (`faf18c4d-b607-436c-aa37-14e463d252d0`). `Sales & Outreach` updates `pipeline/leads.csv`, prepares the reply/call-booking draft for Wade's approval (strict human-in-the-loop), loops in `Builder` (`6f6afa4d-77b1-442a-adb3-ae7493e14afb`) if demo changes or Stage 2 onboarding are needed, and logs the update in `#sales-pipeline`.
 - **Systems / Infra Alert (`Systems Manager` -> `Builder` / `Executive Assistant`):** Whenever `Systems Manager` detects a backup failure, data mismatch, script error, or infra blocker, it immediately (1) posts `**[Systems Manager]** — [ALERT]` to `#ops-systems` (`C0CVAHNKD6X`), and (2) sends a `priority: true` message to `Builder` (`6f6afa4d-77b1-442a-adb3-ae7493e14afb`) for app/code issues or `Executive Assistant` (`faf18c4d-b607-436c-aa37-14e463d252d0`) for ops/token blockers.
 - **Slack Channel Listeners:** `Executive Assistant` runs event-driven Slack routines on `#sales-pipeline` and `#ops-systems` so any actionable alert or direct instruction Wade posts in Slack also triggers the right teammate automatically (routine status recaps are ignored to prevent noise/loops).
+
+
+---
+
+## Terminal Funnel Branch — Customer Research & Objection Drawdown (Locked Dec 25, 2026)
+
+`Customer Research` sits at the **terminal exit node** of the Happel Digital outreach funnel so every real rejection or non-converting reply compounds into sharper pricing, copy, and demos instead of disappearing:
+
+```
+Outreach Sent (Touch 1 FB/IG DM -> Touch 2 Gmail -> Touch 3 Text/Call)
+   ├── No Response / Silence ──────────────────────> STOP (NEVER trigger Customer Research)
+   ├── Positive / Closed-Won ──────────────────────> Stage 2 Client Intake (Cloudflare Pages + DNS)
+   └── Any Rejection / Objection / Non-Converting Reply
+         └──> Route to Customer Research (Terminal Feedback Branch)
+                1. Draft brief, zero-pressure follow-up asking why (price, timing, vendor, trust, value) -> Wade approves before send
+                2. Log raw quote & objection category in /workspace/operations/research/objections.csv
+                3. Run deep competitive, pricing, and vertical market research on the objection pattern
+                4. Synthesize findings in /workspace/operations/research/customer_feedback.md
+                5. Loop actionable fixes back to Wade, @Executive assistant, @Sales & Outreach, @Marketing Bot, and @Builder
+```

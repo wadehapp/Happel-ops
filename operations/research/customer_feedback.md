@@ -1,6 +1,6 @@
 # ARTEX Data / Happel Digital — Customer Feedback & Objection Intelligence
 
-**Owner:** `Customer Research Bot` (reports to Wade & `@Executive assistant`)
+**Owner:** `Customer Research` (reports to Wade & `@Executive assistant`)
 **Strict Activation Rule:** Log and analyze **only prospects who actually respond** (rejections, objections, questions, or any reply). **Never** trigger on non-responders / silence.
 
 ## Status
