@@ -46,3 +46,18 @@
 1. **Anchor on Growth (`$2,000` + `$90/mo`):** Use Starter (`$1,500`) as the floor for price-sensitive solo owners and Flagship (`$2,500`) for higher-ticket salons/restaurants that want a cinematic motion hero.
 2. **Never discount the `$90/mo` retainer:** Every active `$90/mo` client adds **`$84.46/mo` (`$1,013.52/yr`)** in recurring SDE—worth **`$2,534–$4,561`** in illustrative Flippa exit value at `2.5x–4.5x` SDE (hypothetical, subject to 12+ months reconciled financials & low churn).
 3. **Never bundle setup + retainer in one charge:** Log setup fees as `revenue_type=setup_one_time` and monthly care as `revenue_type=retainer_recurring` under `venture=happel_digital` in `/workspace/operations/finance/revenue_ledger.csv`.
+
+
+---
+
+## Phase 2 Expansion Roadmap — "Sell the Outcome" Retainers (Locked Dec 25, 2026)
+
+> **Launch Discipline Rule:** **Zero changes to Monday, Dec 28, 2026 launch.** Phase 1 remains strictly the locked website setup (`$1,500 / $2,000 / $2,500` 50/50) + `$90/mo` Care Plan front door until we have **3–5 live, happy Care Plan clients**.
+
+- **Strategic Thesis ("Agency on the Outside, Software on the Inside"):** Local businesses buy finished outcomes (booked chairs, answered calls, Google reviews), not `$50/mo` DIY tools. Happel Digital already runs this model on websites; Phase 2 expands it to higher-ticket recurring outcome retainers delivered by our internal software and bot team at software margins.
+- **Target Phase 2 Upsell Tier (`$300–$500/mo` recurring, zero extra CAC on existing Care Plan clients):**
+  1. **Automated Missed-Call Text-Back** — instant SMS follow-up when a shop misses a call so leads book instead of calling the next listing.
+  2. **Automated Google Review Generation** — post-visit SMS/email review flows that compound local Google Maps rankings.
+  3. **Managed Google Business Profile (GBP) Updates** — weekly posts, photo refreshes, Q&A, and review responses run on autopilot.
+- **Margin & Scope Guardrail:** Every Phase 2 add-on must be strictly standardized and software-executed (no bespoke human agency scope creep) and cleared by `@Accountant` for target recurring SDE before offering to clients.
+- **Portfolio-Wide Rule (ParcelMark, Deadstock & Future ARTEX Data Ventures):** Before building self-serve SaaS dashboards for any new venture, evaluate whether buyers will pay 5–10x more for the finished outcome delivered by our internal software and agent stack.
