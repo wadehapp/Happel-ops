@@ -1,0 +1,45 @@
+{
+  "slug": "_preflight_verify",
+  "checked_at_utc": "2026-12-25T06:51:34Z",
+  "url": "https://nails-and-spa.apps.grok.bot",
+  "site_gate": {
+    "ok": true,
+    "status": 200,
+    "final_url": "https://nails-and-spa.apps.grok.bot",
+    "latency_ms": 186,
+    "https_ok": true,
+    "has_title": true,
+    "has_viewport": true,
+    "has_tap_to_call": true,
+    "leaked_dev_copy": []
+  },
+  "dns_guard": {
+    "checked": true,
+    "domain": "artexdata.co",
+    "records": {
+      "A": [
+        "207.207.210.23",
+        "207.207.210.36",
+        "207.207.210.50"
+      ],
+      "AAAA": [],
+      "CNAME": [],
+      "MX": [
+        "10 mx01.mail.icloud.com.",
+        "10 mx02.mail.icloud.com."
+      ],
+      "TXT": [
+        "\"apple-domain=427DGtSjBZxN3JCi\"",
+        "\"v=spf1 include:icloud.com ~all\""
+      ],
+      "NS": [
+        "curitiba.ns.porkbun.com.",
+        "fortaleza.ns.porkbun.com.",
+        "maceio.ns.porkbun.com.",
+        "salvador.ns.porkbun.com."
+      ]
+    },
+    "live_email_detected": true,
+    "cutover_rule": "KEEP DNS AT CLIENT REGISTRAR (edit web A/CNAME only \u2014 do NOT swap nameservers)"
+  }
+}

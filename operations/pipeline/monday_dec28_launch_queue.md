@@ -57,7 +57,7 @@ Spacing below is 5 minutes.
 ```
 Hey Juan & Gaby — I'm Wade, I build websites for local businesses here in Grand Rapids. I saw you reopened on Division with over 300 great reviews, went to look up your menu and hours online, and noticed you didn't have a website yet, so I built a free sample website for Taqueria San Jose with your menu, hours, reviews, and a tap-to-call button so you can see what one could look like: https://taqueria-san-jose-demo.netlify.app
 
-Take a quick look and let me know if anything's off — if you like where it's headed and have 5–10 minutes next week, I'd love to introduce myself and talk about putting it live on your own domain.
+Did I get your hours right? If you want it on your own domain, I have 5 minutes today or tomorrow.
 — Wade
 ```
 
@@ -71,7 +71,7 @@ Take a quick look and let me know if anything's off — if you like where it's h
 ```
 Hey Sandy's Donuts team — I'm Wade, I build websites for local businesses here in Grand Rapids. I went to look up your menu and morning hours online and saw you didn't have a website up yet, so I built a free sample website for Sandy's Donuts with your menu, hours, reviews, and a tap-to-call button so you can see what one could look like: https://sandys-donuts-demo.netlify.app
 
-Take a quick look and let me know if anything's off — if you like where it's headed and have 5–10 minutes next week, I'd love to introduce myself and talk about putting it live on your own domain.
+Did I get your hours right? If you want it on your own domain, I have 5 minutes today or tomorrow.
 — Wade
 ```
 
@@ -87,11 +87,9 @@ Hi Jenny's Nails team,
 
 I'm Wade — I build websites for local businesses here in Grand Rapids. I went to look up your services and book a nail appointment online after seeing your 217 great Google reviews on 28th St and noticed you didn't have a website yet, so I built a free sample website for Jenny's Nails & Spa with your services, hours, reviews, and a tap-to-call button so you can see what one could look like: https://nails-and-spa.apps.grok.bot
 
-Take a quick look and let me know if anything's off — if you like where it's headed and have 5–10 minutes next week, I'd love to introduce myself and talk about putting it live on your own domain.
+Did I get your hours right? If you want it on your own domain, I have 5 minutes today or tomorrow.
 
-Best,
-Wade Happel
-Happel Digital
+— Wade
 ```
 
 ### 9:45 AM — `gr-jv-nails-spa` — JV Nails & Spa
@@ -102,9 +100,9 @@ Happel Digital
 - Source draft is the Sprint 1 phone/text follow-up. Same Version B text, sent as the FB DM.
 
 ```
-Hi Thanh — I'm Wade, I build websites for local businesses here in Grand Rapids. I tried to check services and book a nail appointment online at JV Nails, and your Google website link (`jvnailsandspa.business.site`) went straight to a broken 404 page, so I built a free sample website for JV Nails & Spa with your services, hours, reviews, and a tap-to-call button so you can see what a working one could look like: https://jv-nails-spa.apps.grok.bot
+Hi Thanh — I'm Wade, I build websites for local businesses here in Grand Rapids. I tried to check services and book a nail appointment online at JV Nails, and your Google website link (jvnailsandspa.business.site) went straight to a broken 404 page, so I built a free sample website for JV Nails & Spa with your services, hours, reviews, and a tap-to-call button so you can see what a working one could look like: https://jv-nails-spa.apps.grok.bot
 
-Take a quick look and let me know if anything's off — if you like where it's headed and have 5–10 minutes next week, I'd love to introduce myself and talk about putting it live on your own domain.
+Did I get your hours right? If you want it on your own domain, I have 5 minutes today or tomorrow.
 — Wade
 ```
 
@@ -114,9 +112,9 @@ Take a quick look and let me know if anything's off — if you like where it's h
 - Sample site: https://broadway-bar.apps.grok.bot
 
 ```
-Hey Broadway Bar team — I'm Wade, I build websites for local businesses here in Grand Rapids. Big fan of a 33-year West Side staple; I went to look up your menu and hours online and noticed `thebroadwaybar.net` wasn't loading, so I built a free sample website for Broadway Bar with your hours, reviews, and a tap-to-call button so you can see what a new one could look like: https://broadway-bar.apps.grok.bot
+Hey Broadway Bar team — I'm Wade, I build websites for local businesses here in Grand Rapids. Big fan of a 33-year West Side staple; I went to look up your menu and hours online and noticed thebroadwaybar.net wasn't loading, so I built a free sample website for Broadway Bar with your hours, reviews, and a tap-to-call button so you can see what a new one could look like: https://broadway-bar.apps.grok.bot
 
-Take a quick look and let me know if anything's off — if you like where it's headed and have 5–10 minutes next week, I'd love to introduce myself and talk about putting it live on your own domain.
+Did I get your hours right? If you want it on your own domain, I have 5 minutes today or tomorrow.
 — Wade
 ```
 
@@ -130,7 +128,7 @@ Take a quick look and let me know if anything's off — if you like where it's h
 ```
 Hey Touch Nails team — I'm Wade, I build websites for local businesses here in Grand Rapids. I saw your 800+ Google reviews in Knapp's Corner, went to look up your services and book a nail appointment online, and noticed you didn't have a website yet, so I built a free sample website for Touch Nails & Spa with your services, hours, reviews, and a tap-to-call button so you can see what one could look like: https://touch-nails-spa-demo.netlify.app
 
-Take a quick look and let me know if anything's off — if you like where it's headed and have 5–10 minutes next week, I'd love to introduce myself and talk about putting it live on your own domain.
+Did I get your hours right? If you want it on your own domain, I have 5 minutes today or tomorrow.
 — Wade
 ```
 
@@ -146,8 +144,23 @@ Take a quick look and let me know if anything's off — if you like where it's h
 ```
 Hey, I'm Wade — I'm a student over at SMU and I build websites for local businesses. I saw Rayo's great reviews on Northwest Hwy, went to look up your menu and hours online, and noticed you didn't have a website yet, so I built a free sample website for Rayo's Taqueria with your menu, hours, reviews, and a tap-to-call button so you can see what one could look like: https://rayos-taqueria-demo.netlify.app
 
-Take a quick look and let me know if anything's off — if you like where it's headed and have 5–10 minutes next week, I'd love to introduce myself and talk about putting it live on your own domain.
+Did I get your hours right? If you want it on your own domain, I have 5 minutes today or tomorrow.
 — Wade
+```
+
+---
+
+### 2:00 PM EST — Same-Day Phone / Walk-In Escalation (Top 3 GR Shops)
+
+Cold non-friend Facebook DMs frequently land in hidden Message Requests. For our top 3 Grand Rapids shops, do **not** wait 5–7 days for Touch 3 — if there is no reply by 2:00 PM EST Monday, place a 20-second call or drop in:
+
+1. **Taqueria San Jose** — `(616) 284-2297` / `1338 S Division Ave` (ask for Juan or Gaby)
+2. **Sandy's Donuts** — `(616) 453-4259` / `2040 Leonard St NW`
+3. **Broadway Bar & Grill** — `(616) 454-0565` / `740 Broadway Ave NW`
+
+**20-Second Script:**
+```
+Hey [Name], I'm Wade — local here in Grand Rapids. I sent a free sample website I put together for [Business] to your Facebook page this morning so you could see how your hours, menu, and tap-to-call button look online. Did you get a chance to see it, or can I text the link right to your phone?
 ```
 
 ---

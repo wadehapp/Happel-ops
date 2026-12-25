@@ -85,3 +85,11 @@ ASKPASS_EOF
     exit 1
   fi
 fi
+
+# 6. Emit atomic heartbeat on exit 0 so digest freshness gates verify backup ran
+HB_DIR="/workspace/operations/.heartbeats"
+mkdir -p "$HB_DIR"
+HB_TMP="$(mktemp "$HB_DIR/.backup_workspace.XXXXXX")"
+printf '{"job": "backup_workspace", "epoch_utc": %s, "iso_utc": "%s", "pushed": %s}\n' \
+  "$(date -u +%s)" "$(date -u +%Y-%m-%dT%H:%M:%SZ)" "$DO_PUSH" > "$HB_TMP"
+mv "$HB_TMP" "$HB_DIR/backup_workspace.json"

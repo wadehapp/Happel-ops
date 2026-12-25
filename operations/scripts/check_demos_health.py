@@ -587,6 +587,15 @@ def main(argv: list[str] | None = None) -> int:
     if failed:
         print(f"FAIL: {len(failed)} target(s) failed", file=sys.stderr)
         return EXIT_FAIL
+    hb_dir = Path("/workspace/operations/.heartbeats")
+    hb_dir.mkdir(parents=True, exist_ok=True)
+    hb_payload = (
+        '{"job": "check_demos_health", '
+        f'"epoch_utc": {int(time.time())}, '
+        f'"iso_utc": "{datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")}", '
+        f'"targets_checked": {len(results)}, "failed": 0}}\n'
+    )
+    atomic_write(hb_dir / "check_demos_health.json", hb_payload)
     print("OK: no failing targets")
     return EXIT_OK
 
