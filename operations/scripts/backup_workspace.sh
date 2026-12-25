@@ -27,8 +27,13 @@ TS="$(date -u +%Y%m%dT%H%M%SZ)"
 ARCHIVE="/workspace/backups/operations-backup-${TS}.tar.gz"
 
 if [[ "$DRY_RUN" -eq 1 ]]; then
-  echo "DRY-RUN OK: would write $ARCHIVE, verify tar integrity, and (if --push) push main to $REMOTE_URL"
+  echo "DRY-RUN OK: would refresh finance dashboard_summary.json, write $ARCHIVE, verify tar integrity, and (if --push) push main to $REMOTE_URL"
   exit 0
+fi
+
+# 1b. Refresh deterministic finance SDE rollup & Command Center JSON summary
+if [[ -f /workspace/operations/finance/export_dashboard_json.py ]]; then
+  python3 /workspace/operations/finance/export_dashboard_json.py
 fi
 
 # 2. Optional local git commit of tracked operational files

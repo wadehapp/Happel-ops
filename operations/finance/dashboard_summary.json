@@ -1,0 +1,59 @@
+{
+  "generated_at_utc": "2026-12-25T00:33:36Z",
+  "source_files": {
+    "revenue_ledger": "/workspace/operations/finance/revenue_ledger.csv",
+    "expense_ledger": "/workspace/operations/finance/expense_ledger.csv",
+    "monthly_sde_rollup": "/workspace/operations/finance/monthly_sde_rollup.csv"
+  },
+  "pe_research_desk_url": "https://m-a-bot.apps.grok.bot",
+  "ledger_row_counts": {
+    "revenue_rows": 0,
+    "expense_rows": 0
+  },
+  "portfolio_totals": {
+    "gross_revenue_usd": "0.00",
+    "recurring_revenue_usd": "0.00",
+    "recurring_pct": "0.00",
+    "cogs_usd": "0.00",
+    "operating_expenses_usd": "0.00",
+    "sde_usd": "0.00",
+    "sde_margin_pct": "0.00",
+    "audit_status": "PRE_REVENUE"
+  },
+  "by_venture": {
+    "happel_digital": {
+      "gross_revenue_usd": "0.00",
+      "recurring_revenue_usd": "0.00",
+      "sde_usd": "0.00",
+      "months_logged": 0,
+      "audit_status": "PRE_REVENUE",
+      "concentration_flag": "OK"
+    },
+    "parcelmark": {
+      "gross_revenue_usd": "0.00",
+      "recurring_revenue_usd": "0.00",
+      "sde_usd": "0.00",
+      "months_logged": 0,
+      "audit_status": "PRE_REVENUE",
+      "concentration_flag": "OK"
+    },
+    "deadstock": {
+      "gross_revenue_usd": "0.00",
+      "recurring_revenue_usd": "0.00",
+      "sde_usd": "0.00",
+      "months_logged": 0,
+      "audit_status": "PRE_REVENUE",
+      "concentration_flag": "OK"
+    },
+    "shared_ops": {
+      "gross_revenue_usd": "0.00",
+      "recurring_revenue_usd": "0.00",
+      "sde_usd": "0.00",
+      "months_logged": 0,
+      "audit_status": "PRE_REVENUE",
+      "concentration_flag": "OK"
+    }
+  },
+  "monthly_rollups": [],
+  "valuation_note": "Valuation range withheld until verified trailing financials, bank reconciliation, and comparable transactions exist."
+}
