@@ -107,16 +107,17 @@ LinkedIn fits Tracks B and C better than Track A. SalesBread's personalized Link
 | **Google Business Profile / mobile / speed mini-audit** | Prospect has a weak site or an incomplete listing | 3-bullet audit with screenshots | Use only verified observations. Never invent scores. |
 | **60-second Loom teardown** | Prospect has an email or DM channel | Screen recording | Untested for us. Run as an A/B test. |
 
-### 2.3 Pricing structures (existing Happel Digital pricing, from Mac CLAUDE.md §4)
-| Tier | Price | Scope |
+### 2.3 Pricing structures (locked Happel Digital tiers)
+| Tier | Price | Notes |
 |---|---|---|
-| Starter | $1,400–1,800 | 1 page, 7–10 day delivery |
-| Standard (default) | $2,400–3,800 | 4–5 pages, 10–14 days |
-| Premium | $5,000–9,500 | 6–10 pages + integrations |
-| Care plan | $90/mo | Hosting, monitoring, small edits. Offered at launch / day 14 per the business README. |
+| Starter | $1,500 one-time | Hard floor $1,500. |
+| Growth | $2,000 one-time | |
+| Flagship | $2,500 one-time | |
+| Hosting & Care Plan | $90/mo | Attached to every build. Never discount $90/mo. |
 
-- The funnel tracker lists planned proposal amounts of $2,000 (Starter prospects) and $3,200 (Mighty's Landscape, Standard).
-- **Fast-cash option to test (Wade decides):** a lower setup fee plus a monthly plan. One guide uses $500 setup + $79/mo as a worked example and labels it an assumption, not a market rate [S13]. A monthly plan makes revenue recurring, which matters for exit readiness. Don't change prices without Wade.
+- Quote only after the prospect replies.
+- Older range pricing and the retired middle-tier name are no longer used.
+- Do not offer a setup fee below the $1,500 hard floor, and do not discount the $90/mo Care Plan. Don't change prices without Wade.
 - Existing contract drafts on the Mac: master-services-agreement.md, statement-of-work-template.md, care-plan-agreement.md. The README says to have a Michigan small-business attorney review them before first use.
 
 ### 2.4 Discovery / call-booking script (15 minutes, Wade runs the call)

@@ -131,6 +131,8 @@
 ---
 
 ## Offer Terms to Quote Only After Prospect Replies (Per M&A + Marketing Guardrails)
-- **Starter Build:** $1,400–$1,800 one-time + **$90/mo Hosting & Care Retainer** (hosting, SSL, uptime, edits, Google Business Profile upkeep).
-- **Standard Build:** $2,400–$3,800 one-time + **$90/mo Hosting & Care Retainer**.
+- **Starter:** $1,500 one-time + **$90/mo Hosting & Care Plan**. Hard floor $1,500.
+- **Growth:** $2,000 one-time + **$90/mo Hosting & Care Plan**.
+- **Flagship:** $2,500 one-time + **$90/mo Hosting & Care Plan**.
+- Never discount **$90/mo**. Quote only after the prospect replies.
 - **Payment Rail:** Dedicated ARTEX Data / Happel Digital business Stripe & business bank account only (zero personal commingling).
