@@ -21,6 +21,9 @@
   - **Access method:** Delegate/collaborator access to `wade@artexdata.co` (preferred) OR 5-minute screen-share to update DNS `A`/`CNAME` records at launch. *(Never ask for passwords in plain text.)*
   - **No:** Top 2–3 preferred `.com` domain names (Year 1 registration included; client owns domain; Year 2+ renewal covered per signed terms).
 - [ ] **Custom Business Email Needed?** (e.g., `info@theirbusiness.com` forwarding or Google Workspace setup — Yes / No)
+- [ ] **Standard Production Hosting & DNS Stack (ARTEX Data Cloudflare Control Plane):**
+  - Host Stage 2 production static sites on **Cloudflare Pages** (`$0/mo` Free tier, unlimited bandwidth, automatic SSL) and manage client DNS zones inside Wade's central **Cloudflare** account (connected via `user-Cloudflare`).
+  - Keep Cloudflare strictly on the **`$0/mo` Free tier** per `@Accountant` spend guardrails unless Wade explicitly approves a paid add-on.
 
 ---
 

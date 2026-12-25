@@ -56,7 +56,7 @@
 
 ### 1. Pricing, Discount & Payment Method Controls
 - **Hard Floor:** Starter **`$1,500`** setup. Never quote below `$1,500` without Wade's explicit written approval.
-- **Retainer Rule:** Never discount the **`$90/mo`** Care Plan (`$86.46/mo` net after Stripe `$3.54` fee; `$84.46/mo` / `$1,013.52/yr` recurring SDE).
+- **Retainer Rule:** Never discount the **`$90/mo`** Care Plan (`$86.46/mo` net after Stripe `$3.54` fee). On **Cloudflare Pages Free (`$0/mo` hosting)**, Year-1 recurring SDE rises to **`$86.46/mo` (`$1,037.52/yr`, `96.07%` margin)** — up **`+$2.00/mo` (`+$24.00/yr`, `+2.22 pp`)** vs. the prior `$2/mo` hosting assumption (`$84.46/mo` / `$1,013.52/yr`). In Year 2+, covering standard `.com` renewal via **Cloudflare Registrar** (at-cost wholesale, `~$10.44/yr` vs. `$12–$20/yr` retail) keeps net recurring SDE at **`~$1,027.08/yr` (`~$85.59/mo`, `95.10%` margin)**.
 - **ACH Push on Setup Fees:** Enable **US Bank Account (ACH)** alongside Card on every Stripe Payment Link for setup fees.
   - Card 50/50 split fees: `$44.10` (Starter), `$58.60` (Growth), `$73.10` (Flagship).
   - ACH fees (`0.8%`, capped at `$5.00` per payment): `$10.00` total on 50/50 split (`$5.00` if paid 100% upfront) — saving **`$34–$68` per closed client**.
@@ -86,6 +86,7 @@
    - Flip launched deposits from `UNEARNED` → `EARNED` in the register above.
    - Sweep 25–30% of earned Monthly Net Profit to Tax Reserve.
    - Run `python3 /workspace/operations/finance/export_dashboard_json.py` and confirm `audit_status=VERIFIED`.
-4. **Pre-Revenue Spend Caps (Active Now):**
-   - **GCP Places API:** `32 req/day` free-tier cap until Wade approves `$300` credit burn (`200 req/day` = `$7/day` hard ceiling; track 90-day trial expiration date).
+4. **Pre-Revenue & Infrastructure Spend Caps (Active Now):**
+   - **Cloudflare (`wadehapp10@gmail.com` — Pages + DNS control plane):** **Free tier (`$0/mo`) only** — unlimited static bandwidth and auto SSL. **No Workers Paid (`$5/mo+`), Pro/Business zones (`$20/mo+`), R2/D1 paid tiers, or paid add-ons without Wade's explicit approval.** Keep `artexdata.co` DNS on Porkbun for now until after Grok Teams credits clear. For future Year 2+ client `.com` renewals (or new client domain registrations after deposit clears), prefer **Cloudflare Registrar** (at-cost wholesale pricing, zero markup) to protect Care Plan margin.
+   - **GCP Places API:** `32 req/day` free-tier cap until Wade approves `$300` credit burn (`200 req/day` = `$7/day` hard ceiling; 90-day trial expires **March 25, 2027**).
    - **Higgsfield / Paid APIs / Ads:** **`$0`** until Client #1's 50% deposit settles in Stripe (max 1 month of Higgsfield Plus at `$47` if needed for Flagship, then cancel).
