@@ -178,11 +178,11 @@ CATEGORY_QUERIES = [
     ("home_services", "house cleaning services in {label}"),
 ]
 
-# Estimated deal values in integer cents, mirroring existing pipeline rows
-# (restaurants 150000, nail salons 200000, auto 250000; MRR 9000 = $90/mo care retainer).
+# Estimated deal values in integer cents, aligned to Accountant-locked pricing tiers:
+# $1,500 Starter floor (150000) / $2,000 Growth (200000) / $2,500 Auto (250000); MRR 9000 = $90/mo care retainer.
 EST_SETUP_CENTS = {
     "restaurant": 150000, "bakery": 150000, "bar": 150000, "cafe": 150000,
-    "nail_salon": 200000, "hair_salon": 200000, "barbershop": 140000, "spa": 200000,
+    "nail_salon": 200000, "hair_salon": 200000, "barbershop": 150000, "spa": 200000,
     "auto_repair": 250000, "home_services": 200000,
 }
 DEFAULT_SETUP_CENTS = 150000
@@ -549,41 +549,69 @@ class DedupeIndex:
 
 # ---------------------------------------------------------------- website checks
 
-def probe_website(url: str, timeout: float) -> tuple[bool, str]:
-    """Quick reachability probe. Returns (reachable, detail)."""
+WAF_BLOCK_STATUS_CODES = {403, 429, 520, 521, 522, 523}
+CF_CHALLENGE_MARKERS = (
+    "just a moment...",
+    "cdn-cgi/challenge-platform",
+    "cf-browser-verification",
+    "attention required! | cloudflare",
+    "checking your browser before accessing",
+)
+
+
+def _is_cloudflare_challenge(headers: Any, body_bytes: bytes = b"") -> bool:
+    if headers is not None:
+        cf_mitigated = (headers.get("cf-mitigated") or "").lower()
+        if "challenge" in cf_mitigated:
+            return True
+    if body_bytes:
+        snippet = body_bytes[:4096].decode("utf-8", errors="ignore").lower()
+        if any(marker in snippet for marker in CF_CHALLENGE_MARKERS):
+            return True
+    return False
+
+
+def probe_website(url: str, timeout: float) -> tuple[str, str]:
+    """Quick reachability probe. Returns (status: 'ok'|'unchecked'|'broken', detail)."""
     headers = {"User-Agent": USER_AGENT, "Accept": "text/html,*/*"}
     for method in ("HEAD", "GET"):
         req = urllib.request.Request(url, headers=headers, method=method)
         try:
             with urllib.request.urlopen(req, timeout=timeout) as resp:
                 code = resp.getcode()
-                if method == "GET":
-                    resp.read(2048)
+                body = resp.read(4096) if method == "GET" else b""
+                if _is_cloudflare_challenge(resp.headers, body):
+                    return "unchecked", f"HTTP {code} (Cloudflare/WAF challenge, treated as unchecked)"
                 if 200 <= code < 400:
-                    return True, f"HTTP {code}"
-                return False, f"HTTP {code}"
+                    return "ok", f"HTTP {code}"
+                return "broken", f"HTTP {code}"
         except urllib.error.HTTPError as exc:
-            if method == "HEAD" and exc.code in (400, 403, 405, 429, 501):
+            if method == "HEAD" and exc.code in (400, 403, 405, 429, 501, 503, 520, 521, 522, 523):
                 continue  # some hosts reject HEAD or bots; confirm with GET
-            if exc.code in (403, 429):
-                return True, f"HTTP {exc.code} (bot-blocked, treated as reachable)"
-            return False, f"HTTP {exc.code}"
+            err_body = b""
+            try:
+                err_body = exc.read(4096)
+            except Exception:
+                pass
+            if exc.code in WAF_BLOCK_STATUS_CODES or _is_cloudflare_challenge(exc.headers, err_body):
+                return "unchecked", f"HTTP {exc.code} (WAF/Cloudflare bot-block, treated as unchecked)"
+            return "broken", f"HTTP {exc.code}"
         except urllib.error.URLError as exc:
             reason = exc.reason
             if isinstance(reason, ssl.SSLError) or "SSL" in str(reason) or "CERTIFICATE" in str(reason).upper():
-                return False, "TLS error"
+                return "broken", "TLS error"
             if isinstance(reason, (socket.timeout, TimeoutError)):
-                return False, "timeout"
-            return False, f"unreachable ({type(reason).__name__})"
+                return "broken", "timeout"
+            return "broken", f"unreachable ({type(reason).__name__})"
         except (socket.timeout, TimeoutError):
-            return False, "timeout"
+            return "broken", "timeout"
         except (ssl.SSLError,):
-            return False, "TLS error"
+            return "broken", "TLS error"
         except (ConnectionError, OSError) as exc:
-            return False, f"unreachable ({type(exc).__name__})"
+            return "broken", f"unreachable ({type(exc).__name__})"
         except ValueError:
-            return False, "invalid URL"
-    return False, "probe failed"
+            return "broken", "invalid URL"
+    return "broken", "probe failed"
 
 
 def psi_mobile_score(url: str, timeout: float, counter: dict[str, int]) -> tuple[int | None, str]:
@@ -628,9 +656,11 @@ def classify_website(
         return "social_only", "weak", f"social/profile-only URL ({host_of(website)})"
     if skip_probe:
         return "unchecked", "unknown", "website probe skipped"
-    ok, detail = probe_website(website, probe_timeout)
-    if not ok:
+    probe_status, detail = probe_website(website, probe_timeout)
+    if probe_status == "broken":
         return "broken", "weak", detail
+    if probe_status == "unchecked":
+        return "unchecked", "unknown", detail
     if skip_psi:
         return "live_ok", "live_ok", f"{detail}; PSI skipped"
     score, psi_detail = psi_mobile_score(website, psi_timeout, counter)
