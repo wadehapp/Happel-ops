@@ -1,0 +1,48 @@
+# Happel Digital — 1-Page Pricing & Margin Sheet (Sales Call Reference)
+
+**Parent:** ARTEX Data | **Venture Tag:** `happel_digital` | **Prepared:** December 24, 2026
+**Billing Standard:** Setup fee via Stripe Payment Link (`50%` deposit before Stage 2 onboarding + `50%` at launch sign-off, or `100%` upfront) + separate auto-renewing `$90/mo` Stripe Subscription starting on launch day. **Zero bundled invoices; dedicated business Stripe & checking only.**
+
+---
+
+## 1. Local Business Packages (Quote Ready)
+
+| Package | Setup Fee | Monthly Care Retainer | What the Client Gets |
+|---|---:|---:|---|
+| **Starter** | **$1,500** | **$90/mo** | Mobile-first 1-page site (up to 5 sections), click-to-call/SMS, Google Maps embed, verified local copy, custom domain setup, SSL & managed hosting. |
+| **Growth** *(Recommended)* | **$2,000** | **$90/mo** | Multi-section conversion site (services/menu/gallery/reviews), booking or lead-capture form, Google Business Profile optimization, local SEO schema & analytics. |
+| **Flagship** *(Motion Hero)* | **$2,500** | **$90/mo** | Everything in Growth plus bespoke Higgsfield cinematic motion hero loop (commercial rights included), custom photo curation, priority turnaround & quarterly refresh. |
+
+*Stage 1 Outreach Rule: Keep pre-call spec demos at `$0` out-of-pocket (no Higgsfield clips until deposit clears).*
+
+---
+
+## 2. Deterministic Unit Economics & 12-Month SDE Contribution
+
+*All arithmetic computed in Python `Decimal`. Verified public Stripe rates (`2.9% + $0.30` card; `0.7%` Stripe Billing on subscriptions). Direct hosting (`$2.00/mo`) and `.com` domain (`$12.00/yr`) are labelled assumptions.*
+
+| Metric | Starter (`$1,500`) | Growth (`$2,000`) | Flagship (`$2,500`) |
+|---|---:|---:|---:|
+| **Setup Fee (Gross)** | `$1,500.00` | `$2,000.00` | `$2,500.00` |
+| Stripe Fee — 100% Upfront (Payment Link) | `-$43.80` | `-$58.30` | `-$72.80` |
+| Stripe Fee — 50/50 Split (2 Payment Links) | `-$44.10` | `-$58.60` | `-$73.10` |
+| Direct Setup Tool & Domain COGS *(assumed)* | `-$12.10` | `-$12.20` | `-$14.76`* |
+| **Net Cash at Close (50/50 Split)** | **`$1,443.80`** | **`$1,929.20`** | **`$2,412.14`** |
+| **Net Cash at Close (100% Upfront)** | **`$1,444.10`** | **`$1,929.50`** | **`$2,412.44`** |
+| **Setup Gross Margin (50/50 Split)** | **`96.25%`** | **`96.46%`** | **`96.49%`** |
+| Annual Retainer Gross (`$90 × 12`) | `$1,080.00` | `$1,080.00` | `$1,080.00` |
+| Annual Retainer Stripe Fees (`$3.54 × 12`) | `-$42.48` | `-$42.48` | `-$42.48` |
+| Annual Hosting COGS (`$2.00 × 12`, *assumed*) | `-$24.00` | `-$24.00` | `-$24.00` |
+| **Annual Recurring SDE (Year 2+ Run-Rate)** | **`$1,013.52`** | **`$1,013.52`** | **`$1,013.52`** |
+| **Total Year-1 Gross Revenue** | **`$2,580.00`** | **`$3,080.00`** | **`$3,580.00`** |
+| **Total Year-1 SDE Contribution (50/50)** | **`$2457.32`** | **`$2942.72`** | **`$3425.66`** |
+| **Year-1 Blended SDE Margin** | **`95.24%`** | **`95.54%`** | **`95.69%`** |
+
+*\*Flagship direct COGS allocates `$2.46` marginal Higgsfield credits (~35 credits on Starter `$19/mo` ÷ 270 credits). If Wade closes only 1 Flagship in a month and carries the full `$19.00/mo` Higgsfield Starter seat as a fixed tool cost, Flagship net cash is `$2,395.60` (`95.82%` margin).*
+
+---
+
+## 3. Sales Call Guardrails & Exit-Readiness Rules
+1. **Anchor on Growth (`$2,000` + `$90/mo`):** Use Starter (`$1,500`) as the floor for price-sensitive solo owners and Flagship (`$2,500`) for higher-ticket salons/restaurants that want a cinematic motion hero.
+2. **Never discount the `$90/mo` retainer:** Every active `$90/mo` client adds **`$84.46/mo` (`$1,013.52/yr`)** in recurring SDE—worth **`$2,534–$4,561`** in illustrative Flippa exit value at `2.5x–4.5x` SDE (hypothetical, subject to 12+ months reconciled financials & low churn).
+3. **Never bundle setup + retainer in one charge:** Log setup fees as `revenue_type=setup_one_time` and monthly care as `revenue_type=retainer_recurring` under `venture=happel_digital` in `/workspace/operations/finance/revenue_ledger.csv`.

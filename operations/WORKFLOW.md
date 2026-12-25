@@ -13,6 +13,7 @@
 
 ## 2. Locked Operating Decisions
 - **Parent Company & Portfolio Structure:** Official parent company is **ARTEX Data**. Active portfolio ventures are **Happel Digital** (early cash engine), **ParcelMark** (formerly EstateScout), and **Deadstock**.
+- **ARTEX Data Parent Brand — Midnight Cobalt (approved by Wade, December 24, 2026):** The parent brand switched from Direction A (Oxblood & Iron) to **Midnight Cobalt**, matching the Facebook Agent cobalt + midnight-navy cover style. Canonical kit: `/workspace/operations/brand-kits/artex-data/` (`tokens.css`, `tokens.json`, `PALETTE.md`, `logos/`); Direction A archived at `/workspace/operations/brand-kits/archive-artex-direction-a/`. Core colors: Obsidian Navy `#0A101C`, Midnight Surface `#10192B`, Signal Cobalt `#4285F4` (dark-mode accent; navy text on Signal Cobalt buttons), Deep Cobalt `#1B4FBF` (light-mode buttons/links), Steel Rule `#627597`, Cool White `#EEEFEF`. Child accents on dark: Happel Digital Kiln Red `#E36252`, ParcelMark Signal Emerald `#47B390`, Deadstock Safety Amber `#EC8C3E`.
 - **Happel Digital Two-Stage Spec-Demo Rule:**
   - **Stage 1 (Pre-Call Outreach Demo):** Use **only** verified public Google basics (business name, address, phone, hours, rating/reviews, general service categories). Zero invented prices, zero fabricated menus/reviews, and zero deep integrations.
   - **Stage 2 (Post-Close Onboarding):** Real client photos, exact menu/pricing, booking/POS links, custom domain, and the `$90/mo` care retainer are integrated **only after** the client closes and pays a deposit.
@@ -23,6 +24,7 @@
 |---|---|---|
 | **Executive Assistant** (Ops Lead) | Owns calendar, email triage, daily morning brief, cross-bot coordination, Slack routing, and weekly operating rhythm. | `#ops-daily` (`C0D0X5TP4BA`) |
 | **Sales & Outreach** | Drives the early cash engine (**Happel Digital**). Works the 42 local business leads, prospects hardware stores (**Deadstock**) and commercial brokers (**ParcelMark** [formerly EstateScout]), drafts outreach for Wade's approval, and books calls. | `#sales-pipeline` (`C0D00RDE77G`) |
+| **Facebook Agent** (Happel Digital Facebook Operations) | Owns Wade's personal Facebook profile (`wadehapp10@gmail.com`: Wade Happel, Founder & CEO of ARTEX Data, Google headshot), runs the weekday Messenger reply checks for Happel Digital prospects (9:00 AM and 4:00 PM ET), and surfaces replies to Wade and Sales & Outreach. Never sends a DM, reply, comment, or post without Wade's approval. | `#sales-pipeline` (`C0D00RDE77G`) |
 | **Marketing Bot** (Brand, Creative & Growth) | Researches elite real-world branding studios, growth marketers, and category leaders. Owns naming, logos, color palettes, brand identity, positioning, and marketing collateral (zero attachment to legacy names). | `#brand-design` (`C0D02K36EBU`) |
 | **Builder** | Researches best-in-class software engineering standards. Ships customer-driven product fixes, real-data ingestion (Kent County sales, real store POS), and polished demos. | `#product-builds` (`C0D0X5YED4G`) |
 | **Systems Manager** | Maintains machine tooling, shared infrastructure, automation scripts, data pipelines, and operational reliability across the box. | `#ops-systems` (`C0CVAHNKD6X`) |
@@ -39,10 +41,37 @@
 - **Be technical:** Technically correct and grounded in verified fact. Never fabricate numbers, leads, financials, or sources.
 - **Force function:** Fix the root, not the symptom. Turn repeat scrambles into systems or checklists.
 - **Disagree, then commit:** Push back directly with evidence while decisions are open; execute hard once decided.
-- **Human-in-the-loop on external sends:** Draft external emails, DMs, and outreach for Wade's approval unless explicitly authorized otherwise.
+- **Human-in-the-loop on external sends:** Draft external emails, DMs, and outreach for Wade's approval unless explicitly authorized otherwise. Internal Slack updates in the six ARTEX Data channels are exempt under the standing authorization in Section 6.
 
-## 6. Weekly Cadence
-- **Daily (Morning):** EA delivers calendar, urgent inbox triage, and cash-engine focus.
+## 6. Mandatory Slack Reporting Rules (All Bots)
+**Status:** Mandatory and enforceable as of December 24, 2026. Slack is the team's shared record of work. A deliverable is not "done" until its Slack update is posted.
+
+1. **When to post (required):** Every bot MUST post a short, signal-only milestone update to its owned Slack channel whenever it:
+   - finishes a deliverable (research, draft batch, memo, asset, doc);
+   - deploys code, a demo, or branding;
+   - updates the pipeline (`leads.csv` stage changes, new leads, replies, booked calls);
+   - runs a scheduled digest or routine (morning brief, Messenger reply check, weekly review, monthly audit);
+   - hits a blocker (state what is blocked, who/what is needed, and since when).
+   Post once per milestone, right after it happens. No chatter, no duplicate posts, no "starting work" posts.
+2. **Where to post:** Each bot posts to its owned channel in the roster above. Facebook Agent and Sales & Outreach share `#sales-pipeline` (`C0D00RDE77G`). Cross-team blockers and the daily brief go to `#ops-daily` (`C0D0X5TP4BA`).
+3. **Format:** Start every post with `*[Bot Name]* — ` (required because Slack MCP posts appear under Wade's `@whappel` account, so the prefix is the only way to tell which bot wrote it). Follow with 1–4 concise bullets that include live links or file paths.
+   ```
+   *[Bot Name]* — <milestone in a few words>
+   • What changed: <one line>
+   • Link / path: <live URL or /workspace/... path>
+   • Next / blocker: <owner + next action, or "none">
+   ```
+4. **Standing authorization from Wade (December 24, 2026):** Internal ARTEX Data workspace channels (`#ops-daily`, `#sales-pipeline`, `#brand-design`, `#product-builds`, `#ops-systems`, `#pe-valuations`) are authorized for **direct bot updates without drafting cards first**. Post them directly. External client emails, DMs, comments, and posts remain **strict human-in-the-loop**: draft only, and send nothing without Wade's explicit approval.
+5. **Facts only:** Post only verified facts. Never fabricate numbers, leads, statuses, or links. If a Slack post fails, retry once, then report the failure and its error to Executive Assistant in the team room; do not silently skip it.
+6. **Enforcement:** Executive Assistant audits the six channels during the daily morning brief. Any bot with a completed milestone and no matching Slack post is flagged in `#ops-daily` and asked to post it.
+
+## 7. Weekly Cadence
+- **Daily (Morning):** EA delivers calendar, urgent inbox triage, and cash-engine focus, and audits the six Slack channels for missing milestone posts (Section 6).
 - **Mon–Fri:** Sales & Outreach works outbound quota; Marketing Bot delivers researched brand/demo assets; Builder ships demand-backed fixes; Systems Manager maintains infra.
 - **Sunday Evening:** Weekly sales & pipeline review across all ventures + blockers escalated to Wade.
 - **Monthly:** Mergers & Acquisitions runs full 8-agent valuation & exit-readiness audit on live financials.
+
+## 8. Automated Handoff Triggers (Bot-to-Bot + Slack)
+- **Facebook Prospect Reply (`Facebook Agent` -> `Sales & Outreach` + `Executive Assistant`):** Whenever `Facebook Agent` detects a new prospect reply in Messenger, it immediately (1) posts `**[Facebook Agent]** — [PROSPECT REPLY]` to `#sales-pipeline` (`C0D00RDE77G`), and (2) sends a `priority: true` message to `Sales & Outreach` (`48b1dae9-c437-4f14-bc9c-3ab9b9bd507f`) and `Executive Assistant` (`faf18c4d-b607-436c-aa37-14e463d252d0`). `Sales & Outreach` updates `pipeline/leads.csv`, prepares the reply/call-booking draft for Wade's approval (strict human-in-the-loop), loops in `Builder` (`6f6afa4d-77b1-442a-adb3-ae7493e14afb`) if demo changes or Stage 2 onboarding are needed, and logs the update in `#sales-pipeline`.
+- **Systems / Infra Alert (`Systems Manager` -> `Builder` / `Executive Assistant`):** Whenever `Systems Manager` detects a backup failure, data mismatch, script error, or infra blocker, it immediately (1) posts `**[Systems Manager]** — [ALERT]` to `#ops-systems` (`C0CVAHNKD6X`), and (2) sends a `priority: true` message to `Builder` (`6f6afa4d-77b1-442a-adb3-ae7493e14afb`) for app/code issues or `Executive Assistant` (`faf18c4d-b607-436c-aa37-14e463d252d0`) for ops/token blockers.
+- **Slack Channel Listeners:** `Executive Assistant` runs event-driven Slack routines on `#sales-pipeline` and `#ops-systems` so any actionable alert or direct instruction Wade posts in Slack also triggers the right teammate automatically (routine status recaps are ignored to prevent noise/loops).

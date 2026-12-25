@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Happel Digital — Website Packages &amp; Care Plan</title>
+<style>
+  @page { size: letter; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  :root {
+    --chalk: #FAF8F5; --white: #FFFFFF; --ink: #171615; --muted: #5A554E;
+    --rule: #DDD7CE; --brick: #96281B;
+    --display: "Barlow Condensed", "Arial Narrow", sans-serif;
+    --sans: "Inter", -apple-system, "Segoe UI", sans-serif;
+    --mono: "JetBrains Mono", ui-monospace, monospace;
+  }
+  html, body { background: #E9E4DC; }
+  body { font-family: var(--sans); color: var(--ink); -webkit-font-smoothing: antialiased; }
+  .sheet {
+    width: 8.5in; height: 11in; background: var(--chalk);
+    padding: 0.44in 0.55in 0.36in; margin: 0 auto;
+    display: flex; flex-direction: column; position: relative; overflow: hidden;
+  }
+  @media screen {
+    body { display: flex; justify-content: center; padding: 16px 0; min-height: 100vh; }
+    .sheet { margin: 0; box-shadow: 0 0 0 1px #DDD7CE; zoom: min(1, calc((100vh - 32px) / 1056px)); }
+  }
+  @media print { html, body { background: #fff; display: block; padding: 0; } .sheet { margin: 0; zoom: 1; } }
+
+  .mono { font-family: var(--mono); font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; }
+
+  /* Header */
+  header { display: flex; justify-content: space-between; align-items: center; padding-bottom: 14px; border-bottom: 2px solid var(--ink); }
+  header img { height: 46px; width: auto; display: block; }
+  .doc-label { font-size: 8.5px; color: var(--brick); text-align: right; line-height: 1.7; }
+  .doc-label span { display: block; color: var(--muted); }
+
+  .intro { padding: 15px 0 13px; }
+  h1 { font-family: var(--display); font-weight: 800; text-transform: uppercase; font-size: 48px; line-height: 0.95; letter-spacing: -0.005em; }
+  .sub { margin-top: 9px; font-size: 13px; line-height: 1.5; color: var(--muted); }
+
+  .section-label { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 9px; }
+  .section-label .mono { font-size: 8.5px; color: var(--ink); }
+  .section-label .note { font-size: 9.5px; color: var(--muted); }
+
+  /* Packages */
+  .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; align-items: stretch; }
+  .card { background: var(--white); border: 1px solid var(--rule); border-radius: 2px; display: flex; flex-direction: column; position: relative; }
+  .card .band { height: 24px; display: flex; align-items: center; justify-content: center; font-family: var(--mono); font-size: 8px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; border-bottom: 1px solid var(--rule); color: var(--muted); background: var(--chalk); }
+  .card.rec { border: 1.5px solid var(--brick); }
+  .card.rec .band { background: var(--brick); color: #fff; border-bottom-color: var(--brick); }
+  .card .body { padding: 12px 15px 12px; display: flex; flex-direction: column; flex: 1; }
+  .card h2 { font-family: var(--display); font-weight: 700; text-transform: uppercase; font-size: 25px; line-height: 1; letter-spacing: 0.01em; }
+  .price { margin-top: 8px; display: flex; align-items: baseline; gap: 6px; }
+  .price .amt { font-family: var(--display); font-weight: 800; font-size: 42px; line-height: 0.9; letter-spacing: -0.01em; font-variant-numeric: tabular-nums; }
+  .card.rec .price .amt { color: var(--brick); }
+  .price .per { font-size: 9.5px; color: var(--muted); }
+  .care-line { margin-top: 5px; font-family: var(--mono); font-size: 8.5px; letter-spacing: 0.04em; color: var(--muted); }
+  ul { list-style: none; margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--rule); }
+  li { position: relative; padding-left: 14px; font-size: 10.5px; line-height: 1.38; margin-bottom: 6.5px; }
+  li::before { content: ""; position: absolute; left: 0; top: 5px; width: 6px; height: 6px; background: var(--brick); }
+  .best { margin-top: auto; padding-top: 9px; border-top: 1px solid var(--rule); font-size: 9.5px; line-height: 1.4; color: var(--muted); }
+  .best strong { color: var(--ink); font-weight: 600; }
+  .includes-all { font-size: 10.5px; font-weight: 600; margin-top: 12px; padding-top: 11px; border-top: 1px solid var(--rule); }
+
+  /* Care plan */
+  .care { margin-top: 14px; background: var(--ink); color: var(--chalk); border-radius: 2px; display: grid; grid-template-columns: 2.25in 1fr; }
+  .care .left { padding: 15px 18px 15px 20px; border-right: 1px solid #383430; }
+  .care .left .mono { font-size: 8px; color: #E36252; }
+  .care h3 { font-family: var(--display); font-weight: 700; text-transform: uppercase; font-size: 28px; line-height: 0.98; margin-top: 6px; }
+  .care .cp { margin-top: 10px; display: flex; align-items: baseline; gap: 5px; }
+  .care .cp .amt { font-family: var(--display); font-weight: 800; font-size: 36px; line-height: 0.9; }
+  .care .cp .per { font-size: 10px; color: #B0A99F; }
+  .care .left p { margin-top: 8px; font-size: 9.5px; line-height: 1.45; color: #B0A99F; }
+  .care .right { padding: 14px 20px 13px; }
+  .care .right .lead { font-size: 11px; font-weight: 600; margin-bottom: 9px; }
+  .care ul { margin: 0; padding: 0; border: 0; display: grid; grid-template-columns: 1fr 1fr; column-gap: 18px; row-gap: 8px; }
+  .care li { margin: 0; font-size: 10px; line-height: 1.38; color: #E8E3DB; }
+  .care li::before { background: #E36252; top: 4.5px; }
+  .care li b { color: #fff; font-weight: 600; display: block; }
+
+  /* Steps */
+  .steps-wrap { margin-top: 14px; }
+  .steps { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+  .step { padding: 11px 16px 12px 0; display: grid; grid-template-columns: 30px 1fr; column-gap: 8px; }
+  .step + .step { padding-left: 16px; border-left: 1px solid var(--rule); }
+  .step .n { font-family: var(--display); font-weight: 800; font-size: 34px; line-height: 0.85; color: var(--brick); }
+  .step h4 { font-size: 11.5px; font-weight: 600; line-height: 1.3; }
+  .step p { margin-top: 4px; font-size: 9.8px; line-height: 1.42; color: var(--muted); }
+  .step p b { color: var(--ink); font-weight: 600; }
+
+  /* Footer */
+  footer { margin-top: auto; padding-top: 12px; border-top: 2px solid var(--ink); display: flex; justify-content: space-between; align-items: flex-end; }
+  .contact .name { font-size: 12px; font-weight: 700; }
+  .contact .line { margin-top: 3px; font-size: 10px; color: var(--muted); }
+  .contact .line a { color: var(--brick); text-decoration: none; font-weight: 600; }
+  .endorse { font-size: 8.5px; color: var(--muted); }
+</style>
+</head>
+<body>
+<main class="sheet">
+  <header>
+    <img src="logos/lockup-endorsed.svg" alt="Happel Digital — An ARTEX Data Company">
+    <div class="doc-label mono">Website Packages &amp; Care Plan<span>Grand Rapids, MI</span></div>
+  </header>
+
+  <section class="intro">
+    <h1>Websites Built for<br>Local Businesses</h1>
+    <p class="sub">Fast, mobile-friendly sites built around your real photos, hours, and services — live in days, not months.</p>
+  </section>
+
+  <div class="section-label">
+    <span class="mono">Choose Your Package</span>
+    <span class="note">One-time setup price. Pay half to start, half when your site goes live.</span>
+  </div>
+
+  <section class="cards">
+    <article class="card">
+      <div class="band">Simple &amp; Solid</div>
+      <div class="body">
+        <h2>Starter</h2>
+        <div class="price"><span class="amt">$1,500</span><span class="per">one-time setup</span></div>
+        <div class="care-line">+ $90/month Care Plan</div>
+        <ul>
+          <li>One-page website that works great on phones, up to 5 sections</li>
+          <li>Tap-to-call and tap-to-text buttons</li>
+          <li>Google Maps so customers can find you</li>
+          <li>Clear, accurate wording about your business</li>
+          <li>Your own web address, set up for you</li>
+          <li>Secure connection and hosting</li>
+        </ul>
+        <p class="best"><strong>Best for</strong> owners who want a clean, simple site that makes it easy to call, text, or get directions.</p>
+      </div>
+    </article>
+
+    <article class="card rec">
+      <div class="band">Recommended</div>
+      <div class="body">
+        <h2>Growth</h2>
+        <div class="price"><span class="amt">$2,000</span><span class="per">one-time setup</span></div>
+        <div class="care-line">+ $90/month Care Plan</div>
+        <ul>
+          <li>Full website with sections for your services or menu, photos, and reviews</li>
+          <li>Booking or contact form so customers can reach you anytime</li>
+          <li>Your Google Business Profile cleaned up and filled in</li>
+          <li>Set up so Google can read your business details correctly</li>
+          <li>Simple visitor stats so you can see how your site is doing</li>
+        </ul>
+        <p class="best"><strong>Best for</strong> most restaurants, salons, shops, and bars that want customers to see everything and book or reach out.</p>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="band">Motion Hero</div>
+      <div class="body">
+        <h2>Flagship</h2>
+        <div class="price"><span class="amt">$2,500</span><span class="per">one-time setup</span></div>
+        <div class="care-line">+ $90/month Care Plan</div>
+        <p class="includes-all">Everything in Growth, plus:</p>
+        <ul style="margin-top:8px;padding-top:8px;border-top:0">
+          <li>Subtle motion video hero built from your real photos</li>
+          <li>Hand-picked selection of your best photos</li>
+          <li>Priority turnaround</li>
+          <li>A refresh of your site every quarter</li>
+        </ul>
+        <p class="best"><strong>Best for</strong> businesses that want a standout first impression the moment someone opens their site.</p>
+      </div>
+    </article>
+  </section>
+
+  <section class="care">
+    <div class="left">
+      <div class="mono">Comes with every package</div>
+      <h3>Monthly<br>Care Plan</h3>
+      <div class="cp"><span class="amt">$90</span><span class="per">/ month, starts at launch</span></div>
+      <p>We look after your website so you can look after your customers.</p>
+    </div>
+    <div class="right">
+      <div class="lead">What you never have to worry about:</div>
+      <ul>
+        <li><b>Hosting</b>Your site stays online, fast, and looked after.</li>
+        <li><b>Security</b>The secure padlock (SSL) stays active and up to date.</li>
+        <li><b>Uptime checks</b>We watch your site so it doesn't go down without anyone noticing.</li>
+        <li><b>Quick edits</b>Send us new hours, menu items, prices, or photos and we'll update them.</li>
+        <li><b>Google Business link</b>We keep the website link on your Google listing working.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="steps-wrap">
+    <div class="section-label"><span class="mono">How It Works</span></div>
+    <div class="steps">
+      <div class="step">
+        <div class="n">1</div>
+        <div><h4>Review your sample &amp; pick a plan</h4><p>Look over the free sample site we built for you. <b>50% deposit</b> to get started.</p></div>
+      </div>
+      <div class="step">
+        <div class="n">2</div>
+        <div><h4>Send us your details</h4><p>Your real photos, your menu or services, and your web address info if you have one.</p></div>
+      </div>
+      <div class="step">
+        <div class="n">3</div>
+        <div><h4>Launch on your web address</h4><p>The <b>remaining 50%</b> is due at launch, and your monthly Care Plan begins.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="contact">
+      <div class="name">Wade Happel · Happel Digital</div>
+      <div class="line">Grand Rapids, MI · <a href="mailto:wadehapp10@gmail.com">wadehapp10@gmail.com</a></div>
+    </div>
+    <div class="endorse mono">An ARTEX Data Company</div>
+  </footer>
+</main>
+</body>
+</html>

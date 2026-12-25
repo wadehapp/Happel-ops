@@ -4,32 +4,44 @@
 **Owner:** Marketing Bot (`#brand-design`)
 **Consumers:** Builder (`#product-builds`), Sales & Outreach (`#sales-pipeline`), Executive Assistant
 
-All four brand identities below were approved by Wade and share one unified industrial-modern design system under **ARTEX Data** (replacing legacy *Halvard Holdings*).
+All four brand identities below are approved by Wade under **ARTEX Data** (replacing legacy *Halvard Holdings*). The parent brand standard is **Midnight Cobalt** (dark-first Obsidian Navy + Signal Cobalt, replacing Direction A Oxblood & Iron, which is archived at [`archive-artex-direction-a/`](./archive-artex-direction-a/)).
 
 ---
 
 ## 1. Portfolio Master Index
 
-| Folder | Brand | Role | Primary Accent | Dark Accent | Emblem |
+| Folder | Brand | Role | Primary / Light Accent | Dark Accent | Mark / Lockup |
 |---|---|---|---|---|---|
-| [`artex-data/`](./artex-data/) | **ARTEX Data** | Parent Company (Direction A) | Deep Oxblood `#8C1D18` | Signal Oxblood `#E0524B` | Keystone A Forged Prism |
+| [`artex-data/`](./artex-data/) | **ARTEX Data** | Parent Company (**Midnight Cobalt** — Approved Canonical) | Deep Cobalt `#1B4FBF` | Signal Cobalt `#4285F4` (Obsidian Navy `#0A101C` canvas) | Wide-tracked `ARTEX DATA` + Steel Rule `#627597` |
 | [`parcelmark/`](./parcelmark/) | **ParcelMark** *(replaces EstateScout)* | CRE Parcel Intelligence | Surveyor Pine `#1B4D3E` | Signal Emerald `#47B390` | Corner Monument |
 | [`deadstock/`](./deadstock/) | **Deadstock** | Hardware Store Inventory | Shop-Floor Rust `#9C430E` | Safety Amber `#EC8C3E` | Slotted Warehouse Bin |
 | [`happel-digital/`](./happel-digital/) | **Happel Digital** | Local SMB Cash Engine | Heritage Brick `#96281B` | Kiln Red `#E36252` | Cornerstone H |
 
+*Archived:* [`archive-artex-direction-a/`](./archive-artex-direction-a/) holds the retired Direction A (Oxblood & Iron) parent kit for reference only.
+
 ---
 
 ## 2. Shared Portfolio DNA & Endorsement Rules
-- **Shared Header Grammar:** Every portfolio site uses a crisp `64px` stark white header (`#FFFFFF`), 1px bottom hairline border, circular brand badge + wide-tracked uppercase wordmark on the left, and a sharp rectangular (`0px` radius, `≥44px` touch target) bordered CTA on the right.
-- **Endorsement Lockup:** Operating companies (**ParcelMark**, **Deadstock**, **Happel Digital**) include `AN ARTEX DATA COMPANY` in `JetBrains Mono` (11px, `+0.12em` tracking) in footers, sales proposals, invoices, and investor decks.
+- **Parent Shell (Midnight Cobalt):** Dark-first default (`#0A101C` Obsidian Navy canvas, `#10192B` Midnight Surface cards, `#24344F` Slate Hairlines, `#4285F4` Signal Cobalt primary CTA with `#0A101C` navy label—never white text on `#4285F4`) plus `[data-theme="light"]` override (`#F6F8FC` Cool Alabaster, `#1B4FBF` Deep Cobalt CTA with `#FFFFFF` label).
+- **Child Venture Accents:** Operating companies (**ParcelMark**, **Deadstock**, **Happel Digital**) inherit the Midnight Cobalt shell inside shared ARTEX apps and keep their vertical accents strictly for badges, statuses, and section markers—never as the parent CTA.
+- **Endorsement Lockup:** Operating companies include `AN ARTEX DATA COMPANY` in `JetBrains Mono` (11px, `+0.12em` tracking) in footers, sales proposals, invoices, and investor decks.
 - **Zero SaaS Fluff:** No purple/indigo accents, no pastel gradients, no pill buttons, no AI sparkles.
 
 ---
 
-## 3. Shared Font-Loading Snippet (WOFF2 Google Fonts)
+## 3. Shared Font-Loading Snippets (WOFF2 Google Fonts)
 
-Paste into `<head>` for any Grok Build / Next.js / Vite app (or self-host the WOFF2 subsets for production):
+**ARTEX Data Parent & Command Center:**
+```html
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link
+  href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap"
+  rel="stylesheet"
+/>
+```
 
+**Child Venture Standalone Sites (ParcelMark, Deadstock, Happel Digital):**
 ```html
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -42,5 +54,5 @@ Paste into `<head>` for any Grok Build / Next.js / Vite app (or self-host the WO
 ---
 
 ## 4. Quick-Start for Builder & Sales
-1. **Builder:** Copy `<brand>/tokens.css` straight into your app's global stylesheet (or consume `<brand>/tokens.json` in DTCG 2025.10 format). Drop `logos/favicon.svg`, `logos/favicon-32.png`, and `logos/apple-touch-icon-180.png` into `public/`.
-2. **Sales & Outreach:** Use `logos/lockup-endorsed.svg` on proposals and one-pagers, `logos/emblem-white.svg` as a top-right watermark on field videos, and `logos/preview-sheet.png` when sharing brand previews.
+1. **Builder:** Copy `artex-data/tokens.css` straight into the Command Center global stylesheet (or consume `artex-data/tokens.json` in DTCG 2025.10 format). Use `artex-data/logos/lockup-dark.svg` and `lockup-light.svg` for headers.
+2. **Sales & Outreach:** Use `<venture>/logos/lockup-endorsed.svg` on proposals and one-pagers, `<venture>/logos/emblem-white.svg` as a top-right watermark on field videos, and `preview-sheet.png` when sharing brand previews.

@@ -16,6 +16,12 @@ EXP_CSV = BASE / "expense_ledger.csv"
 OUT_JSON = BASE / "dashboard_summary.json"
 
 VENTURES = ["happel_digital", "parcelmark", "deadstock", "shared_ops"]
+VENTURE_ALIASES = {"cash_engine": "happel_digital"}
+
+
+def norm_venture(raw: str) -> str:
+    v = raw.strip().lower()
+    return VENTURE_ALIASES.get(v, v)
 Q2 = Decimal("0.01")
 ZERO = Decimal("0.00")
 
@@ -50,7 +56,7 @@ def main() -> None:
 
     by_venture = {}
     for v in VENTURES:
-        v_rows = [r for r in rows if r["venture"] == v]
+        v_rows = [r for r in rows if norm_venture(r["venture"]) == v]
         by_venture[v] = {
             "gross_revenue_usd": q2(sum((Decimal(r["gross_revenue"]) for r in v_rows), ZERO)),
             "recurring_revenue_usd": q2(sum((Decimal(r["recurring_revenue"]) for r in v_rows), ZERO)),

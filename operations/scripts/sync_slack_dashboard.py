@@ -15,6 +15,7 @@ from __future__ import annotations
 import argparse
 import csv
 import datetime as dt
+import hashlib
 import json
 import subprocess
 import sys
@@ -247,32 +248,75 @@ def render_message_markdown(rows: list[dict[str, str]], fin: dict[str, Decimal |
     won_rows = [r for r in rows if r.get("stage") == "won"]
     est_setup = sum(int(r["est_setup_fee_cents"]) for r in active_rows)
     est_mrr = sum(int(r["est_mrr_cents"]) for r in active_rows)
+    stage_counts = Counter(r.get("stage", "") for r in active_rows)
+    stage_summary = " · ".join(
+        f"{stage_counts[s]} {STAGE_LABELS.get(s, s)}"
+        for s in STAGE_ORDER
+        if stage_counts.get(s, 0) > 0
+    )
 
     lines = [
-        f"**Happel Digital — Live Client & Pipeline Dashboard** _(synced {now_local})_",
-        f"**Active:** {len(active_rows)} leads · **Est. Pipeline:** {fmt_cents(est_setup)} setup + {fmt_cents(est_mrr)}/mo MRR · **Won:** {len(won_rows)} · **Verified Rev:** {fmt_decimal_dollars(fin['rev_total'])}",
+        f"**Systems Manager** — **Happel Digital — Live Client & Pipeline Dashboard** _(synced {now_local})_",
+        f"**Active:** {len(active_rows)} leads ({stage_summary}) · **Est. Pipeline:** {fmt_cents(est_setup)} setup + {fmt_cents(est_mrr)}/mo MRR · **Won:** {len(won_rows)} · **Verified Rev:** {fmt_decimal_dollars(fin['rev_total'])}",
         "",
         "| Tier | Business | Stage | Demo | Setup / MRR | Next Action |",
         "|---|---|---|---|---|---|",
     ]
     demo_labels = {"not_needed": "Not needed", "requested": "Requested", "in_progress": "In Progress", "broken": "Broken"}
-    for r in sort_leads(rows):
+    MAX_CHARS = 4500
+    sorted_rows = sort_leads(rows)
+    omitted: list[dict[str, str]] = []
+    for idx, r in enumerate(sorted_rows):
         d_url = r.get("demo_url", "").strip()
         demo = f"[Live]({d_url})" if d_url else demo_labels.get(r.get("demo_status", ""), "—")
         money = f"{fmt_cents(int(r['est_setup_fee_cents']))} / {fmt_cents(int(r['est_mrr_cents']))}/mo"
         owner = (r.get("next_action_owner") or "").upper()
         act = escape_cell(r.get("next_action", ""))
+        if len(act) > 65:
+            act = act[:62].rstrip() + "..."
+        row_line = f"| {r['priority_tier']} | {escape_cell(r['business_name'])} | {STAGE_LABELS.get(r['stage'], r['stage'])} | {demo} | {money} | {owner}: {act} |"
+        projected = len("\n".join(lines)) + len(row_line) + 260
+        if projected > MAX_CHARS:
+            omitted = sorted_rows[idx:]
+            break
+        lines.append(row_line)
+
+    if omitted:
+        omitted_tiers = Counter(r.get("priority_tier", "unranked") for r in omitted)
+        tier_str = ", ".join(f"{omitted_tiers[t]} {t}" for t in ("P1", "P2", "P3", "unranked") if omitted_tiers.get(t))
+        lines.append("")
         lines.append(
-            f"| {r['priority_tier']} | {escape_cell(r['business_name'])} | {STAGE_LABELS.get(r['stage'], r['stage'])} | {demo} | {money} | {owner}: {act} |"
+            f"_+ {len(omitted)} additional backlog leads ({tier_str}) in `/workspace/operations/pipeline/leads.csv` & [ARTEX Command Center](https://artex-command-center.apps.grok.bot)._"
         )
     return "\n".join(lines) + "\n"
+
+
+def compute_data_hash(rows: list[dict[str, str]], fin: dict[str, Decimal | int]) -> str:
+    payload = {
+        "rows": sort_leads(rows),
+        "finance": {k: str(v) for k, v in sorted(fin.items())},
+    }
+    blob = json.dumps(payload, sort_keys=True, separators=(",", ":")).encode("utf-8")
+    return hashlib.sha256(blob).hexdigest()
+
+
+def load_state() -> dict:
+    if not STATE_FILE.exists():
+        return {}
+    try:
+        return json.loads(STATE_FILE.read_text(encoding="utf-8"))
+    except Exception:
+        return {}
 
 
 def main() -> int:
     parser = argparse.ArgumentParser(description="Render Slack Pipeline Dashboard from SSOT CSVs")
     parser.add_argument("--format", choices=("canvas", "message"), default="canvas")
     parser.add_argument("--output", default="", help="Write rendered Markdown to file path")
+    parser.add_argument("--if-changed", action="store_true", help="Only render/output when canonical data_sha256 differs from state file")
+    parser.add_argument("--seed-hash", action="store_true", help="Record current canonical data_sha256 in state file without posting")
     parser.add_argument("--save-state", nargs=2, metavar=("CANVAS_ID", "CANVAS_URL"), help="Persist Slack Canvas ID and URL")
+    parser.add_argument("--save-message-state", nargs=2, metavar=("MESSAGE_TS", "MESSAGE_LINK"), help="Persist posted Slack message ts, link, and current data_sha256")
     args = parser.parse_args()
 
     if args.save_state:
@@ -290,11 +334,42 @@ def main() -> int:
 
     rows = load_leads()
     fin = load_finance_summary()
+    data_hash = compute_data_hash(rows, fin)
+
+    if args.seed_hash:
+        state = load_state()
+        state["data_sha256"] = data_hash
+        STATE_FILE.write_text(json.dumps(state, indent=2) + "\n", encoding="utf-8")
+        print(f"HASH SEEDED: {data_hash}")
+        return 0
+
+    if args.save_message_state:
+        mts, mlink = args.save_message_state
+        state = load_state()
+        state.update({
+            "channel_id": "C0D00RDE77G",
+            "channel_name": "#sales-pipeline",
+            "mode": "message",
+            "message_ts": mts,
+            "message_link": mlink,
+            "data_sha256": data_hash,
+            "updated_at": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        })
+        STATE_FILE.write_text(json.dumps(state, indent=2) + "\n", encoding="utf-8")
+        print(f"MESSAGE STATE SAVED: {STATE_FILE} ({data_hash[:12]})")
+        return 0
+
+    if args.if_changed:
+        prev = load_state().get("data_sha256", "")
+        if prev == data_hash:
+            print(f"UNCHANGED: {data_hash}")
+            return 0
+
     rendered = render_canvas_markdown(rows, fin) if args.format == "canvas" else render_message_markdown(rows, fin)
 
     if args.output:
         Path(args.output).write_text(rendered, encoding="utf-8")
-        print(f"RENDERED ({args.format}): {args.output} ({len(rendered)} bytes, {len(rows)} leads)")
+        print(f"RENDERED ({args.format}): {args.output} ({len(rendered)} bytes, {len(rows)} leads, hash={data_hash[:12]})")
     else:
         print(rendered)
     return 0

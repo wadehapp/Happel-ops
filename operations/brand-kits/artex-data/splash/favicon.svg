@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" role="img" aria-label="ARTEX Data">
+  <rect width="32" height="32" rx="7" fill="#0A101C"/>
+  <g transform="translate(16 16) scale(0.4000) translate(-92 -90)">
+    <circle cx="92" cy="90" r="46" fill="#4285F4"/>
+    <path d="M 63.48 111.16 A 42.32 42.32 0 0 1 115.00 59.64" fill="none" stroke="#EEEFEF" stroke-width="7.36" stroke-linecap="round"/>
+    <path d="M 78.20 120.36 A 39.56 39.56 0 0 1 126.04 76.20" fill="none" stroke="#EEEFEF" stroke-opacity="0.55" stroke-width="3.68" stroke-linecap="round"/>
+  </g>
+</svg>

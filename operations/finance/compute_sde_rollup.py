@@ -12,6 +12,12 @@ OUT_PATH = BASE / "monthly_sde_rollup.csv"
 
 Q2 = Decimal("0.01")
 ZERO = Decimal("0.00")
+VENTURE_ALIASES = {"cash_engine": "happel_digital"}
+
+
+def norm_venture(raw: str) -> str:
+    v = raw.strip().lower()
+    return VENTURE_ALIASES.get(v, v)
 
 
 def q2(val: Decimal) -> Decimal:
@@ -42,7 +48,7 @@ def main() -> None:
         with REV_PATH.open(newline="", encoding="utf-8") as f:
             for row in csv.DictReader(f):
                 month = row["date"][:7]
-                key = (month, row["venture"].strip())
+                key = (month, norm_venture(row["venture"]))
                 b = buckets[key]
                 gross = Decimal(row["gross_amount_usd"])
                 fee = Decimal(row["processor_fee_usd"])
@@ -63,7 +69,7 @@ def main() -> None:
         with EXP_PATH.open(newline="", encoding="utf-8") as f:
             for row in csv.DictReader(f):
                 month = row["date"][:7]
-                key = (month, row["venture"].strip())
+                key = (month, norm_venture(row["venture"]))
                 b = buckets[key]
                 amt = Decimal(row["amount_usd"])
                 is_cogs = row["is_cogs"].strip().lower() == "true"

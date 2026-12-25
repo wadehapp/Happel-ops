@@ -1,0 +1,100 @@
+/* ARTEX Data — Midnight Cobalt
+   Proposed direction, staged for Wade's approval. Does not replace Direction A until approved.
+   Dark-first. Switch to light with [data-theme="light"] on <html> or a wrapper. */
+
+:root {
+  color-scheme: dark;
+
+  /* Primitives — sampled */
+  --artex-signal-cobalt: #4285F4;        /* Facebook Agent avatar */
+  --artex-signal-cobalt-hover: #5B96F6;
+  --artex-deep-cobalt: #1B4FBF;
+  --artex-deep-cobalt-pressed: #1746A8;
+  --artex-steel-rule: #627597;           /* cover underline, centerline */
+  --artex-steel-rule-core: #596F95;      /* cover underline, core-band median */
+  --artex-ice-glow: #B9D0FA;
+  --artex-beam-navy: #324467;            /* cover arc glow */
+  --artex-beam-glow: #1A2537;
+  --artex-obsidian-navy: #0A101C;        /* cover canvas */
+  --artex-midnight-surface: #10192B;
+  --artex-elevated-navy: #152033;
+  --artex-slate-hairline: #24344F;
+  --artex-cool-white: #EEEFEF;           /* cover wordmark */
+  --artex-mist: #A7B4C9;
+  --artex-alabaster: #F6F8FC;
+  --artex-pure-white: #FFFFFF;
+  --artex-light-hairline: #D5DDEA;
+  --artex-light-control: #6E7F99;
+  --artex-deep-ink: #0A101F;
+  --artex-slate-ink: #4A5870;
+
+  /* Semantic — dark (default) */
+  --artex-bg: var(--artex-obsidian-navy);
+  --artex-surface: var(--artex-midnight-surface);
+  --artex-surface-elevated: var(--artex-elevated-navy);
+  --artex-text: var(--artex-cool-white);
+  --artex-text-muted: var(--artex-mist);
+  --artex-text-accent: var(--artex-signal-cobalt);
+  --artex-text-highlight: var(--artex-ice-glow);
+  --artex-border: var(--artex-slate-hairline);
+  --artex-border-control: var(--artex-steel-rule);
+  --artex-accent: var(--artex-signal-cobalt);
+  --artex-accent-hover: var(--artex-signal-cobalt-hover);
+  --artex-on-accent: var(--artex-obsidian-navy); /* never white on Signal Cobalt: 3.56:1 */
+  --artex-rule: var(--artex-steel-rule);
+  --artex-focus: var(--artex-signal-cobalt);
+
+  /* Venture accents on the dark parent shell */
+  --venture-happel-digital: #E36252;
+  --venture-parcelmark: #47B390;
+  --venture-deadstock: #EC8C3E;
+
+  /* Type */
+  --artex-font-display: "Plus Jakarta Sans", "Inter", sans-serif;
+  --artex-font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --artex-font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --artex-tracking-display: 0.24em;
+  --artex-tracking-label: 0.14em;
+
+  --artex-radius: 2px;
+  --artex-hairline: 1px;
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+
+  --artex-bg: var(--artex-alabaster);
+  --artex-surface: var(--artex-pure-white);
+  --artex-surface-elevated: var(--artex-pure-white);
+  --artex-text: var(--artex-deep-ink);
+  --artex-text-muted: var(--artex-slate-ink);
+  --artex-text-accent: var(--artex-deep-cobalt); /* Signal Cobalt on alabaster is 3.35:1 */
+  --artex-text-highlight: var(--artex-deep-cobalt);
+  --artex-border: var(--artex-light-hairline);
+  --artex-border-control: var(--artex-light-control);
+  --artex-accent: var(--artex-deep-cobalt);
+  --artex-accent-hover: var(--artex-deep-cobalt-pressed);
+  --artex-on-accent: var(--artex-pure-white);
+  --artex-rule: var(--artex-steel-rule-core);
+  --artex-focus: var(--artex-deep-cobalt);
+
+  --venture-happel-digital: #96281B;
+  --venture-parcelmark: #1B4D3E;
+  --venture-deadstock: #9C430E;
+}
+
+.artex-display {
+  font-family: var(--artex-font-display);
+  font-weight: 500;
+  letter-spacing: var(--artex-tracking-display);
+  text-transform: uppercase;
+  color: var(--artex-text);
+}
+
+.artex-rule {
+  display: block;
+  width: 7.5rem;
+  height: 3px;
+  border-radius: 2px;
+  background: var(--artex-rule);
+}

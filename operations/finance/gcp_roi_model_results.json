@@ -1,0 +1,400 @@
+{
+  "meta": {
+    "model": "Happel Digital $300 GCP credit unit economics & ROI",
+    "arithmetic": "python decimal.Decimal, ROUND_HALF_UP for money",
+    "pricing_checked": "2026-12-24 (America/Detroit)"
+  },
+  "lead_capacity": {
+    "paths": {
+      "A_text_search_enterprise": {
+        "calls_free_per_month": "1000",
+        "leads_free_per_month": "20000",
+        "cost_per_call_after_free": "0.0350",
+        "list_cost_per_lead_after_free": "0.001750",
+        "credit_paid_calls": 8571,
+        "credit_spend": "299.99",
+        "credit_remainder": "0.015",
+        "credit_leads": "171420"
+      },
+      "B_ids_only_plus_details_enterprise": {
+        "leads_free_per_month": "1000",
+        "cost_per_details_call_after_free": "0.0200",
+        "credit_leads": "15000"
+      },
+      "C_text_search_pro_plus_details_enterprise": {
+        "text_search_pro_free_calls": "5000",
+        "text_search_pro_cost_per_call": "0.0320",
+        "details_enterprise_free": "1000",
+        "binding_free_leads_per_month": "1000",
+        "credit_leads_upper_bound": "15000"
+      }
+    },
+    "window_3_calendar_months": {
+      "free_tier_leads": "60000",
+      "credit_leads": "171420",
+      "total_leads": "231420"
+    },
+    "window_4_calendar_months": {
+      "free_tier_leads": "80000",
+      "credit_leads": "171420",
+      "total_leads": "251420"
+    },
+    "vertex_fundable_by_300_credit": false
+  },
+  "unit_costs": {
+    "places_list_cost_per_lead_pathA": "0.001750",
+    "gemini_flash_scoring_per_lead": "0.001200",
+    "gemini_flash_copy_per_demo": "0.004650",
+    "gemini_pro_alt_per_demo": "0.013750",
+    "imagen4_fast_per_demo": "0.080000",
+    "imagen4_std_per_demo": "0.160000",
+    "demo_variable_cost_flash_fast": "0.084650",
+    "lead_variable_cost_list": "0.002950"
+  },
+  "stripe": {
+    "setup": {
+      "low": {
+        "gross": "1500.00",
+        "payment_link_card_fee": "43.80",
+        "payment_link_net": "1456.20",
+        "invoice_starter_fee_addon": "6.00",
+        "invoice_total_fee": "49.80",
+        "invoice_net": "1450.20",
+        "ach_fee": "5.00",
+        "ach_net": "1495.00",
+        "half_amount": "750.00",
+        "half_card_fee_each": "22.05",
+        "split_50_50_total_card_fee": "44.10",
+        "split_50_50_net": "1455.90"
+      },
+      "base": {
+        "gross": "2000.00",
+        "payment_link_card_fee": "58.30",
+        "payment_link_net": "1941.70",
+        "invoice_starter_fee_addon": "8.00",
+        "invoice_total_fee": "66.30",
+        "invoice_net": "1933.70",
+        "ach_fee": "5.00",
+        "ach_net": "1995.00",
+        "half_amount": "1000.00",
+        "half_card_fee_each": "29.30",
+        "split_50_50_total_card_fee": "58.60",
+        "split_50_50_net": "1941.40"
+      },
+      "high": {
+        "gross": "2500.00",
+        "payment_link_card_fee": "72.80",
+        "payment_link_net": "2427.20",
+        "invoice_starter_fee_addon": "10.00",
+        "invoice_total_fee": "82.80",
+        "invoice_net": "2417.20",
+        "ach_fee": "5.00",
+        "ach_net": "2495.00",
+        "half_amount": "1250.00",
+        "half_card_fee_each": "36.55",
+        "split_50_50_total_card_fee": "73.10",
+        "split_50_50_net": "2426.90"
+      }
+    },
+    "retainer": {
+      "gross": "90.00",
+      "card_fee": "2.91",
+      "billing_fee": "0.63",
+      "subscription_total_fee": "3.54",
+      "subscription_net": "86.46",
+      "ach_fee_no_billing": "0.72",
+      "annual_gross": "1080.00",
+      "annual_subscription_fee": "42.48",
+      "annual_net": "1037.52"
+    }
+  },
+  "funnel": {
+    "conservative": {
+      "rates": {
+        "Verified Leads -> Qualified No-Site Targets": "15.00%",
+        "Qualified No-Site Targets -> Live Demos Built": "50.00%",
+        "Live Demos Built -> Outreach Sent": "90.00%",
+        "Outreach Sent -> Calls Booked": "5.00%",
+        "Calls Booked -> Closed Clients": "20.00%"
+      },
+      "overall_verified_to_closed_pct": "0.0675%",
+      "verified_leads_per_closed_client": "1481.48",
+      "demos_built_per_closed_client": "111.11",
+      "outreach_sent_per_closed_client": "100.00",
+      "calls_booked_per_closed_client": "5.00",
+      "cac_list_price_economic": "13.78",
+      "cac_cash_credit_window_and_within_free_tier": "11.18",
+      "cac_cash_steady_state_above_free_tier": "13.78",
+      "per_setup_price": {
+        "low": {
+          "setup_gross": "1500.00",
+          "setup_net_payment_link": "1456.20",
+          "setup_net_minus_cash_cac": "1445.02",
+          "setup_gross_margin_after_cac_pct": "96.33%",
+          "payback_months_on_retainer_only": "0.13",
+          "payback_on_setup_plus_retainer": "Immediate at deposit: setup net exceeds cash CAC",
+          "year1_gross_revenue": "2580.00",
+          "year1_variable_cost_incl_cac_fees_hosting": "77.66",
+          "year1_contribution": "2502.34",
+          "year1_contribution_margin_pct": "96.99%"
+        },
+        "base": {
+          "setup_gross": "2000.00",
+          "setup_net_payment_link": "1941.70",
+          "setup_net_minus_cash_cac": "1930.52",
+          "setup_gross_margin_after_cac_pct": "96.53%",
+          "payback_months_on_retainer_only": "0.13",
+          "payback_on_setup_plus_retainer": "Immediate at deposit: setup net exceeds cash CAC",
+          "year1_gross_revenue": "3080.00",
+          "year1_variable_cost_incl_cac_fees_hosting": "77.66",
+          "year1_contribution": "3002.34",
+          "year1_contribution_margin_pct": "97.48%"
+        },
+        "high": {
+          "setup_gross": "2500.00",
+          "setup_net_payment_link": "2427.20",
+          "setup_net_minus_cash_cac": "2416.02",
+          "setup_gross_margin_after_cac_pct": "96.64%",
+          "payback_months_on_retainer_only": "0.13",
+          "payback_on_setup_plus_retainer": "Immediate at deposit: setup net exceeds cash CAC",
+          "year1_gross_revenue": "3580.00",
+          "year1_variable_cost_incl_cac_fees_hosting": "77.66",
+          "year1_contribution": "3502.34",
+          "year1_contribution_margin_pct": "97.83%"
+        }
+      },
+      "expected_closes_from_3mo_window_capacity": "156.21",
+      "expected_closes_per_month_from_free_tier_only": "13.50"
+    },
+    "base": {
+      "rates": {
+        "Verified Leads -> Qualified No-Site Targets": "25.00%",
+        "Qualified No-Site Targets -> Live Demos Built": "60.00%",
+        "Live Demos Built -> Outreach Sent": "95.00%",
+        "Outreach Sent -> Calls Booked": "10.00%",
+        "Calls Booked -> Closed Clients": "25.00%"
+      },
+      "overall_verified_to_closed_pct": "0.3563%",
+      "verified_leads_per_closed_client": "280.70",
+      "demos_built_per_closed_client": "42.11",
+      "outreach_sent_per_closed_client": "40.00",
+      "calls_booked_per_closed_client": "4.00",
+      "cac_list_price_economic": "4.39",
+      "cac_cash_credit_window_and_within_free_tier": "3.90",
+      "cac_cash_steady_state_above_free_tier": "4.39",
+      "per_setup_price": {
+        "low": {
+          "setup_gross": "1500.00",
+          "setup_net_payment_link": "1456.20",
+          "setup_net_minus_cash_cac": "1452.30",
+          "setup_gross_margin_after_cac_pct": "96.82%",
+          "payback_months_on_retainer_only": "0.05",
+          "payback_on_setup_plus_retainer": "Immediate at deposit: setup net exceeds cash CAC",
+          "year1_gross_revenue": "2580.00",
+          "year1_variable_cost_incl_cac_fees_hosting": "70.38",
+          "year1_contribution": "2509.62",
+          "year1_contribution_margin_pct": "97.27%"
+        },
+        "base": {
+          "setup_gross": "2000.00",
+          "setup_net_payment_link": "1941.70",
+          "setup_net_minus_cash_cac": "1937.80",
+          "setup_gross_margin_after_cac_pct": "96.89%",
+          "payback_months_on_retainer_only": "0.05",
+          "payback_on_setup_plus_retainer": "Immediate at deposit: setup net exceeds cash CAC",
+          "year1_gross_revenue": "3080.00",
+          "year1_variable_cost_incl_cac_fees_hosting": "70.38",
+          "year1_contribution": "3009.62",
+          "year1_contribution_margin_pct": "97.71%"
+        },
+        "high": {
+          "setup_gross": "2500.00",
+          "setup_net_payment_link": "2427.20",
+          "setup_net_minus_cash_cac": "2423.30",
+          "setup_gross_margin_after_cac_pct": "96.93%",
+          "payback_months_on_retainer_only": "0.05",
+          "payback_on_setup_plus_retainer": "Immediate at deposit: setup net exceeds cash CAC",
+          "year1_gross_revenue": "3580.00",
+          "year1_variable_cost_incl_cac_fees_hosting": "70.38",
+          "year1_contribution": "3509.62",
+          "year1_contribution_margin_pct": "98.03%"
+        }
+      },
+      "expected_closes_from_3mo_window_capacity": "824.43",
+      "expected_closes_per_month_from_free_tier_only": "71.25"
+    },
+    "upside": {
+      "rates": {
+        "Verified Leads -> Qualified No-Site Targets": "35.00%",
+        "Qualified No-Site Targets -> Live Demos Built": "75.00%",
+        "Live Demos Built -> Outreach Sent": "100.00%",
+        "Outreach Sent -> Calls Booked": "15.00%",
+        "Calls Booked -> Closed Clients": "35.00%"
+      },
+      "overall_verified_to_closed_pct": "1.3781%",
+      "verified_leads_per_closed_client": "72.56",
+      "demos_built_per_closed_client": "19.05",
+      "outreach_sent_per_closed_client": "19.05",
+      "calls_booked_per_closed_client": "2.86",
+      "cac_list_price_economic": "1.83",
+      "cac_cash_credit_window_and_within_free_tier": "1.70",
+      "cac_cash_steady_state_above_free_tier": "1.83",
+      "per_setup_price": {
+        "low": {
+          "setup_gross": "1500.00",
+          "setup_net_payment_link": "1456.20",
+          "setup_net_minus_cash_cac": "1454.50",
+          "setup_gross_margin_after_cac_pct": "96.97%",
+          "payback_months_on_retainer_only": "0.02",
+          "payback_on_setup_plus_retainer": "Immediate at deposit: setup net exceeds cash CAC",
+          "year1_gross_revenue": "2580.00",
+          "year1_variable_cost_incl_cac_fees_hosting": "68.18",
+          "year1_contribution": "2511.82",
+          "year1_contribution_margin_pct": "97.36%"
+        },
+        "base": {
+          "setup_gross": "2000.00",
+          "setup_net_payment_link": "1941.70",
+          "setup_net_minus_cash_cac": "1940.00",
+          "setup_gross_margin_after_cac_pct": "97.00%",
+          "payback_months_on_retainer_only": "0.02",
+          "payback_on_setup_plus_retainer": "Immediate at deposit: setup net exceeds cash CAC",
+          "year1_gross_revenue": "3080.00",
+          "year1_variable_cost_incl_cac_fees_hosting": "68.18",
+          "year1_contribution": "3011.82",
+          "year1_contribution_margin_pct": "97.79%"
+        },
+        "high": {
+          "setup_gross": "2500.00",
+          "setup_net_payment_link": "2427.20",
+          "setup_net_minus_cash_cac": "2425.50",
+          "setup_gross_margin_after_cac_pct": "97.02%",
+          "payback_months_on_retainer_only": "0.02",
+          "payback_on_setup_plus_retainer": "Immediate at deposit: setup net exceeds cash CAC",
+          "year1_gross_revenue": "3580.00",
+          "year1_variable_cost_incl_cac_fees_hosting": "68.18",
+          "year1_contribution": "3511.82",
+          "year1_contribution_margin_pct": "98.10%"
+        }
+      },
+      "expected_closes_from_3mo_window_capacity": "3189.26",
+      "expected_closes_per_month_from_free_tier_only": "275.63"
+    }
+  },
+  "self_funding": {
+    "retainer_net_after_stripe": "86.46",
+    "assumed_hosting_cogs_per_client_month": "2.00",
+    "retainer_contribution_after_fees_and_hosting": "84.46",
+    "higgsfield_monthly_list": {
+      "Starter": "19.00",
+      "Plus": "59.00",
+      "Ultra (3,000 credits)": "129.00"
+    },
+    "bands": {
+      "250": {
+        "active_retainer_clients_needed": 3,
+        "mrr_gross_at_that_count": "270.00",
+        "monthly_setup_closes_needed_low": 1,
+        "monthly_setup_closes_needed_base": 1,
+        "monthly_setup_closes_needed_high": 1
+      },
+      "500": {
+        "active_retainer_clients_needed": 6,
+        "mrr_gross_at_that_count": "540.00",
+        "monthly_setup_closes_needed_low": 1,
+        "monthly_setup_closes_needed_base": 1,
+        "monthly_setup_closes_needed_high": 1
+      },
+      "1000": {
+        "active_retainer_clients_needed": 12,
+        "mrr_gross_at_that_count": "1080.00",
+        "monthly_setup_closes_needed_low": 1,
+        "monthly_setup_closes_needed_base": 1,
+        "monthly_setup_closes_needed_high": 1
+      }
+    },
+    "higgsfield_only": {
+      "Starter": 1,
+      "Plus": 1,
+      "Ultra (3,000 credits)": 2
+    }
+  },
+  "exit": {
+    "annual_gross_per_client": "1080.00",
+    "annual_stripe_fees_per_client": "42.48",
+    "annual_hosting_cogs_per_client_assumed": "24.00",
+    "annual_net_sde_contribution_per_client": "1013.52",
+    "annual_net_before_hosting_per_client": "1037.52",
+    "clients": {
+      "10": {
+        "annual_recurring_gross": "10800.00",
+        "ttm_recurring_sde": "10135.20",
+        "value_2_5x": "25338.00",
+        "value_3_5x": "35473.20",
+        "value_4_5x": "45608.40",
+        "single_client_share_of_recurring_pct": "10.00%"
+      },
+      "25": {
+        "annual_recurring_gross": "27000.00",
+        "ttm_recurring_sde": "25338.00",
+        "value_2_5x": "63345.00",
+        "value_3_5x": "88683.00",
+        "value_4_5x": "114021.00",
+        "single_client_share_of_recurring_pct": "4.00%"
+      },
+      "50": {
+        "annual_recurring_gross": "54000.00",
+        "ttm_recurring_sde": "50676.00",
+        "value_2_5x": "126690.00",
+        "value_3_5x": "177366.00",
+        "value_4_5x": "228042.00",
+        "single_client_share_of_recurring_pct": "2.00%"
+      },
+      "100": {
+        "annual_recurring_gross": "108000.00",
+        "ttm_recurring_sde": "101352.00",
+        "value_2_5x": "253380.00",
+        "value_3_5x": "354732.00",
+        "value_4_5x": "456084.00",
+        "single_client_share_of_recurring_pct": "1.00%"
+      }
+    }
+  },
+  "assumptions": {
+    "gemini_flash_scoring_tokens_in_out_per_lead": [
+      "1500",
+      "300"
+    ],
+    "gemini_flash_copy_tokens_in_out_per_demo": [
+      "3000",
+      "1500"
+    ],
+    "imagen_images_per_demo": "4",
+    "imagen_model_used": "Imagen 4 Fast",
+    "hosting_cogs_per_retainer_client_month": "2.00",
+    "places_per_text_search_call": "20",
+    "funnel_rates": {
+      "conservative": [
+        "0.15",
+        "0.50",
+        "0.90",
+        "0.05",
+        "0.20"
+      ],
+      "base": [
+        "0.25",
+        "0.60",
+        "0.95",
+        "0.10",
+        "0.25"
+      ],
+      "upside": [
+        "0.35",
+        "0.75",
+        "1.00",
+        "0.15",
+        "0.35"
+      ]
+    }
+  }
+}

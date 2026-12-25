@@ -520,3 +520,31 @@ The handoff says "five demo sites." Four demo URLs respond today, and one of the
 | S27 | FTC, CAN-SPAM Act: A Compliance Guide for Business | https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business | Page body did not render in fetch. Requirements cross-checked via [S14]. |
 
 **Internal sources (read-only):** /workspace/operations/WORKFLOW.md; /workspace/halvard-handoff.txt; Google Drive Happel_Digital_GR_Leads.xlsx; Mac ~/Documents/Claude/Projects/Claude Design (CLAUDE.md, _business/, _prospects/, _business/playbook/sales-funnel-tracker.csv); Mac ~/Developer/deadstock (PLAN.md, PROGRESS.md); Mac ~/Documents/EstateScout/REAL_DATA.md.
+
+---
+
+## 11. Locked Sprint 1 Execution Cadence & Copy Standard (Dec 24, 2026 — ARTEX Data / Happel Digital)
+
+### 11.1 Staggered Multi-Channel Cadence (`FB/IG DM → Gmail → Text/Call`)
+To maximize reply rates, protect Gmail deliverability, and prevent double-touching across channels, every Happel Digital local SMB batch runs in a staggered three-step wave:
+
+| Step | Channel | Timing | Target Leads (Monday, Dec 28 Sprint 1 Batch) | Guardrails |
+|---|---|---|---|---|
+| **1. Social Touch** | **FB / IG DM** | Day 1 Morning (Mon Dec 28) | `gr-taqueria-san-jose` (FB), `gr-broadway-bar-grill` (FB), `gr-touch-nails-spa` (IG — channel switch, no Email #3) | Send via Wade's verified profile (`Facebook Agent` monitors weekday Messenger replies at 9:00 AM & 4:00 PM ET; zero auto-replies). |
+| **2. Email Touch** | **Gmail** | Day 1 Midday / Day 2 (Mon–Tue Dec 28–29) | `gr-jennys-nails-spa` (`Jennynailsspa14@yahoo.com`), `gr-southwest-auto-service` (`sws@swautoservice.com`) | Send from Wade's authenticated Google Workspace Gmail via Command Center **Send Outreach**; check Gmail Sent first to prevent double-touching. |
+| **3. Direct Touch** | **Text / Call** | Day 2–3 (Tue–Wed Dec 29–30) | `gr-jv-nails-spa` (`(616) 447-1499`, Thanh Nguyen) + polite phone/text follow-up to non-responders from Steps 1–2 | Never cold-call/text anyone who already replied or opted out; log every touch immediately back to `/workspace/operations/pipeline/leads.csv` (`stage=contacted`, `last_contacted_at`). |
+
+**Pending Pre-Send Gates (2 of 8 `draft_ready` rows):**
+- `gr-sandys-donuts`: Verify direct owner phone/social handle before adding to Step 1/3.
+- `dfw-rayos-taqueria`: Awaiting Wade's yes/no on pitching this Dallas (SMU-market) lead alongside GR in Sprint 1.
+
+### 11.2 Locked Plain-English Copy Formula (Version B — Zero "Quick Demo" Jargon)
+Approved by Wade on Dec 24, 2026 across all local SMB web outreach (replacing "quick demo" / vague agency openers):
+1. **Plain-English Identity:** *"I'm Wade, I build websites for local businesses here in [City]."*
+2. **One Verified Gap:** Business-specific customer observation (e.g., broken site, no website when looking up menu/hours or booking a nail appointment).
+3. **Concrete Sample-Site Framing (never say "demo"):** *"...so I built a free sample website for [Business] with your [services/menu], hours, reviews, and a tap-to-call button so you can see what one could look like: [URL]"*
+4. **Low-Friction Close:** *"Take a quick look and let me know if anything's off — if you like where it's headed and have 5–10 minutes next week, I'd love to introduce myself and talk about putting it live on your own domain."*
+
+### 11.3 Pre-Send QA & Slack Reporting Gates
+- **Visual QA Gate:** Never clear a custom sample site on HTTP 200 HTML checks alone; Marketing Bot must pass real desktop + mobile screenshot QA before lifting the outreach hold.
+- **Slack Gate (`WORKFLOW.md` Section 6):** Post one concise `**[Sales & Outreach]** — ` milestone update to `#sales-pipeline` (`C0D00RDE77G`) after every completed batch, pipeline update, or blocker. External outreach remains strict human-in-the-loop (zero sends without Wade's approval).
