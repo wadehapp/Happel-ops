@@ -1,0 +1,91 @@
+{
+  "slug": "gr-jennys-nails-spa",
+  "business_name": "Jenny's Nails & Spa",
+  "expected_address": "6246 28th St SE Ste B, Grand Rapids, MI 49546",
+  "matched_name": "Jenny's Nails & Spa",
+  "matched_address": "6246 28th St SE, Grand Rapids, MI 49546, USA",
+  "place_id": "ChIJ4dcB2wxOGIgR83sphO9gEo4",
+  "photos_total_available": 10,
+  "photos_downloaded": [
+    {
+      "file": "gplaces_01.jpg",
+      "width": 1600,
+      "height": 1200,
+      "kb": 179.8,
+      "source": "google_places",
+      "attributions": [
+        "Holly Jahr"
+      ]
+    },
+    {
+      "file": "gplaces_02.jpg",
+      "width": 1600,
+      "height": 1200,
+      "kb": 316.4,
+      "source": "google_places",
+      "attributions": [
+        "Kaitlyn Nguyen"
+      ]
+    },
+    {
+      "file": "gplaces_03.jpg",
+      "width": 1600,
+      "height": 1200,
+      "kb": 331.9,
+      "source": "google_places",
+      "attributions": [
+        "Kaitlyn Nguyen"
+      ]
+    },
+    {
+      "file": "gplaces_04.jpg",
+      "width": 1600,
+      "height": 1200,
+      "kb": 327.4,
+      "source": "google_places",
+      "attributions": [
+        "Kaitlyn Nguyen"
+      ]
+    },
+    {
+      "file": "gplaces_05.jpg",
+      "width": 1600,
+      "height": 1195,
+      "kb": 319.1,
+      "source": "google_places",
+      "attributions": [
+        "nga nguyen"
+      ]
+    },
+    {
+      "file": "gplaces_06.jpg",
+      "width": 1600,
+      "height": 2133,
+      "kb": 306.9,
+      "source": "google_places",
+      "attributions": [
+        "Emma O"
+      ]
+    }
+  ],
+  "status": "visually_vetted",
+  "tier": "FULL_REAL_PACK",
+  "vetted_files": [
+    "gplaces_01.jpg",
+    "gplaces_02.jpg",
+    "gplaces_03.jpg",
+    "gplaces_04.jpg"
+  ],
+  "recommended_slots": {
+    "hero": "gplaces_02.jpg",
+    "craft": "gplaces_01.jpg",
+    "atmosphere": "gplaces_03.jpg",
+    "extras": [
+      "gplaces_04.jpg"
+    ]
+  },
+  "rejected_files": {
+    "gplaces_05.jpg": "older dimly lit interior",
+    "gplaces_06.jpg": "hand photographed in dark car"
+  }
+}

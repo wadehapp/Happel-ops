@@ -44,3 +44,6 @@ builder-research/**/*.geojson
 builder-research/**/*.gpkg
 builder-research/kent-county-parcels/
 builder-research/extracted/
+
+# Isolated red-team sandboxes (never commit or archive)
+operations/redteam-sandbox/

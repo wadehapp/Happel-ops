@@ -1,0 +1,26 @@
+Continue your Principal Product Designer specification for ARTEX Data Command Center from Section 3.2 through Section 6. You already delivered Section 0 (Diagnosis), Section 1 (Midnight Cobalt Tokens, Surface Depth, Typography, Spacing), Section 2 (Top Navigation, Live Sync, Stripe Freshness), and Section 3.1 (Portfolio KPI composition).
+
+Attached are the 5 remaining screenshots for reference:
+1. Financial Trends / Funds Graphs Desktop (1440x900)
+2. CRM Collapsed Rows Desktop (1440x900)
+3. CRM Expanded Row Desktop (1440x900)
+4. Ventures Desktop (1440x900)
+5. Portfolio Mobile (390x844)
+
+Deliver concise, concrete, implementation-ready specs (using the exact CSS tokens already defined: `--canvas`, `--panel`, `--elevated`, `--inset`, `--subtle`, `--hover`, `--selected`, `--ink`, `--ink-secondary`, `--ink-muted`, `--primary`, `--accent`, `--accent-soft`, `--border`, `--border-subtle`, `--success`, `--warning`, `--danger`, zero em/en dashes):
+
+- **Section 3.2 — Financial Trends (Funds Graphs) Exact Spec:**
+  - Exact unified single-row inline metric legend (killing the duplicate value-chip + legend rows).
+  - Exact SVG pre-launch `$0.00` / single-point state vs. multi-month funded state (gridlines, axis ticks, stroke widths, area gradients, clean baseline with subtle "Pre-launch baseline · Activity populates automatically after your first deposit" centered callout instead of bunched colored dots on a flat line).
+
+- **Section 4 — CRM Visual Hierarchy, Pipeline Summary Strip & Button Noise Elimination:**
+  - Exact 5-metric compact pipeline summary strip above the filter bar (Total leads, High priority, Draft ready, Ready to email, Pipeline value) in a single unified `--subtle` divided bar.
+  - Exact 3-tier action hierarchy replacing the repetitive identical boxy outline buttons (`View demo` / `Review draft` / `Copy Sign Link` / `Expand`): 1 cobalt primary action, quiet ghost/text secondary actions, crisp chevron toggle.
+  - Exact collapsed row layout (no per-card heavy border — single panel container with `--border-subtle` dividers, subtle status dot + translucent pills) and expanded drawer layout (clean `--inset` surface, 2-column structured metadata grid, sleek horizontal 3-step outreach cadence stepper, clean Sign Link + Draft review block).
+
+- **Section 5 — Ventures View & Mobile (390x844) Overhaul:**
+  - Exact Ventures card layout matching the unified Midnight Cobalt language (removing alternate header/branding, clean status dot, aligned financial metrics, subtle hover elevation).
+  - Exact 390x844 mobile layout for Portfolio, CRM, and Ventures (compact 2-row sticky header, 2x2 primary KPI grid, clean stacked secondary strip, frictionless mobile CRM row without cramped wrapped buttons).
+
+- **Section 6 — Concise Ordered Implementation Checklist:**
+  - 10–12 crisp engineering bullets for implementing everything cleanly in one React/Tailwind pass.

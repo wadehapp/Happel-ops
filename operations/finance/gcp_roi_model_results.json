@@ -2,7 +2,7 @@
   "meta": {
     "model": "Happel Digital $300 GCP credit unit economics & ROI",
     "arithmetic": "python decimal.Decimal, ROUND_HALF_UP for money",
-    "pricing_checked": "2026-12-24 (America/Detroit)"
+    "pricing_checked": "2026-12-25 (America/Detroit)"
   },
   "lead_capacity": {
     "paths": {
@@ -46,9 +46,9 @@
     "gemini_flash_scoring_per_lead": "0.001200",
     "gemini_flash_copy_per_demo": "0.004650",
     "gemini_pro_alt_per_demo": "0.013750",
-    "imagen4_fast_per_demo": "0.080000",
-    "imagen4_std_per_demo": "0.160000",
-    "demo_variable_cost_flash_fast": "0.084650",
+    "imagen4_fast_per_demo": "0.134400",
+    "imagen4_std_per_demo": "0.201600",
+    "demo_variable_cost_flash_fast": "0.139050",
     "lead_variable_cost_list": "0.002950"
   },
   "stripe": {
@@ -122,45 +122,45 @@
       "demos_built_per_closed_client": "111.11",
       "outreach_sent_per_closed_client": "100.00",
       "calls_booked_per_closed_client": "5.00",
-      "cac_list_price_economic": "13.78",
-      "cac_cash_credit_window_and_within_free_tier": "11.18",
-      "cac_cash_steady_state_above_free_tier": "13.78",
+      "cac_list_price_economic": "19.82",
+      "cac_cash_credit_window_and_within_free_tier": "17.23",
+      "cac_cash_steady_state_above_free_tier": "19.82",
       "per_setup_price": {
         "low": {
           "setup_gross": "1500.00",
           "setup_net_payment_link": "1456.20",
-          "setup_net_minus_cash_cac": "1445.02",
-          "setup_gross_margin_after_cac_pct": "96.33%",
-          "payback_months_on_retainer_only": "0.13",
+          "setup_net_minus_cash_cac": "1438.97",
+          "setup_gross_margin_after_cac_pct": "95.93%",
+          "payback_months_on_retainer_only": "0.20",
           "payback_on_setup_plus_retainer": "Immediate at deposit: setup net exceeds cash CAC",
           "year1_gross_revenue": "2580.00",
-          "year1_variable_cost_incl_cac_fees_hosting": "77.66",
-          "year1_contribution": "2502.34",
-          "year1_contribution_margin_pct": "96.99%"
+          "year1_variable_cost_incl_cac_fees_hosting": "83.71",
+          "year1_contribution": "2496.29",
+          "year1_contribution_margin_pct": "96.76%"
         },
         "base": {
           "setup_gross": "2000.00",
           "setup_net_payment_link": "1941.70",
-          "setup_net_minus_cash_cac": "1930.52",
-          "setup_gross_margin_after_cac_pct": "96.53%",
-          "payback_months_on_retainer_only": "0.13",
+          "setup_net_minus_cash_cac": "1924.47",
+          "setup_gross_margin_after_cac_pct": "96.22%",
+          "payback_months_on_retainer_only": "0.20",
           "payback_on_setup_plus_retainer": "Immediate at deposit: setup net exceeds cash CAC",
           "year1_gross_revenue": "3080.00",
-          "year1_variable_cost_incl_cac_fees_hosting": "77.66",
-          "year1_contribution": "3002.34",
-          "year1_contribution_margin_pct": "97.48%"
+          "year1_variable_cost_incl_cac_fees_hosting": "83.71",
+          "year1_contribution": "2996.29",
+          "year1_contribution_margin_pct": "97.28%"
         },
         "high": {
           "setup_gross": "2500.00",
           "setup_net_payment_link": "2427.20",
-          "setup_net_minus_cash_cac": "2416.02",
-          "setup_gross_margin_after_cac_pct": "96.64%",
-          "payback_months_on_retainer_only": "0.13",
+          "setup_net_minus_cash_cac": "2409.97",
+          "setup_gross_margin_after_cac_pct": "96.40%",
+          "payback_months_on_retainer_only": "0.20",
           "payback_on_setup_plus_retainer": "Immediate at deposit: setup net exceeds cash CAC",
           "year1_gross_revenue": "3580.00",
-          "year1_variable_cost_incl_cac_fees_hosting": "77.66",
-          "year1_contribution": "3502.34",
-          "year1_contribution_margin_pct": "97.83%"
+          "year1_variable_cost_incl_cac_fees_hosting": "83.71",
+          "year1_contribution": "3496.29",
+          "year1_contribution_margin_pct": "97.66%"
         }
       },
       "expected_closes_from_3mo_window_capacity": "156.21",
@@ -179,45 +179,45 @@
       "demos_built_per_closed_client": "42.11",
       "outreach_sent_per_closed_client": "40.00",
       "calls_booked_per_closed_client": "4.00",
-      "cac_list_price_economic": "4.39",
-      "cac_cash_credit_window_and_within_free_tier": "3.90",
-      "cac_cash_steady_state_above_free_tier": "4.39",
+      "cac_list_price_economic": "6.68",
+      "cac_cash_credit_window_and_within_free_tier": "6.19",
+      "cac_cash_steady_state_above_free_tier": "6.68",
       "per_setup_price": {
         "low": {
           "setup_gross": "1500.00",
           "setup_net_payment_link": "1456.20",
-          "setup_net_minus_cash_cac": "1452.30",
-          "setup_gross_margin_after_cac_pct": "96.82%",
-          "payback_months_on_retainer_only": "0.05",
+          "setup_net_minus_cash_cac": "1450.01",
+          "setup_gross_margin_after_cac_pct": "96.67%",
+          "payback_months_on_retainer_only": "0.07",
           "payback_on_setup_plus_retainer": "Immediate at deposit: setup net exceeds cash CAC",
           "year1_gross_revenue": "2580.00",
-          "year1_variable_cost_incl_cac_fees_hosting": "70.38",
-          "year1_contribution": "2509.62",
-          "year1_contribution_margin_pct": "97.27%"
+          "year1_variable_cost_incl_cac_fees_hosting": "72.67",
+          "year1_contribution": "2507.33",
+          "year1_contribution_margin_pct": "97.18%"
         },
         "base": {
           "setup_gross": "2000.00",
           "setup_net_payment_link": "1941.70",
-          "setup_net_minus_cash_cac": "1937.80",
-          "setup_gross_margin_after_cac_pct": "96.89%",
-          "payback_months_on_retainer_only": "0.05",
+          "setup_net_minus_cash_cac": "1935.51",
+          "setup_gross_margin_after_cac_pct": "96.78%",
+          "payback_months_on_retainer_only": "0.07",
           "payback_on_setup_plus_retainer": "Immediate at deposit: setup net exceeds cash CAC",
           "year1_gross_revenue": "3080.00",
-          "year1_variable_cost_incl_cac_fees_hosting": "70.38",
-          "year1_contribution": "3009.62",
-          "year1_contribution_margin_pct": "97.71%"
+          "year1_variable_cost_incl_cac_fees_hosting": "72.67",
+          "year1_contribution": "3007.33",
+          "year1_contribution_margin_pct": "97.64%"
         },
         "high": {
           "setup_gross": "2500.00",
           "setup_net_payment_link": "2427.20",
-          "setup_net_minus_cash_cac": "2423.30",
-          "setup_gross_margin_after_cac_pct": "96.93%",
-          "payback_months_on_retainer_only": "0.05",
+          "setup_net_minus_cash_cac": "2421.01",
+          "setup_gross_margin_after_cac_pct": "96.84%",
+          "payback_months_on_retainer_only": "0.07",
           "payback_on_setup_plus_retainer": "Immediate at deposit: setup net exceeds cash CAC",
           "year1_gross_revenue": "3580.00",
-          "year1_variable_cost_incl_cac_fees_hosting": "70.38",
-          "year1_contribution": "3509.62",
-          "year1_contribution_margin_pct": "98.03%"
+          "year1_variable_cost_incl_cac_fees_hosting": "72.67",
+          "year1_contribution": "3507.33",
+          "year1_contribution_margin_pct": "97.97%"
         }
       },
       "expected_closes_from_3mo_window_capacity": "824.43",
@@ -236,45 +236,45 @@
       "demos_built_per_closed_client": "19.05",
       "outreach_sent_per_closed_client": "19.05",
       "calls_booked_per_closed_client": "2.86",
-      "cac_list_price_economic": "1.83",
-      "cac_cash_credit_window_and_within_free_tier": "1.70",
-      "cac_cash_steady_state_above_free_tier": "1.83",
+      "cac_list_price_economic": "2.86",
+      "cac_cash_credit_window_and_within_free_tier": "2.74",
+      "cac_cash_steady_state_above_free_tier": "2.86",
       "per_setup_price": {
         "low": {
           "setup_gross": "1500.00",
           "setup_net_payment_link": "1456.20",
-          "setup_net_minus_cash_cac": "1454.50",
-          "setup_gross_margin_after_cac_pct": "96.97%",
-          "payback_months_on_retainer_only": "0.02",
+          "setup_net_minus_cash_cac": "1453.46",
+          "setup_gross_margin_after_cac_pct": "96.90%",
+          "payback_months_on_retainer_only": "0.03",
           "payback_on_setup_plus_retainer": "Immediate at deposit: setup net exceeds cash CAC",
           "year1_gross_revenue": "2580.00",
-          "year1_variable_cost_incl_cac_fees_hosting": "68.18",
-          "year1_contribution": "2511.82",
-          "year1_contribution_margin_pct": "97.36%"
+          "year1_variable_cost_incl_cac_fees_hosting": "69.22",
+          "year1_contribution": "2510.78",
+          "year1_contribution_margin_pct": "97.32%"
         },
         "base": {
           "setup_gross": "2000.00",
           "setup_net_payment_link": "1941.70",
-          "setup_net_minus_cash_cac": "1940.00",
-          "setup_gross_margin_after_cac_pct": "97.00%",
-          "payback_months_on_retainer_only": "0.02",
+          "setup_net_minus_cash_cac": "1938.96",
+          "setup_gross_margin_after_cac_pct": "96.95%",
+          "payback_months_on_retainer_only": "0.03",
           "payback_on_setup_plus_retainer": "Immediate at deposit: setup net exceeds cash CAC",
           "year1_gross_revenue": "3080.00",
-          "year1_variable_cost_incl_cac_fees_hosting": "68.18",
-          "year1_contribution": "3011.82",
-          "year1_contribution_margin_pct": "97.79%"
+          "year1_variable_cost_incl_cac_fees_hosting": "69.22",
+          "year1_contribution": "3010.78",
+          "year1_contribution_margin_pct": "97.75%"
         },
         "high": {
           "setup_gross": "2500.00",
           "setup_net_payment_link": "2427.20",
-          "setup_net_minus_cash_cac": "2425.50",
-          "setup_gross_margin_after_cac_pct": "97.02%",
-          "payback_months_on_retainer_only": "0.02",
+          "setup_net_minus_cash_cac": "2424.46",
+          "setup_gross_margin_after_cac_pct": "96.98%",
+          "payback_months_on_retainer_only": "0.03",
           "payback_on_setup_plus_retainer": "Immediate at deposit: setup net exceeds cash CAC",
           "year1_gross_revenue": "3580.00",
-          "year1_variable_cost_incl_cac_fees_hosting": "68.18",
-          "year1_contribution": "3511.82",
-          "year1_contribution_margin_pct": "98.10%"
+          "year1_variable_cost_incl_cac_fees_hosting": "69.22",
+          "year1_contribution": "3510.78",
+          "year1_contribution_margin_pct": "98.07%"
         }
       },
       "expected_closes_from_3mo_window_capacity": "3189.26",

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="c3-bg" cx="56%" cy="42%" r="58%">
+      <stop offset="0%" stop-color="#141F32"/>
+      <stop offset="70%" stop-color="#0C1321"/>
+      <stop offset="100%" stop-color="#0A101C"/>
+    </radialGradient>
+    <linearGradient id="c3-white" x1="25%" y1="5%" x2="70%" y2="95%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#EEEFEF"/>
+      <stop offset="100%" stop-color="#DEE5F0"/>
+    </linearGradient>
+    <linearGradient id="c3-bar1" x1="0%" y1="70%" x2="100%" y2="25%">
+      <stop offset="0%" stop-color="#4285F4"/>
+      <stop offset="100%" stop-color="#5896F8"/>
+    </linearGradient>
+    <linearGradient id="c3-bar2" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#1B4FBF"/>
+      <stop offset="100%" stop-color="#255FD9"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="512" height="512" fill="url(#c3-bg)"/>
+
+  <!-- Bold asymmetric Cool White (#EEEFEF) apex chevron -->
+  <polygon
+    points="228,84 286,84 354,250.7 280.3,275.7 256,214 174,422 88,422"
+    fill="url(#c3-white)"
+  />
+
+  <!-- Upper rising crossbar / data-bar (Signal Cobalt #4285F4) -->
+  <polygon
+    points="236.3,314.7 362.7,271.7 384.2,324.4 209,384"
+    fill="url(#c3-bar1)"
+  />
+  <!-- Flush mitered Ice Glow micro-edge highlight along top of rising Signal Cobalt bar -->
+  <polygon points="236.3,314.7 362.7,271.7 363.9,274.7 235.1,317.7" fill="#B9D0FA" opacity="0.82"/>
+
+  <!-- Lower rising data-step / right foot anchor (Deep Cobalt #1B4FBF) -->
+  <polygon
+    points="301.3,374.6 392,343.7 424,422 320,422"
+    fill="url(#c3-bar2)"
+  />
+</svg>

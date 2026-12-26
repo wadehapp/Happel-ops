@@ -1,0 +1,19 @@
+{
+  "slug": "dfw-rayos-taqueria",
+  "status": "visually_vetted_fb",
+  "tier": "REAL_HERO_AND_CRAFT",
+  "vetted_fb_files": [
+    "photo-11-67f13758.jpg",
+    "photo-18-0f306bbb.jpg",
+    "photo-19-cf83009f.jpg",
+    "photo-20-00909bef.jpg"
+  ],
+  "resolved_slots": {
+    "hero": "photo-20-00909bef.jpg",
+    "craft": "photo-11-67f13758.jpg",
+    "atmosphere": "photo-19-cf83009f.jpg"
+  },
+  "og_image": "og-image.jpg",
+  "og_image_source": "real_fb_hero",
+  "notes": "Real birria tacos & consome hero, flat-top grill tacos craft, birria pizza. Rejected Easter/tamales price flyers, text screenshots, solid-black image, duplicate."
+}

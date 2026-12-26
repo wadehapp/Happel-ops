@@ -524,28 +524,42 @@ The handoff says "five demo sites." Four demo URLs respond today, and one of the
 
 ---
 
-## 11. Locked Sprint 1 Execution Cadence & Copy Standard (Dec 24, 2026 — ARTEX Data / Happel Digital)
+## 11. Locked Monday Dec 28 Execution Cadence & Copy Standard (Updated Dec 25, 2026)
 
-### 11.1 Staggered Multi-Channel Cadence (`FB/IG DM → Gmail → Text/Call`)
-To maximize reply rates, protect Gmail deliverability, and prevent double-touching across channels, every Happel Digital local SMB batch runs in a staggered three-step wave:
+### 11.1 Monday Dec 28 Override: Same-Day Close Cadence
+All times ET. Respect each prospect's local business hours. Dallas market inclusion is approved alongside Grand Rapids; individual sends still require Wade.
 
-| Step | Channel | Timing | Target Leads (Monday, Dec 28 Sprint 1 Batch) | Guardrails |
-|---|---|---|---|---|
-| **1. Social Touch** | **FB / IG DM** | Day 1 Morning (Mon Dec 28) | `gr-taqueria-san-jose` (FB), `gr-broadway-bar-grill` (FB), `gr-touch-nails-spa` (IG — channel switch, no Email #3) | Send via Wade's verified profile (`Facebook Agent` monitors weekday Messenger replies at 9:00 AM & 4:00 PM ET; zero auto-replies). |
-| **2. Email Touch** | **Gmail** | Day 1 Midday / Day 2 (Mon–Tue Dec 28–29) | `gr-jennys-nails-spa` (`Jennynailsspa14@yahoo.com`), `gr-southwest-auto-service` (`sws@swautoservice.com`) | Send from Wade's authenticated Google Workspace Gmail via Command Center **Send Outreach**; check Gmail Sent first to prevent double-touching. |
-| **3. Direct Touch** | **Text / Call** | Day 2–3 (Tue–Wed Dec 29–30) | `gr-jv-nails-spa` (`(616) 447-1499`, Thanh Nguyen) + polite phone/text follow-up to non-responders from Steps 1–2 | Never cold-call/text anyone who already replied or opted out; log every touch immediately back to `/workspace/operations/pipeline/leads.csv` (`stage=contacted`, `last_contacted_at`). |
+- **09:30 AM ET (Batch 1 FB DMs):** Wade sends up to 4 eligible active-Page Facebook DMs, spaced 3 to 5 minutes apart.
+- **Midday (Gmail Follow-Up & Non-FB Track):** Wade sends eligible Gmail touches from `wadehapp10@gmail.com` to verified addresses for morning nonresponders and dormant-Page QA-PASS leads. Check Sent and all inbound channels immediately before each contact.
+- **01:30 PM ET (Batch 2 FB DMs):** Wade sends up to 4 additional eligible active-Page Facebook DMs (8 cold Page DMs/day hard cap), maintaining at least 90 minutes between batches.
+- **02:00 PM ET Onward (Direct Phone Calls):** Wade personally calls eligible morning nonresponders with verified numbers. Use SMS only where permitted and appropriate.
+- **Remaining QA-PASS Candidates:** Route through verified Gmail/phone channels where eligible or defer to Tuesday Dec 29. No Facebook cap override. No automatic substitution of QA-blocked sites.
+- **Exclusions & Stop Rules:** Preserve all lead-specific exclusions, including no cold email to `gr-touch-nails-spa`. Stop scheduled outreach immediately on any human reply, opt-out, or explicit refusal. Any Facebook friction triggers the existing 24-hour stop. Log every completed touch immediately to `/workspace/operations/pipeline/leads.csv` with `stage=outreach_sent` and UTC `last_contacted_at`.
 
-**Pending Pre-Send Gates (2 of 8 `draft_ready` rows):**
-- `gr-sandys-donuts`: Verify direct owner phone/social handle before adding to Step 1/3.
-- `dfw-rayos-taqueria`: Awaiting Wade's yes/no on pitching this Dallas (SMU-market) lead alongside GR in Sprint 1.
+### 11.2 Monday Version B: Canonical Outreach Copy
+Approved by Wade across all local SMB web outreach (replacing "quick demo", "next week", and unverified familiarity):
 
-### 11.2 Locked Plain-English Copy Formula (Version B — Zero "Quick Demo" Jargon)
-Approved by Wade on Dec 24, 2026 across all local SMB web outreach (replacing "quick demo" / vague agency openers):
-1. **Plain-English Identity:** *"I'm Wade, I build websites for local businesses here in [City]."*
-2. **One Verified Gap:** Business-specific customer observation (e.g., broken site, no website when looking up menu/hours or booking a nail appointment).
-3. **Concrete Sample-Site Framing (never say "demo"):** *"...so I built a free sample website for [Business] with your [services/menu], hours, reviews, and a tap-to-call button so you can see what one could look like: [URL]"*
-4. **Low-Friction Close:** *"Take a quick look and let me know if anything's off — if you like where it's headed and have 5–10 minutes next week, I'd love to introduce myself and talk about putting it live on your own domain."*
+```text
+Hi [Business] team, I'm Wade. I build websites for local businesses in [Grand Rapids / Dallas].
+
+I noticed [one verified, specific observation], so I put together a free sample website for [Business] with [features actually visible on this sample]:
+
+[ONE VERIFIED PUBLIC URL]
+
+Did I get your hours right? If you'd like to talk about putting it on your own domain, I have five minutes today.
+
+Wade
+```
+
+Copy Rules:
+- Never say "quick demo" or ask for "next week" by default.
+- "Free" describes the sample, not production setup or hosting.
+- Never invent a personal visit, booking attempt, or preference.
+- A failed connection test does not prove a site is offline; recheck independently or omit the dead-site claim ("I had trouble opening the website listed on your page").
+- Never promise a menu, pricing, booking, or photos that the Stage 1 sample does not actually contain.
+- Quote prices only following a human reply or live pickup. Offer specific available call times after a positive reply.
+- Zero em dashes or en dashes anywhere in outbound copy.
 
 ### 11.3 Pre-Send QA & Slack Reporting Gates
-- **Visual QA Gate:** Never clear a custom sample site on HTTP 200 HTML checks alone; Marketing Bot must pass real desktop + mobile screenshot QA before lifting the outreach hold.
-- **Slack Gate (`WORKFLOW.md` Section 6):** Post one concise `**[Sales & Outreach]** — ` milestone update to `#sales-pipeline` (`C0D00RDE77G`) after every completed batch, pipeline update, or blocker. External outreach remains strict human-in-the-loop (zero sends without Wade's approval).
+- **Visual QA Gate:** Source of QA truth is `/workspace/operations/qa-screenshots/demo_qa_audit_report.md`. Never clear a custom sample site on HTTP 200 HTML checks alone; Marketing Bot must pass real desktop + mobile screenshot QA and confirm signed-out Public access before lifting the outreach hold.
+- **Slack Gate (`WORKFLOW.md` Section 6):** Post one concise `**[Sales & Outreach]**: ` milestone update to `#sales-pipeline` (`C0D00RDE77G`) after every completed batch, pipeline update, or blocker. External outreach remains strict human-in-the-loop (zero sends without Wade's approval).

@@ -25,6 +25,7 @@ import json
 import os
 import random
 import re
+import ipaddress
 import socket
 import ssl
 import subprocess
@@ -571,6 +572,24 @@ def _is_cloudflare_challenge(headers: Any, body_bytes: bytes = b"") -> bool:
     return False
 
 
+
+PROXY_NAT_NET = ipaddress.ip_network("198.18.0.0/15")
+
+
+def _resolve_proxy_nat_ip(url: str) -> str | None:
+    try:
+        host = urllib.parse.urlparse(url).hostname
+        if not host:
+            return None
+        for info in socket.getaddrinfo(host, None, socket.AF_INET):
+            ip_str = info[4][0]
+            if ipaddress.IPv4Address(ip_str) in PROXY_NAT_NET:
+                return ip_str
+    except Exception:
+        return None
+    return None
+
+
 def probe_website(url: str, timeout: float) -> tuple[str, str]:
     """Quick reachability probe. Returns (status: 'ok'|'unchecked'|'broken', detail)."""
     headers = {"User-Agent": USER_AGENT, "Accept": "text/html,*/*"}
@@ -597,17 +616,29 @@ def probe_website(url: str, timeout: float) -> tuple[str, str]:
                 return "unchecked", f"HTTP {exc.code} (WAF/Cloudflare bot-block, treated as unchecked)"
             return "broken", f"HTTP {exc.code}"
         except urllib.error.URLError as exc:
+            proxy_ip = _resolve_proxy_nat_ip(url)
             reason = exc.reason
+            if proxy_ip:
+                return "unchecked", f"proxy DNS {proxy_ip} in 198.18.0.0/15 ({type(reason).__name__}, verify on public/mobile browser)"
             if isinstance(reason, ssl.SSLError) or "SSL" in str(reason) or "CERTIFICATE" in str(reason).upper():
                 return "broken", "TLS error"
             if isinstance(reason, (socket.timeout, TimeoutError)):
                 return "broken", "timeout"
             return "broken", f"unreachable ({type(reason).__name__})"
         except (socket.timeout, TimeoutError):
+            proxy_ip = _resolve_proxy_nat_ip(url)
+            if proxy_ip:
+                return "unchecked", f"proxy DNS {proxy_ip} in 198.18.0.0/15 (timeout, verify on public/mobile browser)"
             return "broken", "timeout"
         except (ssl.SSLError,):
+            proxy_ip = _resolve_proxy_nat_ip(url)
+            if proxy_ip:
+                return "unchecked", f"proxy DNS {proxy_ip} in 198.18.0.0/15 (TLS error, verify on public/mobile browser)"
             return "broken", "TLS error"
         except (ConnectionError, OSError) as exc:
+            proxy_ip = _resolve_proxy_nat_ip(url)
+            if proxy_ip:
+                return "unchecked", f"proxy DNS {proxy_ip} in 198.18.0.0/15 ({type(exc).__name__}, verify on public/mobile browser)"
             return "broken", f"unreachable ({type(exc).__name__})"
         except ValueError:
             return "broken", "invalid URL"

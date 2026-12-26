@@ -36,8 +36,10 @@ TS_PRO_CPM = D("32.00")
 PD_ENT_FREE = D("1000")                        # Place Details Enterprise free calls / month
 PD_ENT_CPM = D("20.00")
 
-IMAGEN = {"Imagen 4 Fast": D("0.02"), "Imagen 4": D("0.04"), "Imagen 4 Ultra": D("0.06"),
-          "Imagen 3": D("0.04"), "Imagen 3 Fast": D("0.02")}
+# Imagen 3/4 GA endpoints were shut down on Vertex AI June 30, 2026 & Gemini API Aug 17, 2026.
+# Replaced by Gemini Nano Banana 2.1 (gemini-nano-banana-2.1): $0.0336/1K std, $0.0168/1K batch, $0.0504/2K std.
+IMAGEN = {"Nano Banana 2.1 (1K std)": D("0.0336"), "Nano Banana 2.1 (1K batch)": D("0.0168"),
+          "Nano Banana 2.1 (2K std)": D("0.0504"), "Nano Banana 2.1 (4K std)": D("0.1130")}
 GEM_FLASH_IN, GEM_FLASH_OUT = D("0.30"), D("2.50")     # Gemini 2.5 Flash $ / 1M tokens
 GEM_PRO_IN, GEM_PRO_OUT = D("1.25"), D("10.00")        # Gemini 2.5 Pro $ / 1M tokens (<=200K)
 M1 = D("1000000")
@@ -71,7 +73,7 @@ STAGES = ["Verified Leads", "Qualified No-Site Targets", "Live Demos Built",
 
 R = {"meta": {"model": "Happel Digital $300 GCP credit unit economics & ROI",
               "arithmetic": "python decimal.Decimal, ROUND_HALF_UP for money",
-              "pricing_checked": "2026-12-24 (America/Detroit)"}}
+              "pricing_checked": "2026-12-25 (America/Detroit)"}}
 
 
 def card_fee(amount):
@@ -129,8 +131,8 @@ def unit_costs():
     score = (A_SCORE_IN * GEM_FLASH_IN + A_SCORE_OUT * GEM_FLASH_OUT) / M1
     copy = (A_COPY_IN * GEM_FLASH_IN + A_COPY_OUT * GEM_FLASH_OUT) / M1
     pro = (A_PRO_IN * GEM_PRO_IN + A_PRO_OUT * GEM_PRO_OUT) / M1
-    imgs_fast = A_IMAGES_PER_DEMO * IMAGEN["Imagen 4 Fast"]
-    imgs_std = A_IMAGES_PER_DEMO * IMAGEN["Imagen 4"]
+    imgs_fast = A_IMAGES_PER_DEMO * IMAGEN["Nano Banana 2.1 (1K std)"]
+    imgs_std = A_IMAGES_PER_DEMO * IMAGEN["Nano Banana 2.1 (2K std)"]
     places_list = (TS_ENT_CPM / 1000) / PLACES_PER_CALL
     return {
         "places_list_cost_per_lead_pathA": places_list,

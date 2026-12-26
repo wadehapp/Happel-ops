@@ -18,6 +18,9 @@ from decimal import Decimal, InvalidOperation
 from pathlib import Path
 from typing import Any
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from _file_lock import LockTimeout, atomic_write_text, exclusive_lock  # noqa: E402  shared flock helper
+
 PIPELINE_DIR = Path("/workspace/operations/pipeline")
 DEFAULT_CSV = PIPELINE_DIR / "leads.csv"
 LOCK_FILE = PIPELINE_DIR / ".leads.lock"
@@ -76,6 +79,7 @@ ENUMS = {
         "won",
         "lost",
         "disqualified",
+        "opted_out",
     },
     "next_action_owner": {"", "sales", "marketing", "builder", "systems", "ma", "ea", "wade"},
     "demo_needed": {"true", "false"},
@@ -122,7 +126,7 @@ def fmt_cents(cents: int) -> str:
 def read_rows(csv_path: Path) -> tuple[list[str], list[dict[str, str]]]:
     if not csv_path.exists():
         raise FileNotFoundError(f"Pipeline CSV not found: {csv_path}")
-    with csv_path.open("r", encoding="utf-8", newline="") as f:
+    with csv_path.open("r", encoding="utf-8-sig", newline="") as f:
         reader = csv.DictReader(f)
         header = list(reader.fieldnames or [])
         rows = [dict(r) for r in reader]
@@ -132,6 +136,11 @@ def read_rows(csv_path: Path) -> tuple[list[str], list[dict[str, str]]]:
 def validate_row(row: dict[str, str], row_num: int) -> list[str]:
     errors: list[str] = []
     prefix = f"row {row_num} ({row.get('lead_id', '<missing>')})"
+    if None in row and row[None]:
+        errors.append(f"{prefix}: ragged CSV row has {len(row[None])} extra unquoted column(s): {row[None]!r}")
+    missing_vals = [k for k, v in row.items() if k is not None and v is None]
+    if missing_vals:
+        errors.append(f"{prefix}: truncated CSV row missing values for {missing_vals}")
 
     lead_id = (row.get("lead_id") or "").strip()
     if not lead_id or not SLUG_RE.match(lead_id):
@@ -189,8 +198,29 @@ def validate_row(row: dict[str, str], row_num: int) -> list[str]:
     if lc and not ISO_UTC_RE.match(lc):
         errors.append(f"{prefix}: last_contacted_at='{lc}' must be ISO-8601 UTC")
 
-    if "\n" in (row.get("notes") or "") or "\r" in (row.get("notes") or ""):
-        errors.append(f"{prefix}: notes must be single-line (no raw newlines)")
+    if None in row:
+        errors.append(f"{prefix}: ragged CSV row (extra unquoted columns: {row[None]!r})")
+    for col_name, raw_val in row.items():
+        if col_name is None:
+            continue
+        if raw_val is None:
+            errors.append(f"{prefix}: truncated CSV row (missing column '{col_name}')")
+            continue
+        val = raw_val
+        if "\n" in val or "\r" in val:
+            errors.append(f"{prefix}: {col_name} must be single-line (no raw newlines)")
+        if val and val[0] in ("=", "+", "-", "@", "\t"):
+            if not (col_name == "owner_phone" and val[0] == "+"):
+                errors.append(f"{prefix}: {col_name} starts with CSV formula trigger '{val[0]}'")
+
+    # Locked Happel Digital pricing contract (cash_engine)
+    if (row.get("venture") or "").strip() == "cash_engine" and (row.get("financial_status") or "").strip() != "none":
+        est_s = (row.get("est_setup_fee_cents") or "").strip()
+        est_m = (row.get("est_mrr_cents") or "").strip()
+        if est_s.isdigit() and int(est_s) not in (150000, 200000, 250000):
+            errors.append(f"{prefix}: est_setup_fee_cents={est_s} violates locked tiers ($1,500/$2,000/$2,500)")
+        if est_m.isdigit() and int(est_m) != 9000:
+            errors.append(f"{prefix}: est_mrr_cents={est_m} violates mandatory $90/mo (9000 cents) Care Plan")
 
     return errors
 
@@ -216,38 +246,68 @@ def validate_all(header: list[str], rows: list[dict[str, str]]) -> list[str]:
                 errors.append(f"row {idx}: duplicate lead_id '{lid}' (first seen on row {seen_ids[lid]})")
             else:
                 seen_ids[lid] = idx
+
+    seen_phone: dict[str, tuple[int, str]] = {}
+    seen_email: dict[str, tuple[int, str]] = {}
+    seen_demo: dict[str, tuple[int, str]] = {}
+    seen_biz: dict[tuple[str, str], tuple[int, str]] = {}
+    for idx, row in enumerate(rows, start=2):
+        lid = (row.get("lead_id") or "").strip()
+        phone_digits = re.sub(r"\D", "", row.get("owner_phone") or "")
+        if len(phone_digits) >= 10:
+            if phone_digits in seen_phone:
+                r0, l0 = seen_phone[phone_digits]
+                errors.append(f"row {idx} ({lid}): duplicate owner_phone matches row {r0} ({l0})")
+            else:
+                seen_phone[phone_digits] = (idx, lid)
+        email = (row.get("owner_email") or "").strip().lower()
+        if email:
+            if email in seen_email:
+                r0, l0 = seen_email[email]
+                errors.append(f"row {idx} ({lid}): duplicate owner_email '{email}' matches row {r0} ({l0})")
+            else:
+                seen_email[email] = (idx, lid)
+        demo = (row.get("demo_url") or "").strip().lower().rstrip("/")
+        if demo:
+            if demo in seen_demo:
+                r0, l0 = seen_demo[demo]
+                errors.append(f"row {idx} ({lid}): duplicate demo_url '{demo}' matches row {r0} ({l0})")
+            else:
+                seen_demo[demo] = (idx, lid)
+        bkey = ((row.get("business_name") or "").strip().lower(), (row.get("address") or "").strip().lower())
+        if bkey[0] and bkey[1]:
+            if bkey in seen_biz:
+                r0, l0 = seen_biz[bkey]
+                errors.append(f"row {idx} ({lid}): duplicate business+address matches row {r0} ({l0})")
+            else:
+                seen_biz[bkey] = (idx, lid)
     return errors
 
 
 def snapshot_csv(csv_path: Path) -> Path | None:
     if not csv_path.exists():
         return None
-    SNAPSHOT_DIR.mkdir(parents=True, exist_ok=True)
+    snap_dir = csv_path.parent / ".snapshots"
+    snap_dir.mkdir(parents=True, exist_ok=True)
     ts = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
-    snap = SNAPSHOT_DIR / f"leads-{ts}.csv"
+    snap = snap_dir / f"leads-{ts}.csv"
     shutil.copy2(csv_path, snap)
-    snaps = sorted(SNAPSHOT_DIR.glob("leads-*.csv"))
+    snaps = sorted(snap_dir.glob("leads-*.csv"))
     for old in snaps[:-30]:
         old.unlink(missing_ok=True)
     return snap
 
 
 def atomic_write(csv_path: Path, rows: list[dict[str, str]]) -> None:
-    csv_path.parent.mkdir(parents=True, exist_ok=True)
-    fd, tmp_name = tempfile.mkstemp(prefix=".leads.", suffix=".tmp", dir=str(csv_path.parent))
-    try:
-        with os.fdopen(fd, "w", encoding="utf-8", newline="") as f:
-            writer = csv.DictWriter(f, fieldnames=COLUMNS, extrasaction="ignore")
-            writer.writeheader()
-            for r in rows:
-                writer.writerow({c: r.get(c, "") for c in COLUMNS})
-            f.flush()
-            os.fsync(f.fileno())
-        os.replace(tmp_name, csv_path)
-    except Exception:
-        if os.path.exists(tmp_name):
-            os.unlink(tmp_name)
-        raise
+    """Serialize rows and write via shared helper (temp file + fsync + os.replace + dir fsync).
+    Caller must hold the leads lock."""
+    import io
+    buf = io.StringIO()
+    writer = csv.DictWriter(buf, fieldnames=COLUMNS, extrasaction="ignore")
+    writer.writeheader()
+    for r in rows:
+        writer.writerow({c: r.get(c, "") for c in COLUMNS})
+    atomic_write_text(csv_path, buf.getvalue())
 
 
 def apply_upserts(
@@ -260,73 +320,88 @@ def apply_upserts(
         print(f"ERROR: invalid --updated-by '{updated_by}'", file=sys.stderr)
         return 1
 
-    LOCK_FILE.parent.mkdir(parents=True, exist_ok=True)
-    with LOCK_FILE.open("w", encoding="utf-8") as lock_fh:
-        fcntl.flock(lock_fh.fileno(), fcntl.LOCK_EX)
-        header, rows = read_rows(csv_path)
-        pre_errors = validate_all(header, rows)
-        if pre_errors:
-            print("ERROR: existing CSV failed validation before write:", file=sys.stderr)
-            for e in pre_errors:
-                print(f"  - {e}", file=sys.stderr)
-            return 1
-
-        by_id = {r["lead_id"]: i for i, r in enumerate(rows)}
-        now = utc_now()
-        inserted = 0
-        updated = 0
-
-        for rec in records:
-            unknown = [k for k in rec.keys() if k not in COLUMNS]
-            if unknown:
-                print(f"ERROR: unknown column(s) in record: {unknown}", file=sys.stderr)
-                return 1
-            lid = str(rec.get("lead_id", "")).strip()
-            if not lid:
-                print("ERROR: every record must include lead_id", file=sys.stderr)
+    # Shared exclusive flock on <csv dir>/.leads.lock (same lock close_client_handoff.py uses).
+    try:
+        lock_cm = exclusive_lock(csv_path, csv_path.parent / ".leads.lock", timeout=60.0)
+        lock_cm.__enter__()
+    except LockTimeout as exc:
+        print(f"ERROR: {exc}", file=sys.stderr)
+        return 1
+    try:
+            header, rows = read_rows(csv_path)
+            pre_errors = validate_all(header, rows)
+            if pre_errors:
+                print("ERROR: existing CSV failed validation before write:", file=sys.stderr)
+                for e in pre_errors:
+                    print(f"  - {e}", file=sys.stderr)
                 return 1
 
-            if lid in by_id:
-                row = dict(rows[by_id[lid]])
-                for k, v in rec.items():
-                    if k == "created_at":
-                        continue
-                    row[k] = "" if v is None else str(v).strip()
-                row["updated_at"] = now
-                row["updated_by"] = updated_by
-                rows[by_id[lid]] = row
-                updated += 1
-            else:
-                row = {c: "" for c in COLUMNS}
-                row.update(DEFAULTS)
-                for k, v in rec.items():
-                    row[k] = "" if v is None else str(v).strip()
-                row["created_at"] = row["created_at"] or now
-                row["updated_at"] = now
-                row["updated_by"] = updated_by
-                by_id[lid] = len(rows)
-                rows.append(row)
-                inserted += 1
+            by_id = {r["lead_id"]: i for i, r in enumerate(rows)}
+            now = utc_now()
+            inserted = 0
+            updated = 0
 
-        post_errors = validate_all(COLUMNS, rows)
-        if post_errors:
-            print("ERROR: upsert rejected by schema validation:", file=sys.stderr)
-            for e in post_errors:
-                print(f"  - {e}", file=sys.stderr)
-            return 1
+            for rec in records:
+                unknown = [k for k in rec.keys() if k not in COLUMNS]
+                if unknown:
+                    print(f"ERROR: unknown column(s) in record: {unknown}", file=sys.stderr)
+                    return 1
+                lid = str(rec.get("lead_id", "")).strip()
+                if not lid:
+                    print("ERROR: every record must include lead_id", file=sys.stderr)
+                    return 1
 
-        if dry_run:
-            print(f"DRY-RUN OK: would insert {inserted}, update {updated} (total rows: {len(rows)})")
+                if lid in by_id:
+                    row = dict(rows[by_id[lid]])
+                    old_stage = (row.get("stage") or "").strip()
+                    new_stage = str(rec.get("stage", old_stage)).strip() if "stage" in rec else old_stage
+                    if old_stage in ("disqualified", "opted_out") and new_stage not in ("disqualified", "opted_out"):
+                        print(
+                            f"ERROR: refusing silent resurrection of '{lid}' from terminal stage '{old_stage}' to '{new_stage}'",
+                            file=sys.stderr,
+                        )
+                        return 1
+                    for k, v in rec.items():
+                        if k == "created_at":
+                            continue
+                        row[k] = "" if v is None else str(v).strip()
+                    row["updated_at"] = now
+                    row["updated_by"] = updated_by
+                    rows[by_id[lid]] = row
+                    updated += 1
+                else:
+                    row = {c: "" for c in COLUMNS}
+                    row.update(DEFAULTS)
+                    for k, v in rec.items():
+                        row[k] = "" if v is None else str(v).strip()
+                    row["created_at"] = row["created_at"] or now
+                    row["updated_at"] = now
+                    row["updated_by"] = updated_by
+                    by_id[lid] = len(rows)
+                    rows.append(row)
+                    inserted += 1
+
+            post_errors = validate_all(COLUMNS, rows)
+            if post_errors:
+                print("ERROR: upsert rejected by schema validation:", file=sys.stderr)
+                for e in post_errors:
+                    print(f"  - {e}", file=sys.stderr)
+                return 1
+
+            if dry_run:
+                print(f"DRY-RUN OK: would insert {inserted}, update {updated} (total rows: {len(rows)})")
+                return 0
+
+            snap = snapshot_csv(csv_path)
+            atomic_write(csv_path, rows)
+            print(
+                f"OK: inserted {inserted}, updated {updated} (total rows: {len(rows)}; snapshot: {snap.name if snap else 'none'})"
+            )
             return 0
 
-        snap = snapshot_csv(csv_path)
-        atomic_write(csv_path, rows)
-        print(
-            f"OK: inserted {inserted}, updated {updated} (total rows: {len(rows)}; snapshot: {snap.name if snap else 'none'})"
-        )
-        return 0
 
-
+    finally:
+        lock_cm.__exit__(None, None, None)
 def cmd_validate(args: argparse.Namespace) -> int:
     header, rows = read_rows(Path(args.csv))
     errors = validate_all(header, rows)

@@ -1,0 +1,20 @@
+{
+  "slug": "gr-dvine-nails-downtown",
+  "status": "visually_vetted_fb",
+  "tier": "REAL_CRAFT_AND_LOGO",
+  "vetted_fb_files": [
+    "photo-01-8589647b.jpg",
+    "photo-07-b9923380.jpg",
+    "photo-09-c6013e6d.jpg",
+    "photo-10-174686b4.jpg",
+    "photo-11-a373fb08.jpg",
+    "photo-12-4b06da90.jpg"
+  ],
+  "resolved_slots": {
+    "logo": "photo-01-8589647b.jpg",
+    "craft": "photo-07-b9923380.jpg"
+  },
+  "og_image": "og-image.jpg",
+  "og_image_source": "ai_editorial_hero_fallback",
+  "notes": "Real gold lotus logo and 5 clean nail-art shots (landscape photo-07 as craft). Rejected Christmas hours flyer, business card banner, cluttered tree snaps. Keep AI hero.jpg fallback."
+}

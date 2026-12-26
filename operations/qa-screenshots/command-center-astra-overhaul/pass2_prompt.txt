@@ -1,0 +1,21 @@
+You are a Principal Product Designer doing a ruthless **Pass 2 visual polish audit** of the freshly rebuilt ARTEX Data Command Center (Midnight Cobalt dark + light modes).
+
+Attached are all 8 full-resolution post-build screenshots:
+1. Portfolio Dark Desktop (1440x900)
+2. Financial Trends / Funds Graphs Desktop (1440x900)
+3. Portfolio Light Desktop (1440x900)
+4. CRM Collapsed Rows Desktop (1440x900)
+5. CRM Expanded Row Desktop (1440x900)
+6. Ventures Desktop (1440x900)
+7. Portfolio Mobile (390x844)
+8. CRM Mobile (390x844)
+
+Be surgical and brutally honest. Inspect every single pixel across all 8 views and output ONLY a prioritized, concrete, implementation-ready **Pass 2 Visual Polish Fix List** (grouped by severity: High-impact visual fixes first, then subtle craft micro-polish). For every issue you flag, name the exact screenshot/view, what is visually wrong, and the exact CSS/layout/copy fix (zero em/en dashes).
+
+Pay special attention to:
+- Alignment, vertical column rhythm, and action button right-alignment when optional actions like `View demo` are absent.
+- Expanded CRM drawer density, spacing, duplicate step headings or action buttons, and visual polish.
+- Light mode contrast, border crispness, and accent top highlights.
+- Ventures card polish, metric hierarchy, and visual parity with Portfolio/CRM.
+- Mobile 390x844 header density, KPI card rhythm, CRM pipeline strip, filter bar, and lead row action spacing.
+- Any tiny typography, contrast, or spacing flaw holding this back from a true 10/10 Mercury / Linear / Stripe Dashboard feel.

@@ -1,0 +1,23 @@
+{
+  "account_id": "acct_1UqcYrCB0SVsvppd",
+  "synced_at_utc": "2026-12-26T00:39:38Z",
+  "charges_enabled": true,
+  "payouts_enabled": true,
+  "external_accounts_count": 1,
+  "payout_bank_last4": "1566",
+  "balance": {
+    "available_usd": "0.00",
+    "pending_usd": "0.00",
+    "total_stripe_usd": "0.00"
+  },
+  "metrics": {
+    "settled_deposits_usd": "0.00",
+    "settled_setup_final_usd": "0.00",
+    "active_care_plan_mrr_usd": "0.00",
+    "active_care_plan_clients": 0,
+    "stripe_fees_mtd_usd": "0.00",
+    "open_disputes_count": 0,
+    "open_disputes_usd": "0.00"
+  },
+  "recent_transactions": []
+}

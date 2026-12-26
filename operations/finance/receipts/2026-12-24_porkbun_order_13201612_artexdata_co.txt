@@ -1,0 +1,9 @@
+Vendor: Porkbun, LLC (support@porkbun.com)
+Gmail Message ID: 1a2ab6b133e0f8b4
+Date: 2026-12-24 23:17:30 EST (2026-12-25T04:17:30Z)
+Order ID: 13201612
+Item: Domain Registration artexdata.co (paid through 2027-12-25)
+Status: SUCCESS
+Amount Charged: USD $15.76
+Estimated Renewal Price: $31.20/yr
+Invoice URL: https://porkbun.com/account/orders/13201612

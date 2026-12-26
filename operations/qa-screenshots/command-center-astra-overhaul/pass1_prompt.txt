@@ -1,0 +1,41 @@
+You are a Principal Product Designer from Mercury, Linear, and Stripe Dashboard doing a comprehensive visual craft overhaul spec for an internal founder operations dashboard: "ARTEX Data Command Center" (dark-first Midnight Cobalt brand identity + clean light mode toggle).
+
+Attached are 7 full-resolution screenshots of the current live app:
+1. Portfolio Desktop Dark (1440x900)
+2. Financial Trends / Funds Graphs Desktop (1440x900)
+3. CRM Collapsed Rows Desktop (1440x900)
+4. CRM Expanded Row Desktop (1440x900)
+5. Ventures Desktop (1440x900)
+6. Portfolio Mobile (390x844)
+7. Portfolio Desktop Light (1440x900)
+
+Hard constraints:
+- Keep ARTEX Data's Midnight Cobalt palette (deep midnight navy canvas, refined electric cobalt primary accent, crisp neutral slate typography) + light mode toggle.
+- Keep all functionality 100% intact: password auth, 10-second live auto-refresh, Portfolio/Stripe balances, 3 SVG Funds Graphs, CRM leads/outreach (3-step cadence + Copy Sign Link + View demo + Review draft), Ventures overview.
+- Never use em dashes or en dashes in any UI copy.
+- Goal: elevate this from a clean developer template (flat boxed cards, repetitive identical outline buttons, awkward bunched dots on $0.00 charts, monotonous borders) to true Mercury / Linear / Stripe Dashboard-grade visual craft.
+
+Deliver a concrete, implementation-ready design and engineering specification with exact CSS/Tailwind design tokens, hex colors, font sizes, weights, border treatments, spacing, and component patterns:
+
+1. **Design Token & Surface Depth System (Dark Midnight Cobalt + Light Mode):**
+   - Exact layered surface hierarchy (canvas, elevated panel, inset/subtle card, hover surface, hairline border rgba values, top subtle inner highlight, crisp cobalt accent, semantic emerald/amber/rose tokens for status pills).
+   - Typography scale & tabular-nums hierarchy (page titles, section kickers, hero KPI numbers, secondary KPI numbers, metadata, pills) so the eye lands immediately on numbers and actions instead of borders.
+
+2. **Top Navigation & Live Status Bar Craft:**
+   - Exact refinement for the top bar on 1440px and 390px: sleeker nav tabs (Linear-style pill or crisp underline), refined live-sync status cluster (quiet pulsing emerald dot + local time + icon-only subtle refresh button), and calm Stripe freshness indicator (never a loud boxy amber button).
+
+3. **Portfolio & Financial Trends (Funds Graphs) Overhaul:**
+   - Upgrade the 4 primary KPIs + 3 secondary strip into a Mercury/Stripe-grade financial summary (subtle gradient/accent on primary cash/MRR cards, clean unified divider strip for secondary metrics instead of 7 heavy boxes).
+   - Fix the Funds Graphs completely: eliminate the duplicate row of value chips + legend pills; design a single unified inline metric header above each chart; craft an intentional, calm, executive `$0.00` pre-launch / single-point state (clean baseline gridlines, subtle callout pill like "Pre-launch baseline · Live data populates automatically on first deposit" instead of bunched colored rectangles/dots sitting on a flat line), while making funded multi-month series crisp and legible.
+
+4. **CRM Visual Hierarchy & Button Noise Elimination:**
+   - Add a sleek compact pipeline summary strip above the filter bar (Total leads, High priority, Draft ready, Ready to email, Total pipeline value) so Wade sees pipeline momentum in 1 second.
+   - Eliminate repetitive identical boxy outline buttons (`View demo` / `Review draft` / `Copy Sign Link` / `Expand`): establish strict 3-tier action hierarchy (1 cobalt primary action, 1-2 quiet ghost/icon-text secondary actions, crisp chevron toggle).
+   - Upgrade collapsed and expanded CRM rows: subtle status dot + tinted translucent pills instead of heavy gray boxes, clean 2-column metadata grid + refined 3-step outreach stepper inside the expanded drawer.
+
+5. **Ventures View & Mobile (390x844) Polish:**
+   - Exact visual upgrades for Ventures cards (clean status indicators, metric alignment, subtle hover elevation, clear visual hierarchy).
+   - Exact mobile 390x844 refinements (tight header, clean 2x2 primary KPI cards, horizontal scroll or compact stacked filters, zero cramped button wrapping).
+
+6. **Ordered Implementation Checklist for One Clean React/Tailwind PR:**
+   - A concise, file-agnostic engineering checklist prioritized so every single high-impact visual change ships cleanly in one pass.

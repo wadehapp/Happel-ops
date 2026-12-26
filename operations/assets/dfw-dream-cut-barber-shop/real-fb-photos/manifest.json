@@ -1,0 +1,43 @@
+{
+  "slug": "dfw-dream-cut-barber-shop",
+  "fetched_at_utc": "2026-12-25T21:23:13Z",
+  "saved_count": 1,
+  "skipped_count": 6,
+  "saved": [
+    {
+      "file": "photo-01-21bda707.jpg",
+      "sha256": "21bda70743a88db2",
+      "bytes": 187627,
+      "width": 1170,
+      "height": 1170,
+      "orientation": "landscape",
+      "source_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t51.75761-15/465969518_18041299331327708_3129730488095436822_n.jpg?stp=dst-jpg_tt6&cstp=mx1170x1170&ctp=s1170x1170&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=IOJtPCAWLlUQ7kNvwFyxzKK&_nc_oc=AdoFTehbk0LIeLiUaT9qOf9OPeXJAmydGRLaJjdZWXLyf-LRh6UU1Rv97xTOSi3hAI2f9qWJxnIYIJA0CD-4WxJT&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=ONrOjWJgw9vZWTFm6G6kUA&_nc_ss=70389&oh=00_AQVzDh2OkacmyrBcuTEQAHmgKYlOEFa-XaqsRoQkWkEnEw&oe=6B34B34D"
+    }
+  ],
+  "skipped": [
+    {
+      "url": "https://scontent-ord5-2.xx.fbcdn.net/v/t51.75761-15/465969518_18041299331327708_3129730488095436822_n.jpg?stp=dst-jpg_tt6&cstp=mx1170x1170&ctp=p526x296&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=IOJtPCAWLlUQ7kNvwFyxzKK&_nc_oc=AdoFTehbk0LIeLiUaT9qOf9OPeXJAmydGRLaJjdZWXLyf-LRh6UU1Rv97xTOSi3hAI2f9qWJxnIYIJA0CD-4WxJT&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=LvbSvH2hF0ebi2hC_rO-9Q&_nc_ss=70389&oh=00_AQVilQzDiaziK-n1hFnsRityNxd0eXmNIC_HJcdegFKPPg&oe=6B34B34D",
+      "reason": "too_narrow (526x526 < 600px)"
+    },
+    {
+      "url": "https://scontent-ord5-2.xx.fbcdn.net/v/t1.30497-1/84628273_176159830277856_972693363922829312_n.jpg?stp=c379.0.1290.1290a_cp0_dst-jpg_tt6&cstp=mx1290x1290&ctp=s24x24&_nc_cat=1&ccb=1-7&_nc_sid=7565cd&_nc_ohc=LYcZM_I7JHYQ7kNvwHvUJKj&_nc_oc=AdpYhq6RtOEItdqsWG0EqUU2FNTRj4LjcLpATbr4GtyudyLyuLII2QToFw2sALpr32pZpyZNUzC-TU6FZjyohoi6&_nc_zt=24&_nc_ht=scontent-ord5-2.xx&_nc_ss=70389&oh=00_AQUFMe2RV1hnOVZ_dG7nqZ-Xp7mnTwUOgWJTqN1b_czaYw&oe=6B566A59",
+      "reason": "too_narrow (24x24 < 600px)"
+    },
+    {
+      "url": "https://scontent-ord5-2.xx.fbcdn.net/v/t1.30497-1/84628273_176159830277856_972693363922829312_n.jpg?stp=c379.0.1290.1290a_cp0_dst-jpg_tt6&cstp=mx1290x1290&ctp=s32x32&_nc_cat=1&ccb=1-7&_nc_sid=7565cd&_nc_ohc=LYcZM_I7JHYQ7kNvwHvUJKj&_nc_oc=AdpYhq6RtOEItdqsWG0EqUU2FNTRj4LjcLpATbr4GtyudyLyuLII2QToFw2sALpr32pZpyZNUzC-TU6FZjyohoi6&_nc_zt=24&_nc_ht=scontent-ord5-2.xx&_nc_ss=70389&oh=00_AQUFMe2RV1hnOVZ_dG7nqZ-Xp7mnTwUOgWJTqN1b_czaYw&oe=6B566A59",
+      "reason": "too_narrow (32x32 < 600px)"
+    },
+    {
+      "url": "https://scontent-ord5-2.xx.fbcdn.net/v/t1.30497-1/84628273_176159830277856_972693363922829312_n.jpg?stp=c379.0.1290.1290a_cp0_dst-jpg_tt6&cstp=mx1290x1290&ctp=s60x60&_nc_cat=1&ccb=1-7&_nc_sid=7565cd&_nc_ohc=LYcZM_I7JHYQ7kNvwHvUJKj&_nc_oc=AdpYhq6RtOEItdqsWG0EqUU2FNTRj4LjcLpATbr4GtyudyLyuLII2QToFw2sALpr32pZpyZNUzC-TU6FZjyohoi6&_nc_zt=24&_nc_ht=scontent-ord5-2.xx&_nc_ss=70389&oh=00_AQUFMe2RV1hnOVZ_dG7nqZ-Xp7mnTwUOgWJTqN1b_czaYw&oe=6B566A59",
+      "reason": "too_narrow (60x60 < 600px)"
+    },
+    {
+      "url": "https://scontent-ord5-2.xx.fbcdn.net/v/t51.75761-15/465969518_18041299331327708_3129730488095436822_n.jpg?stp=dst-jpg_tt6&cstp=mx1170x1170&ctp=s206x206&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=714c7a&_nc_ohc=IOJtPCAWLlUQ7kNvwFyxzKK&_nc_oc=AdoFTehbk0LIeLiUaT9qOf9OPeXJAmydGRLaJjdZWXLyf-LRh6UU1Rv97xTOSi3hAI2f9qWJxnIYIJA0CD-4WxJT&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=Qn7baiFG1eVt5wa0B9pyCg&_nc_ss=70389&oh=00_AQU79pu0AFb9suBNLi2u6t-h9JMT_JaP0o05v1ojyQfedg&oe=6B34B34D",
+      "reason": "too_narrow (206x206 < 600px)"
+    },
+    {
+      "url": "https://scontent-ord5-2.xx.fbcdn.net/v/t51.75761-15/465969518_18041299331327708_3129730488095436822_n.jpg?stp=dst-jpg_tt6&cstp=mx1170x1170&ctp=s1170x1170&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=IOJtPCAWLlUQ7kNvwFyxzKK&_nc_oc=AdoFTehbk0LIeLiUaT9qOf9OPeXJAmydGRLaJjdZWXLyf-LRh6UU1Rv97xTOSi3hAI2f9qWJxnIYIJA0CD-4WxJT&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=Qn7baiFG1eVt5wa0B9pyCg&_nc_ss=70389&oh=00_AQU79pu0AFb9suBNLi2u6t-h9JMT_JaP0o05v1ojyQfedg&oe=6B34B34D",
+      "reason": "duplicate_sha256"
+    }
+  ]
+}

@@ -18,3 +18,7 @@
 
 ## 4. `#ops-daily` Milestone Updates
 - Prefix all Executive Assistant posts in `#ops-daily` (`C0D0X5TP4BA`) with `*[Executive Assistant]* —` and keep them concise and signal-only.
+
+## Standing Copy Rule: Zero AI Dashes (Locked Dec 25, 2026)
+- Never use em dashes (`—`) or en dashes (`–`) in pitch decks, slides, websites, outreach messages, reports, or chat replies.
+- Use periods, commas, colons, or plain wording instead. Normal hyphens inside compound words (such as `2-week` or `NDA-to-CIM`) are fine.

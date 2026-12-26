@@ -1,0 +1,18 @@
+{
+  "slug": "gr-uniquecutz-barbershop",
+  "status": "visually_vetted_fb",
+  "tier": "REAL_CRAFT_AND_LOGO",
+  "vetted_fb_files": [
+    "photo-08-0090e5e2.jpg",
+    "photo-12-c4a7c272.jpg",
+    "photo-13-7fce51d4.jpg",
+    "photo-14-12d35d58.jpg"
+  ],
+  "resolved_slots": {
+    "logo": "photo-08-0090e5e2.jpg",
+    "craft": "photo-12-c4a7c272.jpg"
+  },
+  "og_image": "og-image.jpg",
+  "og_image_source": "ai_editorial_hero_fallback",
+  "notes": "Real shop fade haircuts (photo-12/13/14) and official logo (photo-08). Rejected personal car/child selfies, closure notice, duplicate logos. Keep AI hero.jpg fallback."
+}

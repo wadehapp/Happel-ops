@@ -192,3 +192,17 @@ Per active $90/mo retainer client, per year: gross $1,080.00 − Stripe $42.48 �
 6. **Pricing drift.** Google, Stripe, and Higgsfield prices change; Higgsfield is running a sale. Re-verify before any external use.
 7. **Venture naming mismatch.** `pipeline/leads.csv` tags Happel Digital leads as `cash_engine`, while `export_dashboard_json.py` reports `happel_digital`. Ledger rows must use `happel_digital` or they will not appear in the dashboard's venture breakdown (see closing kit).
 8. **Governance.** Human review required before any number is shared externally. External client outreach stays strict human-in-the-loop. Illustrative assumptions must stay labelled hypothetical. No Slack post was made from this sprint.
+
+---
+
+## Addendum (2026-12-25) — Imagen 3/4 Deprecation & Gemini Nano Banana 2.1 Update
+
+Google officially shut down Imagen 3/4 GA endpoints on Vertex AI on **June 30, 2026** (`https://docs.cloud.google.com/vertex-ai/generative-ai/docs/deprecations`) and on the Gemini API on **August 17, 2026**, replacing them with **Gemini Nano Banana 2.1 (`gemini-nano-banana-2.1`)** at **`$0.0336` per 1K image** standard (`$0.0168` batch 1K, `$0.0504` 2K; `https://ai.google.dev/gemini-api/docs/pricing`).
+
+`run_gcp_roi_model.py` and `gcp_roi_model_results.json` have been updated accordingly:
+- **Demo variable cost (4 × 1K images + Gemini 2.5 Flash copy):** `$0.084650` → **`$0.139050`** (`$0.134400` images + `$0.004650` copy; `$0.071850` if using 1K Batch API at `$0.0168`/image).
+- **Updated Hypothetical Funnel Cash CAC (ex-labor):**
+  - Conservative (`0.0675%`): **`$17.23`** in-credit / **`$19.82`** post-credit (was `$11.18` / `$13.78`).
+  - Base (`0.3563%`): **`$6.19`** in-credit / **`$6.68`** post-credit (was `$3.90` / `$4.39`).
+  - Upside (`1.3781%`): **`$2.74`** in-credit / **`$2.86`** post-credit (was `$1.70` / `$1.83`).
+- **Bottom-line impact:** Negligible—setup gross margins remain `95.9%–97.0%`, payback is still immediate at deposit, and R&D self-funding thresholds (3 / 6 / 12 active `$90/mo` clients) are unchanged.

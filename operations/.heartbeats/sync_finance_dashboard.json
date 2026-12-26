@@ -1,0 +1,9 @@
+{
+  "job": "sync_finance_dashboard",
+  "status": "ok",
+  "mode": "local_reconcile",
+  "timestamp_utc": "2026-12-26T00:39:38Z",
+  "ts": 1798245582,
+  "external_accounts_count": 1,
+  "payout_bank_last4": "1566"
+}

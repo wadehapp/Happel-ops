@@ -1,1 +1,2 @@
 exp_id,date,venture,vendor,category,amount_usd,is_cogs,sde_addback_eligible,addback_rationale,payment_source,bank_reconciled,receipt_ref
+EXP-202612-001,2026-12-24,shared_ops,Porkbun,cogs_hosting_domains,15.76,false,false,,other,false,/workspace/operations/finance/receipts/2026-12-24_porkbun_order_13201612_artexdata_co.txt

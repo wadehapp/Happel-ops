@@ -1,0 +1,91 @@
+{
+  "slug": "gr-jv-nails-spa",
+  "business_name": "JV Nails & Spa",
+  "expected_address": "1971 E Beltline Ave NE, Grand Rapids, MI 49525",
+  "matched_name": "JV Nails & Spa",
+  "matched_address": "1971 E Beltline Ave NE, Grand Rapids, MI 49525, USA",
+  "place_id": "ChIJbUviCEhTGIgRHUjnHDpfPck",
+  "photos_total_available": 10,
+  "photos_downloaded": [
+    {
+      "file": "gplaces_01.jpg",
+      "width": 1600,
+      "height": 1200,
+      "kb": 222.7,
+      "source": "google_places",
+      "attributions": [
+        "Jamilah Tuuk"
+      ]
+    },
+    {
+      "file": "gplaces_02.jpg",
+      "width": 1600,
+      "height": 592,
+      "kb": 124.0,
+      "source": "google_places",
+      "attributions": [
+        "JV Nails & Spa"
+      ]
+    },
+    {
+      "file": "gplaces_03.jpg",
+      "width": 1600,
+      "height": 2133,
+      "kb": 383.2,
+      "source": "google_places",
+      "attributions": [
+        "Kristen Schaaf"
+      ]
+    },
+    {
+      "file": "gplaces_04.jpg",
+      "width": 1600,
+      "height": 2133,
+      "kb": 295.2,
+      "source": "google_places",
+      "attributions": [
+        "madisyn Huglin"
+      ]
+    },
+    {
+      "file": "gplaces_05.jpg",
+      "width": 1206,
+      "height": 1590,
+      "kb": 564.8,
+      "source": "google_places",
+      "attributions": [
+        "Jessica Sturgeon"
+      ]
+    },
+    {
+      "file": "gplaces_06.jpg",
+      "width": 1086,
+      "height": 1448,
+      "kb": 95.5,
+      "source": "google_places",
+      "attributions": [
+        "JV Nails & Spa"
+      ]
+    }
+  ],
+  "status": "visually_vetted",
+  "tier": "HYBRID_REAL_CRAFT_PLUS_AI_HERO",
+  "vetted_files": [
+    "gplaces_04.jpg",
+    "gplaces_06.jpg"
+  ],
+  "recommended_slots": {
+    "hero": "KEEP_AI_FALLBACK_UNTIL_FB_INTERIOR",
+    "craft": "gplaces_06.jpg",
+    "atmosphere": "KEEP_AI_FALLBACK_UNTIL_FB_INTERIOR",
+    "extras": [
+      "gplaces_04.jpg"
+    ]
+  },
+  "rejected_files": {
+    "gplaces_01.jpg": "bare foot on carpet",
+    "gplaces_02.jpg": "text-heavy hours banner graphic",
+    "gplaces_03.jpg": "car steering wheel background",
+    "gplaces_05.jpg": "Toyota steering wheel logo in background"
+  }
+}

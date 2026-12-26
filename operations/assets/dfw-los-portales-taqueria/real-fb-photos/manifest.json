@@ -1,0 +1,63 @@
+{
+  "slug": "dfw-los-portales-taqueria",
+  "fetched_at_utc": "2026-12-25T21:43:30Z",
+  "saved_count": 6,
+  "skipped_count": 0,
+  "saved": [
+    {
+      "file": "photo-01-6bf506bf.jpg",
+      "sha256": "6bf506bf82c78176",
+      "bytes": 75714,
+      "width": 960,
+      "height": 696,
+      "orientation": "landscape",
+      "source_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/978764467_122241544646321122_5635807368390886410_n.avif?stp=cp6_dst-jpg_tt6&cstp=mx960x696&ctp=s960x696&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=f727a1&_nc_ohc=-QRrXZFiRiEQ7kNvwFbBweu&_nc_oc=AdopdwGFqKrkZekVFHT83YRLaugpHh9dWuSB4hlhZru4a4tlREu7dVvzyI85mN4F7Mc&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=kuO2biicZ_JOJiX21BO0uw&_nc_ss=7b3a8&oh=00_AQU0h_LBpzvBSGPzxRGK-d9mcZhV_CLT80_rLW6FCDgqvw&oe=6B34B3D8"
+    },
+    {
+      "file": "photo-02-11c65344.jpg",
+      "sha256": "11c653449ea54aac",
+      "bytes": 297333,
+      "width": 2048,
+      "height": 1583,
+      "orientation": "landscape",
+      "source_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/980714957_122241544742321122_5243946715092889788_n.avif?stp=dst-jpg_tt6&cstp=mx2048x1583&ctp=s2048x1583&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=f727a1&_nc_ohc=PrC6VhelczgQ7kNvwHf15iY&_nc_oc=Adpyfluz-d6YBJABT9vGyz2WZVQq7X5sj18U-yIKhdAtB3p7aTdYpg1Qs_ftEkv7yn8&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=-A4Ddp-dn7cAuHjAnM8Rjw&_nc_ss=7b3a8&oh=00_AQVdN9jav4V4eHY5fk9Jsjka-wK3EStUHACTczBdFRZYdA&oe=6B34CCD6"
+    },
+    {
+      "file": "photo-03-7725b06d.jpg",
+      "sha256": "7725b06d5e178cd8",
+      "bytes": 238651,
+      "width": 2048,
+      "height": 1583,
+      "orientation": "landscape",
+      "source_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/974343817_122241544706321122_5702439997961275045_n.avif?stp=dst-jpg_tt6&cstp=mx2048x1583&ctp=s2048x1583&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=f727a1&_nc_ohc=OzWhxM-XyQYQ7kNvwFgwTg8&_nc_oc=Adq4fiQb7TMB81gu0iwsX0MTRdclDfwe8BnnswAyyKVQag7ExruJCwtAAKeZOYYBIXI&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=VTlt7sXFydquFX-HLGdU2A&_nc_ss=7b3a8&oh=00_AQUWi0t_xQz9wm8zxSQuQJLrBILZx1-JAA-KXje5VWQ0sA&oe=6B34C269"
+    },
+    {
+      "file": "photo-04-2a1857ce.jpg",
+      "sha256": "2a1857ce78fce6c0",
+      "bytes": 269933,
+      "width": 2048,
+      "height": 1583,
+      "orientation": "landscape",
+      "source_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/980897927_122241544748321122_5187793335703233543_n.avif?stp=dst-jpg_tt6&cstp=mx2048x1583&ctp=s2048x1583&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=f727a1&_nc_ohc=tCyxz33jGgoQ7kNvwG-0q2o&_nc_oc=Adq3R4H0h7sEZZHx6QzlgPCv5_0Uo5N0DISMeefFT5eXEJwL_O_m-SO2HJM5qWfqZKU&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&_nc_gid=iPXeKFtrdHMCOp8o4MEL2g&_nc_ss=7b3a8&oh=00_AQWbnAGdRkLvTpXsENM7yDgZrRjt-cIpglMCsrdgOs4mWQ&oe=6B34C6A9"
+    },
+    {
+      "file": "photo-05-ba4123ee.jpg",
+      "sha256": "ba4123ee10e9762f",
+      "bytes": 257231,
+      "width": 2048,
+      "height": 1583,
+      "orientation": "landscape",
+      "source_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/977556931_122241544796321122_3049533767725903373_n.avif?stp=dst-jpg_tt6&cstp=mx2048x1583&ctp=s2048x1583&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=f727a1&_nc_ohc=V28wUGSBzIwQ7kNvwHwUBbL&_nc_oc=AdoHLDz83n_x5h591E9YO40wJ_krSYzhyZjD4tgX5ZWdDjiM6niu0ZPiCAgJcsa9i6U&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=---YPTeMEj0zOE_TFUzjeg&_nc_ss=7b3a8&oh=00_AQUpaYT8caKIgNjUG_010KsyinyRgS7OmhOeFylAVzVFDQ&oe=6B34A8F9"
+    },
+    {
+      "file": "photo-06-a66a6376.jpg",
+      "sha256": "a66a6376c7534b83",
+      "bytes": 316089,
+      "width": 1536,
+      "height": 2048,
+      "orientation": "portrait",
+      "source_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/980766548_122241545108321122_3465883058572350261_n.avif?stp=dst-jpg_tt6&cstp=mx1536x2048&ctp=s1536x2048&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=LDXXb9-Fr1cQ7kNvwHfJUix&_nc_oc=AdohhFqjJO81qLymswpgm3Lm5DwEEA7XZzwjj3O3KmIlKjwBeVqz-n7P2p_e3Psfu_8&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=pRyhIQovBmstXAeyWE2p9Q&_nc_ss=7b3a8&oh=00_AQWm9eSlA5OpErtQDq_MmiBy32wqQmlV3HzkpkdYsqR4ug&oe=6B34A6B5"
+    }
+  ],
+  "skipped": []
+}

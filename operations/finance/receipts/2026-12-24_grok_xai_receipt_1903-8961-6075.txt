@@ -1,0 +1,8 @@
+Vendor: Grok xAI (receipts+acct_1PksddHJohyvID2c@stripe.com)
+Gmail Message ID: 1a2ab49203aa4af8
+Date Paid: 2026-12-24 22:39:05 EST (2026-12-24 7:39:05 PM PST / 2026-12-25T03:40:25Z)
+Receipt Number: 1903-8961-6075
+Item: Grok xAI Super Subscription (billing period Dec 25, 2026 to Jan 25, 2027)
+Payment Method: Card ending 8445
+Amount Paid: USD $50.00
+Ledger Status: Archived only; pending Wade confirmation on business vs personal allocation.

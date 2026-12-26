@@ -1,0 +1,16 @@
+{
+  "slug": "gr-taqueria-san-jose",
+  "status": "visually_vetted_fb",
+  "tier": "REAL_CRAFT_AND_LOGO",
+  "vetted_fb_files": [
+    "photo-01-40f81fa0.jpg",
+    "photo-09-a1666fe8.jpg"
+  ],
+  "resolved_slots": {
+    "logo": "photo-01-40f81fa0.jpg",
+    "craft": "photo-09-a1666fe8.jpg"
+  },
+  "og_image": "og-image.jpg",
+  "og_image_source": "ai_editorial_hero_fallback",
+  "notes": "Official Taqueria San Jose logo (photo-01) and real street tacos close-up (photo-09). Rejected $2.75/$3.75/$9.99 price flyers, menu graphic, June 2025 grand-opening flyers with alt phone 616-805-3370, OPEN TOMORROW banners, and team photo. Keep AI hero.jpg fallback."
+}

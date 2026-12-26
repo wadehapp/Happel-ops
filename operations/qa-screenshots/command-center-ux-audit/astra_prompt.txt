@@ -1,0 +1,13 @@
+You are a principal product designer and UX engineer auditing an internal founder operations dashboard ("ARTEX Data Command Center") used daily by one founder on desktop (1440x900) and mobile (390x844).
+
+Context:
+- This is strictly an INTERNAL FOUNDER OPERATIONS DASHBOARD (not a public marketing website).
+- The app keeps its dark Midnight Cobalt palette (with light mode toggle), password auth, 10-second live auto-refresh, Portfolio/Finance KPIs, 3 SVG Funds Graphs (Cash Flow & MRR, Profit & SDE Margin, Burn & Runway), CRM leads/outreach table, and Ventures overview.
+- Never use em dashes or en dashes in any suggested copy.
+
+Inspect the attached 4-view screenshot sheet (1. Portfolio Desktop 1440x900, 2. Funds Graphs Desktop 1440, 3. CRM Desktop 1440x900, 4. Portfolio Mobile 390x844) and deliver a concise, concrete, high-impact UX & usability audit structured in 5 sections:
+1. Top 5 Usability Friction Points (ranked by founder daily-use impact, referencing exact visible elements).
+2. Plain-English Label & Copy Replacements (exact "Before -> After" table removing raw technical/schema jargon and contradictory status badges like SYNC STALE next to Live Last synced).
+3. Layout, Visual Hierarchy & Spacing Fixes (desktop 1440x900 and mobile 390x844: removing marketing banner bloat, balancing KPI grid, above-the-fold scannability, chart readability, and mobile density).
+4. Empty / Pre-Launch & Live-Sync State Improvements (making $0.00 pre-launch states, dry-run indicators, and 10s local-time sync status unmistakably clear).
+5. Top 6 Ship-Today Engineering Changes (ordered, concrete React/Tailwind changes a developer can implement in one clean PR without touching backend APIs).

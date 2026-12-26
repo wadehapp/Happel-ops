@@ -1,0 +1,158 @@
+{
+  "slug": "gr-taquero-mucho",
+  "fetched_at_utc": "2026-12-25T21:22:08Z",
+  "saved_count": 7,
+  "skipped_count": 16,
+  "saved": [
+    {
+      "file": "photo-01-9ceaec76.jpg",
+      "sha256": "9ceaec76ed50a4d5",
+      "bytes": 1478633,
+      "width": 4096,
+      "height": 4096,
+      "orientation": "landscape",
+      "source_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t51.82787-15/689186805_17992451582951131_5180329827391362261_n.jpg?stp=dst-jpegr_tt6&cstp=mx4096x4096&ctp=s4096x4096&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=QSo84f9e6q8Q7kNvwFa5NB6&_nc_oc=AdoRpEqmG0GmDl8rQPtDGrDfM-T0D0jiPwJTMra4UcaIA9b6SkfzqNN1D7Q6tygxXAMxNPCiVe96-LlzDyx7wcqA&_nc_zt=23&se=-1&_nc_ht=scontent-ord5-1.xx&_nc_gid=wucwj5emXRtFWCND0rAkyQ&_nc_ss=70389&oh=00_AQVZ8rYeSNdpAyxrPZ6Y2XuvFT5QoIfEBaN3ULbP_hbu1Q&oe=6B34C87C"
+    },
+    {
+      "file": "photo-02-dfaec3d7.jpg",
+      "sha256": "dfaec3d7514ae949",
+      "bytes": 188538,
+      "width": 1440,
+      "height": 1440,
+      "orientation": "landscape",
+      "source_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t51.82787-15/657808609_17988154538951131_3327861868991546017_n.webp?stp=dst-jpg_tt6&cstp=mx1440x1440&ctp=s1440x1440&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=-AfoNqHQv4oQ7kNvwFARtet&_nc_oc=Adr18ePO-jgChpkwjCvHf9aj9vgTToGF3NEGq-iqDtPbU8m4O49PkaGw87NvwN-koH0Go9UAIZU61KwLPr0nPG8Q&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=wucwj5emXRtFWCND0rAkyQ&_nc_ss=70389&oh=00_AQWIy91vJtVTbdfjXsuY-ShUqlfIXQVluIffrIj8Y9OJQQ&oe=6B34AB69"
+    },
+    {
+      "file": "photo-03-984e6ead.jpg",
+      "sha256": "984e6ead8577e9dd",
+      "bytes": 270985,
+      "width": 1347,
+      "height": 1679,
+      "orientation": "portrait",
+      "source_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t51.82787-15/629719796_17981422967951131_5424714491307922696_n.jpg?stp=dst-jpg_tt6&cstp=mx1347x1679&ctp=s1347x1679&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=NMTXbxupglUQ7kNvwEJpXiq&_nc_oc=Adp8Kb0lAq1uftKl4VM-ODWWwtJkHBFqfI-MrxQX4_MKFQ7K78umDkRsTua-W6HZnVfhY2yx2egwfzt9K58h-viv&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=wucwj5emXRtFWCND0rAkyQ&_nc_ss=70389&oh=00_AQUxvaEIeWuP6QHXU0eDmByCbZqSeeI5CDJN-YfWNAO2ZQ&oe=6B34C607"
+    },
+    {
+      "file": "photo-04-3be94612.jpg",
+      "sha256": "3be94612c7290c93",
+      "bytes": 113236,
+      "width": 1080,
+      "height": 1080,
+      "orientation": "landscape",
+      "source_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t51.75761-15/496780835_17952235511951131_9008268346313047174_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=s1080x1080&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=4v3XzSqnfukQ7kNvwFmCNOa&_nc_oc=AdoLhl9c4vYpLZGl-QGiRfSLbRk9GM5_PKJ6h6v2TLcQitWDPiEDqM41VaEEV66VhcYm3K7bYub3dVlZsOeXhaxp&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=wucwj5emXRtFWCND0rAkyQ&_nc_ss=70389&oh=00_AQWU8xiAcBlE8Wbr4bZ3mrTPvdk9P53SKyR3VY92_KaAPw&oe=6B34BF60"
+    },
+    {
+      "file": "photo-05-2a83147f.jpg",
+      "sha256": "2a83147fe003874f",
+      "bytes": 89866,
+      "width": 1080,
+      "height": 1080,
+      "orientation": "landscape",
+      "source_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t51.75761-15/495704229_17951405030951131_2207366508325729183_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=s1080x1080&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=hKZlUqM67BIQ7kNvwFHiGt7&_nc_oc=AdrTNJlnnTFROyRd5rk_6JFTVxHGO4FYZdfapTsFyqyCRL8L_W1gSXEC8gYxO2DMD7FPpriJsk1kaePkGNKC2LqR&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=wucwj5emXRtFWCND0rAkyQ&_nc_ss=70389&oh=00_AQXqhDmg43X23FawIN468CwJVqMSRNMk_j1i8ttJawB4WQ&oe=6B34C5DC"
+    },
+    {
+      "file": "photo-06-2759a1c8.jpg",
+      "sha256": "2759a1c88f7e0906",
+      "bytes": 437700,
+      "width": 1440,
+      "height": 1080,
+      "orientation": "landscape",
+      "source_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t51.75761-15/494601825_17951258957951131_7243984516995055823_n.jpg?stp=dst-jpg_tt6&cstp=mx1440x1080&ctp=s1440x1080&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=R5KhbjvKC9EQ7kNvwFWLaoL&_nc_oc=AdqH17085yovIRZpdmhJBRr9_Hd9nh2Lh52r9XHtCfFhnesWcEPZEV2yss_MVqNq0LgFo3VoiwmEsSRF6LUUNiQw&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=wucwj5emXRtFWCND0rAkyQ&_nc_ss=70389&oh=00_AQUdlP8OZFM3Zj9GlORkMBZFMzAIFpAKiPNW4_cnYzJw7w&oe=6B34BEFB"
+    },
+    {
+      "file": "photo-11-cc53d30a.jpg",
+      "sha256": "cc53d30ab8c52388",
+      "bytes": 73144,
+      "width": 1000,
+      "height": 1760,
+      "orientation": "portrait",
+      "source_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t15.5256-10/902713218_1722821539177770_6725355471110247463_n.jpg?stp=dst-jpg_tt6&cstp=mx1000x1760&ctp=s1000x1760&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=06012f&_nc_ohc=q--DXoM-HqAQ7kNvwGvuIuz&_nc_oc=AdoVHX9k50NmRSoaUxRHmbCEUAzRQMcJUuY5s2huSwWiwz8mLwM_ORzMy-G8BdyMVFM8l9497lrEw3nyHE4lloTt&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&_nc_gid=FDg7xvMFLoHyJ75NIu1VkA&_nc_ss=70389&oh=00_AQUCe3TiNZwyYkzLHWSXwfXFtGwaxE6W1zXbenhTN1ODiA&oe=6B34C5D0"
+    }
+  ],
+  "skipped": [
+    {
+      "url": "https://scontent-ord5-2.xx.fbcdn.net/v/t1.30497-1/84628273_176159830277856_972693363922829312_n.jpg?stp=c379.0.1290.1290a_cp0_dst-jpg_tt6&cstp=mx1290x1290&ctp=s24x24&_nc_cat=1&ccb=1-7&_nc_sid=7565cd&_nc_ohc=LYcZM_I7JHYQ7kNvwEaeORs&_nc_oc=Adru_afOQhUZ_qk5vIMiwvOBK_KHplSAEgWUBvmxgleOWQZmgvzuCH_padl8vViY3tnfzHsPU-DtOjkorwTxOAlN&_nc_zt=24&_nc_ht=scontent-ord5-2.xx&_nc_ss=70389&oh=00_AQXvkyewY1LYwsObebfd_xdsTA0qCLyBown2rvxXWomfJA&oe=6B566A59",
+      "reason": "too_narrow (24x24 < 600px)"
+    },
+    {
+      "url": "https://scontent-ord5-2.xx.fbcdn.net/v/t1.30497-1/84628273_176159830277856_972693363922829312_n.jpg?stp=c379.0.1290.1290a_cp0_dst-jpg_tt6&cstp=mx1290x1290&ctp=s32x32&_nc_cat=1&ccb=1-7&_nc_sid=7565cd&_nc_ohc=LYcZM_I7JHYQ7kNvwEaeORs&_nc_oc=Adru_afOQhUZ_qk5vIMiwvOBK_KHplSAEgWUBvmxgleOWQZmgvzuCH_padl8vViY3tnfzHsPU-DtOjkorwTxOAlN&_nc_zt=24&_nc_ht=scontent-ord5-2.xx&_nc_ss=70389&oh=00_AQXvkyewY1LYwsObebfd_xdsTA0qCLyBown2rvxXWomfJA&oe=6B566A59",
+      "reason": "too_narrow (32x32 < 600px)"
+    },
+    {
+      "url": "https://scontent-ord5-2.xx.fbcdn.net/v/t1.30497-1/84628273_176159830277856_972693363922829312_n.jpg?stp=c379.0.1290.1290a_cp0_dst-jpg_tt6&cstp=mx1290x1290&ctp=s60x60&_nc_cat=1&ccb=1-7&_nc_sid=7565cd&_nc_ohc=LYcZM_I7JHYQ7kNvwEaeORs&_nc_oc=Adru_afOQhUZ_qk5vIMiwvOBK_KHplSAEgWUBvmxgleOWQZmgvzuCH_padl8vViY3tnfzHsPU-DtOjkorwTxOAlN&_nc_zt=24&_nc_ht=scontent-ord5-2.xx&_nc_ss=70389&oh=00_AQXvkyewY1LYwsObebfd_xdsTA0qCLyBown2rvxXWomfJA&oe=6B566A59",
+      "reason": "too_narrow (60x60 < 600px)"
+    },
+    {
+      "url": "https://scontent-ord5-2.xx.fbcdn.net/v/t51.82787-10/915848997_18019913204951131_3862471575431467234_n.jpg?stp=dst-jpg_tt6&cstp=mx1206x2144&ctp=s960x960&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=h9xtQDz_Yo0Q7kNvwHZAsrt&_nc_oc=AdrNZD_RDFN6U4HJXc5Cf7-HMz9A9HJhjQQEZACAJzzoNklTOZet1_a2tGnMM704FLlgfPOCMV1GvCU6XwnJ93gz&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=FDg7xvMFLoHyJ75NIu1VkA&_nc_ss=70389&oh=00_AQUDbYHowlTmbLWxeVxXTbxff-9FvoO7KMtEn6-4xBya-A&oe=6B34985C",
+      "reason": "too_narrow (540x960 < 600px)"
+    },
+    {
+      "url": "https://scontent-ord5-2.xx.fbcdn.net/v/t51.82787-10/915848997_18019913204951131_3862471575431467234_n.jpg?stp=dst-jpg_tt6&cstp=mx1206x2144&ctp=s960x960&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=50ce42&_nc_ohc=h9xtQDz_Yo0Q7kNvwHZAsrt&_nc_oc=AdrNZD_RDFN6U4HJXc5Cf7-HMz9A9HJhjQQEZACAJzzoNklTOZet1_a2tGnMM704FLlgfPOCMV1GvCU6XwnJ93gz&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=FDg7xvMFLoHyJ75NIu1VkA&_nc_ss=70389&oh=00_AQUDbYHowlTmbLWxeVxXTbxff-9FvoO7KMtEn6-4xBya-A&oe=6B34985C",
+      "reason": "download_failed: URLError"
+    },
+    {
+      "url": "https://scontent-ord5-2.xx.fbcdn.net/v/t51.82787-10/915848997_18019913204951131_3862471575431467234_n.jpg?stp=dst-jpg_tt6&cstp=mx1206x2144&ctp=p296x100&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=h9xtQDz_Yo0Q7kNvwHZAsrt&_nc_oc=AdrNZD_RDFN6U4HJXc5Cf7-HMz9A9HJhjQQEZACAJzzoNklTOZet1_a2tGnMM704FLlgfPOCMV1GvCU6XwnJ93gz&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=FDg7xvMFLoHyJ75NIu1VkA&_nc_ss=70389&oh=00_AQUDbYHowlTmbLWxeVxXTbxff-9FvoO7KMtEn6-4xBya-A&oe=6B34985C",
+      "reason": "too_narrow (296x526 < 600px)"
+    },
+    {
+      "url": "https://scontent-ord5-1.xx.fbcdn.net/v/t51.82787-15/689186805_17992451582951131_5180329827391362261_n.jpg?stp=dst-jpegr_tt6&cstp=mx4096x4096&ctp=s206x206&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=714c7a&_nc_ohc=QSo84f9e6q8Q7kNvwEkRAi7&_nc_oc=AdpHGMfsn1Gsi17J1NJVCFhrFlXClLBn8M2t_mHFDri0tw_naCkiy9M1RS3vE_z7DkrM0On4_WXTpgGnRmpRfUqD&_nc_zt=23&se=-1&_nc_ht=scontent-ord5-1.xx&_nc_gid=049rOpGY5JnSSqR8z1r2Uw&_nc_ss=70389&oh=00_AQUXZ7xPpBpUFH-OOjlqk8sPLJ15VLfnkcxt9CO05IMFDg&oe=6B34C87C",
+      "reason": "too_narrow (206x206 < 600px)"
+    },
+    {
+      "url": "https://scontent-ord5-2.xx.fbcdn.net/v/t51.82787-15/629719796_17981422967951131_5424714491307922696_n.jpg?stp=c0.110.1347.1347a_dst-jpg_tt6&cstp=mx1347x1347&ctp=s206x206&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=714c7a&_nc_ohc=NMTXbxupglUQ7kNvwEgZps_&_nc_oc=AdovuiCJpxTmbL5OLfTArPV_F-rbIjkauhaXIqDN8lMxvW2joiOtHaGYQWbfQ8_3EQUmpNjcrtvpezGPhYZ0O_In&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=049rOpGY5JnSSqR8z1r2Uw&_nc_ss=70389&oh=00_AQUX_TFmFmTBjqUQUJkj4kBf0hg_Lw_pWwi6kYJrsIeOkQ&oe=6B34C607",
+      "reason": "too_narrow (206x206 < 600px)"
+    },
+    {
+      "url": "https://scontent-ord5-2.xx.fbcdn.net/v/t51.75761-15/495704229_17951405030951131_2207366508325729183_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=s206x206&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=714c7a&_nc_ohc=hKZlUqM67BIQ7kNvwHVOYIZ&_nc_oc=AdqbivO91iJ7--4PqzTZ-FTBlo4z_wIQJLXNAtXwXEzYC7KVx3k1UwSWPW0a4zwcFs0nY5jZ4P4CDARriet-Ycv3&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=049rOpGY5JnSSqR8z1r2Uw&_nc_ss=70389&oh=00_AQU-UIZ1o3sy4C9r2q3ksQN8lXMNbKxPEnc1Y46M7NMjyQ&oe=6B34C5DC",
+      "reason": "too_narrow (206x206 < 600px)"
+    },
+    {
+      "url": "https://scontent-ord5-2.xx.fbcdn.net/v/t51.75761-15/496780835_17952235511951131_9008268346313047174_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=s206x206&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=714c7a&_nc_ohc=4v3XzSqnfukQ7kNvwG0Iua2&_nc_oc=AdpIE_rrARsnIidUeBU8roer9jHbwt74bs0Tb9nRUtYnuj7C7jjkjIj16_nA8E6-1ZCTpV7B-DCSK9pQLzvBCFWx&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=049rOpGY5JnSSqR8z1r2Uw&_nc_ss=70389&oh=00_AQVHAJ0i-AgGoDlUeUg0zSeBYixHU5BSI2kUNDUO5QBtAw&oe=6B34BF60",
+      "reason": "too_narrow (206x206 < 600px)"
+    },
+    {
+      "url": "https://scontent-ord5-2.xx.fbcdn.net/v/t51.82787-15/657808609_17988154538951131_3327861868991546017_n.webp?stp=dst-jpg_tt6&cstp=mx1440x1440&ctp=s206x206&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=714c7a&_nc_ohc=-AfoNqHQv4oQ7kNvwHIEKLB&_nc_oc=AdrTJdMp_EbzwxNNLdw7OLuvtg8jjeIHBxH685x9BSojeHbxvaDDfrWuablug3KIu3YthFsp1FhkSkXjXVRre6HX&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=049rOpGY5JnSSqR8z1r2Uw&_nc_ss=70389&oh=00_AQWORwoY5-rhnTpaiRhymRMJG-BjGahS3StZMO2Xzuw0kw&oe=6B34AB69",
+      "reason": "too_narrow (206x206 < 600px)"
+    },
+    {
+      "url": "https://scontent-ord5-1.xx.fbcdn.net/v/t51.82787-15/689186805_17992451582951131_5180329827391362261_n.jpg?stp=dst-jpegr_tt6&cstp=mx4096x4096&ctp=s4096x4096&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=QSo84f9e6q8Q7kNvwEkRAi7&_nc_oc=AdpHGMfsn1Gsi17J1NJVCFhrFlXClLBn8M2t_mHFDri0tw_naCkiy9M1RS3vE_z7DkrM0On4_WXTpgGnRmpRfUqD&_nc_zt=23&se=-1&_nc_ht=scontent-ord5-1.xx&_nc_gid=049rOpGY5JnSSqR8z1r2Uw&_nc_ss=70389&oh=00_AQUXZ7xPpBpUFH-OOjlqk8sPLJ15VLfnkcxt9CO05IMFDg&oe=6B34C87C",
+      "reason": "duplicate_sha256"
+    },
+    {
+      "url": "https://scontent-ord5-2.xx.fbcdn.net/v/t51.82787-15/657808609_17988154538951131_3327861868991546017_n.webp?stp=dst-jpg_tt6&cstp=mx1440x1440&ctp=s1440x1440&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=-AfoNqHQv4oQ7kNvwHIEKLB&_nc_oc=AdrTJdMp_EbzwxNNLdw7OLuvtg8jjeIHBxH685x9BSojeHbxvaDDfrWuablug3KIu3YthFsp1FhkSkXjXVRre6HX&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=049rOpGY5JnSSqR8z1r2Uw&_nc_ss=70389&oh=00_AQWORwoY5-rhnTpaiRhymRMJG-BjGahS3StZMO2Xzuw0kw&oe=6B34AB69",
+      "reason": "duplicate_sha256"
+    },
+    {
+      "url": "https://scontent-ord5-2.xx.fbcdn.net/v/t51.82787-15/629719796_17981422967951131_5424714491307922696_n.jpg?stp=dst-jpg_tt6&cstp=mx1347x1679&ctp=s1347x1679&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=NMTXbxupglUQ7kNvwEgZps_&_nc_oc=AdovuiCJpxTmbL5OLfTArPV_F-rbIjkauhaXIqDN8lMxvW2joiOtHaGYQWbfQ8_3EQUmpNjcrtvpezGPhYZ0O_In&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=049rOpGY5JnSSqR8z1r2Uw&_nc_ss=70389&oh=00_AQW56WRJmSfkJB6j-tV8hA6-Obzk37dSDJyBfAu9hJOnkA&oe=6B34C607",
+      "reason": "duplicate_sha256"
+    },
+    {
+      "url": "https://scontent-ord5-2.xx.fbcdn.net/v/t51.75761-15/496780835_17952235511951131_9008268346313047174_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=s1080x1080&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=4v3XzSqnfukQ7kNvwG0Iua2&_nc_oc=AdpIE_rrARsnIidUeBU8roer9jHbwt74bs0Tb9nRUtYnuj7C7jjkjIj16_nA8E6-1ZCTpV7B-DCSK9pQLzvBCFWx&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=049rOpGY5JnSSqR8z1r2Uw&_nc_ss=70389&oh=00_AQVHAJ0i-AgGoDlUeUg0zSeBYixHU5BSI2kUNDUO5QBtAw&oe=6B34BF60",
+      "reason": "duplicate_sha256"
+    },
+    {
+      "url": "https://scontent-ord5-2.xx.fbcdn.net/v/t51.75761-15/495704229_17951405030951131_2207366508325729183_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=s1080x1080&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=hKZlUqM67BIQ7kNvwHVOYIZ&_nc_oc=AdqbivO91iJ7--4PqzTZ-FTBlo4z_wIQJLXNAtXwXEzYC7KVx3k1UwSWPW0a4zwcFs0nY5jZ4P4CDARriet-Ycv3&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=049rOpGY5JnSSqR8z1r2Uw&_nc_ss=70389&oh=00_AQU-UIZ1o3sy4C9r2q3ksQN8lXMNbKxPEnc1Y46M7NMjyQ&oe=6B34C5DC",
+      "reason": "duplicate_sha256"
+    }
+  ],
+  "status": "visually_vetted",
+  "tier": "FULL_REAL_PACK",
+  "vetted_files": [
+    "gplaces_01.jpg",
+    "gplaces_03.jpg",
+    "gplaces_04.jpg",
+    "gplaces_05.jpg",
+    "gplaces_06.jpg"
+  ],
+  "recommended_slots": {
+    "hero": "gplaces_03.jpg",
+    "craft": "gplaces_01.jpg",
+    "atmosphere": "gplaces_04.jpg",
+    "extras": [
+      "gplaces_06.jpg",
+      "gplaces_05.jpg"
+    ]
+  },
+  "rejected_files": {
+    "gplaces_02.jpg": "plain side brick wall"
+  }
+}

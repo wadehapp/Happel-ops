@@ -1,12 +1,5 @@
 #!/usr/bin/env python3
-"""ARTEX Data / Happel Digital — Week 1-4 Cashflow Stress-Test & DNS Cutover Gate.
-
-Deterministic Decimal math for:
-1. Card (2.9% + $0.30) vs. ACH (0.8%, $5 cap) 50/50 setup collection & 4-5 day ACH float risk.
-2. Retainer non-enrollment leak from 3 separate manual Stripe checkouts ($90/mo on $0 Cloudflare).
-3. Unearned-deposit cash-lock & 30% monthly net-profit tax reserve.
-4. Hard CLI gate blocking DNS cutover until final 50% is SETTLED and $90/mo subscription is ACTIVE.
-"""
+"""ARTEX Data / Happel Digital — Hardened Week 1-4 Cashflow Stress-Test, Chargeback Shock & 5-Gate DNS Cutover."""
 from __future__ import annotations
 
 import argparse
@@ -15,6 +8,8 @@ import sys
 from decimal import Decimal, ROUND_HALF_UP
 
 Q = Decimal("0.01")
+MIN_SETUP_FLOOR = Decimal("1500.00")
+STRIPE_DISPUTE_FEE = Decimal("15.00")
 
 
 def r2(val: Decimal) -> Decimal:
@@ -30,7 +25,6 @@ def stripe_ach_fee(amount: Decimal) -> Decimal:
 
 
 def retainer_monthly_net(gross: Decimal = Decimal("90.00")) -> Decimal:
-    # 2.9% + $0.30 card + 0.7% Stripe Billing; $0 Cloudflare Pages hosting
     fee = r2(gross * Decimal("0.029") + Decimal("0.30") + gross * Decimal("0.007"))
     return gross - fee  # $86.46
 
@@ -42,7 +36,7 @@ def stress_test_scenarios() -> dict:
         "flagship": Decimal("2500.00"),
     }
     ret_net = retainer_monthly_net()
-    annual_ret_sde = ret_net * 12  # $1,037.52/yr on $0 Cloudflare
+    annual_ret_sde = ret_net * 12
 
     tier_rows = {}
     for name, setup in tiers.items():
@@ -58,11 +52,10 @@ def stress_test_scenarios() -> dict:
             "retainer_yr1_sde_lost_if_3rd_click_drops": str(annual_ret_sde),
         }
 
-    # Week 1-4 realistic 3-client ramp: 1 Starter ($1,500) + 2 Growth ($2,000) = $5,500 setup
     gross_setup_3 = Decimal("5500.00")
     card_fees_3 = stripe_card_fee(Decimal("750.00")) * 2 + stripe_card_fee(Decimal("1000.00")) * 4
     ach_fees_3 = stripe_ach_fee(Decimal("750.00")) * 2 + stripe_ach_fee(Decimal("1000.00")) * 4
-    domain_cogs_3 = Decimal("36.00")  # 3 x $12 .com
+    domain_cogs_3 = Decimal("36.00")
     net_setup_card = gross_setup_3 - card_fees_3 - domain_cogs_3
     net_setup_ach = gross_setup_3 - ach_fees_3 - domain_cogs_3
     tax_reserve_30_card = r2(net_setup_card * Decimal("0.30"))
@@ -88,12 +81,42 @@ def stress_test_scenarios() -> dict:
     }
 
 
-def check_cutover_gate(balance_status: str, sub_status: str) -> tuple[bool, list[str]]:
+def chargeback_shock(setup_gross: Decimal = Decimal("2000.00")) -> dict:
+    half = setup_gross / 2
+    card_fees = stripe_card_fee(half) * 2
+    net_before_tax = setup_gross - card_fees - Decimal("12.00")
+    tax_swept = r2(net_before_tax * Decimal("0.30"))
+    operating_cash_after_sweep = net_before_tax - tax_swept
+    post_shock_operating_cash = operating_cash_after_sweep - setup_gross - STRIPE_DISPUTE_FEE
+    return {
+        "scenario": f"Full chargeback on ${setup_gross} close after 30% tax sweep",
+        "non_refundable_card_fees": str(card_fees),
+        "operating_cash_before_shock": str(operating_cash_after_sweep),
+        "chargeback_hit_with_15_fee": str(setup_gross + STRIPE_DISPUTE_FEE),
+        "operating_cash_after_shock": str(post_shock_operating_cash),
+        "recommended_operating_buffer_floor": "1000.00",
+    }
+
+
+def check_cutover_gate(
+    balance_status: str,
+    sub_status: str,
+    deposit_status: str = "settled",
+    dispute_status: str = "none",
+    setup_gross: Decimal = Decimal("2000.00"),
+    wade_discount_approved: bool = False,
+) -> tuple[bool, list[str]]:
     reasons: list[str] = []
+    if deposit_status.lower() != "settled":
+        reasons.append(f"Deposit #1 is '{deposit_status}' (must be 'settled'; blocks ACH return/NSF clawback).")
     if balance_status.lower() != "settled":
         reasons.append(f"Final 50% balance is '{balance_status}' (must be 'settled', not ACH 'processing').")
     if sub_status.lower() != "active":
         reasons.append(f"$90/mo Care Plan subscription is '{sub_status}' (must be 'active').")
+    if dispute_status.lower() != "none":
+        reasons.append(f"Open dispute/chargeback detected ('{dispute_status}').")
+    if setup_gross < MIN_SETUP_FLOOR and not wade_discount_approved:
+        reasons.append(f"Setup gross ${setup_gross} violates $1,500.00 floor without --wade-discount-approved.")
     return (len(reasons) == 0, reasons)
 
 
@@ -103,29 +126,45 @@ def run_self_tests() -> None:
     assert res["retainer_annual_sde_usd"] == "1037.52"
     assert res["by_tier"]["growth"]["ach_savings_per_close"] == "48.60"
     assert res["week1_4_three_client_case"]["ach_fee_savings_usd"] == "131.30"
-    ok1, _ = check_cutover_gate("processing", "active")
-    ok2, _ = check_cutover_gate("settled", "incomplete")
-    ok3, _ = check_cutover_gate("settled", "active")
-    assert not ok1 and not ok2 and ok3
+    assert not check_cutover_gate("processing", "active")[0]
+    assert not check_cutover_gate("settled", "incomplete")[0]
+    assert not check_cutover_gate("settled", "active", deposit_status="returned")[0]
+    assert not check_cutover_gate("settled", "active", dispute_status="open")[0]
+    assert not check_cutover_gate("settled", "active", setup_gross=Decimal("1200.00"))[0]
+    assert check_cutover_gate("settled", "active", setup_gross=Decimal("1200.00"), wade_discount_approved=True)[0]
+    assert check_cutover_gate("settled", "active")[0]
+    assert chargeback_shock()["operating_cash_after_shock"] == "-664.42"
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Happel Digital Week 1-4 Cashflow Stress-Test & DNS Cutover Gate")
-    parser.add_argument("--self-test", action="store_true", help="Run deterministic assertions")
-    parser.add_argument("--check-cutover", action="store_true", help="Verify DNS cutover payment gate")
-    parser.add_argument("--balance-status", default="processing", help="Final 50% payment status (settled|processing|unpaid)")
-    parser.add_argument("--sub-status", default="incomplete", help="$90/mo Stripe subscription status (active|incomplete|missing)")
+    parser = argparse.ArgumentParser(description="Happel Digital Hardened Week 1-4 Cashflow & 5-Gate DNS Cutover")
+    parser.add_argument("--self-test", action="store_true")
+    parser.add_argument("--shock-test", action="store_true")
+    parser.add_argument("--check-cutover", action="store_true")
+    parser.add_argument("--deposit-status", default="settled")
+    parser.add_argument("--balance-status", default="processing")
+    parser.add_argument("--sub-status", default="incomplete")
+    parser.add_argument("--dispute-status", default="none")
+    parser.add_argument("--setup-gross", default="2000.00")
+    parser.add_argument("--wade-discount-approved", action="store_true")
     args = parser.parse_args()
 
     if args.self_test:
         run_self_tests()
-        print("SELF-TEST PASS: all Decimal cashflow and DNS cutover gate assertions passed.")
+        print("SELF-TEST PASS: all Decimal cashflow, chargeback shock, and 5-gate DNS cutover assertions passed.")
+        return 0
+
+    if args.shock_test:
+        print(json.dumps(chargeback_shock(Decimal(args.setup_gross)), indent=2))
         return 0
 
     if args.check_cutover:
-        ok, reasons = check_cutover_gate(args.balance_status, args.sub_status)
+        ok, reasons = check_cutover_gate(
+            args.balance_status, args.sub_status, args.deposit_status,
+            args.dispute_status, Decimal(args.setup_gross), args.wade_discount_approved,
+        )
         if ok:
-            print("CUTOVER GATE PASS: final 50% settled + $90/mo Care Plan active.")
+            print("CUTOVER GATE PASS: deposit + balance settled, $90/mo Care Plan active, zero disputes, floor verified.")
             return 0
         print("CUTOVER GATE BLOCKED:")
         for r in reasons:

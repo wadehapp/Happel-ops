@@ -1,0 +1,9 @@
+Vendor: OpenAI (noreply@tm.openai.com)
+Gmail Message ID: 1a2aec24d9ee6598
+Date Paid: 2026-12-25 14:51:38 EST (2026-12-25T19:51:38Z)
+Organization: Personal (org-hmjxyjXgHxUYdu5T8o0lLW7Q)
+Item: OpenAI API credit balance funding
+Payment Method: Card ending 8445
+Amount Paid: USD $10.00
+Logged ARTEX Bot Astra Usage to Date: 7 calls, $1.13 estimated (~$8.87 remaining)
+Ledger Status: Archived only; pending Wade confirmation on business vs personal allocation before logging to expense_ledger.csv.

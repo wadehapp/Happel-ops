@@ -1,0 +1,24 @@
+{
+  "last_checked_at": "2026-12-25T18:54:00-05:00",
+  "signed_in": true,
+  "account": "Dan Buccan",
+  "prospect_replies_seen": [],
+  "notes": "Hourly check ~6:54 PM ET. Signed in (Messenger loaded; prior checks identified the profile menu as Dan Buccan). Visible Messenger chat list still the same 13 rows, all timestamped 2y, none matching Happel Digital prospects. Marketplace row still shows '2 new messages' dated 2y. Message Requests and Spam could not be listed: opening /messages/requests/ and /messages/filtered/ showed the main chat list with the PIN restore dialog ('Enter your PIN to restore your chats'). PIN was not entered. Encrypted chats show unrestored placeholders. No messages sent. Accounts Center and profile were not edited.",
+  "visible_inbox_names": [
+    "Marketplace",
+    "Facebook user",
+    "Warren Serink",
+    "Izorue Charles",
+    "Dustin Deckard",
+    "López Carolina",
+    "Michael Horton",
+    "Albert Norman",
+    "Izaura Williams",
+    "God'sgoodness Elias",
+    "Facebook user",
+    "Dan Dan",
+    "Leonel Ramirez"
+  ],
+  "message_requests_visible": false,
+  "pin_dialog_blocked_requests": true
+}

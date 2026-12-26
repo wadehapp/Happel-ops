@@ -1,0 +1,16 @@
+{
+  "slug": "gr-jennys-nails-spa",
+  "status": "visually_vetted_fb",
+  "tier": "REAL_HERO_AND_ATMOSPHERE",
+  "vetted_fb_files": [
+    "photo-01-8167392a.jpg",
+    "photo-02-ac7b0a1c.jpg"
+  ],
+  "resolved_slots": {
+    "hero": "photo-02-ac7b0a1c.jpg",
+    "atmosphere": "photo-01-8167392a.jpg"
+  },
+  "og_image": "og-image.jpg",
+  "og_image_source": "real_fb_hero",
+  "notes": "Real wide modern salon interior hero and manicure stations atmosphere. Rejected Christmas Holiday Hours flyer. Keep AI craft.jpg fallback."
+}

@@ -1,1 +1,2 @@
-month,venture,gross_revenue,recurring_revenue,recurring_pct,cogs,gross_profit,gross_margin_pct,operating_expenses,net_operating_income,verified_addbacks,sde,sde_margin_pct,top_client_share_pct,concentration_flag,reconciled_pct,audit_status
+month,venture,gross_revenue,unearned_advances,recurring_revenue,recurring_pct,cogs,gross_profit,gross_margin_pct,operating_expenses,net_operating_income,verified_addbacks,sde,sde_margin_pct,top_client_share_pct,concentration_flag,reconciled_pct,audit_status
+2026-12,shared_ops,0.00,0.00,0.00,0.00,0.00,0.00,0.00,15.76,-15.76,0.00,-15.76,0.00,0.00,OK,0.00,INCOMPLETE

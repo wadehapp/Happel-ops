@@ -1,458 +1,364 @@
-# Monday, Dec 28, 2026 Launch Queue — Happel Digital
+# Monday, Dec 28, 2026 Launch Queue: Happel Digital
 
-**Prepared:** Thursday, Dec 24, 2026  
-**Owner:** Sales & Outreach  
-**Status:** Plan only. **Zero sends.** Wade clicks Send on every message.  
-**Sources checked:** `/workspace/operations/pipeline/leads.csv`, `/workspace/operations/pipeline/fb_touch1_readiness.md`, `/workspace/operations/sprint1-outreach-drafts.md`, `/workspace/operations/sprint2-outreach-drafts.md`, playbook Section 11.
+**Refreshed:** Friday, Dec 25, 2026 (ET)
+**Owner:** Sales & Outreach
+**Status:** Plan only. **Zero sends.** Wade approves and personally sends every external message.
+**Source of QA Truth:** `/workspace/operations/qa-screenshots/demo_qa_audit_report.md` (`14/17 PASS` | `3 BLOCKED`)
+**Pipeline Source:** `/workspace/operations/pipeline/leads.csv`
 
-Facebook Agent's Sprint 2 Top 10 audit (appended to `/workspace/operations/pipeline/fb_touch1_readiness.md`) is now merged into `leads.csv`.
+### Monday Canonical Outreach Inventory
 
-**Domain checks (curl, Dec 24, 2026):**
-- `cutzunique.com` (listed on `gr-uniquecutz-barbershop`'s FB page): DNS resolves (`198.18.128.174`). HTTP returns an empty reply; HTTPS fails the TLS handshake (`unexpected eof`). curl status **000**. **Unreachable/broken — not a live modern website.** Recorded `website_status=weak`, `current_website=https://cutzunique.com`.
-- `forestnailsspa.com` (listed on `dfw-forest-nails-spa`'s FB page): DNS resolves (`198.18.128.176`). HTTP returns an empty reply; HTTPS fails the TLS handshake (`unexpected eof`). curl status **000**. **Unreachable/broken — not a live modern website.** Recorded `website_status=weak`, `current_website=https://forestnailsspa.com`.
+- **QA PASS (14/17, eligible for Monday Dec 28 routing):**
+  - Active-Page FB DM Batch 1 (9:30 AM ET, 4 leads): `gr-taqueria-san-jose`, `gr-touch-nails-spa`, `gr-broadway-bar-grill`, `gr-uniquecutz-barbershop`
+  - Active-Page FB DM Batch 2 (1:30 PM ET, 4 leads): `gr-taquero-mucho`, `gr-jennys-nails-spa`, `dfw-taqueria-el-aguila-real`, `gr-serenity-nails-spa`
+  - Non-FB Gmail + Phone Track (Midday & 2:00 PM ET, 6 leads): `dfw-dream-cut-barber-shop`, `gr-fabulous-nails`, `gr-lush-nail-bar`, `dfw-los-portales-taqueria`, `gr-jv-nails-spa`, `gr-dvine-nails-downtown`
+- **QA BLOCKED (3/17, zero sample-site sends until Published + Marketing Bot Visual QA PASS):**
+  - `gr-sandys-donuts` (legacy Netlify host)
+  - `dfw-rayos-taqueria` (legacy Netlify host)
+  - `dfw-forest-nails-spa` (private Grok Bot login wall, needs Wade Public toggle)
 
-Neither flagged domain is a live modern website, so neither lead is disqualified on website grounds.
+Dallas market inclusion is approved alongside Grand Rapids. Individual sends still require Wade.
 
----
-
-## 1. Execution Rules & Safety Guardrails
-
-- **Strict human-in-the-loop:** Wade clicks Send on every message. No bot sends a DM, email, text, or call.
-- **Facebook warm-up cap:** **6–8 FB DMs/day max**, spaced **3–5 minutes** apart, starting **9:30 AM EST**.
-- **Mandatory QA gate:** No custom sample site goes out until it is **Public** AND passes **Marketing Bot's real visual desktop + mobile screenshot QA**. Never clear a site on HTTP 200 alone.
-- **Pricing guardrail:** Starter **$1,500** one-time (hard floor **$1,500**), Growth **$2,000** one-time, Flagship **$2,500** one-time, each paired with the **$90/mo** Hosting & Care Plan on every build. Never discount **$90/mo**. Quote **only after** the prospect replies. Dedicated ARTEX Data / Happel Digital business Stripe/banking only.
-- **Version B copy standard:** Never say "quick demo". State "I build websites for local businesses here in [City]" (or "I'm a student over at SMU and I build websites for local businesses" for Dallas), name one verified gap, introduce the link as "a free sample website for [Business] with your [services/menu], hours, reviews, and a tap-to-call button", and close by asking them to flag anything off and offering a 5–10 min call next week to put it live on their own domain.
-
-**Public-access check before Day 1:** `leads.csv` notes for `gr-jennys-nails-spa`, `gr-jv-nails-spa`, and `gr-broadway-bar-grill` still say the sample site is **"currently Private to Grok Bot sign-in—switch to Public before outbound."** Sprint 1 drafts say visual desktop + mobile screenshot QA passed for those three. A curl from this box on Dec 24 returned HTTP 200 and the business page title, with no sign-in text, but that does **not** clear the Public gate by itself. Confirm each of those three is Public before Wade sends.
+**DNS Proxy Verification Note:** Box `curl` checks on `cutzunique.com`, `serenitynailsnorthland.com`, and `forestnailsspa.com` resolved to `198.18.0.0/15` proxy space and returned status `000`. A failed box connection test does not prove a domain is offline; outreach copy uses safe, verified wording ("I had trouble opening the website listed on your page") rather than asserting the site is dead.
 
 ---
 
-## 2. Day 1 — Monday, Dec 28, 2026 (9:30 AM EST) · 7 FB DMs
+## 1. Monday Dec 28 Override: Same-Day Close Cadence & Guardrails
 
-Verified count: **7** leads have both a live sample-site URL (`demo_status=live`) and a verified DM-enabled `m.me/` URL.
+All times ET. Respect each prospect's local business hours.
 
-- If Wade says **yes** to Dallas: **7** DMs.
-- If Wade says **no** to Dallas: **6** GR DMs.
-- Both counts are inside the 6–8/day cap.
+- **09:30 AM ET (Batch 1 FB DMs):** Wade sends up to 4 eligible active-Page Facebook DMs, spaced 3 to 5 minutes apart.
+- **Midday (Gmail Touch 2 & Non-FB Track):** Wade sends eligible Gmail touches from `wadehapp10@gmail.com` to verified addresses for morning nonresponders and dormant-Page QA-PASS leads. Check Sent and all inbound channels immediately before each contact. Preserve all lead-specific exclusions, including **no cold email to `gr-touch-nails-spa`**.
+- **01:30 PM ET (Batch 2 FB DMs):** Wade sends up to 4 additional eligible active-Page Facebook DMs (8 cold Page DMs/day hard cap), maintaining at least 90 minutes between batches.
+- **02:00 PM ET Onward (Direct Phone Calls):** Wade personally calls eligible morning nonresponders and phone-first QA-PASS leads with verified numbers. Use SMS only where permitted and appropriate.
+- **Stop Rules:** Stop scheduled outreach immediately on any human reply, opt-out, or explicit refusal. Any Facebook friction triggers an immediate 24-hour stop. Log every completed touch immediately to `leads.csv` (`stage=outreach_sent`, UTC `last_contacted_at`).
+- **Pricing Guardrail:** Starter **$1,500** one-time (hard floor **$1,500**), Growth **$2,000** one-time, Flagship **$2,500** one-time, strictly 50/50 setup billing, paired with the separate **$90/mo** Hosting & Care Plan starting on launch day only. Never discount **$90/mo**. Quote only after a human reply or live phone pickup.
+- **Monday Version B Copy Rules:** Never say "quick demo" or ask for "next week" by default. Never invent a personal visit, booking attempt, or preference. Never promise a menu, prices, or booking features that the Stage 1 sample does not contain. Zero em dashes or en dashes.
+- **Pre-Send Public Gate:** Confirm signed-out Public access on all 14 `.apps.grok.bot` URLs before Wade clicks Send.
 
-Spacing below is 5 minutes.
-
-| Slot (EST) | lead_id | Business | Messenger | Sample site | QA / gate |
-|---|---|---|---|---|---|
-| 9:30 AM | `gr-taqueria-san-jose` | Taqueria San Jose | https://m.me/61553746714197 | https://taqueria-san-jose-demo.netlify.app | `demo_status=live`. Use the reopened page, not the dormant 2020 page. |
-| 9:35 AM | `gr-sandys-donuts` | Sandy's Donuts | https://m.me/SandysDonutsGR | https://sandys-donuts-demo.netlify.app | `demo_status=live`. 2040 Leonard St NW, (616) 453-4259, 4.7★ / 963 reviews. |
-| 9:40 AM | `gr-jennys-nails-spa` | Jenny's Nails & Spa | https://m.me/jennynailsspa14 | https://nails-and-spa.apps.grok.bot | Visual QA passed per Sprint 1. **Confirm Public** — CSV still notes Private. |
-| 9:45 AM | `gr-jv-nails-spa` | JV Nails & Spa | https://m.me/jvnailsandspa | https://jv-nails-spa.apps.grok.bot | Visual QA passed per Sprint 1. **Confirm Public** — CSV still notes Private. |
-| 9:50 AM | `gr-broadway-bar-grill` | Broadway Bar & Grill | https://m.me/100049803764180 | https://broadway-bar.apps.grok.bot | Visual QA passed per Sprint 1. **Confirm Public** — CSV still notes Private. |
-| 9:55 AM | `gr-touch-nails-spa` | Touch Nails & Spa | https://m.me/GRTOUCHNAILS | https://touch-nails-spa-demo.netlify.app | `demo_status=live`. **FB DM channel switch.** Wade emailed May 20 & May 22, 2026 with no reply. Do **not** send Email #3 cold. |
-| 10:00 AM | `dfw-rayos-taqueria` | Rayo's Taqueria | https://m.me/RayosTaqueria | https://rayos-taqueria-demo.netlify.app | `demo_status=live`. **Dallas SMU angle.** Hold this slot until Wade's yes/no on Dallas inclusion. |
-
-### 9:30 AM — `gr-taqueria-san-jose` — Taqueria San Jose
-
-- Messenger: https://m.me/61553746714197
-- Sample site: https://taqueria-san-jose-demo.netlify.app
-- Address: 1338 S Division Ave, Grand Rapids, MI 49507
-- Phone: (616) 284-2297 / (616) 805-3370
-
-```
-Hey Juan & Gaby — I'm Wade, I build websites for local businesses here in Grand Rapids. I saw you reopened on Division with over 300 great reviews, went to look up your menu and hours online, and noticed you didn't have a website yet, so I built a free sample website for Taqueria San Jose with your menu, hours, reviews, and a tap-to-call button so you can see what one could look like: https://taqueria-san-jose-demo.netlify.app
-
-Did I get your hours right? If you want it on your own domain, I have 5 minutes today or tomorrow.
-— Wade
-```
-
-### 9:35 AM — `gr-sandys-donuts` — Sandy's Donuts
-
-- Messenger: https://m.me/SandysDonutsGR
-- Sample site: https://sandys-donuts-demo.netlify.app
-- Address: 2040 Leonard St NW, Grand Rapids, MI 49504
-- Phone: (616) 453-4259
-
-```
-Hey Sandy's Donuts team — I'm Wade, I build websites for local businesses here in Grand Rapids. I went to look up your menu and morning hours online and saw you didn't have a website up yet, so I built a free sample website for Sandy's Donuts with your menu, hours, reviews, and a tap-to-call button so you can see what one could look like: https://sandys-donuts-demo.netlify.app
-
-Did I get your hours right? If you want it on your own domain, I have 5 minutes today or tomorrow.
-— Wade
-```
-
-### 9:40 AM — `gr-jennys-nails-spa` — Jenny's Nails & Spa
-
-- Messenger: https://m.me/jennynailsspa14
-- Sample site: https://nails-and-spa.apps.grok.bot
-- Email on file (Touch 2 only, if no reply): Jennynailsspa14@yahoo.com
-- Source draft is the Sprint 1 email body. Same Version B text, sent as the FB DM.
-
-```
-Hi Jenny's Nails team,
-
-I'm Wade — I build websites for local businesses here in Grand Rapids. I went to look up your services and book a nail appointment online after seeing your 217 great Google reviews on 28th St and noticed you didn't have a website yet, so I built a free sample website for Jenny's Nails & Spa with your services, hours, reviews, and a tap-to-call button so you can see what one could look like: https://nails-and-spa.apps.grok.bot
-
-Did I get your hours right? If you want it on your own domain, I have 5 minutes today or tomorrow.
-
-— Wade
-```
-
-### 9:45 AM — `gr-jv-nails-spa` — JV Nails & Spa
-
-- Messenger: https://m.me/jvnailsandspa
-- Sample site: https://jv-nails-spa.apps.grok.bot
-- Owner on file: Thanh Nguyen (Principal)
-- Source draft is the Sprint 1 phone/text follow-up. Same Version B text, sent as the FB DM.
-
-```
-Hi Thanh — I'm Wade, I build websites for local businesses here in Grand Rapids. I tried to check services and book a nail appointment online at JV Nails, and your Google website link (jvnailsandspa.business.site) went straight to a broken 404 page, so I built a free sample website for JV Nails & Spa with your services, hours, reviews, and a tap-to-call button so you can see what a working one could look like: https://jv-nails-spa.apps.grok.bot
-
-Did I get your hours right? If you want it on your own domain, I have 5 minutes today or tomorrow.
-— Wade
-```
-
-### 9:50 AM — `gr-broadway-bar-grill` — Broadway Bar & Grill
-
-- Messenger: https://m.me/100049803764180
-- Sample site: https://broadway-bar.apps.grok.bot
-
-```
-Hey Broadway Bar team — I'm Wade, I build websites for local businesses here in Grand Rapids. Big fan of a 33-year West Side staple; I went to look up your menu and hours online and noticed thebroadwaybar.net wasn't loading, so I built a free sample website for Broadway Bar with your hours, reviews, and a tap-to-call button so you can see what a new one could look like: https://broadway-bar.apps.grok.bot
-
-Did I get your hours right? If you want it on your own domain, I have 5 minutes today or tomorrow.
-— Wade
-```
-
-### 9:55 AM — `gr-touch-nails-spa` — Touch Nails & Spa
-
-- Messenger: https://m.me/GRTOUCHNAILS
-- Sample site: https://touch-nails-spa-demo.netlify.app
-- IG on file: @touchnailsandspagr
-- **Channel switch:** emailed May 20 and May 22, 2026, no reply. Do not send Email #3 cold. Use this FB DM.
-
-```
-Hey Touch Nails team — I'm Wade, I build websites for local businesses here in Grand Rapids. I saw your 800+ Google reviews in Knapp's Corner, went to look up your services and book a nail appointment online, and noticed you didn't have a website yet, so I built a free sample website for Touch Nails & Spa with your services, hours, reviews, and a tap-to-call button so you can see what one could look like: https://touch-nails-spa-demo.netlify.app
-
-Did I get your hours right? If you want it on your own domain, I have 5 minutes today or tomorrow.
-— Wade
-```
-
-### 10:00 AM — `dfw-rayos-taqueria` — Rayo's Taqueria
-
-- Messenger: https://m.me/RayosTaqueria
-- Sample site: https://rayos-taqueria-demo.netlify.app
-- Address: 11411 E NW Hwy Ste 230, Dallas, TX 75218
-- Phone: (469) 399-0472
-- **Gate:** Wade's final yes/no on Dallas inclusion. Skip this slot if no.
-- Source draft is the Sprint 1 phone/text follow-up. Kept verbatim.
-
-```
-Hey, I'm Wade — I'm a student over at SMU and I build websites for local businesses. I saw Rayo's great reviews on Northwest Hwy, went to look up your menu and hours online, and noticed you didn't have a website yet, so I built a free sample website for Rayo's Taqueria with your menu, hours, reviews, and a tap-to-call button so you can see what one could look like: https://rayos-taqueria-demo.netlify.app
-
-Did I get your hours right? If you want it on your own domain, I have 5 minutes today or tomorrow.
-— Wade
-```
+- **Monday FB DM A/B Test (Wade Approved Dec 25, 2026: 4 vs. 4 Split):**
+  - **Arm A (`ab_arm: inline_link`, 4 leads):** Version B plain-English copy with live `*.apps.grok.bot` link inline in Touch 1.
+  - **Arm B (`ab_arm: screenshot_first`, 4 leads):** Attach a crisp `390px` mobile hero screenshot (`/workspace/operations/qa-screenshots/<lead_id>/mobile-hero-390.png`, refreshed after Builder's real-photo rebuilds) with **zero cold URL in Message 1**, inviting a quick reply to send the live link (`Touch 1b` sends the live link immediately on any reply).
+  - **Time-of-Day Balance:** 2 Arm A + 2 Arm B in Batch 1 (`9:30 AM ET`) and 2 Arm A + 2 Arm B in Batch 2 (`1:30 PM ET`). Track `ab_arm` on every reply in `leads.csv`.
 
 ---
 
-### 2:00 PM EST — Same-Day Phone / Walk-In Escalation (Top 3 GR Shops)
+## 2. Day 1: Monday, Dec 28, 2026 (8 Active-Page FB DMs: 4 at 9:30 AM + 4 at 1:30 PM ET)
 
-Cold non-friend Facebook DMs frequently land in hidden Message Requests. For our top 3 Grand Rapids shops, do **not** wait 5–7 days for Touch 3 — if there is no reply by 2:00 PM EST Monday, place a 20-second call or drop in:
+### Batch 1: 9:30 AM to 9:45 AM ET (4 Active-Page Grand Rapids P1 Leads)
 
-1. **Taqueria San Jose** — `(616) 284-2297` / `1338 S Division Ave` (ask for Juan or Gaby)
-2. **Sandy's Donuts** — `(616) 453-4259` / `2040 Leonard St NW`
-3. **Broadway Bar & Grill** — `(616) 454-0565` / `740 Broadway Ave NW`
+### 9:30 AM: `gr-taqueria-san-jose` (Taqueria San Jose, Grand Rapids, MI)
+- **A/B Arm:** `ab_arm: inline_link` (Arm A, Batch 1)
+- **Messenger:** https://m.me/61553746714197 (active reopened Page, 1K followers)
+- **Phone:** (616) 284-2297 | **Email:** none
+- **Sample Site (QA PASS):** https://taqueria-san-jose.apps.grok.bot
+- **Verified Gap:** No website listed on Google or Facebook.
 
-**20-Second Script:**
 ```
-Hey [Name], I'm Wade — local here in Grand Rapids. I sent a free sample website I put together for [Business] to your Facebook page this morning so you could see how your hours, menu, and tap-to-call button look online. Did you get a chance to see it, or can I text the link right to your phone?
+Hi Taqueria San Jose team, I'm Wade. I build websites for local businesses here in Grand Rapids.
+
+I saw your Division Ave shop has 312 Google reviews at 4.6 stars and no website listed yet, so I put together a free sample website for Taqueria San Jose with your hours, location, reviews, and a tap-to-call button:
+
+https://taqueria-san-jose.apps.grok.bot
+
+Did I get your hours right? If you'd like to talk about putting it on your own domain, I have five minutes today.
+
+Wade
 ```
+
+### 9:35 AM: `gr-touch-nails-spa` (Touch Nails & Spa, Grand Rapids, MI)
+- **A/B Arm:** `ab_arm: screenshot_first` (Arm B, Batch 1; zero cold URL in Touch 1)
+- **Attachment (Touch 1):** `/workspace/operations/qa-screenshots/gr-touch-nails-spa/mobile-hero-390.png` (`390px` mobile hero screenshot, refresh after Builder real-photo swap)
+- **Messenger:** https://m.me/GRTOUCHNAILS (active Page, DM enabled)
+- **Phone:** (616) 447-9613 | **Email Exclusion:** DO NOT COLD EMAIL (`touchnailandspa@gmail.com` emailed May 20 and May 22, 2026 with no reply; channel switch to FB DM only).
+- **Sample Site (QA PASS, send in Touch 1b on reply):** https://touch-nails-spa.apps.grok.bot
+- **Verified Gap:** 834 Google reviews (4.7 stars) on Celebration Dr with no standalone website.
+
+```
+Hi Touch Nails & Spa team, I'm Wade. I came across your Celebration Dr salon on Google.
+
+I build websites for local businesses here in Grand Rapids, and noticed you have 834 reviews at 4.7 stars without a standalone website yet, so I put together a free sample website for Touch Nails & Spa with your service categories, hours, reviews, and a tap-to-call button (attached a quick mobile screenshot).
+
+Want me to send over the live link so you can tap through it?
+
+Wade
+```
+- **Touch 1b (Send Immediately on Reply):** "Here is the live link: https://touch-nails-spa.apps.grok.bot  Did I get your hours right? If you'd like to talk about putting it on your own domain, I have five minutes today." 
+
+### 9:40 AM: `gr-broadway-bar-grill` (Broadway Bar & Grill, Grand Rapids, MI)
+- **A/B Arm:** `ab_arm: inline_link` (Arm A, Batch 1)
+- **Messenger:** https://m.me/100049803764180 (canonical active Page, DM enabled)
+- **Phone:** (616) 454-0565 | **Email:** none
+- **Sample Site (QA PASS):** https://broadway-bar.apps.grok.bot
+- **Verified Gap:** 553 Google reviews (4.5 stars) on Broadway Ave NW; listed domain `thebroadwaybar.net` did not load.
+
+```
+Hi Broadway Bar & Grill, I'm Wade, a website builder here in Grand Rapids.
+
+I noticed your Broadway Ave spot has 553 Google reviews and I had trouble opening the website listed on your page, so I put together a free sample website for Broadway Bar & Grill with your hours, location, reviews, and a tap-to-call button:
+
+https://broadway-bar.apps.grok.bot
+
+Did I get your hours right? If you'd like to talk about using your existing domain, I have five minutes today.
+
+Wade
+```
+
+### 9:45 AM: `gr-uniquecutz-barbershop` (UniqueCutz Barbershop, Grand Rapids, MI)
+- **A/B Arm:** `ab_arm: screenshot_first` (Arm B, Batch 1; zero cold URL in Touch 1)
+- **Attachment (Touch 1):** `/workspace/operations/qa-screenshots/gr-uniquecutz-barbershop/mobile-hero-390.png` (`390px` mobile hero screenshot, refresh after Builder real-photo swap)
+- **Messenger:** https://m.me/UniqueCutz12 (active Page, 1.2K followers, DM enabled)
+- **Phone:** (616) 808-5962 | **Email (Midday Touch 2 if no reply):** `carlosmartinez_616@yahoo.com`
+- **Sample Site (QA PASS, send in Touch 1b on reply):** https://uniquecutz-barbershop.apps.grok.bot
+- **Verified Gap:** 398 Google reviews (4.7 stars) on Burton St SW; `cutzunique.com` failed to load on check (use safe phrasing).
+
+```
+Hi UniqueCutz, I'm Wade. I noticed your Burton St shop has 398 Google reviews at 4.7 stars.
+
+I build websites for local businesses here in Grand Rapids and had trouble opening the website linked on your page, so I put together a free sample website for UniqueCutz Barbershop with your service categories, hours, reviews, and a tap-to-call button (attached a quick mobile screenshot).
+
+Want me to drop the live link here so you can check it out on your phone?
+
+Wade
+```
+- **Touch 1b (Send Immediately on Reply):** "Here is the live link: https://uniquecutz-barbershop.apps.grok.bot  Did I get your hours right? If you'd like to talk about using your existing domain, I have five minutes today." 
 
 ---
 
-## 3. Day 2 — Tuesday, Dec 29, 2026 (9:30 AM EST) · Held batch
+### Batch 2: 1:30 PM to 1:45 PM ET (4 Active-Page Grand Rapids & Dallas Leads, 90+ Min Gap)
 
-Cap: **6–8 FB DMs**. Every row below is **held**. Do not send until the unlock conditions are met and Wade approves.
-
-Sprint 2 Messenger links are now verified by Facebook Agent. FB audit is no longer the blocker. Every row below stays **held** until the sample site is Public and passes Marketing Bot visual desktop + mobile QA, and until Wade approves.
-
-`dfw-taqueria-pinocho` was removed from this FB DM queue (**NO_PAGE**) and moved to the Non-FB Track. Active `gr-vl-nail-spa` takes that 9:50 AM slot.
-
-| Slot (EST) | lead_id | Business | Messenger | Unlock |
-|---|---|---|---|---|
-| 9:30 AM | `gr-uniquecutz-barbershop` | UniqueCutz Barbershop | https://m.me/UniqueCutz12 | **ACTIVE_PAGE** (last post Nov 9, 2026). Sample site https://uniquecutz-barbershop.apps.grok.bot. [READY FOR WADE APPROVAL — VISUAL QA & PUBLIC CHECK PASSED / ZERO SENDS] |
-| 9:35 AM | `dfw-dream-cut-barber-shop` | The Dream Cut Barber Shop | https://m.me/thedreamcutbarbershop | **DORMANT_PAGE** since Oct 11, 2023 — pair with email `thedreamcut@gmail.com` / phone. Sample site https://dream-cut-barber-shop.apps.grok.bot. [READY FOR WADE APPROVAL — VISUAL QA & PUBLIC CHECK PASSED / ZERO SENDS]. Dallas yes/no also applies. |
-| 9:40 AM | `gr-taquero-mucho` | Taquero Mucho | https://m.me/taqueromuchogr | **ACTIVE_PAGE** (last post Nov 20). [HOLD — PENDING SAMPLE SITE + VISUAL QA] |
-| 9:45 AM | `gr-fabulous-nails` | Fabulous Nails | https://m.me/fabnailsgr | **DORMANT_PAGE** since May 29, 2021 — pair with email `fabnailsgr@gmail.com` / phone. [HOLD — PENDING SAMPLE SITE + VISUAL QA] |
-| 9:50 AM | `gr-vl-nail-spa` | V & L Nail Spa | https://m.me/100043020384851 | **ACTIVE_PAGE** — posted Dec 24, 2026. Promoted into the slot vacated by `dfw-taqueria-pinocho`. [HOLD — PENDING SAMPLE SITE + VISUAL QA] |
-| 9:55 AM | `gr-dvine-nails-downtown` | D'Vine Nails & Spa - Downtown | https://m.me/dvinenailspa.downtown | DM enabled. `demo_status=requested`, no sample-site URL yet. Builder live URL + Marketing Bot visual QA + Public. |
-| 10:00 AM | `gr-city-nail-bar` | City Nail Bar | https://m.me/100089477048204 | DM enabled. `demo_status=requested`, no sample-site URL yet. Builder live URL + Marketing Bot visual QA + Public. |
-| 10:05 AM | `gr-gladys-grille` | Gladys' Grille | https://m.me/Gladysgrille | DM enabled. `demo_status=requested`, no sample-site URL yet. Builder live URL + Marketing Bot visual QA + Public. |
-
-If any row is still locked Tuesday morning, do not fill the slot with an unverified lead. Send only unlocked rows, still within 6–8.
-
-### `gr-uniquecutz-barbershop` — UniqueCutz Barbershop
-
-[READY FOR WADE APPROVAL — VISUAL QA & PUBLIC CHECK PASSED / ZERO SENDS]
-
-- 144 Burton St SW, Grand Rapids, MI 49507 · (616) 808-5962
-- Sample site: https://uniquecutz-barbershop.apps.grok.bot (`demo_status=live`)
-- Rating: 4.7★ / 398 Google reviews (Builder's live Google Maps PlacesSearch; replaces BestProsInTown 4.8 / 196)
-- Hours: Mon–Sat 10 AM–8 PM, Sun 10 AM–5 PM
-- FB: **ACTIVE_PAGE** https://www.facebook.com/UniqueCutz12/ · Messenger: https://m.me/UniqueCutz12 · DM enabled · 1.2K followers · last post Nov 9, 2026 · WhatsApp button live
-- Email: `carlosmartinez_616@yahoo.com`
-- IG https://www.instagram.com/uniquecutzbarbershop/
-- Domain check: `cutzunique.com` curl status **000** (HTTP empty reply, HTTPS TLS failure). Unreachable/broken, not a live modern website.
+### 1:30 PM: `gr-taquero-mucho` (Taquero Mucho, Grand Rapids, MI)
+- **A/B Arm:** `ab_arm: screenshot_first` (Arm B, Batch 2; zero cold URL in Touch 1)
+- **Attachment (Touch 1):** `/workspace/operations/qa-screenshots/gr-taquero-mucho/mobile-hero-390.png` (`390px` mobile hero screenshot, refresh after Builder real-photo swap)
+- **Messenger:** https://m.me/taqueromuchogr (active Page, 1.3K followers, DM enabled)
+- **Phone:** (616) 600-5002 | **Email:** none
+- **Sample Site (QA PASS, send in Touch 1b on reply):** https://taquero-mucho.apps.grok.bot
+- **Verified Gap:** 223 Google reviews (4.7 stars) on Division Ave S with no standalone business website.
 
 ```
-Hey UniqueCutz team — I'm Wade, I build websites for local businesses here in Grand Rapids. I saw your 4.7 rating across 398 Google reviews, went to look up your cuts and book a haircut online, and noticed you didn't have a website up yet, so I built a free sample website for UniqueCutz Barbershop with your services, hours, reviews, and a tap-to-call button so you can see what one could look like: https://uniquecutz-barbershop.apps.grok.bot
+Hi Taquero Mucho, Wade here. I came across your Division Ave location on Google.
 
-Take a quick look and let me know if anything's off — if you like where it's headed and have 5–10 minutes next week, I'd love to introduce myself and talk about putting it live on your own domain.
-— Wade
+I build websites for local businesses in Grand Rapids and saw you have 223 reviews at 4.7 stars without a standalone website yet, so I put together a free sample website for Taquero Mucho with your hours, location, reviews, and a tap-to-call button (attached a mobile screenshot).
+
+Want me to send over the live link so you can take a quick look?
+
+Wade
 ```
+- **Touch 1b (Send Immediately on Reply):** "Here is the live link: https://taquero-mucho.apps.grok.bot  Did I get your hours right? If you'd like to talk about putting it on your own domain, I have five minutes today." 
 
-### `dfw-dream-cut-barber-shop` — The Dream Cut Barber Shop
-
-[READY FOR WADE APPROVAL — VISUAL QA & PUBLIC CHECK PASSED / ZERO SENDS]
-
-- Sample site: https://dream-cut-barber-shop.apps.grok.bot (`demo_status=live`)
-
-- 6300 Samuell Blvd #110, Dallas, TX 75228 · (214) 242-8456 · alt phone (214) 702-3855
-- FB: **DORMANT_PAGE** https://www.facebook.com/thedreamcutbarbershop/ · Messenger: https://m.me/thedreamcutbarbershop · DM enabled but dormant since Oct 11, 2023. Pair FB DM with email/phone.
-- Email: `thedreamcut@gmail.com`
-
-```
-Hey Dream Cut team — I'm Wade — I'm a student over at SMU and I build websites for local businesses here in Dallas. I saw your 4.9 rating, went to look up your services and book a haircut online, and noticed the old business.site page is returning an error, so I built a free sample website for The Dream Cut Barber Shop with your services, hours, reviews, and a tap-to-call button so you can see what one could look like: https://dream-cut-barber-shop.apps.grok.bot
-
-Take a quick look and let me know if anything's off — if you like where it's headed and have 5–10 minutes next week, I'd love to introduce myself and talk about putting it live on your own domain.
-— Wade
-```
-
-### `gr-taquero-mucho` — Taquero Mucho
-
-[HOLD — SAMPLE SITE NOT BUILT YET / ZERO SENDS]
-
-- 3536 Division Ave S, Grand Rapids, MI 49548 · (616) 600-5002
-- FB: **ACTIVE_PAGE** https://www.facebook.com/taqueromuchogr/ · Messenger: https://m.me/taqueromuchogr · DM enabled · 1.3K followers · last post Nov 20
-- Email: none listed
-- IG https://www.instagram.com/taqueromuchogr/
+### 1:35 PM: `gr-jennys-nails-spa` (Jenny's Nails & Spa, Grand Rapids, MI)
+- **A/B Arm:** `ab_arm: inline_link` (Arm A, Batch 2)
+- **Messenger:** https://m.me/jennynailsspa14 (active Page, DM enabled)
+- **Phone:** (616) 259-7339 | **Email (Midday/Next-Day Touch 2 if no reply):** `Jennynailsspa14@yahoo.com`
+- **Sample Site (QA PASS):** https://nails-and-spa.apps.grok.bot
+- **Verified Gap:** 217 Google reviews (4.5 stars) on 28th St SE with no website listed.
 
 ```
-Hey Taquero Mucho team — I'm Wade, I build websites for local businesses here in Grand Rapids. I saw your 4.7 rating, went to look up your menu and hours online, and noticed the listing points to Instagram instead of a website, so I built a free sample website for Taquero Mucho with your menu, hours, reviews, and a tap-to-call button so you can see what one could look like: [INSERT_SAMPLE_SITE_URL]
+Hi Jenny's Nails & Spa, I'm Wade. I build websites for Grand Rapids businesses.
 
-Take a quick look and let me know if anything's off — if you like where it's headed and have 5–10 minutes next week, I'd love to introduce myself and talk about putting it live on your own domain.
-— Wade
+I noticed your 28th St salon has 217 Google reviews at 4.5 stars and no website listed yet, so I put together a free sample website for Jenny's Nails & Spa with your service categories, hours, reviews, and a tap-to-call button:
+
+https://nails-and-spa.apps.grok.bot
+
+Did I get your hours right? If you'd like to talk about putting it on your own domain, I have five minutes today.
+
+Wade
 ```
 
-### `gr-fabulous-nails` — Fabulous Nails
-
-[HOLD — SAMPLE SITE NOT BUILT YET / ZERO SENDS]
-
-- 3862 52nd St SE, Grand Rapids, MI 49512 · (616) 554-9600
-- FB: **DORMANT_PAGE** https://www.facebook.com/fabnailsgr · Messenger: https://m.me/fabnailsgr · DM enabled but dormant since May 29, 2021. Pair FB DM with email/phone.
-- Email: `fabnailsgr@gmail.com`
-- IG https://www.instagram.com/fabulousnailsgr/
+### 1:40 PM: `dfw-taqueria-el-aguila-real` (Taqueria El Aguila Real, Dallas, TX)
+- **A/B Arm:** `ab_arm: inline_link` (Arm A, Batch 2)
+- **Messenger:** https://m.me/100057238436642 (verified Dallas active Page, 1.1K followers, last post Dec 11, 2026)
+- **Phone:** (214) 613-6676 | **Email (Touch 2 if no reply):** `luzsandoval225@gmail.com`
+- **Sample Site (QA PASS):** https://aguila-real.apps.grok.bot
+- **Verified Gap:** 80 Google reviews (4.7 stars) on Schooldell Dr in Dallas with no website listed.
 
 ```
-Hey Fabulous Nails team — I'm Wade, I build websites for local businesses here in Grand Rapids. I saw your 4.7 rating, went to look up your services and book a nail appointment online, and noticed you didn't have a website up yet, so I built a free sample website for Fabulous Nails with your services, hours, reviews, and a tap-to-call button so you can see what one could look like: [INSERT_SAMPLE_SITE_URL]
+Hi Taqueria El Aguila Real team, I'm Wade. I'm a student over at SMU and I build websites for local businesses here in Dallas.
 
-Take a quick look and let me know if anything's off — if you like where it's headed and have 5–10 minutes next week, I'd love to introduce myself and talk about putting it live on your own domain.
-— Wade
+I noticed your Schooldell Dr location has 4.7 stars on Google and no website listed yet, so I put together a free sample website for Taqueria El Aguila Real with your hours, location, reviews, and a tap-to-call button:
+
+https://aguila-real.apps.grok.bot
+
+Did I get your hours right? If you'd like to talk about putting it on your own domain, I have five minutes today.
+
+Wade
 ```
 
-### `gr-vl-nail-spa` — V & L Nail Spa
-
-[HOLD — PENDING SAMPLE SITE + VISUAL QA]
-
-- 6809 Cascade Rd SE, Grand Rapids, MI 49546 · (616) 977-3666
-- Rating: 4.8★ (85 reviews)
-- FB: **ACTIVE_PAGE** canonical https://www.facebook.com/profile.php?id=100043020384851 · Messenger: https://m.me/100043020384851 · DM enabled · posted Dec 24, 2026 · 194 followers
-- Email: do **not** use `info@crystalnails.com` (listed on the page, domain mismatch). Not stored as `owner_email`.
-- Website: none owned. `vlnailspa.com` is a Hartford, CT salon.
-- No prior Version B draft on file. Template uses only the verified no-website gap.
+### 1:45 PM: `gr-serenity-nails-spa` (Serenity Nails & Spa, Grand Rapids, MI)
+- **A/B Arm:** `ab_arm: screenshot_first` (Arm B, Batch 2; zero cold URL in Touch 1)
+- **Attachment (Touch 1):** `/workspace/operations/qa-screenshots/gr-serenity-nails-spa/mobile-hero-390.png` (`390px` mobile hero screenshot, refresh after Builder real-photo swap)
+- **Messenger:** https://m.me/serenitynailsnorthland (active Page, 702 followers, DM enabled)
+- **Phone:** (616) 447-8822 | **Email (Touch 2 if no reply):** `serenitynailsnorthland@gmail.com`
+- **Sample Site (QA PASS, send in Touch 1b on reply):** https://serenity-nails.apps.grok.bot
+- **Verified Gap:** 103 Google reviews (4.7 stars) on Northland Dr NE; listed domain `serenitynailsnorthland.com` failed to load on check (use safe phrasing).
 
 ```
-Hey V & L Nail Spa team — I'm Wade, I build websites for local businesses here in Grand Rapids. I saw your 4.8 rating, went to look up your services and book a nail appointment online, and noticed you didn't have a website yet, so I built a free sample website for V & L Nail Spa with your services, hours, reviews, and a tap-to-call button so you can see what one could look like: [SAMPLE_SITE_URL]
+Hi Serenity Nails & Spa, I'm Wade. I noticed your Northland Dr salon has a 4.7-star Google rating across 103 reviews.
 
-Take a quick look and let me know if anything's off — if you like where it's headed and have 5–10 minutes next week, I'd love to introduce myself and talk about putting it live on your own domain.
-— Wade
+I build websites for local businesses in Grand Rapids and had trouble opening the website listed for your shop, so I put together a free sample website for Serenity Nails & Spa with your service categories, hours, reviews, and a tap-to-call button (attached a quick mobile screenshot).
+
+Want me to send over the live link so you can tap through it on your phone?
+
+Wade
 ```
-
-### `gr-dvine-nails-downtown` — D'Vine Nails & Spa - Downtown
-
-[HOLD — PENDING BUILDER LIVE URL + MARKETING BOT VISUAL QA]
-
-- 57 Monroe Center St NW, Grand Rapids, MI 49503 · (616) 341-9071
-- Messenger: https://m.me/dvinenailspa.downtown
-- No prior Version B draft on file. Template uses only the verified no-website gap.
-
-```
-Hey D'Vine Nails team — I'm Wade, I build websites for local businesses here in Grand Rapids. I went to look up your services and book a nail appointment online, and noticed you didn't have a website yet, so I built a free sample website for D'Vine Nails & Spa - Downtown with your services, hours, reviews, and a tap-to-call button so you can see what one could look like: [SAMPLE_SITE_URL]
-
-Take a quick look and let me know if anything's off — if you like where it's headed and have 5–10 minutes next week, I'd love to introduce myself and talk about putting it live on your own domain.
-— Wade
-```
-
-### `gr-city-nail-bar` — City Nail Bar
-
-[HOLD — PENDING BUILDER LIVE URL + MARKETING BOT VISUAL QA]
-
-- 20 Monroe Center St NE, Grand Rapids, MI 49503 · (616) 776-6000
-- Messenger: https://m.me/100089477048204
-- No prior Version B draft on file. Template uses only the verified no-website gap.
-
-```
-Hey City Nail Bar team — I'm Wade, I build websites for local businesses here in Grand Rapids. I went to look up your services and book a nail appointment online, and noticed you didn't have a website yet, so I built a free sample website for City Nail Bar with your services, hours, reviews, and a tap-to-call button so you can see what one could look like: [SAMPLE_SITE_URL]
-
-Take a quick look and let me know if anything's off — if you like where it's headed and have 5–10 minutes next week, I'd love to introduce myself and talk about putting it live on your own domain.
-— Wade
-```
-
-### `gr-gladys-grille` — Gladys' Grille
-
-[HOLD — PENDING BUILDER LIVE URL + MARKETING BOT VISUAL QA]
-
-- 1167 Madison Ave SE, Grand Rapids, MI 49507 · (616) 988-8629
-- Messenger: https://m.me/Gladysgrille
-- No prior Version B draft on file. Template uses only the verified no-website gap.
-
-```
-Hey Gladys' Grille team — I'm Wade, I build websites for local businesses here in Grand Rapids. I went to look up your menu and hours online, and noticed you didn't have a website yet, so I built a free sample website for Gladys' Grille with your menu, hours, reviews, and a tap-to-call button so you can see what one could look like: [SAMPLE_SITE_URL]
-
-Take a quick look and let me know if anything's off — if you like where it's headed and have 5–10 minutes next week, I'd love to introduce myself and talk about putting it live on your own domain.
-— Wade
-```
+- **Touch 1b (Send Immediately on Reply):** "Here is the live link: https://serenity-nails.apps.grok.bot  Did I get your hours right? If you'd like to talk about using your existing domain, I have five minutes today." 
 
 ---
 
-## 4. Non-FB Track — Gmail & Phone/Walk-In Fallback
+### 2:00 PM ET: Same-Day Phone / Walk-In Escalation (Morning Nonresponders + Phone-First QA-PASS Leads)
 
-### DM-disabled leads (skip Touch 1 FB DM)
+Respect each prospect's local business hours (Dallas is CT, 1 hour behind ET; 2:00 PM ET = 1:00 PM CT). Stop immediately if they already replied on Messenger or Gmail.
 
-#### `gr-southwest-auto-service` — Southwest Auto Service and Auto Wash
+- **Morning FB Nonresponders to Call First:** `gr-taqueria-san-jose` `(616) 284-2297`, `gr-broadway-bar-grill` `(616) 454-0565`, `gr-uniquecutz-barbershop` `(616) 808-5962`, `gr-touch-nails-spa` `(616) 447-9613`.
+- **Phone-First QA-PASS Leads (FB DM Deferred to Day 2):** `gr-jv-nails-spa` `(616) 447-1499` (Thanh Nguyen), `gr-dvine-nails-downtown` `(616) 341-9071` (57 Monroe Center St NW, downtown walk-in eligible).
+- **20-Second Opener (from `monday_5min_close_script.md`):**
+  "Hi, is the owner available? This is Wade, I'm local here in [Grand Rapids / Dallas at SMU]. I made a free sample website for [Business] and sent the link to your [Facebook page / email]. Did you get a chance to see it?"
 
-- Address: 1234 36th St SW, Wyoming, MI 49509
-- Phone: (616) 532-6615
-- Email: sws@swautoservice.com
-- FB: https://www.facebook.com/swautoservice — DM disabled (Contact us only)
-- Website: https://swautoservice.com/ — live dated static site (`website_status=weak`). Use the **mobile upgrade** angle, not a no-website pitch.
-- Track: **Gmail**, then phone fallback. No sample site is built yet, so do not attach a sample-site URL.
-- Draft below is the Sprint 1 email, verbatim.
+---
 
-**Subject:** Quick mobile website idea for Southwest Auto
+## 3. Day 2 & QA-BLOCKED Hold Queue (Tuesday, Dec 29, 2026+)
+
+### Day 2 Eligible FB DM Queue (QA PASS, Deferred to Respect Day 1 8-DM Cap)
+- `gr-jv-nails-spa` (`https://jv-nails-spa.apps.grok.bot`, `https://m.me/jvnailsandspa`)
+- `gr-dvine-nails-downtown` (`https://dvine-nails.apps.grok.bot`, `https://m.me/dvinenailspa.downtown`)
+- Any Monday Gmail/Phone nonresponders from Section 4 whose Facebook Pages are DM-enabled.
+
+### QA-BLOCKED Holds (3/17: Zero Sample-Site Sends Until Published + Visual QA PASS)
+- `gr-sandys-donuts`: Legacy `sandys-donuts-demo.netlify.app` (FAIL: legacy host, unverified prices, leaked gmail, missing visual QA PNGs). Needs Wade Publish click on `.apps.grok.bot` rebuild + Marketing Bot visual QA PASS.
+- `dfw-rayos-taqueria`: Legacy `rayos-taqueria-demo.netlify.app` (FAIL: legacy host, stock photos, unverified prices, missing visual QA PNGs). Needs Wade Publish click on `.apps.grok.bot` rebuild + Marketing Bot visual QA PASS.
+- `dfw-forest-nails-spa`: `https://forest-nails.apps.grok.bot` (FAIL: private Grok Bot login wall, 0 visible `tel:` links, missing visual QA PNGs). Needs Wade Public toggle + Marketing Bot visual QA PASS.
+
+---
+
+## 4. Non-FB Track (Midday Gmail + 2:00 PM Phone) for Remaining 6 QA-PASS Leads
+
+These 6 QA-PASS leads either have dormant/tiny Facebook Pages or are deferred from Monday's 8-DM Facebook cap. Send Gmail touches at **Midday ET** from `wadehapp10@gmail.com` after checking Sent, and follow up by phone starting **2:00 PM ET (1:00 PM CT for Dallas)**.
+
+### 4.1 `dfw-dream-cut-barber-shop` (The Dream Cut Barber Shop, Dallas, TX)
+- **Channel:** Gmail Midday + Phone 2:00 PM ET / 1:00 PM CT (FB Page dormant since Oct 2023)
+- **To:** `thedreamcut@gmail.com` | **Phone:** (214) 242-8456 (alt `(214) 702-3855`)
+- **Sample Site (QA PASS):** https://dream-cut-barber-shop.apps.grok.bot
+- **Verified Gap:** 289 Google reviews (4.9 stars); `the-dream-cut.business.site` returns HTTP 404.
 
 ```
-Hi Southwest Auto team,
+Subject: Free sample website for The Dream Cut Barber Shop
 
-I'm Wade Happel — I build websites for local businesses here in the Grand Rapids area. I saw your 4.7 stars on Google (and 5.0 on CARFAX), went to see how easy it is to request a bay time on `swautoservice.com` from my phone, and noticed it's pretty tough to navigate or tap to call on mobile.
+Hi The Dream Cut team,
 
-I'd be glad to build a free sample mobile website for Southwest Auto with your services, reviews, and tap-to-call booking so you can see what an updated version could look like. If that sounds useful and you have 5–10 minutes next week, I'd love to introduce myself and talk through what we could put together.
+I'm Wade, a student over at SMU, and I build websites for local businesses here in Dallas. I saw your Samuell Blvd shop has 289 Google reviews at 4.9 stars and your old Google business.site link returns a 404 page, so I put together a free sample website for The Dream Cut Barber Shop with your service categories, hours, reviews, and a tap-to-call button:
 
-Best,
+https://dream-cut-barber-shop.apps.grok.bot
+
+Did I get your hours right? If you'd like to talk about putting it on your own domain, I have five minutes today.
+
 Wade Happel
-Happel Digital
+Happel Digital (ARTEX Data)
 ```
 
-**20-second phone script:**
+### 4.2 `gr-fabulous-nails` (Fabulous Nails, Grand Rapids, MI)
+- **Channel:** Gmail Midday + Phone 2:00 PM ET (FB Page dormant since May 2021)
+- **To:** `fabnailsgr@gmail.com` | **Phone:** (616) 554-9600
+- **Sample Site (QA PASS):** https://fabulous-nails.apps.grok.bot
+- **Verified Gap:** 123 Google reviews (4.7 stars) on 52nd St SE with no website listed.
 
 ```
-Hi, this is Wade. I build websites for local businesses here in Grand Rapids. I looked at swautoservice.com on my phone and it's tough to navigate or tap to call. I'd be glad to build a free sample mobile website for Southwest Auto so you can see an updated version. If you have 5–10 minutes next week, I'd love to introduce myself. Is there a better time?
-```
+Subject: Free sample website for Fabulous Nails
 
-#### `gr-alger-heights-barber` — Alger Heights Barber & Styling
+Hi Fabulous Nails team,
 
-- Address: 2422 Eastern Ave SE, Grand Rapids, MI 49507
-- Phone: (616) 243-2697
-- Email: none verified
-- FB: https://www.facebook.com/algerbarbershop — DM disabled (Contact us only)
-- Track: **Phone / walk-in**. No verified email and no FB DM.
-- No sample-site URL on file. Do not invent one.
+I'm Wade, and I build websites for local businesses here in Grand Rapids. I noticed your 52nd St salon has 123 Google reviews at 4.7 stars and no website listed yet, so I put together a free sample website for Fabulous Nails with your service categories, hours, reviews, and a tap-to-call button:
 
-**20-second phone / walk-in script:**
+https://fabulous-nails.apps.grok.bot
 
-```
-Hi, this is Wade. I build websites for local businesses here in Grand Rapids. I went to look up Alger Heights Barber online and didn't find a website. I'd be glad to put together a free sample website with your services, hours, reviews, and a tap-to-call button so you can see what one could look like. If you have 5–10 minutes next week, I'd love to introduce myself. Is now a bad time?
-```
+Did I get your hours right? If you'd like to talk about putting it on your own domain, I have five minutes today.
 
-
-### Sprint 2 NO_PAGE leads (skip FB DM → Phone / Walk-in)
-
-#### `dfw-taqueria-pinocho` — Taquería Pinocho
-
-- Moved out of the Day 2 FB DM queue.
-- Address: 118 S Carroll Ave, Dallas, TX 75226
-- Phone: (214) 823-4272
-- Email: none verified
-- FB: **NO_PAGE**. Listed URL `https://www.facebook.com/Taqueria-Pinocho-108179279223341/` is dead ("This content isn't available right now"). No official Page.
-- Track: **Phone / Walk-in**. Dallas yes/no still applies.
-- Copy caution: the Sprint 2 draft says "just the Facebook page." That page is dead, so do not use that line on a call or walk-in. Say there isn't a working website.
-- No sample site built yet. Do not invent a URL.
-
-**20-second phone / walk-in script:**
-
-```
-Hi, this is Wade. I'm a student over at SMU and I build websites for local businesses here in Dallas. I saw your 4.3 rating across more than 1,300 reviews and didn't find a working website. I'd be glad to put together a free sample website with your menu, hours, reviews, and a tap-to-call button so you can see what one could look like. If you have 5–10 minutes next week, I'd love to introduce myself. Is now a bad time?
-```
-
-#### `gr-jh-automotive` — J & H Automotive
-
-- Address: 969 Lake Dr SE, Grand Rapids, MI 49506
-- Phone: (616) 459-2712
-- Email: none verified
-- FB: **NO_PAGE**. `pages/j-h-automotive/159990330699422` is an unofficial Facebook place listing (0 followers, 2 check-ins, no Message button).
-- Track: **Phone / Walk-in**.
-- No sample site built yet. Do not invent a URL.
-
-**20-second phone / walk-in script:**
-
-```
-Hi, this is Wade. I build websites for local businesses here in Grand Rapids. I saw your 4.9 rating and didn't find a website for the Lake Drive shop. I'd be glad to put together a free sample website with your services, hours, reviews, and a tap-to-call button so you can see what one could look like. If you have 5–10 minutes next week, I'd love to introduce myself. Is now a bad time?
-```
-
-#### `dfw-el-trompo-loco` — El Trompo Loco
-
-- Address: 15130 Seagoville Rd, Dallas, TX 75253
-- Phone: (214) 414-4691
-- Email: none verified
-- FB: **NO_PAGE**. The listed URL redirected to a dormant 2013 Page at 4420 Worth St (`(214) 792-9008`), a different business. No official Page exists for 15130 Seagoville Rd.
-- Track: **Phone / Walk-in**. Skip FB DM. Dallas yes/no still applies.
-- Instagram on file: https://www.instagram.com/eltrompolocodallas/
-- No sample site built yet. Do not invent a URL.
-
-**20-second phone / walk-in script:**
-
-```
-Hi, this is Wade. I'm a student over at SMU and I build websites for local businesses here in Dallas. I went to look up El Trompo Loco online and didn't find a website. I'd be glad to put together a free sample website with your menu, hours, reviews, and a tap-to-call button so you can see what one could look like. If you have 5–10 minutes next week, I'd love to introduce myself. Is now a bad time?
-```
-
-### Other Sprint 2 pages audited, not in the Day 2 FB slots
-
-| lead_id | FB status | Messenger | Email | Note |
-|---|---|---|---|---|
-| `gr-lush-nail-bar` | DORMANT_PAGE since Nov 29, 2021 | https://m.me/100066659061931 | `info@lushnailbargr.com` | DM enabled, but quiet. Pair with email/phone. Not scheduled. |
-| `dfw-tacos-lola` | DORMANT_PAGE, 17 followers, 0 posts | https://m.me/100067847101148 | none on Page | DM enabled, empty page. Not scheduled. |
-| `dfw-forest-nails-spa` | DORMANT_PAGE since Feb 9, 2025 | https://m.me/100089451009011 | `forestnailsspa@gmail.com` | `forestnailsspa.com` curl status **000** — unreachable/broken, not a live modern website. Not scheduled. |
-
-### Staggered escalation for Day 1 FB DM non-responders
-
-From playbook Section 11, applied to this queue:
-
-- **Touch 2 — Day +3 / Thursday, Dec 31, 2026:** Gmail follow-up **only** for Day 1 non-responders with a verified email. That is `gr-jennys-nails-spa` (`Jennynailsspa14@yahoo.com`). **Exclude `gr-touch-nails-spa`** from cold email.
-- **Touch 3 — Day +5–7 / Monday, Jan 4, 2027:** Short 20-second phone call or SMS check-in for high-value non-responders. Do not contact anyone who already replied or opted out.
-
-**Jenny's Touch 2 email** (Sprint 1 draft, verbatim; send only if Monday FB DM got no reply, and only after Wade approves):
-
-**Subject:** Free sample website I built for Jenny's Nails & Spa
-
-```
-Hi Jenny's Nails team,
-
-I'm Wade — I build websites for local businesses here in Grand Rapids. I went to look up your services and book a nail appointment online after seeing your 217 great Google reviews on 28th St and noticed you didn't have a website yet, so I built a free sample website for Jenny's Nails & Spa with your services, hours, reviews, and a tap-to-call button so you can see what one could look like: https://nails-and-spa.apps.grok.bot
-
-Take a quick look and let me know if anything's off — if you like where it's headed and have 5–10 minutes next week, I'd love to introduce myself and talk about putting it live on your own domain.
-
-Best,
 Wade Happel
-Happel Digital
+Happel Digital (ARTEX Data)
 ```
 
-**Touch 3 phone check-in (non-responders only):**
+### 4.3 `gr-lush-nail-bar` (Lush Nail Bar, Grand Rapids, MI)
+- **Channel:** Gmail Midday + Phone 2:00 PM ET (FB Page dormant since Nov 2021)
+- **To:** `info@lushnailbargr.com` | **Phone:** (616) 323-3277
+- **Sample Site (QA PASS):** https://lush-nail-bar.apps.grok.bot
+- **Verified Gap:** 86 Google reviews (4.8 stars) on 28th St SE with no website listed.
 
 ```
-Hi, this is Wade. I sent a free sample website for your business earlier this week and wanted to see if you had a chance to look. If anything's off, tell me. If you have 5–10 minutes next week, I'd love to introduce myself and talk about putting it live on your own domain.
+Subject: Free sample website for Lush Nail Bar
+
+Hi Lush Nail Bar team,
+
+I'm Wade, and I build websites for local businesses here in Grand Rapids. I noticed your 28th St salon has 86 Google reviews at 4.8 stars and no website listed yet, so I put together a free sample website for Lush Nail Bar with your service categories, hours, reviews, and a tap-to-call button:
+
+https://lush-nail-bar.apps.grok.bot
+
+Did I get your hours right? If you'd like to talk about putting it on your own domain, I have five minutes today.
+
+Wade Happel
+Happel Digital (ARTEX Data)
+```
+
+### 4.4 `dfw-los-portales-taqueria` (Los Portales Taqueria, Dallas, TX)
+- **Channel:** Gmail Midday + Phone 2:00 PM ET / 1:00 PM CT (8-follower Page; Gmail + Phone higher yield)
+- **To:** `losportalestx@gmail.com` | **Phone:** (469) 858-7930
+- **Sample Site (QA PASS):** https://los-portales.apps.grok.bot
+- **Verified Gap:** 79 Google reviews (4.5 stars) on S Lancaster Rd in Dallas with no website listed.
+
+```
+Subject: Free sample website for Los Portales Taqueria
+
+Hi Los Portales Taqueria team,
+
+I'm Wade, a student over at SMU, and I build websites for local businesses here in Dallas. I noticed your S Lancaster Rd spot has 79 Google reviews at 4.5 stars and no website listed yet, so I put together a free sample website for Los Portales Taqueria with your hours, location, reviews, and a tap-to-call button:
+
+https://los-portales.apps.grok.bot
+
+Did I get your hours right? If you'd like to talk about putting it on your own domain, I have five minutes today.
+
+Wade Happel
+Happel Digital (ARTEX Data)
+```
+
+### 4.5 `gr-jv-nails-spa` (JV Nails & Spa, Grand Rapids, MI)
+- **Channel:** Phone First at 2:00 PM ET (no email; FB DM deferred to Tue Dec 29 under 8-DM cap)
+- **Owner:** Thanh Nguyen | **Phone:** (616) 447-1499
+- **Sample Site (QA PASS):** https://jv-nails-spa.apps.grok.bot
+- **Verified Gap:** 295 Google reviews (4.3 stars) on E Beltline Ave NE; `jvnailsandspa.business.site` returns HTTP 404.
+
+```
+Phone opener: Hi, is Thanh available? This is Wade, I build websites for local businesses here in Grand Rapids. I noticed JV Nails & Spa on East Beltline has 295 Google reviews and the old Google business.site link shows a 404 page, so I built a free sample website for your salon. Mind if I text or message you the link to take a quick look?
+
+Link to share if they say yes: https://jv-nails-spa.apps.grok.bot
+```
+
+### 4.6 `gr-dvine-nails-downtown` (D'Vine Nails & Spa - Downtown, Grand Rapids, MI)
+- **Channel:** Phone / Downtown Walk-In at 2:00 PM ET (no email; FB DM deferred to Tue Dec 29 under 8-DM cap)
+- **Address:** 57 Monroe Center St NW, Grand Rapids, MI 49503 | **Phone:** (616) 341-9071
+- **Sample Site (QA PASS):** https://dvine-nails.apps.grok.bot
+- **Verified Gap:** 141 Google reviews (4.7 stars) downtown on Monroe Center with no website listed.
+
+```
+Phone opener: Hi, is the owner available? This is Wade, I build websites for local businesses here in Grand Rapids. I noticed D'Vine Nails & Spa downtown has 141 Google reviews at 4.7 stars and no website listed yet, so I put together a free sample website for your salon. Mind if I send the link over so you can take a quick look?
+
+Link to share if they say yes: https://dvine-nails.apps.grok.bot
+```
+
+---
+
+## 5. Midday Gmail Follow-Up Template (Morning FB DM Nonresponders with Verified Email)
+
+Use ONLY for `gr-uniquecutz-barbershop` (`carlosmartinez_616@yahoo.com`) at Midday ET if no Messenger reply by 12:00 PM ET (never cold-email `gr-touch-nails-spa`).
+
+```
+Subject: Free sample website for UniqueCutz Barbershop
+
+Hi UniqueCutz team,
+
+I sent a quick note on your Facebook page earlier today, and wanted to drop the link here too in case email is easier. I'm Wade, and I build websites for local businesses here in Grand Rapids. I put together a free sample website for UniqueCutz Barbershop with your service categories, hours, reviews, and a tap-to-call button:
+
+https://uniquecutz-barbershop.apps.grok.bot
+
+Did I get your hours right? If you'd like to talk about putting it on your own domain, I have five minutes today.
+
+Wade Happel
+Happel Digital (ARTEX Data)
 ```

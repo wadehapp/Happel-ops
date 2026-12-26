@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1640 624" width="1640" height="624" role="img" aria-label="ARTEX Data cover banner, midnight navy with architectural arcs">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1640 624" width="1640" height="624" role="img" aria-label="ARTEX Data cover banner, Faceted Prism A and wordmark, midnight navy with architectural arcs">
   <defs>
     <radialGradient id="glow" cx="92%" cy="18%" r="70%">
       <stop offset="0%" stop-color="#3A5078" stop-opacity="0.95"/>
@@ -28,6 +28,37 @@
     <path d="M 1120 720 C 1380 600, 1560 420, 1700 140" stroke-width="1.4" opacity="0.85"/>
     <path d="M 1260 740 C 1460 640, 1600 500, 1720 280" stroke-width="1.2" opacity="0.7"/>
     <path d="M 1400 760 C 1540 690, 1640 580, 1740 420" stroke-width="1" opacity="0.5"/>
+  </g>
+  <defs>
+    <linearGradient id="cb-white-blade" x1="20%" y1="10%" x2="75%" y2="95%">
+    <stop offset="0%" stop-color="#FFFFFF"/>
+    <stop offset="45%" stop-color="#EEEFEF"/>
+    <stop offset="100%" stop-color="#DCE3EE"/>
+    </linearGradient>
+    <linearGradient id="cb-deep-facet" x1="30%" y1="15%" x2="85%" y2="95%">
+    <stop offset="0%" stop-color="#225BD4"/>
+    <stop offset="55%" stop-color="#1B4FBF"/>
+    <stop offset="100%" stop-color="#143B94"/>
+    </linearGradient>
+    <linearGradient id="cb-signal-wedge" x1="0%" y1="65%" x2="100%" y2="25%">
+    <stop offset="0%" stop-color="#4285F4"/>
+    <stop offset="65%" stop-color="#5392F7"/>
+    <stop offset="100%" stop-color="#4285F4"/>
+    </linearGradient>
+  </defs>
+  <g id="cb-faceted-prism-a" transform="translate(700.024 25.195) scale(0.39053)">
+    <!-- Right architectural facet (Deep Cobalt #1B4FBF) -->
+    <polygon points="284,84 422,422 340,422 256,216.3" fill="url(#cb-deep-facet)"/>
+    <!-- Subtle dark inner bevel on right facet below crown ridge for prism depth -->
+    <polygon points="284,84 290.9,301.8 256,216.3" fill="#1642A3" opacity="0.55"/>
+    <!-- Left & Crown monolithic structural blade (Cool White #EEEFEF) -->
+    <polygon points="228,84 284,84 256,216.3 172,422 90,422" fill="url(#cb-white-blade)"/>
+    <!-- Rising Signal Cobalt (#4285F4) interlocking diagonal crossbar wedge -->
+    <polygon points="212.8,322.1 365,282.5 387.9,338.5 184.5,391.4" fill="url(#cb-signal-wedge)"/>
+    <!-- Precision architectural shadow fold where wedge passes over right facet -->
+    <polygon points="290.9,301.8 365,282.5 387.9,338.5 313.8,357.8" fill="#1B4FBF" opacity="0.22"/>
+    <!-- Flush mitered Ice Glow (#B9D0FA) top-edge specular highlight on rising wedge -->
+    <polygon points="212.8,322.1 365,282.5 366.3,285.7 211.5,325.3" fill="#B9D0FA" opacity="0.82"/>
   </g>
   <g fill="#EEEFEF" aria-hidden="true"><path d="M318.32 318.00 349.83 230.09H363.52L395.02 318.00H382.60L375.47 297.41H337.94L330.71 318.00ZM341.51 286.79H371.72L354.99 238.53H358.36Z"/><path d="M436.74 318.00V230.09H467.80Q476.53 230.09 483.16 233.41Q489.78 236.73 493.48 242.85Q497.18 248.97 497.18 257.29Q497.18 266.52 492.48 273.06Q487.77 279.59 479.75 282.42L500.16 318.00H486.71L465.18 279.89L472.90 284.37H448.39V318.00ZM448.39 273.75H468.18Q473.41 273.75 477.30 271.73Q481.19 269.71 483.36 265.98Q485.53 262.25 485.53 257.20Q485.53 252.13 483.36 248.44Q481.19 244.75 477.30 242.73Q473.41 240.71 468.18 240.71H448.39Z"/><path d="M559.25 318.00V240.71H535.44V230.09H594.44V240.71H570.90V318.00Z"/><path d="M636.16 318.00V230.09H693.42V240.71H647.81V268.62H691.06V279.24H647.81V307.38H693.42V318.00Z"/><path d="M729.91 318.00 758.52 273.37 730.62 230.09H743.83L767.58 267.02H762.62L786.25 230.09H799.47L771.59 273.37L800.27 318.00H787.05L762.62 279.80L767.58 279.83L742.95 318.00Z"/><path d="M893.04 318.00V230.09H921.89Q935.28 230.09 945.16 235.53Q955.05 240.98 960.48 250.84Q965.91 260.71 965.91 274.00Q965.91 287.17 960.48 297.10Q955.05 307.03 945.16 312.51Q935.28 318.00 921.89 318.00ZM904.70 307.38H922.01Q931.77 307.38 938.91 303.28Q946.05 299.18 949.98 291.67Q953.90 284.17 953.90 273.97Q953.90 263.78 949.93 256.33Q945.97 248.88 938.83 244.80Q931.69 240.71 922.01 240.71H904.70Z"/><path d="M1002.72 318.00 1034.23 230.09H1047.92L1079.42 318.00H1067.00L1059.87 297.41H1022.34L1015.11 318.00ZM1025.91 286.79H1056.12L1039.39 238.53H1042.76Z"/><path d="M1136.51 318.00V240.71H1112.70V230.09H1171.70V240.71H1148.16V318.00Z"/><path d="M1204.98 318.00 1236.48 230.09H1250.17L1281.68 318.00H1269.26L1262.12 297.41H1224.59L1217.37 318.00ZM1228.16 286.79H1258.37L1241.64 238.53H1245.01Z"/></g>
   <rect x="655.11" y="372" width="289.78" height="4" rx="2" fill="#627597"/>

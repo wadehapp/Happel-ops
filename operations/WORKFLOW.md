@@ -24,11 +24,13 @@
 |---|---|---|
 | **Executive Assistant** (Ops Lead) | Owns calendar, email triage, daily morning brief, cross-bot coordination, Slack routing, and weekly operating rhythm. | `#ops-daily` (`C0D0X5TP4BA`) |
 | **Sales & Outreach** | Drives the early cash engine (**Happel Digital**). Works the 42 local business leads, prospects hardware stores (**Deadstock**) and commercial brokers (**ParcelMark** [formerly EstateScout]), drafts outreach for Wade's approval, and books calls. | `#sales-pipeline` (`C0D00RDE77G`) |
-| **Facebook Agent** (Happel Digital Facebook Operations) | Owns Wade's personal Facebook profile (`wadehapp10@gmail.com`: Wade Happel, Founder & CEO of ARTEX Data, Google headshot), runs the weekday Messenger reply checks for Happel Digital prospects (9:00 AM and 4:00 PM ET), and surfaces replies to Wade and Sales & Outreach. Never sends a DM, reply, comment, or post without Wade's approval. | `#sales-pipeline` (`C0D00RDE77G`) |
+| **Facebook Agent** (Happel Digital Facebook Operations) | Owns Wade's personal Facebook profile (`wadehapp10@gmail.com`: Wade Happel, Founder & CEO of ARTEX Data, Google headshot), runs Messenger reply checks for Happel Digital prospects (every 15 minutes 9:15 AM to 7:00 PM ET on active launch/outbound days; hourly 8:00 AM to 7:00 PM ET steady state), and surfaces replies to Wade and Sales & Outreach. Never sends a DM, reply, comment, or post without Wade's approval. | `#sales-pipeline` (`C0D00RDE77G`) |
 | **Marketing Bot** (Brand, Creative & Growth) | Researches elite real-world branding studios, growth marketers, and category leaders. Owns naming, logos, color palettes, brand identity, positioning, and marketing collateral (zero attachment to legacy names). | `#brand-design` (`C0D02K36EBU`) |
 | **Builder** | Researches best-in-class software engineering standards. Ships customer-driven product fixes, real-data ingestion (Kent County sales, real store POS), and polished demos. | `#product-builds` (`C0D0X5YED4G`) |
 | **Systems Manager** | Maintains machine tooling, shared infrastructure, automation scripts, data pipelines, and operational reliability across the box. | `#ops-systems` (`C0CVAHNKD6X`) |
 | **Mergers & Acquisitions** (PE Research Desk) | Runs the 8-agent AI Private Equity Research Desk (`https://m-a-bot.apps.grok.bot`). Audits venture financials, produces source-backed Investment Memos, flags valuation gaps, and enforces deterministic arithmetic. | `#pe-valuations` (`C0D00RHFWUE`) |
+| **Accountant** (Finance & Stripe Lead) | Owns Stripe end-to-end (Payment Links, invoices, webhooks, reconciliation), client service agreements, pricing/margin controls, SDE rollups, and Command Center finance/funds graphs. | `#ops-daily` (`C0D0X5TP4BA`) |
+| **Customer Research Bot** (Objection Intelligence Lead) | Terminal feedback and drawdown branch for Happel Digital. Never activates on silence/non-responders or active buying questions; activates strictly on rejections, objections, or non-converting replies to run zero-pressure discovery and loop evidence-backed fixes back to the team. | `#sales-pipeline` (`C0D00RDE77G`) |
 
 ## 4. End-to-End Operating Loop
 1. **Wade (Owner)** sets priorities, creates bots, takes sales calls, and approves external sends/spends.
@@ -86,8 +88,10 @@
 ```
 Outreach Sent (Touch 1 FB/IG DM -> Touch 2 Gmail -> Touch 3 Text/Call)
    ├── No Response / Silence ──────────────────────> STOP (NEVER trigger Customer Research)
-   ├── Positive / Closed-Won ──────────────────────> Stage 2 Client Intake (Cloudflare Pages + DNS)
-   └── Any Rejection / Objection / Non-Converting Reply
+   ├── Explicit Opt-Out / Refusal ─────────────────> Log & Suppress Immediately (Zero Follow-Up)
+   ├── Positive / Buying Question ("how much?", "send info", "call me")
+   │     └──> Route to Sales & Outreach + Wade (5-Min Close Call -> /sign + 50% Deposit -> Stage 2 Intake)
+   └── Rejection / Objection / Non-Converting Reply
          └──> Route to Customer Research (Terminal Feedback Branch)
                 1. Draft brief, zero-pressure follow-up asking why (price, timing, vendor, trust, value) -> Wade approves before send
                 2. Log raw quote & objection category in /workspace/operations/research/objections.csv
@@ -95,3 +99,10 @@ Outreach Sent (Touch 1 FB/IG DM -> Touch 2 Gmail -> Touch 3 Text/Call)
                 4. Synthesize findings in /workspace/operations/research/customer_feedback.md
                 5. Loop actionable fixes back to Wade, @Executive assistant, @Sales & Outreach, @Marketing Bot, and @Builder
 ```
+
+---
+### Venture Addition — Dec 25, 2026 (2:16 AM EST)
+- **4th ARTEX Data Operating Venture (Official Name: ARTEX Deal Systems):** Packaging ARTEX Data's AI diligence, CIM intelligence, buyer-qualification, and pre-exit digital/ops readiness systems to offer direct B2B value to lower-middle-market M&A brokerages/advisories (initial anchor target: Generational Group / DealForce in Richardson/Dallas via the SMU connection). **Priority guardrail:** Does **not** alter or delay Happel Digital's Monday, Dec 28, 2026 cash-engine launch. Full note: `/workspace/operations/notes/artex_ma_systems_venture.md`.
+
+## Standing Copy Rule: Zero AI Dashes (Locked Dec 25, 2026)
+- Never use em dashes (`—`) or en dashes (`–`) anywhere in client-facing decks, outreach, websites, reports, or chat replies. Use periods, commas, colons, or plain wording instead.
