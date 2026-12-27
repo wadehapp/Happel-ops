@@ -176,11 +176,19 @@ def main() -> int:
     for v in VENTURES:
         v_rows = [r for r in rows if r["venture"].strip().lower() == v]
         v_gross = sum((Decimal(r["gross_revenue"]) for r in v_rows), ZERO)
+        v_rec = sum((Decimal(r["recurring_revenue"]) for r in v_rows), ZERO)
+        v_cogs = sum((Decimal(r["cogs"]) for r in v_rows), ZERO)
+        v_opex = sum((Decimal(r["operating_expenses"]) for r in v_rows), ZERO)
+        v_sde = sum((Decimal(r["sde"]) for r in v_rows), ZERO)
         venture_rev_sum += v_gross
         by_venture[v] = {
             "gross_revenue_usd": q2(v_gross),
-            "recurring_revenue_usd": q2(sum((Decimal(r["recurring_revenue"]) for r in v_rows), ZERO)),
-            "sde_usd": q2(sum((Decimal(r["sde"]) for r in v_rows), ZERO)),
+            "recurring_revenue_usd": q2(v_rec),
+            "recurring_pct": q2((v_rec / v_gross) * Decimal("100")) if v_gross > ZERO else "0.00",
+            "cogs_usd": q2(v_cogs),
+            "operating_expenses_usd": q2(v_opex),
+            "sde_usd": q2(v_sde),
+            "sde_margin_pct": q2((v_sde / v_gross) * Decimal("100")) if v_gross > ZERO else "0.00",
             "months_logged": len(v_rows),
             # HARDENED: ALL months must be VERIFIED (never mask prior INCOMPLETE months via v_rows[-1])
             "audit_status": (

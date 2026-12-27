@@ -1,13 +1,13 @@
 {
   "schema_version": "2.0",
-  "generated_at_utc": "2026-12-26T00:42:05Z",
+  "generated_at_utc": "2026-12-27T00:39:57Z",
   "ledger_row_counts": {
     "revenue_rows": 0,
     "expense_rows": 1
   },
   "stripe_live": {
     "account_id": "acct_1UqcYrCB0SVsvppd",
-    "synced_at_utc": "2026-12-26T00:39:38Z",
+    "synced_at_utc": "2026-12-27T00:31:02Z",
     "charges_enabled": true,
     "payouts_enabled": true,
     "external_accounts_count": 1,
@@ -42,7 +42,11 @@
     "happel_digital": {
       "gross_revenue_usd": "0.00",
       "recurring_revenue_usd": "0.00",
+      "recurring_pct": "0.00",
+      "cogs_usd": "0.00",
+      "operating_expenses_usd": "0.00",
       "sde_usd": "0.00",
+      "sde_margin_pct": "0.00",
       "months_logged": 0,
       "audit_status": "PRE_REVENUE",
       "concentration_flag": "OK"
@@ -50,7 +54,11 @@
     "parcelmark": {
       "gross_revenue_usd": "0.00",
       "recurring_revenue_usd": "0.00",
+      "recurring_pct": "0.00",
+      "cogs_usd": "0.00",
+      "operating_expenses_usd": "0.00",
       "sde_usd": "0.00",
+      "sde_margin_pct": "0.00",
       "months_logged": 0,
       "audit_status": "PRE_REVENUE",
       "concentration_flag": "OK"
@@ -58,7 +66,11 @@
     "deadstock": {
       "gross_revenue_usd": "0.00",
       "recurring_revenue_usd": "0.00",
+      "recurring_pct": "0.00",
+      "cogs_usd": "0.00",
+      "operating_expenses_usd": "0.00",
       "sde_usd": "0.00",
+      "sde_margin_pct": "0.00",
       "months_logged": 0,
       "audit_status": "PRE_REVENUE",
       "concentration_flag": "OK"
@@ -66,7 +78,11 @@
     "artex_deal_systems": {
       "gross_revenue_usd": "0.00",
       "recurring_revenue_usd": "0.00",
+      "recurring_pct": "0.00",
+      "cogs_usd": "0.00",
+      "operating_expenses_usd": "0.00",
       "sde_usd": "0.00",
+      "sde_margin_pct": "0.00",
       "months_logged": 0,
       "audit_status": "PRE_REVENUE",
       "concentration_flag": "OK"
@@ -74,7 +90,11 @@
     "shared_ops": {
       "gross_revenue_usd": "0.00",
       "recurring_revenue_usd": "0.00",
+      "recurring_pct": "0.00",
+      "cogs_usd": "0.00",
+      "operating_expenses_usd": "15.76",
       "sde_usd": "-15.76",
+      "sde_margin_pct": "0.00",
       "months_logged": 1,
       "audit_status": "INCOMPLETE",
       "concentration_flag": "OK"
