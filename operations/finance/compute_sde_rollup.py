@@ -20,7 +20,7 @@ Q2 = Decimal("0.01")
 ZERO = Decimal("0.00")
 ISO_DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 VENTURE_ALIASES = {"cash_engine": "happel_digital", "estatescout": "parcelmark", "artex_ma_systems": "artex_deal_systems"}
-KNOWN_VENTURES = {"happel_digital", "parcelmark", "deadstock", "artex_deal_systems", "shared_ops"}
+KNOWN_VENTURES = {"happel_digital", "parcelmark", "deadstock", "artex_deal_systems", "amazon_fba_private_label", "shared_ops"}
 VALID_REV_TYPES = {
     "deposit_unearned", "setup_one_time", "retainer_recurring", "upsell",
     "refund", "retainer_refund", "chargeback", "retainer_chargeback",

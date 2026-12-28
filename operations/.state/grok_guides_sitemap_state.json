@@ -1,0 +1,478 @@
+{
+  "last_checked_utc": "2026-12-27T18:55:37Z",
+  "baseline": true,
+  "sources": [
+    {
+      "url": "https://learn.grok.com/sitemap.xml",
+      "fetch_method": "curl",
+      "http_status": 200,
+      "content_type": "application/xml",
+      "role": "learn.grok.com catalog sitemap",
+      "url_count_total": 26,
+      "url_count_relevant": 23,
+      "entries": [
+        {
+          "url": "https://learn.grok.com/catalog",
+          "lastmod": null
+        },
+        {
+          "url": "https://learn.grok.com/courses/ai-foundations",
+          "lastmod": null
+        },
+        {
+          "url": "https://learn.grok.com/courses/cloud-agents-and-automations-building-a-self-driving-codebase",
+          "lastmod": null
+        },
+        {
+          "url": "https://learn.grok.com/courses/coding-agents",
+          "lastmod": null
+        },
+        {
+          "url": "https://learn.grok.com/courses/directing-agents",
+          "lastmod": null
+        },
+        {
+          "url": "https://learn.grok.com/courses/getting-started-with-grok-build",
+          "lastmod": null
+        },
+        {
+          "url": "https://learn.grok.com/courses/grok-bot-for-admins",
+          "lastmod": null
+        },
+        {
+          "url": "https://learn.grok.com/courses/grok-bot-for-customer-support",
+          "lastmod": null
+        },
+        {
+          "url": "https://learn.grok.com/courses/grok-bot-for-enterprise-teams",
+          "lastmod": null
+        },
+        {
+          "url": "https://learn.grok.com/courses/grok-bot-for-financial-services",
+          "lastmod": null
+        },
+        {
+          "url": "https://learn.grok.com/courses/grok-bot-for-gtm-from-prospecting-to-customer-calls",
+          "lastmod": null
+        },
+        {
+          "url": "https://learn.grok.com/courses/grok-bot-for-marketing",
+          "lastmod": null
+        },
+        {
+          "url": "https://learn.grok.com/courses/grok-build-for-admins",
+          "lastmod": null
+        },
+        {
+          "url": "https://learn.grok.com/courses/introduction-to-grok-bot",
+          "lastmod": null
+        },
+        {
+          "url": "https://learn.grok.com/courses/meet-grok-bot-your-team-of-ai-agents",
+          "lastmod": null
+        },
+        {
+          "url": "https://learn.grok.com/courses/model-selection-token-efficiency",
+          "lastmod": null
+        },
+        {
+          "url": "https://learn.grok.com/courses/rules-skills-and-mcps",
+          "lastmod": null
+        },
+        {
+          "url": "https://learn.grok.com/courses/ship-code-at-scale-with-grok-bot-and-cursor",
+          "lastmod": null
+        },
+        {
+          "url": "https://learn.grok.com/courses/spacexsi-for-higher-education",
+          "lastmod": null
+        },
+        {
+          "url": "https://learn.grok.com/learn/article/ai-adoption-maturity-model",
+          "lastmod": null
+        },
+        {
+          "url": "https://learn.grok.com/learn/article/ai-durable-skills-framework",
+          "lastmod": null
+        },
+        {
+          "url": "https://learn.grok.com/learn/article/getting-started-with-grok-bot-in-5-steps",
+          "lastmod": null
+        },
+        {
+          "url": "https://learn.grok.com/learn/article/grok-bot-best-practices",
+          "lastmod": null
+        }
+      ],
+      "other_sitemap_urls_not_catalog_content": [
+        {
+          "url": "https://learn.grok.com/",
+          "lastmod": null
+        },
+        {
+          "url": "https://learn.grok.com/pages/credentials",
+          "lastmod": null
+        },
+        {
+          "url": "https://learn.grok.com/support",
+          "lastmod": null
+        }
+      ]
+    },
+    {
+      "url": "https://learn.grok.com/robots.txt",
+      "fetch_method": "curl",
+      "http_status": 200,
+      "sitemap_declared": "https://learn.grok.com/sitemap.xml",
+      "entries": []
+    },
+    {
+      "url": "https://learn.grok.com/catalog",
+      "fetch_method": "curl",
+      "http_status": 200,
+      "note": "HTML shell requires JavaScript; no course or article links were present in the raw HTML. Sitemap used as the index.",
+      "entries": []
+    },
+    {
+      "url": "https://grok.com/sitemap.xml",
+      "fetch_method": "curl",
+      "http_status": 200,
+      "content_type": "application/xml; charset=utf-8",
+      "role": "sitemap index",
+      "child_sitemaps": [
+        "https://grok.com/sitemap-app.xml",
+        "https://grok.com/grok-marketing-site/sitemap.xml"
+      ],
+      "entries": []
+    },
+    {
+      "url": "https://grok.com/robots.txt",
+      "fetch_method": "curl",
+      "http_status": 200,
+      "sitemap_declared": [
+        "https://grok.com/sitemap.xml",
+        "https://grok.com/grok-marketing-site/sitemap.xml"
+      ],
+      "entries": []
+    },
+    {
+      "url": "https://grok.com/sitemap-app.xml",
+      "fetch_method": "curl",
+      "http_status": 200,
+      "note": "Child of sitemap index. Contains no /guides/bot URLs.",
+      "entries": []
+    },
+    {
+      "url": "https://grok.com/grok-marketing-site/sitemap.xml",
+      "fetch_method": "curl",
+      "http_status": 200,
+      "role": "grok.com/guides/bot sitemap",
+      "url_count_guides_bot": 67,
+      "entries": [
+        {
+          "url": "https://grok.com/guides/bot",
+          "lastmod": "2026-09-15"
+        },
+        {
+          "url": "https://grok.com/guides/bot/account-research-team-for-sales-reps",
+          "lastmod": "2026-12-10"
+        },
+        {
+          "url": "https://grok.com/guides/bot/ai-agent-account-management",
+          "lastmod": "2026-12-22"
+        },
+        {
+          "url": "https://grok.com/guides/bot/ai-agent-deck-updates",
+          "lastmod": "2026-12-22"
+        },
+        {
+          "url": "https://grok.com/guides/bot/ai-agent-meeting-prep",
+          "lastmod": "2026-12-16"
+        },
+        {
+          "url": "https://grok.com/guides/bot/ai-agent-paid-media-management",
+          "lastmod": "2026-12-16"
+        },
+        {
+          "url": "https://grok.com/guides/bot/ai-agent-prospecting-from-icp",
+          "lastmod": "2026-12-16"
+        },
+        {
+          "url": "https://grok.com/guides/bot/ai-agent-sales-enablement",
+          "lastmod": "2026-12-16"
+        },
+        {
+          "url": "https://grok.com/guides/bot/ai-agent-sales-forecasting",
+          "lastmod": "2026-12-22"
+        },
+        {
+          "url": "https://grok.com/guides/bot/ai-agent-sdr-teams",
+          "lastmod": "2026-12-16"
+        },
+        {
+          "url": "https://grok.com/guides/bot/ai-buying-signals-outbound",
+          "lastmod": "2026-12-09"
+        },
+        {
+          "url": "https://grok.com/guides/bot/ai-competitive-intelligence-battlecards",
+          "lastmod": "2026-12-11"
+        },
+        {
+          "url": "https://grok.com/guides/bot/ai-deal-intelligence",
+          "lastmod": "2026-12-22"
+        },
+        {
+          "url": "https://grok.com/guides/bot/ai-event-follow-up-emails",
+          "lastmod": "2026-12-22"
+        },
+        {
+          "url": "https://grok.com/guides/bot/ai-for-performance-marketing",
+          "lastmod": "2026-12-22"
+        },
+        {
+          "url": "https://grok.com/guides/bot/ai-inbound-lead-scoring",
+          "lastmod": "2026-12-11"
+        },
+        {
+          "url": "https://grok.com/guides/bot/ai-lead-enrichment",
+          "lastmod": "2026-12-08"
+        },
+        {
+          "url": "https://grok.com/guides/bot/ai-marketing-bot-ads-outbound",
+          "lastmod": "2026-12-11"
+        },
+        {
+          "url": "https://grok.com/guides/bot/ai-sales-bot-for-outbound-and-account-growth",
+          "lastmod": "2026-12-21"
+        },
+        {
+          "url": "https://grok.com/guides/bot/ai-sales-coach-with-grok-bot",
+          "lastmod": "2026-12-16"
+        },
+        {
+          "url": "https://grok.com/guides/bot/ai-sales-coaching-bot",
+          "lastmod": "2026-12-11"
+        },
+        {
+          "url": "https://grok.com/guides/bot/ai-sales-email-automation",
+          "lastmod": "2026-12-08"
+        },
+        {
+          "url": "https://grok.com/guides/bot/ai-sales-pipeline-management",
+          "lastmod": "2026-12-11"
+        },
+        {
+          "url": "https://grok.com/guides/bot/ai-sales-slide-deck-for-every-deal-stage",
+          "lastmod": "2026-12-22"
+        },
+        {
+          "url": "https://grok.com/guides/bot/ai-sdr-agent-templates",
+          "lastmod": "2026-12-08"
+        },
+        {
+          "url": "https://grok.com/guides/bot/ai-writing-content-brand-voice",
+          "lastmod": "2026-12-22"
+        },
+        {
+          "url": "https://grok.com/guides/bot/automate-sales-follow-up-with-ai",
+          "lastmod": "2026-12-22"
+        },
+        {
+          "url": "https://grok.com/guides/bot/best-practices-for-building-team-bots",
+          "lastmod": "2026-12-03"
+        },
+        {
+          "url": "https://grok.com/guides/bot/designing-grok-bot-with-grok-bot",
+          "lastmod": "2026-08-24"
+        },
+        {
+          "url": "https://grok.com/guides/bot/engineering",
+          "lastmod": "2026-09-15"
+        },
+        {
+          "url": "https://grok.com/guides/bot/getting-started",
+          "lastmod": "2026-09-15"
+        },
+        {
+          "url": "https://grok.com/guides/bot/giving-grok-bot-a-voice",
+          "lastmod": "2026-11-30"
+        },
+        {
+          "url": "https://grok.com/guides/bot/grok-bot-101",
+          "lastmod": "2026-09-11"
+        },
+        {
+          "url": "https://grok.com/guides/bot/grok-bot-for-admins",
+          "lastmod": "2026-11-30"
+        },
+        {
+          "url": "https://grok.com/guides/bot/grok-bot-for-clay",
+          "lastmod": "2026-10-20"
+        },
+        {
+          "url": "https://grok.com/guides/bot/grok-bot-for-engineering",
+          "lastmod": "2026-09-10"
+        },
+        {
+          "url": "https://grok.com/guides/bot/grok-bot-for-founder-led-sales",
+          "lastmod": "2026-10-06"
+        },
+        {
+          "url": "https://grok.com/guides/bot/grok-bot-for-founders",
+          "lastmod": "2026-11-30"
+        },
+        {
+          "url": "https://grok.com/guides/bot/grok-bot-for-granola",
+          "lastmod": "2026-12-03"
+        },
+        {
+          "url": "https://grok.com/guides/bot/grok-bot-for-gtm",
+          "lastmod": "2026-08-16"
+        },
+        {
+          "url": "https://grok.com/guides/bot/grok-bot-for-legal-ops",
+          "lastmod": "2026-09-24"
+        },
+        {
+          "url": "https://grok.com/guides/bot/grok-bot-for-linear",
+          "lastmod": "2026-11-02"
+        },
+        {
+          "url": "https://grok.com/guides/bot/grok-bot-for-managing-a-medical-editing-portal",
+          "lastmod": "2026-12-03"
+        },
+        {
+          "url": "https://grok.com/guides/bot/grok-bot-for-marketing",
+          "lastmod": "2026-09-24"
+        },
+        {
+          "url": "https://grok.com/guides/bot/grok-bot-for-mobile-app-development",
+          "lastmod": "2026-08-25"
+        },
+        {
+          "url": "https://grok.com/guides/bot/grok-bot-for-performance-marketing",
+          "lastmod": "2026-10-05"
+        },
+        {
+          "url": "https://grok.com/guides/bot/grok-bot-for-pms",
+          "lastmod": "2026-08-15"
+        },
+        {
+          "url": "https://grok.com/guides/bot/grok-bot-for-post-sales",
+          "lastmod": "2026-09-24"
+        },
+        {
+          "url": "https://grok.com/guides/bot/grok-bot-for-recruiting",
+          "lastmod": "2026-09-24"
+        },
+        {
+          "url": "https://grok.com/guides/bot/grok-bot-for-sdrs",
+          "lastmod": "2026-09-24"
+        },
+        {
+          "url": "https://grok.com/guides/bot/grok-bot-for-seo-and-aeo",
+          "lastmod": "2026-11-30"
+        },
+        {
+          "url": "https://grok.com/guides/bot/grok-bot-for-support",
+          "lastmod": "2026-09-09"
+        },
+        {
+          "url": "https://grok.com/guides/bot/grok-bot-for-video-editing",
+          "lastmod": "2026-11-30"
+        },
+        {
+          "url": "https://grok.com/guides/bot/grok-bot-for-work",
+          "lastmod": "2026-09-24"
+        },
+        {
+          "url": "https://grok.com/guides/bot/hiring-team-bots-for-marketing",
+          "lastmod": "2026-12-03"
+        },
+        {
+          "url": "https://grok.com/guides/bot/how-i-run-multiple-teams-of-grok-bots",
+          "lastmod": "2026-08-27"
+        },
+        {
+          "url": "https://grok.com/guides/bot/how-to-automate-account-research-with-ai",
+          "lastmod": "2026-12-21"
+        },
+        {
+          "url": "https://grok.com/guides/bot/how-to-build-a-team-of-ai-agents",
+          "lastmod": "2026-12-21"
+        },
+        {
+          "url": "https://grok.com/guides/bot/how-to-use-ai-for-sales-prospecting-to-scale-gtm-outbound",
+          "lastmod": "2026-12-03"
+        },
+        {
+          "url": "https://grok.com/guides/bot/how-to-use-ai-for-social-media-marketing",
+          "lastmod": "2026-12-21"
+        },
+        {
+          "url": "https://grok.com/guides/bot/how-to-use-ai-to-track-b2b-intent-signals",
+          "lastmod": "2026-12-21"
+        },
+        {
+          "url": "https://grok.com/guides/bot/marketing",
+          "lastmod": "2026-09-15"
+        },
+        {
+          "url": "https://grok.com/guides/bot/sales",
+          "lastmod": "2026-09-15"
+        },
+        {
+          "url": "https://grok.com/guides/bot/scale-outbound-prospecting",
+          "lastmod": "2026-12-08"
+        },
+        {
+          "url": "https://grok.com/guides/bot/templates",
+          "lastmod": "2026-09-15"
+        },
+        {
+          "url": "https://grok.com/guides/bot/templates-for-grok-bot",
+          "lastmod": "2026-09-08"
+        },
+        {
+          "url": "https://grok.com/guides/bot/video-editing-team-bots",
+          "lastmod": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "url": "https://grok.com/guides/bot",
+      "fetch_method": "curl",
+      "http_status": 200,
+      "note": "Index page links include category hubs not listed in the sitemap.",
+      "page_only_category_urls": [
+        "https://grok.com/guides/bot/design",
+        "https://grok.com/guides/bot/legal",
+        "https://grok.com/guides/bot/product",
+        "https://grok.com/guides/bot/recruiting",
+        "https://grok.com/guides/bot/support"
+      ],
+      "entries": [
+        {
+          "url": "https://grok.com/guides/bot/design",
+          "lastmod": null
+        },
+        {
+          "url": "https://grok.com/guides/bot/legal",
+          "lastmod": null
+        },
+        {
+          "url": "https://grok.com/guides/bot/product",
+          "lastmod": null
+        },
+        {
+          "url": "https://grok.com/guides/bot/recruiting",
+          "lastmod": null
+        },
+        {
+          "url": "https://grok.com/guides/bot/support",
+          "lastmod": null
+        }
+      ]
+    }
+  ]
+}

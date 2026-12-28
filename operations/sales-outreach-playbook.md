@@ -470,8 +470,8 @@ Breakdown of the 42:
 |---|---|
 | https://touch-nails-spa-demo.netlify.app | **200 live** |
 | https://taqueria-san-jose-demo.netlify.app | **200 live** |
-| https://sandys-donuts-demo.netlify.app | **200 live** |
-| https://rayos-taqueria-demo.netlify.app | **200 live**, but titled "Rayo's Taqueria — Birria Tacos in **Dallas, TX**". Confirm with Wade whether this is a GR prospect before using it. |
+| https://sandys-donuts.apps.grok.bot | **200 live** |
+| https://rayos-taqueria.apps.grok.bot | **200 live**, but titled "Rayo's Taqueria — Birria Tacos in **Dallas, TX**". Confirm with Wade whether this is a GR prospect before using it. |
 | https://unique-cutz-demo.netlify.app | 404 |
 | https://mightys-landscape-demo.netlify.app | 404 |
 | https://pho-616-catering-demo.netlify.app | 404 |

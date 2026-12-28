@@ -1,9 +1,11 @@
 {
   "job": "sync_finance_dashboard",
+  "epoch_utc": 1798416351,
+  "timestamp_utc": "2026-12-28T00:05:51Z",
+  "mode": "watcher_freshness",
   "status": "ok",
-  "mode": "local_reconcile",
-  "timestamp_utc": "2026-12-27T00:31:02Z",
-  "ts": 1798331462,
-  "external_accounts_count": 1,
-  "payout_bank_last4": "1566"
+  "pid": 1214631,
+  "synced_at_utc": "2026-12-28T00:05:50Z",
+  "trigger": "heartbeat",
+  "dry_run_tag": "sim_1m_available_cash"
 }

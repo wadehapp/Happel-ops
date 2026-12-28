@@ -1,0 +1,314 @@
+{
+  "schema_version": "1.0",
+  "updated": "2026-12-27",
+  "owner": "Wade (ARTEX Data)",
+  "source_note": "/workspace/operations/notes/2026-12-27-ashenbot-remote-machine-orchestration.md",
+  "funding_rule": "Two-gate expansion rule (locked by Wade, Dec 27, 2026): Gate 1 (3 to 5 active $90/mo Care Plan clients, $270 to $450+ MRR) unlocks Happel Digital Phase 2 retainers ($300 to $500/mo) and light API tokens. Gate 2 ($1,500 to $2,000/mo recurring MRR plus $3,000 cash reserve) is required before spinning up Venture 2, paying for Venture 2 APIs/data feeds, or building multi-venture Command Center infrastructure. Accountant confirms MRR and cash reserve before any gate flips open, and Wade approves the spend.",
+  "gate_state_note": "gate_open is false for every venture today because Happel Digital has $0.00 MRR before the Monday Dec 28, 2026 launch. Accountant confirms Care Plan MRR before any gate is flipped to true, and Wade approves the spend.",
+  "care_plan_price_usd_month": 90,
+  "macbook": {
+    "machine_id": "4c34921f-32cd-4a2b-9720-72171aadc489",
+    "label": "Wade's MacBook Pro",
+    "note": "Runs macOS-native GUI apps (Blender, Keynote, Figma) and local CLI agents only while awake and online, subject to local-tool approval."
+  },
+  "ventures": {
+    "happel_digital": {
+      "name": "Happel Digital",
+      "portfolio_status": "active",
+      "status": "active_phase_2_ready",
+      "gate_open": false,
+      "unlock_trigger": "Happel Digital Phase 2: 3 to 5 active $90/mo Care Plan clients ($270 to $450+ MRR). Phase 2 retainer creative jobs stay planned only until then. Monday Dec 28, 2026 launch scope is untouched.",
+      "free_box_capabilities": [
+        "tmux 3.5a persistent sessions (24/7, even when Wade's MacBook is asleep)",
+        "Python 3.13 and Node.js workers",
+        "ffmpeg media assembly and transcoding",
+        "headless Google Chrome (Chromium engine) for rendering and screenshots",
+        "LibreOffice headless for spreadsheet and deck conversion",
+        "Grok Build cloud agents"
+      ],
+      "paid_tools_funded_by_mrr": [
+        "Tripo 3D API or Blender Tripo plugin credits",
+        "Blender GPU or MacBook renders for client 3D visuals",
+        "Optional third-party CLI sub-agents (Claude Code, Devin, Codex) only if a retainer deliverable needs them"
+      ],
+      "jobs": [
+        {
+          "job_id": "retainer-promo-reel",
+          "target": "box",
+          "runner": "tmux + ffmpeg",
+          "paid_gated": false,
+          "required_tools": [
+            "tmux",
+            "ffmpeg",
+            "python3"
+          ],
+          "inputs": [
+            "client name",
+            "client photos or short clips in the run inputs folder",
+            "promo text or offer",
+            "aspect ratio (9:16 default, 1:1, 16:9)"
+          ],
+          "outputs": [
+            "promo_reel.mp4",
+            "promo_reel_cover.jpg",
+            "render_log.txt"
+          ],
+          "description": "Phone-triggered Phase 2 Care Plan deliverable: assemble client photos and clips into a short local promo reel or before-and-after social clip with ffmpeg on the box."
+        },
+        {
+          "job_id": "retainer-3d-visual",
+          "target": "macbook",
+          "runner": "tmux + Blender + Tripo plugin",
+          "paid_gated": true,
+          "required_tools": [
+            "tmux",
+            "blender",
+            "tripo plugin or Tripo API"
+          ],
+          "inputs": [
+            "client name",
+            "menu item or product name",
+            "reference photo",
+            "style notes"
+          ],
+          "outputs": [
+            "visual_hero.png",
+            "visual_turntable.mp4",
+            "visual_social_square.png"
+          ],
+          "description": "Phase 2 Care Plan deliverable: generate a 3D menu item or product visual for a retainer client using Blender with the Tripo plugin on the MacBook Pro, mirroring the @ashenbot workflow."
+        }
+      ],
+      "gate_tier": "gate_1"
+    },
+    "amazon_fba": {
+      "name": "Amazon FBA Private Label",
+      "portfolio_status": "tabled",
+      "status": "tabled_mrr_gated",
+      "gate_open": false,
+      "unlock_trigger": "Locked behind Gate 2 (per Wade, Dec 27, 2026): $1,500 to $2,000/mo recurring MRR from Happel Digital plus at least $3,000 cash reserve, confirmed by Accountant and approved by Wade, before launching Venture 2 or turning on paid external APIs/data feeds.",
+      "free_box_capabilities": [
+        "tmux 3.5a persistent sessions (24/7, even when Wade's MacBook is asleep)",
+        "Python 3.13 and Node.js workers",
+        "ffmpeg media assembly and transcoding",
+        "headless Google Chrome (Chromium engine) for rendering and screenshots",
+        "LibreOffice headless for spreadsheet and deck conversion",
+        "Grok Build cloud agents"
+      ],
+      "paid_tools_funded_by_mrr": [
+        "Tripo 3D API or Blender Tripo plugin credits",
+        "Blender GPU or MacBook renders",
+        "Optional product research tools (for example Jungle Scout) once the venture is turned on"
+      ],
+      "jobs": [
+        {
+          "job_id": "sku-3d-render-pack",
+          "target": "macbook",
+          "runner": "tmux + Blender + Tripo plugin",
+          "paid_gated": true,
+          "required_tools": [
+            "tmux",
+            "blender",
+            "tripo plugin or Tripo API",
+            "ffmpeg"
+          ],
+          "inputs": [
+            "SKU id",
+            "product description or reference photos",
+            "packaging and branding notes",
+            "shot list"
+          ],
+          "outputs": [
+            "renders/product_hero.png",
+            "renders/packaging_mockup.png",
+            "renders/a_plus_content_*.png",
+            "video/short_video_ad.mp4"
+          ],
+          "description": "Direct match to the video: from a phone prompt, generate photorealistic 3D product renders, packaging mockups, A+ content shots, and a short video ad for a SKU instead of paying a product studio $1,500 to $3,000 per SKU."
+        }
+      ],
+      "gate_tier": "gate_2"
+    },
+    "parcelmark": {
+      "name": "ParcelMark",
+      "portfolio_status": "tabled",
+      "status": "tabled_mrr_gated",
+      "gate_open": false,
+      "unlock_trigger": "Locked behind Gate 2 (per Wade, Dec 27, 2026): $1,500 to $2,000/mo recurring MRR from Happel Digital plus at least $3,000 cash reserve, confirmed by Accountant and approved by Wade, before launching Venture 2 or turning on paid external APIs/data feeds.",
+      "free_box_capabilities": [
+        "tmux 3.5a persistent sessions (24/7, even when Wade's MacBook is asleep)",
+        "Python 3.13 and Node.js workers",
+        "ffmpeg media assembly and transcoding",
+        "headless Google Chrome (Chromium engine) for rendering and screenshots",
+        "LibreOffice headless for spreadsheet and deck conversion",
+        "Grok Build cloud agents",
+        "Open public GIS and parcel data downloads where available at no cost"
+      ],
+      "paid_tools_funded_by_mrr": [
+        "GIS and parcel data APIs (paid tiers)",
+        "Blender GPU or MacBook renders for 3D massing flythroughs",
+        "Tripo 3D credits for context buildings or entourage assets"
+      ],
+      "jobs": [
+        {
+          "job_id": "parcel-3d-massing",
+          "target": "macbook",
+          "runner": "tmux + GIS + Blender",
+          "paid_gated": true,
+          "required_tools": [
+            "tmux",
+            "python3",
+            "GIS or parcel data source",
+            "blender",
+            "ffmpeg",
+            "libreoffice"
+          ],
+          "inputs": [
+            "parcel address or parcel ID",
+            "zoning and setback assumptions",
+            "pro-forma assumptions (units, rents, costs)"
+          ],
+          "outputs": [
+            "site_massing.blend",
+            "flythrough.mp4",
+            "massing_stills/*.png",
+            "pro_forma.xlsx",
+            "pro_forma.pdf"
+          ],
+          "description": "From a parcel address texted from the phone, pull parcel and GIS context, build a 3D site massing model, render a flythrough, and produce a quick pro-forma sheet for commercial brokers."
+        }
+      ],
+      "gate_tier": "gate_2"
+    },
+    "deadstock": {
+      "name": "Deadstock",
+      "portfolio_status": "tabled",
+      "status": "tabled_mrr_gated",
+      "gate_open": false,
+      "unlock_trigger": "Locked behind Gate 2 (per Wade, Dec 27, 2026): $1,500 to $2,000/mo recurring MRR from Happel Digital plus at least $3,000 cash reserve, confirmed by Accountant and approved by Wade, before launching Venture 2 or turning on paid external APIs/data feeds.",
+      "free_box_capabilities": [
+        "tmux 3.5a persistent sessions (24/7, even when Wade's MacBook is asleep)",
+        "Python 3.13 and Node.js workers",
+        "ffmpeg media assembly and transcoding",
+        "headless Google Chrome (Chromium engine) for rendering and screenshots",
+        "LibreOffice headless for spreadsheet and deck conversion",
+        "Grok Build cloud agents"
+      ],
+      "paid_tools_funded_by_mrr": [
+        "Marketplace and distributor pricing APIs (eBay, Amazon SP-API or paid price data providers)",
+        "Optional third-party CLI sub-agents for catalog matching at scale"
+      ],
+      "jobs": [
+        {
+          "job_id": "sku-overnight-pricematch",
+          "target": "box",
+          "runner": "tmux overnight batch + Python",
+          "paid_gated": true,
+          "required_tools": [
+            "tmux",
+            "python3",
+            "marketplace or distributor price sources"
+          ],
+          "inputs": [
+            "store inventory export (CSV)",
+            "SKU normalization rules",
+            "price source list"
+          ],
+          "outputs": [
+            "normalized_skus.csv",
+            "price_matches.csv",
+            "margin_opportunities.csv",
+            "batch_summary.md"
+          ],
+          "description": "Overnight tmux batch worker that normalizes tens of thousands of slow-moving hardware SKUs and price-matches them against eBay, Amazon, and distributor catalogs."
+        },
+        {
+          "job_id": "pos-local-bridge",
+          "target": "macbook",
+          "runner": "tmux on MacBook + local POS export",
+          "paid_gated": false,
+          "required_tools": [
+            "tmux",
+            "python3",
+            "store POS export access"
+          ],
+          "inputs": [
+            "POS export file or desktop-only POS report",
+            "store id"
+          ],
+          "outputs": [
+            "pos_export_normalized.csv",
+            "bridge_log.txt"
+          ],
+          "description": "Bridge desktop-only store POS exports from a local machine into normalized CSV the Deadstock pipeline can ingest."
+        }
+      ],
+      "gate_tier": "gate_2"
+    },
+    "artex_deal_systems": {
+      "name": "ARTEX Deal Systems",
+      "portfolio_status": "tabled",
+      "status": "tabled_mrr_gated",
+      "gate_open": false,
+      "unlock_trigger": "Locked behind Gate 2 (per Wade, Dec 27, 2026): $1,500 to $2,000/mo recurring MRR from Happel Digital plus at least $3,000 cash reserve, confirmed by Accountant and approved by Wade, before launching Venture 2 or turning on paid external APIs/data feeds.",
+      "free_box_capabilities": [
+        "tmux 3.5a persistent sessions (24/7, even when Wade's MacBook is asleep)",
+        "Python 3.13 and Node.js workers",
+        "ffmpeg media assembly and transcoding",
+        "headless Google Chrome (Chromium engine) for rendering and screenshots",
+        "LibreOffice headless for spreadsheet and deck conversion",
+        "Grok Build cloud agents"
+      ],
+      "paid_tools_funded_by_mrr": [
+        "LLM API tokens for CIM extraction and QoE narrative review",
+        "Optional third-party CLI sub-agents for dedicated diligence runs",
+        "Paid financial or company data sources if a deal requires them"
+      ],
+      "jobs": [
+        {
+          "job_id": "cim-diligence-model",
+          "target": "box",
+          "runner": "tmux + Python + LibreOffice (+ optional LLM extraction)",
+          "paid_gated": true,
+          "required_tools": [
+            "tmux",
+            "python3",
+            "libreoffice"
+          ],
+          "inputs": [
+            "CIM PDF dropped from phone",
+            "QuickBooks or financial export",
+            "valuation assumptions"
+          ],
+          "outputs": [
+            "valuation_model.xlsx",
+            "qoe_addback_flags.csv",
+            "ic_memo.md",
+            "ic_deck.pptx"
+          ],
+          "description": "Drop a CIM or QuickBooks export from the phone between classes and spin up a diligence and modeling run: Python and Excel valuation, QoE add-back flags, and an assembled IC memo and deck."
+        }
+      ],
+      "gate_tier": "gate_2"
+    }
+  },
+  "gates": {
+    "gate_1_happel_digital_phase_2": {
+      "label": "Gate 1: Happel Digital Phase 2 & Light APIs",
+      "mrr_target_usd_month": "270 to 450+",
+      "client_target": "3 to 5 active $90/mo Care Plan clients",
+      "cash_reserve_usd": 0,
+      "unlocks": "Happel Digital Phase 2 ($300 to $500/mo standardized done-for-you outcome retainers) and light API tokens funded out of net surplus.",
+      "gate_open": false
+    },
+    "gate_2_venture_2_expansion": {
+      "label": "Gate 2: Venture 2 Launch & Multi-Venture Command Center Infrastructure",
+      "mrr_target_usd_month": "1500 to 2000",
+      "cash_reserve_usd": 3000,
+      "unlocks": "Launching Venture 2 (Amazon FBA, ParcelMark, Deadstock, or ARTEX Deal Systems), paid data feeds/APIs for Venture 2, and multi-venture Command Center infrastructure.",
+      "approved_by": "Wade (Dec 27, 2026)",
+      "confirmed_by": "Accountant confirms MRR and cash reserve before gate flips to true; Wade approves spend.",
+      "gate_open": false
+    }
+  }
+}

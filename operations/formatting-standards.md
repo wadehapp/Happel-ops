@@ -22,3 +22,6 @@
 ## Standing Copy Rule: Zero AI Dashes (Locked Dec 25, 2026)
 - Never use em dashes (`—`) or en dashes (`–`) in pitch decks, slides, websites, outreach messages, reports, or chat replies.
 - Use periods, commas, colons, or plain wording instead. Normal hyphens inside compound words (such as `2-week` or `NDA-to-CIM`) are fine.
+## Targeted @-Mentions (Updated Dec 27, 2026 per Wade + Optimizer Bot)
+- On group-room kickoffs and handoffs, `@`-mention **only the specific bots needed for that step or decision**, rather than waking all 6 room members by default.
+- Keep strict attribution: every participating bot replies in its own message with its name bolded, never merge unposted takes into synthesis, and list **Replied** vs. **Pending** only for the targeted bots.

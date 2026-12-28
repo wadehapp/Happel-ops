@@ -311,6 +311,20 @@ Handoff message states: chosen name + screening status, positioning statement, t
 - [ ] One-pager prints legibly in B&W
 - [ ] Any external send/publish approved by Wade
 
+### Pre-Build Layout Contract
+
+Required in every CloudAgent handoff before a UI build or redesign starts. The pre-publish gate `/workspace/operations/scripts/qa_layout_gate.mjs` enforces these mechanically at `1440px` and `390px` and must exit `0` before publish.
+
+- **Grid columns:** State the exact column count for every grid at `1440px` (for example, 4-column KPI row, 2-column charts) and at `390px` (for example, 2x2 compact KPI grid). Never ship a 1-column stack of 4 or more metric cards taller than `550px` on mobile.
+- **Controls:** `white-space: nowrap` on every button, tab, and pill so labels never wrap onto 2 lines.
+- **Touch targets:** Every mobile button, nav link, tab, and form control is at least `44px` tall at `390px`.
+- **Card density:** Trailing dead void inside any non-chart card is at most `64px` (and at most 30% of card height). No fixed-height empty card shells.
+- **Balanced grids:** Zero orphan cells on the last grid row, unless the last item explicitly spans the remaining columns.
+- **Sticky headers:** Sticky or fixed top headers use an opaque background with alpha `>= 0.92` so scrolled content does not bleed through.
+- **Header pills:** Status pills and badges in the header never truncate (`scrollWidth <= clientWidth`).
+- **Headings:** One unique heading per section or card. Zero duplicate adjacent headings.
+- **Routes:** List every touched route that must pass the gate, then visually inspect the rendered `1440px` and `390px` PNGs via `Read` before sign-off.
+
 ---
 
 ## 6. Portfolio Notes (as of Dec 24, 2026)

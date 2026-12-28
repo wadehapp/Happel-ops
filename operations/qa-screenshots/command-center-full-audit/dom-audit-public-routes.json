@@ -1,0 +1,230 @@
+{
+  "login_desktop-1440": {
+    "url": "https://artex-command-center.apps.grok.bot/login",
+    "title": "ARTEX Data Command Center",
+    "viewport": [
+      1440,
+      900
+    ],
+    "scrollWidth": 1440,
+    "bodyScrollWidth": 1440,
+    "scrollHeight": 900,
+    "horizontalOverflow": false,
+    "overflowingElements": [],
+    "controlCount": 2,
+    "controls": [
+      {
+        "sel": "button.btn-outline.login-toggle",
+        "text": "Show",
+        "w": 78,
+        "h": 48,
+        "lines": 1
+      },
+      {
+        "sel": "button.btn-primary.login-submit",
+        "text": "Sign in",
+        "w": 354,
+        "h": 48,
+        "lines": 1
+      }
+    ],
+    "tallControls": [
+      {
+        "sel": "button.btn-outline.login-toggle",
+        "text": "Show",
+        "w": 78,
+        "h": 48,
+        "lines": 1
+      },
+      {
+        "sel": "button.btn-primary.login-submit",
+        "text": "Sign in",
+        "w": 354,
+        "h": 48,
+        "lines": 1
+      }
+    ],
+    "wrappedControls": [],
+    "smallTouchControls": [],
+    "cardGaps": [
+      {
+        "sel": "section.login-card.glass",
+        "text": "Sign in to ARTEX Command Center Username Password ",
+        "h": 430,
+        "maxInternalGap": 16,
+        "gapAt": 340,
+        "bottomGap": 1
+      }
+    ],
+    "deadVoidCards": [],
+    "dashes": [],
+    "headings": [
+      "H1: Sign in to ARTEX Command Center"
+    ],
+    "bodyTextSample": "Sign in to ARTEX Command Center Username Password Show Sign in"
+  },
+  "login_mobile-390": {
+    "url": "https://artex-command-center.apps.grok.bot/login",
+    "title": "ARTEX Data Command Center",
+    "viewport": [
+      390,
+      844
+    ],
+    "scrollWidth": 390,
+    "bodyScrollWidth": 390,
+    "scrollHeight": 844,
+    "horizontalOverflow": false,
+    "overflowingElements": [],
+    "controlCount": 2,
+    "controls": [
+      {
+        "sel": "button.btn-outline.login-toggle",
+        "text": "Show",
+        "w": 78,
+        "h": 48,
+        "lines": 1
+      },
+      {
+        "sel": "button.btn-primary.login-submit",
+        "text": "Sign in",
+        "w": 292,
+        "h": 48,
+        "lines": 1
+      }
+    ],
+    "tallControls": [
+      {
+        "sel": "button.btn-outline.login-toggle",
+        "text": "Show",
+        "w": 78,
+        "h": 48,
+        "lines": 1
+      },
+      {
+        "sel": "button.btn-primary.login-submit",
+        "text": "Sign in",
+        "w": 292,
+        "h": 48,
+        "lines": 1
+      }
+    ],
+    "wrappedControls": [],
+    "smallTouchControls": [],
+    "cardGaps": [
+      {
+        "sel": "section.login-card.glass",
+        "text": "Sign in to ARTEX Command Center Username Password ",
+        "h": 430,
+        "maxInternalGap": 16,
+        "gapAt": 137,
+        "bottomGap": 1
+      }
+    ],
+    "deadVoidCards": [],
+    "dashes": [],
+    "headings": [
+      "H1: Sign in to ARTEX Command Center"
+    ],
+    "bodyTextSample": "Sign in to ARTEX Command Center Username Password Show Sign in"
+  },
+  "sign-growth_desktop-1440": {
+    "url": "https://artex-command-center.apps.grok.bot/sign?tier=growth",
+    "title": "ARTEX Data Command Center",
+    "viewport": [
+      1440,
+      900
+    ],
+    "scrollWidth": 1425,
+    "bodyScrollWidth": 1425,
+    "scrollHeight": 3274,
+    "horizontalOverflow": false,
+    "overflowingElements": [],
+    "controlCount": 1,
+    "controls": [
+      {
+        "sel": "button.sign-submit",
+        "text": "Sign & Continue to 50% Deposit",
+        "w": 688,
+        "h": 48,
+        "lines": 1
+      }
+    ],
+    "tallControls": [
+      {
+        "sel": "button.sign-submit",
+        "text": "Sign & Continue to 50% Deposit",
+        "w": 688,
+        "h": 48,
+        "lines": 1
+      }
+    ],
+    "wrappedControls": [],
+    "smallTouchControls": [],
+    "cardGaps": [
+      {
+        "sel": "section.zee-hero.zee-hero--compact",
+        "text": "HAPPEL DIGITAL Website Build & Care Plan Service A",
+        "h": 192,
+        "maxInternalGap": 0,
+        "gapAt": null,
+        "bottomGap": 0
+      }
+    ],
+    "deadVoidCards": [],
+    "dashes": [],
+    "headings": [
+      "H1: Website Build & Care Plan Service Agreement"
+    ],
+    "bodyTextSample": "HAPPEL DIGITAL Website Build & Care Plan Service Agreement Happel Digital Website Build & Care Plan Service Agreement Provider: Wade Happel d/b/a Happel Digital (an ARTEX Data venture) Contact: wade@artexdata.co | artexdata.co Review this 1-page agreement alongside your 50% deposit link. To accept, sign below (via mobile PDF markup, e-signature, or printed photo) and return the signed copy by email before Stage 2 build work begins. A standalone text or email reply of \"Agreed\" does not replace a signed agreement. 1. Scope & Packages Starter ($1,500 setup + $90/mo Care Plan): Mobile-first 1-page"
+  },
+  "sign-growth_mobile-390": {
+    "url": "https://artex-command-center.apps.grok.bot/sign?tier=growth",
+    "title": "ARTEX Data Command Center",
+    "viewport": [
+      390,
+      844
+    ],
+    "scrollWidth": 390,
+    "bodyScrollWidth": 390,
+    "scrollHeight": 4762,
+    "horizontalOverflow": false,
+    "overflowingElements": [],
+    "controlCount": 1,
+    "controls": [
+      {
+        "sel": "button.sign-submit",
+        "text": "Sign & Continue to 50% Deposit",
+        "w": 358,
+        "h": 48,
+        "lines": 1
+      }
+    ],
+    "tallControls": [
+      {
+        "sel": "button.sign-submit",
+        "text": "Sign & Continue to 50% Deposit",
+        "w": 358,
+        "h": 48,
+        "lines": 1
+      }
+    ],
+    "wrappedControls": [],
+    "smallTouchControls": [],
+    "cardGaps": [
+      {
+        "sel": "section.zee-hero.zee-hero--compact",
+        "text": "HAPPEL DIGITAL Website Build & Care Plan Service A",
+        "h": 192,
+        "maxInternalGap": 0,
+        "gapAt": null,
+        "bottomGap": 0
+      }
+    ],
+    "deadVoidCards": [],
+    "dashes": [],
+    "headings": [
+      "H1: Website Build & Care Plan Service Agreement"
+    ],
+    "bodyTextSample": "HAPPEL DIGITAL Website Build & Care Plan Service Agreement Happel Digital Website Build & Care Plan Service Agreement Provider: Wade Happel d/b/a Happel Digital (an ARTEX Data venture) Contact: wade@artexdata.co | artexdata.co Review this 1-page agreement alongside your 50% deposit link. To accept, sign below (via mobile PDF markup, e-signature, or printed photo) and return the signed copy by email before Stage 2 build work begins. A standalone text or email reply of \"Agreed\" does not replace a signed agreement. 1. Scope & Packages Starter ($1,500 setup + $90/mo Care Plan): Mobile-first 1-page"
+  }
+}

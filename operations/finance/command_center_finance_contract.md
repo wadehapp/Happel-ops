@@ -49,7 +49,7 @@
 
 ### 2. `portfolio_totals` & `by_venture` (Existing Hardened SDE Rollup)
 - Preserve all existing keys emitted by `/workspace/operations/finance/export_dashboard_json.py` (`gross_revenue_usd`, `recurring_revenue_usd`, `recurring_pct`, `cogs_usd`, `operating_expenses_usd`, `sde_usd`, `sde_margin_pct`, `audit_status`, `concentration_flag`).
-- Allowed ventures: `happel_digital`, `parcelmark`, `deadstock`, `artex_deal_systems`, `shared_ops`. Any unknown venture fails the export.
+- Allowed ventures: `happel_digital`, `parcelmark`, `deadstock`, `artex_deal_systems`, `amazon_fba_private_label`, `shared_ops`. Any unknown venture fails the export.
 
 ### 3. `funds_graphs` (Time-Series Arrays for Command Center Charts)
 - `cash_flow_series`: Array of `{ "month": "YYYY-MM", "cash_in_usd", "cash_out_usd", "net_cash_usd", "ending_cash_usd", "mrr_usd" }` for the Funds & Runway chart.
@@ -81,7 +81,7 @@
    - **Commercial Fallback Key (Before Balance Transaction Enrichment):** `(stripe_account_id, payment_intent_id)` or `(stripe_account_id, invoice_id)`, reconciled and linked to `balance_transaction_id` on sync.
 2. **Classify Strictly by `metadata.payment_stage` + `revenue_type` (NEVER by Event Type Alone):**
    - Every Payment Link, Checkout Session, and final 50% Stripe Invoice must carry explicit validated metadata:
-     - `venture = happel_digital | parcelmark | deadstock | artex_deal_systems`
+     - `venture = happel_digital | parcelmark | deadstock | artex_deal_systems | amazon_fba_private_label`
      - `tier = starter | growth | flagship | care_plan`
      - `payment_stage = deposit_50pct | final_50pct | care_monthly`
      - `revenue_type = deposit_unearned | setup_one_time | retainer_recurring`

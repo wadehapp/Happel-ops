@@ -6,6 +6,7 @@ import argparse
 import csv
 import json
 import math
+import subprocess
 import sys
 import time
 from pathlib import Path
@@ -74,12 +75,42 @@ def check_artifact(path: Path, now: float, max_age_sec: float) -> tuple[bool, st
     return True, f"FRESH artifact {path.name}: {age_h:.2f}h old ({size} bytes)"
 
 
+
+def check_watcher_status(ops_dir: Path) -> tuple[bool, str]:
+    script = ops_dir / "scripts" / "watch_command_center_sync.sh"
+    if not script.exists():
+        return False, f"MISSING watcher script: {script}"
+    try:
+        res = subprocess.run(
+            ["bash", str(script), "status"],
+            capture_output=True,
+            text=True,
+            timeout=30,
+        )
+    except Exception as exc:
+        return False, f"ERROR running watch_command_center_sync.sh status: {exc}"
+    out = (res.stdout or "").strip()
+    if res.returncode != 0:
+        detail = out.splitlines()[-1] if out else (res.stderr or "").strip()
+        return False, f"UNHEALTHY Command Center watcher (exit {res.returncode}): {detail}"
+    age = "?"
+    try:
+        jstart = out.find("{")
+        if jstart >= 0:
+            parsed = json.loads(out[jstart:])
+            age = f"cc_age={parsed.get('command_center_age_min')}m, hb_age={parsed.get('sync_heartbeat_age_min')}m, pid={parsed.get('daemon_pid')}"
+    except Exception:
+        pass
+    return True, f"HEALTHY Command Center watcher ({age})"
+
+
 def main() -> int:
     p = argparse.ArgumentParser(description="Verify ARTEX Data heartbeats and digest artifact freshness.")
     p.add_argument("--max-age-hours", type=float, default=26.0)
     p.add_argument("--ops-dir", default=str(DEFAULT_OPS_DIR))
     p.add_argument("--heartbeat-dir", default=None)
     p.add_argument("--allow-unpushed", action="store_true")
+    p.add_argument("--skip-watcher", action="store_true")
     p.add_argument("--dry-run", action="store_true")
     args = p.parse_args()
 
@@ -111,10 +142,18 @@ def main() -> int:
         if not ok:
             failures.append(msg)
 
+    total_checks = len(DEFAULT_HEARTBEATS) + len(artifacts)
+    if not args.skip_watcher:
+        total_checks += 1
+        ok, msg = check_watcher_status(ops_dir)
+        print(("PASS " if ok else "FAIL ") + msg)
+        if not ok:
+            failures.append(msg)
+
     if failures:
         print(f"FRESHNESS CHECK FAILED: {len(failures)} item(s)", file=sys.stderr)
         return 1
-    print(f"FRESHNESS OK: all {len(DEFAULT_HEARTBEATS) + len(artifacts)} checks within {args.max_age_hours}h")
+    print(f"FRESHNESS OK: all {total_checks} checks passed (heartbeats/artifacts within {args.max_age_hours}h + watcher live)")
     return 0
 
 

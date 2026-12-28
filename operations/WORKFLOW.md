@@ -1,6 +1,6 @@
 # Agentic Operating Workflow & Team Charter
 
-**Parent Company:** ARTEX Data (Portfolio: **Happel Digital**, **ParcelMark** [formerly EstateScout], **Deadstock**)
+**Parent Company:** ARTEX Data (Portfolio: **Happel Digital** [active], **ParcelMark** [tabled], **Deadstock** [tabled], **ARTEX Deal Systems** [tabled], **Amazon FBA Private Label** [tabled])
 **Live Blueprint Page:** https://cursor.com/canvas/store-be2dc565-c4f6-4876-9282-d3f473343c24/b51f7674-5f9e-4caa-b2f3-fa8aa0ffc401
 **Owner:** Wade (bernard)
 **Last Updated:** December 24, 2026
@@ -12,7 +12,7 @@
 4. **Revenue & Exit Discipline:** Every product build must tie to live customer demand or real data. Every venture builds toward clean financials and exit readiness (Flippa 2.5x–4.5x SDE or PE 5x+ EBITDA), audited continuously by our Mergers & Acquisitions / PE Research Desk.
 
 ## 2. Locked Operating Decisions
-- **Parent Company & Portfolio Structure:** Official parent company is **ARTEX Data**. Active portfolio ventures are **Happel Digital** (early cash engine), **ParcelMark** (formerly EstateScout), and **Deadstock**.
+- **Parent Company & Portfolio Structure:** Official parent company is **ARTEX Data**. Portfolio ventures are **Happel Digital** (active early cash engine), **ParcelMark** (tabled), **Deadstock** (tabled), **ARTEX Deal Systems** (tabled), and **Amazon FBA Private Label** (tabled).
 - **ARTEX Data Parent Brand — Midnight Cobalt (approved by Wade, December 24, 2026):** The parent brand switched from Direction A (Oxblood & Iron) to **Midnight Cobalt**, matching the Facebook Agent cobalt + midnight-navy cover style. Canonical kit: `/workspace/operations/brand-kits/artex-data/` (`tokens.css`, `tokens.json`, `PALETTE.md`, `logos/`); Direction A archived at `/workspace/operations/brand-kits/archive-artex-direction-a/`. Core colors: Obsidian Navy `#0A101C`, Midnight Surface `#10192B`, Signal Cobalt `#4285F4` (dark-mode accent; navy text on Signal Cobalt buttons), Deep Cobalt `#1B4FBF` (light-mode buttons/links), Steel Rule `#627597`, Cool White `#EEEFEF`. Child accents on dark: Happel Digital Kiln Red `#E36252`, ParcelMark Signal Emerald `#47B390`, Deadstock Safety Amber `#EC8C3E`.
 - **Happel Digital Two-Stage Spec-Demo Rule:**
   - **Stage 1 (Pre-Call Outreach Demo):** Use **only** verified public Google basics (business name, address, phone, hours, rating/reviews, general service categories). Zero invented prices, zero fabricated menus/reviews, and zero deep integrations.
@@ -103,6 +103,28 @@ Outreach Sent (Touch 1 FB/IG DM -> Touch 2 Gmail -> Touch 3 Text/Call)
 ---
 ### Venture Addition — Dec 25, 2026 (2:16 AM EST)
 - **4th ARTEX Data Operating Venture (Official Name: ARTEX Deal Systems):** Packaging ARTEX Data's AI diligence, CIM intelligence, buyer-qualification, and pre-exit digital/ops readiness systems to offer direct B2B value to lower-middle-market M&A brokerages/advisories (initial anchor target: Generational Group / DealForce in Richardson/Dallas via the SMU connection). **Priority guardrail:** Does **not** alter or delay Happel Digital's Monday, Dec 28, 2026 cash-engine launch. Full note: `/workspace/operations/notes/artex_ma_systems_venture.md`.
+- **5th ARTEX Data Operating Venture (Working Name: Amazon FBA Private Label, logged Dec 27, 2026):** Private-label Amazon FBA consumer products (Jungle Scout demand research, Verified Alibaba bulk sourcing, custom branding/packaging, Amazon FBA fulfillment). **Priority guardrail:** Tabled until Happel Digital generates surplus inventory capital; model PPC ad spend and return rates before funding. Full note: `/workspace/operations/notes/2026-12-27-amazon-fba-private-label-venture.md`.
 
 ## Standing Copy Rule: Zero AI Dashes (Locked Dec 25, 2026)
 - Never use em dashes (`—`) or en dashes (`–`) anywhere in client-facing decks, outreach, websites, reports, or chat replies. Use periods, commas, colons, or plain wording instead.
+
+
+## Phone-to-tmux Multi-Agent Orchestration & MRR-Funded Venture Workflows (Added Dec 27, 2026)
+Built from the @ashenbot remote orchestration workflow Wade shared on Dec 27, 2026: Wade texts a job from his phone, and the orchestrator prepares the prompt and starts a persistent named `tmux` session on the box, or writes a macOS `tmux` launch script for Wade's MacBook Pro when a job needs desktop GUI apps such as Blender.
+
+- **Playbook:** `/workspace/operations/orchestration/VENTURE_ORCHESTRATION_PLAYBOOK.md`
+- **MRR gates and job templates:** `/workspace/operations/orchestration/mrr_unlock_gates.json`
+- **Orchestrator CLI (`list`, `plan`, `launch`, `status`):** `/workspace/operations/scripts/venture_tmux_orchestrator.py`
+- **Run records:** `/workspace/operations/orchestration/runs/<run_id>/` (`prompt.md`, `manifest.json`, `run.sh`, `session.log`)
+
+**MRR unlock rule:** Happel Digital cash and Care Plan MRR funds API tokens, paid seats, and paid agents for every additional venture. Happel Digital Phase 2 unlocks at 3 to 5 active $90/mo Care Plan clients ($270 to $450+ MRR). Amazon FBA Private Label, ParcelMark, Deadstock, and ARTEX Deal Systems are funded out of Happel Digital net MRR surplus after that. All gates are closed today, and paid spend still requires Wade's approval. Monday Dec 28, 2026 launch scope is untouched.
+
+| Venture | Orchestration status | Built-in job templates |
+|---|---|---|
+| **Happel Digital** | `active_phase_2_ready` | `retainer-promo-reel` (box, ffmpeg promo reels and social clips), `retainer-3d-visual` (MacBook, Blender + Tripo menu or product visual) |
+| **Amazon FBA Private Label** | `tabled_mrr_gated` | `sku-3d-render-pack` (MacBook, Blender + Tripo 3D product and packaging renders, A+ content shots, short video ad) |
+| **ParcelMark** | `tabled_mrr_gated` | `parcel-3d-massing` (MacBook, GIS + Blender 3D site massing flythrough and pro-forma sheet from a parcel address) |
+| **Deadstock** | `tabled_mrr_gated` | `sku-overnight-pricematch` (box, overnight tmux SKU normalization and price matching), `pos-local-bridge` (MacBook, desktop POS export bridge) |
+| **ARTEX Deal Systems** | `tabled_mrr_gated` | `cim-diligence-model` (box, CIM or QuickBooks export to valuation model, QoE add-back flags, IC memo and deck) |
+
+Paid-gated jobs refuse to launch while their gate is closed unless an explicit local `--command` dry run is supplied or Wade approves `--force-gate`.

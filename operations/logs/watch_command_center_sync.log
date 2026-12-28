@@ -1,0 +1,35 @@
+2026-12-27T18:05:29Z [INFO] start pid=1111090 mode=live backend=inotify root=/workspace/operations debounce=3.0s
+2026-12-27T18:05:29Z [INFO] baseline recorded fingerprint=ff3c5c3784a7 (no push on first start)
+2026-12-27T18:05:48Z [INFO] stop pid=1111090 counters={"changes_detected": 0, "events_seen": 1, "invalid_waits": 0, "leads_changes_observed": 0, "syncs_failed": 0, "syncs_ok": 0, "syncs_skipped_unchanged": 0, "would_sync": 0}
+2026-12-27T18:05:48Z [supervisor] watcher exited rc=0; restarting in 10s
+2026-12-27T18:05:58Z [INFO] start pid=1114042 mode=live backend=inotify root=/workspace/operations debounce=3.0s
+supervisor already running
+2026-12-27T18:18:54Z [INFO] stop pid=1114042 counters={"changes_detected": 0, "events_seen": 1, "invalid_waits": 0, "leads_changes_observed": 0, "syncs_failed": 0, "syncs_ok": 0, "syncs_skipped_unchanged": 0, "would_sync": 0}
+2026-12-27T18:19:14Z [INFO] start pid=1126427 mode=live backend=inotify root=/workspace/operations debounce=3.0s
+2026-12-27T18:19:14Z [INFO] startup: Command Center synced_at_utc age 13.9m <= 45m; no refresh
+ERROR: watch_command_center_sync already running (pid 1126427); not starting a duplicate.
+2026-12-27T18:19:22Z [supervisor] watcher lock held by another process; exiting
+2026-12-27T18:19:24Z [INFO] stop pid=1126427 counters={"changes_detected": 0, "events_seen": 1, "freshness_failed": 0, "freshness_ok": 0, "freshness_would_run": 0, "invalid_waits": 0, "leads_changes_observed": 0, "remote_check_failed": 0, "skipped_dry_run_tag": 0, "syncs_failed": 0, "syncs_ok": 0, "syncs_skipped_unchanged": 0, "would_sync": 0}
+2026-12-27T18:19:32Z [INFO] start pid=1126871 mode=live backend=inotify root=/workspace/operations debounce=3.0s
+2026-12-27T18:19:33Z [INFO] startup: Command Center synced_at_utc age 14.2m <= 45m; no refresh
+2026-12-27T18:19:38Z [INFO] stop pid=1126871 counters={"changes_detected": 0, "events_seen": 1, "freshness_failed": 0, "freshness_ok": 0, "freshness_would_run": 0, "invalid_waits": 0, "leads_changes_observed": 0, "remote_check_failed": 0, "skipped_dry_run_tag": 0, "syncs_failed": 0, "syncs_ok": 0, "syncs_skipped_unchanged": 0, "would_sync": 0}
+2026-12-27T18:19:38Z [INFO] start pid=1127029 mode=live backend=inotify root=/workspace/operations debounce=3.0s
+2026-12-27T18:19:38Z [INFO] startup: Command Center synced_at_utc age 14.3m <= 45m; no refresh
+2026-12-27T18:19:43Z [INFO] stop pid=1127029 counters={"changes_detected": 0, "events_seen": 1, "freshness_failed": 0, "freshness_ok": 0, "freshness_would_run": 0, "invalid_waits": 0, "leads_changes_observed": 0, "remote_check_failed": 0, "skipped_dry_run_tag": 0, "syncs_failed": 0, "syncs_ok": 0, "syncs_skipped_unchanged": 0, "would_sync": 0}
+2026-12-27T18:19:43Z [INFO] start pid=1127154 mode=live backend=inotify root=/workspace/operations debounce=3.0s
+2026-12-27T18:19:44Z [INFO] startup: Command Center synced_at_utc age 14.4m <= 45m; no refresh
+2026-12-27T18:19:52Z [INFO] freshness ok trigger=manual path=timestamp_refresh synced_at_utc=2026-12-27T18:19:51Z
+2026-12-27T18:50:24Z [INFO] freshness ok trigger=heartbeat path=timestamp_refresh synced_at_utc=2026-12-27T18:50:23Z
+2026-12-27T19:03:52Z [INFO] pipeline/leads.csv changed (observed only; no Command Center pipeline endpoint)
+2026-12-27T19:03:52Z [INFO] pipeline/leads.csv changed (observed only; no Command Center pipeline endpoint)
+2026-12-27T19:35:28Z [INFO] freshness ok trigger=heartbeat path=timestamp_refresh synced_at_utc=2026-12-27T19:35:28Z
+2026-12-27T19:58:00Z [INFO] leads_sync trigger=manual: pushed=0 skipped_stale=32 failed=0
+2026-12-27T19:58:00Z [INFO] stop pid=1127154 counters={"changes_detected": 0, "events_seen": 23, "freshness_failed": 0, "freshness_ok": 2, "freshness_would_run": 0, "invalid_waits": 0, "leads_changes_observed": 2, "remote_check_failed": 0, "skipped_dry_run_tag": 0, "syncs_failed": 0, "syncs_ok": 0, "syncs_skipped_unchanged": 0, "would_sync": 0}
+2026-12-27T19:58:01Z [INFO] start pid=1214631 mode=live backend=inotify root=/workspace/operations debounce=3.0s
+2026-12-27T19:58:01Z [INFO] startup: Command Center synced_at_utc age 22.6m <= 45m; no refresh
+2026-12-27T20:20:33Z [INFO] freshness ok trigger=heartbeat path=timestamp_refresh synced_at_utc=2026-12-27T20:20:32Z
+2026-12-27T21:05:38Z [INFO] freshness ok trigger=heartbeat path=timestamp_refresh synced_at_utc=2026-12-27T21:05:38Z
+2026-12-27T21:50:41Z [INFO] freshness ok trigger=heartbeat path=timestamp_refresh synced_at_utc=2026-12-27T21:50:41Z
+2026-12-27T22:35:45Z [INFO] freshness ok trigger=heartbeat path=timestamp_refresh synced_at_utc=2026-12-27T22:35:44Z
+2026-12-27T23:20:47Z [INFO] freshness ok trigger=heartbeat path=timestamp_refresh synced_at_utc=2026-12-27T23:20:46Z
+2026-12-28T00:05:51Z [INFO] freshness ok trigger=heartbeat path=timestamp_refresh_dry_run_tag_preserved synced_at_utc=2026-12-28T00:05:50Z

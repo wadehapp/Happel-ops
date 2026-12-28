@@ -224,8 +224,8 @@ Respect each prospect's local business hours (Dallas is CT, 1 hour behind ET; 2:
 - Any Monday Gmail/Phone nonresponders from Section 4 whose Facebook Pages are DM-enabled.
 
 ### QA-BLOCKED Holds (3/17: Zero Sample-Site Sends Until Published + Visual QA PASS)
-- `gr-sandys-donuts`: Legacy `sandys-donuts-demo.netlify.app` (FAIL: legacy host, unverified prices, leaked gmail, missing visual QA PNGs). Needs Wade Publish click on `.apps.grok.bot` rebuild + Marketing Bot visual QA PASS.
-- `dfw-rayos-taqueria`: Legacy `rayos-taqueria-demo.netlify.app` (FAIL: legacy host, stock photos, unverified prices, missing visual QA PNGs). Needs Wade Publish click on `.apps.grok.bot` rebuild + Marketing Bot visual QA PASS.
+- `gr-sandys-donuts`: Live rebuild at `https://sandys-donuts.apps.grok.bot` (HTTP 200, `facebookexternalhit/1.1` OG pass). Hold until Marketing Bot completes desktop and mobile visual QA PASS.
+- `dfw-rayos-taqueria`: Live rebuild at `https://rayos-taqueria.apps.grok.bot` (HTTP 200, `facebookexternalhit/1.1` OG pass). Hold until Marketing Bot completes desktop and mobile visual QA PASS.
 - `dfw-forest-nails-spa`: `https://forest-nails.apps.grok.bot` (FAIL: private Grok Bot login wall, 0 visible `tel:` links, missing visual QA PNGs). Needs Wade Public toggle + Marketing Bot visual QA PASS.
 
 ---

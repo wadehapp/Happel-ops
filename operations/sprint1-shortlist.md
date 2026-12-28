@@ -10,9 +10,9 @@
 | # | Business | Market | Rating / Reviews | Owner / Contact | Website Status | Live Demo | Recommended Next Action |
 |---|---|---|---|---|---|---|---|
 | 1 | **Taqueria San Jose** | Grand Rapids (`1338 S Division Ave`) | 4.6★ (312+ rev) | Juan & Gaby Barajas · `(616) 284-2297` / `(616) 805-3370` · FB `Taqueria Sanjose` | None | `https://taqueria-san-jose-demo.netlify.app` | Draft FB DM + phone/walk-in pitch (reopened June 2025) |
-| 2 | **Sandy's Donuts** | Grand Rapids | 4.7★ (313 rev) | Phone/social lookup in progress | None confirmed | `https://sandys-donuts-demo.netlify.app` | Verify direct owner contact & draft preview-drop pitch |
+| 2 | **Sandy's Donuts** | Grand Rapids | 4.7★ (313 rev) | Phone/social lookup in progress | None confirmed | `https://sandys-donuts.apps.grok.bot` | Verify direct owner contact & draft preview-drop pitch |
 | 3 | **Touch Nails & Spa** | Grand Rapids (`2090 Celebration Dr NE #110`) | 4.7★ (834 rev, `$$$`) | `(616) 447-9613` · `touchnailandspa@gmail.com` · FB `GRTOUCHNAILS` · IG `@touchnailsandspagr` | None (FB/IG only) | `https://touch-nails-spa-demo.netlify.app` | **Re-engagement only:** Gmail Sent confirms Wade emailed twice (May 20 & 22, 2026, no reply). Switch to phone / IG DM / walk-in. |
-| 4 | **Rayo's Taqueria** | **Dallas, TX** (`11411 E NW Hwy Ste 230`) | 4.7★ (114 rev) | `(469) 399-0472` | None | `https://rayos-taqueria-demo.netlify.app` | Confirmed Dallas prospect (SMU market); demo is accurate — confirm with Wade if included in Sprint 1 |
+| 4 | **Rayo's Taqueria** | **Dallas, TX** (`11411 E NW Hwy Ste 230`) | 4.7★ (114 rev) | `(469) 399-0472` | None | `https://rayos-taqueria.apps.grok.bot` | Confirmed Dallas prospect (SMU market); demo is accurate — confirm with Wade if included in Sprint 1 |
 
 ---
 

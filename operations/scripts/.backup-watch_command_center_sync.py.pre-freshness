@@ -1,0 +1,571 @@
+#!/usr/bin/env python3
+"""Zero-LLM local file watcher that pushes ARTEX finance changes to the Command Center.
+
+Watches the local finance source files and, only when their content actually
+changes, runs the hardened sync script:
+
+    sync_finance_dashboard.py --payload <finance>/stripe_snapshot.json --push-command-center
+
+That script takes its own file lock, merges newer webhook transactions from the
+Command Center (merge_mode=reconcile_preserve_newer), rebuilds
+dashboard_summary.json from the ledgers, and POSTs it to
+https://artex-command-center.apps.grok.bot/api/bot/finance-sync.
+
+No bot, routine, or LLM is involved. Idle cost is one inotify wait (or a cheap
+stat every --poll-seconds in fallback mode) and zero network calls.
+
+Change detection
+  * Linux inotify on the finance/ and pipeline/ directories (ctypes, no deps),
+    with a stat+SHA-256 sweep every --safety-poll-seconds as a safety net.
+    Falls back to stat+SHA-256 every --poll-seconds if inotify is unavailable.
+  * Content fingerprint = SHA-256 of each watched file (stripe_snapshot.json is
+    hashed with the volatile synced_at_utc removed, because the sync rewrites it).
+  * Debounce: a change is only acted on after the fingerprint has been stable for
+    --debounce-seconds, and every file must parse (JSON / CSV) so partial writes
+    never trigger a sync.
+  * Dedup: the fingerprint that was last pushed successfully is persisted in the
+    state file. An unchanged fingerprint never triggers a sync, across restarts.
+  * Self-write suppression: files the sync itself rewrites (stripe_snapshot.json,
+    monthly_sde_rollup.csv) are re-baselined after each run.
+  * pipeline/leads.csv is observed and counted only. The Command Center exposes no
+    pipeline sync endpoint, and the finance contract forbids pipeline data in
+    finance totals.
+
+Modes
+  (default)   live: runs the sync with --push-command-center on real changes.
+  --dry-run   runs the sync with --dry-run (no live writes, no POST) and never
+              touches the live heartbeat/state; use with --root for tests.
+
+Exit codes: 0 clean stop, 3 another watcher already holds the lock, 2 bad usage.
+"""
+from __future__ import annotations
+
+import argparse
+import csv
+import ctypes
+import errno
+import fcntl
+import hashlib
+import json
+import os
+import select
+import signal
+import struct
+import subprocess
+import sys
+import tempfile
+import time
+from datetime import datetime, timezone
+from pathlib import Path
+
+JOB = "watch_command_center_sync"
+DEFAULT_ROOT = Path("/workspace/operations")
+CC_ENDPOINT = "https://artex-command-center.apps.grok.bot/api/bot/finance-sync"
+
+# Finance inputs whose content drives dashboard_summary.json.
+FINANCE_INPUTS = (
+    "finance/revenue_ledger.csv",
+    "finance/expense_ledger.csv",
+    "finance/stripe_snapshot.json",
+    "finance/monthly_sde_rollup.csv",
+)
+# Rewritten by the sync/export itself; re-baselined after every run.
+SELF_WRITTEN = ("finance/stripe_snapshot.json", "finance/monthly_sde_rollup.csv")
+OBSERVED_ONLY = ("pipeline/leads.csv",)
+WATCH_DIRS = ("finance", "pipeline")
+
+LOG_MAX_BYTES = 512 * 1024
+LOG_BACKUPS = 3
+MISSING = "MISSING"
+INVALID = "INVALID"
+
+
+def utc_now() -> datetime:
+    return datetime.now(timezone.utc)
+
+
+def iso(ts: float | None = None) -> str:
+    d = datetime.fromtimestamp(ts, tz=timezone.utc) if ts is not None else utc_now()
+    return d.strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def atomic_write_json(path: Path, payload: dict) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    fd, tmp = tempfile.mkstemp(prefix=f".{path.name}.", suffix=".tmp", dir=str(path.parent))
+    try:
+        with os.fdopen(fd, "w", encoding="utf-8") as f:
+            json.dump(payload, f, indent=2)
+            f.write("\n")
+            f.flush()
+            os.fsync(f.fileno())
+        os.replace(tmp, path)
+    except BaseException:
+        if os.path.exists(tmp):
+            os.unlink(tmp)
+        raise
+
+
+class BoundedLog:
+    def __init__(self, path: Path, max_bytes: int = LOG_MAX_BYTES, backups: int = LOG_BACKUPS):
+        self.path = path
+        self.max_bytes = max_bytes
+        self.backups = backups
+        path.parent.mkdir(parents=True, exist_ok=True)
+
+    def _rotate(self) -> None:
+        try:
+            if self.path.exists() and self.path.stat().st_size >= self.max_bytes:
+                for i in range(self.backups, 0, -1):
+                    src = self.path if i == 1 else self.path.with_name(f"{self.path.name}.{i - 1}")
+                    dst = self.path.with_name(f"{self.path.name}.{i}")
+                    if src.exists():
+                        os.replace(src, dst)
+        except OSError:
+            pass
+
+    def write(self, level: str, msg: str) -> None:
+        self._rotate()
+        line = f"{iso()} [{level}] {msg}\n"
+        try:
+            with self.path.open("a", encoding="utf-8") as f:
+                f.write(line)
+        except OSError:
+            pass
+        if sys.stdout.isatty():
+            sys.stdout.write(line)
+            sys.stdout.flush()
+
+
+def file_fingerprint(root: Path, rel: str) -> tuple[str, bool]:
+    """Return (sha256 or MISSING/INVALID marker, valid_for_sync)."""
+    p = root / rel
+    try:
+        data = p.read_bytes()
+    except FileNotFoundError:
+        return MISSING, False
+    except OSError:
+        return INVALID, False
+    if rel.endswith(".json"):
+        try:
+            obj = json.loads(data.decode("utf-8"))
+        except (UnicodeDecodeError, json.JSONDecodeError):
+            return INVALID, False
+        if rel.endswith("stripe_snapshot.json") and isinstance(obj, dict):
+            obj = dict(obj)
+            obj.pop("synced_at_utc", None)
+            data = json.dumps(obj, sort_keys=True, separators=(",", ":")).encode("utf-8")
+    elif rel.endswith(".csv"):
+        try:
+            text = data.decode("utf-8")
+            rows = list(csv.reader(text.splitlines()))
+        except (UnicodeDecodeError, csv.Error):
+            return INVALID, False
+        if not rows or not rows[0]:
+            return INVALID, False
+        width = len(rows[0])
+        # A trailing partial line (no newline yet, wrong column count) means mid-save.
+        if text and not text.endswith("\n"):
+            return INVALID, False
+        if any(len(r) != width for r in rows if r):
+            return INVALID, False
+    return hashlib.sha256(data).hexdigest(), True
+
+
+def stat_signature(root: Path, rels: tuple[str, ...]) -> tuple:
+    sig = []
+    for rel in rels:
+        try:
+            st = (root / rel).stat()
+            sig.append((rel, st.st_ino, st.st_size, st.st_mtime_ns))
+        except OSError:
+            sig.append((rel, None, None, None))
+    return tuple(sig)
+
+
+class Inotify:
+    """Minimal ctypes inotify wrapper over directories."""
+
+    IN_MODIFY = 0x00000002
+    IN_CLOSE_WRITE = 0x00000008
+    IN_MOVED_FROM = 0x00000040
+    IN_MOVED_TO = 0x00000080
+    IN_CREATE = 0x00000100
+    IN_DELETE = 0x00000200
+    IN_DELETE_SELF = 0x00000400
+    IN_MOVE_SELF = 0x00000800
+    IN_NONBLOCK = 0x00000800
+    IN_CLOEXEC = 0x00080000
+    MASK = IN_MODIFY | IN_CLOSE_WRITE | IN_MOVED_FROM | IN_MOVED_TO | IN_CREATE | IN_DELETE | IN_DELETE_SELF | IN_MOVE_SELF
+    EVENT = struct.Struct("iIII")
+
+    def __init__(self, dirs: list[Path]):
+        self.libc = ctypes.CDLL(None, use_errno=True)
+        fd = self.libc.inotify_init1(self.IN_NONBLOCK | self.IN_CLOEXEC)
+        if fd < 0:
+            raise OSError(ctypes.get_errno(), "inotify_init1 failed")
+        self.fd = fd
+        self.dirs = dirs
+        self.wds: dict[int, Path] = {}
+        self.add_all()
+
+    def add_all(self) -> None:
+        watched = set(self.wds.values())
+        for d in self.dirs:
+            if d in watched or not d.is_dir():
+                continue
+            wd = self.libc.inotify_add_watch(self.fd, str(d).encode(), self.MASK)
+            if wd >= 0:
+                self.wds[wd] = d
+
+    def wait(self, timeout: float) -> bool:
+        """Block up to timeout seconds. Return True if any filesystem event arrived."""
+        self.add_all()  # re-add directories that were replaced or created late
+        r, _, _ = select.select([self.fd], [], [], max(0.0, timeout))
+        if not r:
+            return False
+        got = False
+        while True:
+            try:
+                buf = os.read(self.fd, 64 * 1024)
+            except BlockingIOError:
+                break
+            except OSError as exc:
+                if exc.errno == errno.EAGAIN:
+                    break
+                raise
+            if not buf:
+                break
+            got = True
+            off = 0
+            while off + self.EVENT.size <= len(buf):
+                wd, _mask, _cookie, nlen = self.EVENT.unpack_from(buf, off)
+                off += self.EVENT.size + nlen
+        return got
+
+    def close(self) -> None:
+        try:
+            os.close(self.fd)
+        except OSError:
+            pass
+
+
+class Watcher:
+    def __init__(self, args: argparse.Namespace):
+        self.args = args
+        self.root = Path(args.root).resolve()
+        self.dry_run = bool(args.dry_run)
+        suffix = ".dryrun" if self.dry_run else ""
+        self.hb_path = self.root / ".heartbeats" / f"{JOB}{suffix}.json"
+        self.state_path = self.root / ".heartbeats" / f"{JOB}{suffix}.state.json"
+        self.log = BoundedLog(self.root / "logs" / f"{JOB}{suffix}.log")
+        self.lock_path = self.root / ".locks" / f"{JOB}{suffix}.lock"
+        self.pid_path = self.root / ".locks" / f"{JOB}{suffix}.pid"
+        self.sync_script = Path(args.sync_script) if args.sync_script else self.root / "scripts" / "sync_finance_dashboard.py"
+        self.snapshot = self.root / "finance" / "stripe_snapshot.json"
+        self.stop = False
+        self.started = time.time()
+        self.state = self._load_state()
+        self.counters = self.state.setdefault("counters", {})
+        for k in ("events_seen", "changes_detected", "syncs_ok", "syncs_failed", "syncs_skipped_unchanged",
+                  "invalid_waits", "leads_changes_observed", "would_sync"):
+            self.counters.setdefault(k, 0)
+        self.last_status = "starting"
+        self.last_error = ""
+        self.last_sync_at: str | None = self.state.get("last_sync_at_utc")
+        self.last_sync_result: str | None = self.state.get("last_sync_result")
+        self.consecutive_failures = 0
+        self.next_retry_at = 0.0
+        self.backend = "stat_poll"
+
+    # ---------- state ----------
+    def _load_state(self) -> dict:
+        try:
+            return json.loads(self.state_path.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError):
+            return {}
+
+    def _save_state(self) -> None:
+        self.state["updated_at_utc"] = iso()
+        atomic_write_json(self.state_path, self.state)
+
+    def heartbeat(self, status: str | None = None, pending: dict | None = None) -> None:
+        if status:
+            self.last_status = status
+        now = time.time()
+        atomic_write_json(self.hb_path, {
+            "job": JOB,
+            "pid": os.getpid(),
+            "status": self.last_status,
+            "mode": "dry_run" if self.dry_run else "live",
+            "backend": self.backend,
+            "epoch_utc": int(now),
+            "timestamp_utc": iso(now),
+            "started_at_utc": iso(self.started),
+            "root": str(self.root),
+            "watched_finance_inputs": list(FINANCE_INPUTS),
+            "observed_only": list(OBSERVED_ONLY),
+            "endpoint": f"POST {CC_ENDPOINT}",
+            "sync_command": "sync_finance_dashboard.py --payload finance/stripe_snapshot.json"
+                            + (" --dry-run" if self.dry_run else " --push-command-center"),
+            "last_synced_fingerprint": self.state.get("last_synced_fingerprint"),
+            "last_sync_at_utc": self.last_sync_at,
+            "last_sync_result": self.last_sync_result,
+            "consecutive_failures": self.consecutive_failures,
+            "pending_change": bool(pending),
+            "last_error": self.last_error,
+            "counters": self.counters,
+        })
+
+    # ---------- fingerprints ----------
+    def finance_fingerprint(self) -> tuple[str, dict, bool]:
+        parts = {}
+        valid = True
+        for rel in FINANCE_INPUTS:
+            fp, ok = file_fingerprint(self.root, rel)
+            parts[rel] = fp
+            # monthly_sde_rollup.csv is derived; a missing rollup is regenerated by export.
+            if not ok and not (rel == "finance/monthly_sde_rollup.csv" and fp == MISSING):
+                valid = False
+        combined = hashlib.sha256(json.dumps(parts, sort_keys=True).encode()).hexdigest()
+        return combined, parts, valid
+
+    def leads_fingerprint(self) -> str:
+        # Observe-only: raw content hash, no CSV validation (a malformed row must not hide a change).
+        try:
+            return hashlib.sha256((self.root / OBSERVED_ONLY[0]).read_bytes()).hexdigest()
+        except OSError:
+            return MISSING
+
+    # ---------- sync ----------
+    def run_sync(self, reason: str) -> bool:
+        cmd = [sys.executable, str(self.sync_script), "--payload", str(self.snapshot)]
+        cmd.append("--dry-run" if self.dry_run else "--push-command-center")
+        t0 = time.monotonic()
+        try:
+            res = subprocess.run(cmd, capture_output=True, text=True, timeout=self.args.sync_timeout,
+                                 cwd=str(self.root))
+            rc, out, err = res.returncode, res.stdout, res.stderr
+        except subprocess.TimeoutExpired:
+            rc, out, err = 124, "", f"sync timed out after {self.args.sync_timeout}s"
+        dt = time.monotonic() - t0
+        ok = rc == 0 and (self.dry_run or "COMMAND CENTER PUSH OK" in out)
+        summary = ""
+        for line in out.splitlines():
+            if line.startswith("COMMAND CENTER PUSH OK"):
+                summary = line[:400]
+            elif line.startswith("SYNC OK"):
+                summary = (summary + " | " if summary else "") + line[:200]
+        if self.dry_run:
+            self.counters["would_sync"] += 1
+        if ok:
+            self.counters["syncs_ok"] += 1
+            self.consecutive_failures = 0
+            self.last_error = ""
+            self.last_sync_result = "ok_dry_run" if self.dry_run else "ok_pushed"
+            self.log.write("INFO", f"sync ok ({'dry-run' if self.dry_run else 'live push'}) reason={reason} "
+                                   f"in {dt:.2f}s {summary}".rstrip())
+        else:
+            self.counters["syncs_failed"] += 1
+            self.consecutive_failures += 1
+            msg = (err.strip() or out.strip() or f"exit {rc}").replace("\n", " ")[:400]
+            self.last_error = f"exit={rc}: {msg}"
+            self.last_sync_result = "failed"
+            backoff = min(self.args.max_backoff_seconds,
+                          self.args.retry_seconds * (2 ** (self.consecutive_failures - 1)))
+            self.next_retry_at = time.monotonic() + backoff
+            self.log.write("ERROR", f"sync failed reason={reason} exit={rc} retry_in={backoff:.0f}s: {msg}")
+        self.last_sync_at = iso()
+        return ok
+
+    # ---------- main loop ----------
+    def acquire_lock(self):
+        self.lock_path.parent.mkdir(parents=True, exist_ok=True)
+        lf = self.lock_path.open("a+")
+        try:
+            fcntl.flock(lf, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        except BlockingIOError:
+            lf.close()
+            return None
+        lf.seek(0)
+        lf.truncate()
+        lf.write(str(os.getpid()))
+        lf.flush()
+        self.pid_path.write_text(f"{os.getpid()}\n", encoding="utf-8")
+        return lf
+
+    def run(self) -> int:
+        lf = self.acquire_lock()
+        if lf is None:
+            other = ""
+            try:
+                other = self.pid_path.read_text().strip()
+            except OSError:
+                pass
+            print(f"ERROR: {JOB} already running (pid {other or 'unknown'}); not starting a duplicate.", file=sys.stderr)
+            return 3
+
+        def _stop(signum, _frame):
+            self.stop = True
+        signal.signal(signal.SIGTERM, _stop)
+        signal.signal(signal.SIGINT, _stop)
+
+        ino = None
+        if not self.args.no_inotify:
+            try:
+                ino = Inotify([self.root / d for d in WATCH_DIRS])
+                self.backend = "inotify"
+            except OSError as exc:
+                self.log.write("WARN", f"inotify unavailable ({exc}); using stat polling")
+        self.log.write("INFO", f"start pid={os.getpid()} mode={'dry_run' if self.dry_run else 'live'} "
+                               f"backend={self.backend} root={self.root} debounce={self.args.debounce_seconds}s")
+
+        all_rels = FINANCE_INPUTS + OBSERVED_ONLY
+        last_stat = stat_signature(self.root, all_rels)
+        fp, parts, valid = self.finance_fingerprint()
+        leads_fp = self.leads_fingerprint()
+        if "last_synced_fingerprint" not in self.state:
+            if self.args.sync_on_start:
+                self.state["last_synced_fingerprint"] = None
+            else:
+                # Baseline: assume current files are already reflected remotely; no push on first start.
+                self.state["last_synced_fingerprint"] = fp if valid else None
+                self.state["baseline_parts"] = parts
+                self.log.write("INFO", f"baseline recorded fingerprint={fp[:12]} (no push on first start)")
+        if "last_leads_fingerprint" not in self.state:
+            self.state["last_leads_fingerprint"] = leads_fp
+        self._save_state()
+
+        candidate = None          # fingerprint seen but not yet stable
+        candidate_since = 0.0
+        invalid_logged = False
+        last_safety = time.monotonic()
+        last_hb = 0.0
+        deadline = self.started + self.args.max_seconds if self.args.max_seconds else None
+        self.heartbeat("watching")
+
+        try:
+            while not self.stop:
+                if deadline and time.time() >= deadline:
+                    break
+                # Wait for an event or the next timer.
+                timeout = self.args.poll_seconds if ino is None else min(self.args.safety_poll_seconds, 5.0)
+                if candidate is not None:
+                    timeout = min(timeout, 0.5)
+                if ino is not None:
+                    if ino.wait(timeout):
+                        self.counters["events_seen"] += 1
+                else:
+                    time.sleep(timeout)
+                if self.stop:
+                    break
+
+                now_m = time.monotonic()
+                cur_stat = stat_signature(self.root, all_rels)
+                safety_due = now_m - last_safety >= self.args.safety_poll_seconds
+                if cur_stat != last_stat or safety_due or candidate is not None:
+                    last_safety = now_m
+                    last_stat = cur_stat
+                    fp, parts, valid = self.finance_fingerprint()
+                    new_leads = self.leads_fingerprint()
+                    if new_leads != self.state.get("last_leads_fingerprint") and new_leads not in (INVALID,):
+                        self.state["last_leads_fingerprint"] = new_leads
+                        self.counters["leads_changes_observed"] += 1
+                        self.log.write("INFO", "pipeline/leads.csv changed (observed only; no Command Center pipeline endpoint)")
+                        self._save_state()
+
+                    synced = self.state.get("last_synced_fingerprint")
+                    if not valid:
+                        candidate = None
+                        if not invalid_logged:
+                            bad = [k for k, v in parts.items() if v in (INVALID, MISSING)]
+                            self.counters["invalid_waits"] += 1
+                            self.log.write("INFO", f"waiting: unreadable/partial/missing input {bad}")
+                            invalid_logged = True
+                        self.heartbeat("waiting_for_valid_input", pending={"x": 1})
+                        continue
+                    invalid_logged = False
+
+                    if fp == synced:
+                        if candidate is not None:
+                            self.counters["syncs_skipped_unchanged"] += 1
+                        candidate = None
+                        self.heartbeat("watching")
+                        continue
+
+                    if candidate != fp:
+                        if candidate is None:
+                            self.counters["changes_detected"] += 1
+                            changed = [k for k in FINANCE_INPUTS if parts.get(k) != (self.state.get("baseline_parts") or {}).get(k)]
+                            self.log.write("INFO", f"change detected fingerprint={fp[:12]} files={changed or 'unknown'}; debouncing")
+                        candidate = fp
+                        candidate_since = now_m
+                        self.heartbeat("debouncing", pending={"x": 1})
+                        continue
+
+                    if now_m - candidate_since < self.args.debounce_seconds:
+                        continue
+                    if now_m < self.next_retry_at:
+                        continue
+
+                    ok = self.run_sync(reason="content_changed")
+                    if ok:
+                        # Re-baseline: include self-writes made by the sync itself.
+                        fp2, parts2, valid2 = self.finance_fingerprint()
+                        self.state["last_synced_fingerprint"] = fp2 if valid2 else fp
+                        self.state["baseline_parts"] = parts2
+                        self.state["last_sync_at_utc"] = self.last_sync_at
+                        self.state["last_sync_result"] = self.last_sync_result
+                        candidate = None
+                        last_stat = stat_signature(self.root, all_rels)
+                    self._save_state()
+                    self.heartbeat("watching" if ok else "sync_failed_retrying", pending=None if ok else {"x": 1})
+
+                if time.monotonic() - last_hb >= self.args.heartbeat_seconds:
+                    last_hb = time.monotonic()
+                    self.heartbeat()
+        finally:
+            self._save_state()
+            self.heartbeat("stopped")
+            self.log.write("INFO", f"stop pid={os.getpid()} counters={json.dumps(self.counters, sort_keys=True)}")
+            try:
+                if self.pid_path.read_text().strip() == str(os.getpid()):
+                    self.pid_path.unlink()
+            except OSError:
+                pass
+            fcntl.flock(lf, fcntl.LOCK_UN)
+            lf.close()
+            if ino is not None:
+                ino.close()
+        return 0
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser(description="Zero-LLM local watcher that syncs finance file changes to the ARTEX Command Center")
+    ap.add_argument("--root", default=str(DEFAULT_ROOT), help="operations root (default /workspace/operations)")
+    ap.add_argument("--dry-run", action="store_true", help="run sync with --dry-run; separate .dryrun heartbeat/state/log")
+    ap.add_argument("--sync-script", default=None, help="override path to sync_finance_dashboard.py (tests)")
+    ap.add_argument("--debounce-seconds", type=float, default=3.0)
+    ap.add_argument("--poll-seconds", type=float, default=2.0, help="stat poll interval when inotify is unavailable")
+    ap.add_argument("--safety-poll-seconds", type=float, default=30.0, help="stat+hash sweep interval in inotify mode")
+    ap.add_argument("--heartbeat-seconds", type=float, default=60.0)
+    ap.add_argument("--retry-seconds", type=float, default=30.0, help="initial retry delay after a failed sync")
+    ap.add_argument("--max-backoff-seconds", type=float, default=900.0)
+    ap.add_argument("--sync-timeout", type=float, default=180.0)
+    ap.add_argument("--max-seconds", type=float, default=0.0, help="stop after N seconds (tests)")
+    ap.add_argument("--sync-on-start", action="store_true", help="if no state exists, push once at startup")
+    ap.add_argument("--no-inotify", action="store_true")
+    ap.add_argument("--status", action="store_true", help="print heartbeat JSON and exit")
+    args = ap.parse_args()
+    w = Watcher(args)
+    if args.status:
+        try:
+            print(w.hb_path.read_text(encoding="utf-8"))
+            return 0
+        except OSError:
+            print(json.dumps({"job": JOB, "status": "no_heartbeat"}))
+            return 1
+    return w.run()
+
+
+if __name__ == "__main__":
+    sys.exit(main())

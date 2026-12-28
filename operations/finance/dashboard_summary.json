@@ -1,13 +1,13 @@
 {
   "schema_version": "2.0",
-  "generated_at_utc": "2026-12-27T00:39:57Z",
+  "generated_at_utc": "2026-12-28T00:42:12Z",
   "ledger_row_counts": {
     "revenue_rows": 0,
-    "expense_rows": 1
+    "expense_rows": 3
   },
   "stripe_live": {
     "account_id": "acct_1UqcYrCB0SVsvppd",
-    "synced_at_utc": "2026-12-27T00:31:02Z",
+    "synced_at_utc": "2026-12-27T19:56:38Z",
     "charges_enabled": true,
     "payouts_enabled": true,
     "external_accounts_count": 1,
@@ -33,8 +33,8 @@
     "recurring_revenue_usd": "0.00",
     "recurring_pct": "0.00",
     "cogs_usd": "0.00",
-    "operating_expenses_usd": "15.76",
-    "sde_usd": "-15.76",
+    "operating_expenses_usd": "75.76",
+    "sde_usd": "-75.76",
     "sde_margin_pct": "0.00",
     "audit_status": "INCOMPLETE"
   },
@@ -87,13 +87,25 @@
       "audit_status": "PRE_REVENUE",
       "concentration_flag": "OK"
     },
+    "amazon_fba_private_label": {
+      "gross_revenue_usd": "0.00",
+      "recurring_revenue_usd": "0.00",
+      "recurring_pct": "0.00",
+      "cogs_usd": "0.00",
+      "operating_expenses_usd": "0.00",
+      "sde_usd": "0.00",
+      "sde_margin_pct": "0.00",
+      "months_logged": 0,
+      "audit_status": "PRE_REVENUE",
+      "concentration_flag": "OK"
+    },
     "shared_ops": {
       "gross_revenue_usd": "0.00",
       "recurring_revenue_usd": "0.00",
       "recurring_pct": "0.00",
       "cogs_usd": "0.00",
-      "operating_expenses_usd": "15.76",
-      "sde_usd": "-15.76",
+      "operating_expenses_usd": "75.76",
+      "sde_usd": "-75.76",
       "sde_margin_pct": "0.00",
       "months_logged": 1,
       "audit_status": "INCOMPLETE",
@@ -105,9 +117,9 @@
       {
         "month": "2026-12",
         "cash_in_usd": "0.00",
-        "cash_out_usd": "15.76",
-        "net_cash_usd": "-15.76",
-        "ending_cash_usd": "-15.76",
+        "cash_out_usd": "75.76",
+        "net_cash_usd": "-75.76",
+        "ending_cash_usd": "-75.76",
         "mrr_usd": "0.00"
       }
     ],
@@ -115,14 +127,14 @@
       {
         "month": "2026-12",
         "gross_revenue_usd": "0.00",
-        "sde_usd": "-15.76",
+        "sde_usd": "-75.76",
         "sde_margin_pct": "0.00",
         "recurring_pct": "0.00"
       }
     ],
     "burn_and_runway": {
-      "monthly_fixed_burn_usd": "15.76",
-      "net_cash_balance_usd": "-15.76",
+      "monthly_fixed_burn_usd": "75.76",
+      "net_cash_balance_usd": "-75.76",
       "runway_months": "0.00",
       "gcp_trial_expires_date": "2027-03-25"
     }
@@ -138,10 +150,10 @@
       "cogs": "0.00",
       "gross_profit": "0.00",
       "gross_margin_pct": "0.00",
-      "operating_expenses": "15.76",
-      "net_operating_income": "-15.76",
+      "operating_expenses": "75.76",
+      "net_operating_income": "-75.76",
       "verified_addbacks": "0.00",
-      "sde": "-15.76",
+      "sde": "-75.76",
       "sde_margin_pct": "0.00",
       "top_client_share_pct": "0.00",
       "concentration_flag": "OK",

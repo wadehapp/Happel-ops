@@ -6,4 +6,4 @@ Item: OpenAI API credit balance funding
 Payment Method: Card ending 8445
 Amount Paid: USD $10.00
 Logged ARTEX Bot Astra Usage to Date: 7 calls, $1.13 estimated (~$8.87 remaining)
-Ledger Status: Archived only; pending Wade confirmation on business vs personal allocation before logging to expense_ledger.csv.
+Ledger Status: Logged as EXP-202612-003 (100% business, shared_ops) per Wade confirmation on 2026-12-27.

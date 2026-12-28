@@ -42,11 +42,11 @@
 
 ### 3. Sandy's Donuts (`gr-sandys-donuts`)
 - **Contact:** `2040 Leonard St NW, Grand Rapids, MI 49504` · Phone `(616) 453-4259` · FB https://www.facebook.com/SandysDonutsGR · Messenger https://m.me/SandysDonutsGR · IG https://www.instagram.com/sandysdonuts.gr/ (4.7★, Google Maps 963 reviews; no Grand Rapids website — sandysdonuts.com is a Fargo, ND shop)
-- **Live Sample Site:** `https://sandys-donuts-demo.netlify.app`
+- **Live Sample Site:** `https://sandys-donuts.apps.grok.bot`
 - **Channel:** Facebook/Instagram DM or walk-in
 
 > **Draft DM / Walk-In Opener:**
-> Hey Sandy's Donuts team — I'm Wade, I build websites for local businesses here in Grand Rapids. I went to look up your menu and morning hours online and saw you didn't have a website up yet, so I built a free sample website for Sandy's Donuts with your menu, hours, reviews, and a tap-to-call button so you can see what one could look like: https://sandys-donuts-demo.netlify.app
+> Hey Sandy's Donuts team, I'm Wade. I build websites for local businesses here in Grand Rapids. I went to look up your menu and morning hours online and saw you didn't have a website up yet, so I built a free sample website for Sandy's Donuts with your menu, hours, reviews, and a tap-to-call button so you can see what one could look like: https://sandys-donuts.apps.grok.bot
 >
 > Take a quick look and let me know if anything's off — if you like where it's headed and have 5–10 minutes next week, I'd love to introduce myself and talk about putting it live on your own domain.
 > — Wade
@@ -74,11 +74,11 @@
 
 ### 5. Rayo's Taqueria (`dfw-rayos-taqueria` — Confirmed Dallas, TX)
 - **Contact:** Phone `(469) 399-0472` · `11411 E NW Hwy Ste 230, Dallas, TX 75218`
-- **Live Sample Site:** `https://rayos-taqueria-demo.netlify.app`
+- **Live Sample Site:** `https://rayos-taqueria.apps.grok.bot`
 - **Gate:** Confirm with Wade whether to pitch this Dallas (SMU-market) prospect in Sprint 1 alongside GR.
 
 > **Draft Phone / Text Follow-Up:**
-> Hey, I'm Wade — I'm a student over at SMU and I build websites for local businesses. I saw Rayo's great reviews on Northwest Hwy, went to look up your menu and hours online, and noticed you didn't have a website yet, so I built a free sample website for Rayo's Taqueria with your menu, hours, reviews, and a tap-to-call button so you can see what one could look like: https://rayos-taqueria-demo.netlify.app
+> Hey, I'm Wade, a student over at SMU and I build websites for local businesses. I saw Rayo's great reviews on Northwest Hwy, went to look up your menu and hours online, and noticed you didn't have a website yet, so I built a free sample website for Rayo's Taqueria with your menu, hours, reviews, and a tap-to-call button so you can see what one could look like: https://rayos-taqueria.apps.grok.bot
 >
 > Take a quick look and let me know if anything's off — if you like where it's headed and have 5–10 minutes next week, I'd love to introduce myself and talk about putting it live on your own domain.
 > — Wade

@@ -1,2 +1,4 @@
 exp_id,date,venture,vendor,category,amount_usd,is_cogs,sde_addback_eligible,addback_rationale,payment_source,bank_reconciled,receipt_ref
 EXP-202612-001,2026-12-24,shared_ops,Porkbun,cogs_hosting_domains,15.76,false,false,,other,false,/workspace/operations/finance/receipts/2026-12-24_porkbun_order_13201612_artexdata_co.txt
+EXP-202612-002,2026-12-24,shared_ops,Grok xAI,software_ai_subscriptions,50.00,false,false,,card_8445,false,/workspace/operations/finance/receipts/2026-12-24_grok_xai_receipt_1903-8961-6075.txt
+EXP-202612-003,2026-12-25,shared_ops,OpenAI,api_usage,10.00,false,false,,card_8445,false,/workspace/operations/finance/receipts/2026-12-25_openai_api_funding_10usd.txt

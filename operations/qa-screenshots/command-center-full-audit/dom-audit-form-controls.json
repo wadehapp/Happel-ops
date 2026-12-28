@@ -1,0 +1,406 @@
+{
+  "login_1440": [
+    {
+      "tag": "label",
+      "type": "",
+      "name": "",
+      "text": "Username",
+      "w": 1,
+      "h": 1,
+      "labelH": 1
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "username",
+      "text": "",
+      "w": 34,
+      "h": 48,
+      "labelH": 1
+    },
+    {
+      "tag": "label",
+      "type": "",
+      "name": "",
+      "text": "Password",
+      "w": 354,
+      "h": 24,
+      "labelH": 24
+    },
+    {
+      "tag": "input",
+      "type": "password",
+      "name": "password",
+      "text": "",
+      "w": 268,
+      "h": 48,
+      "labelH": null
+    }
+  ],
+  "login_390": [
+    {
+      "tag": "label",
+      "type": "",
+      "name": "",
+      "text": "Username",
+      "w": 1,
+      "h": 1,
+      "labelH": 1
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "username",
+      "text": "",
+      "w": 34,
+      "h": 48,
+      "labelH": 1
+    },
+    {
+      "tag": "label",
+      "type": "",
+      "name": "",
+      "text": "Password",
+      "w": 292,
+      "h": 24,
+      "labelH": 24
+    },
+    {
+      "tag": "input",
+      "type": "password",
+      "name": "password",
+      "text": "",
+      "w": 206,
+      "h": 48,
+      "labelH": null
+    }
+  ],
+  "sign_1440": [
+    {
+      "tag": "label",
+      "type": "",
+      "name": "",
+      "text": "Business Name",
+      "w": 688,
+      "h": 80,
+      "labelH": 80
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "business_name",
+      "text": "",
+      "w": 688,
+      "h": 48,
+      "labelH": 80
+    },
+    {
+      "tag": "label",
+      "type": "",
+      "name": "",
+      "text": "Authorized Signer Full Name",
+      "w": 688,
+      "h": 80,
+      "labelH": 80
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "signer_name",
+      "text": "",
+      "w": 688,
+      "h": 48,
+      "labelH": 80
+    },
+    {
+      "tag": "label",
+      "type": "",
+      "name": "",
+      "text": "Email",
+      "w": 688,
+      "h": 80,
+      "labelH": 80
+    },
+    {
+      "tag": "input",
+      "type": "email",
+      "name": "signer_email",
+      "text": "",
+      "w": 688,
+      "h": 48,
+      "labelH": 80
+    },
+    {
+      "tag": "label",
+      "type": "",
+      "name": "",
+      "text": "Starter $1,500 / $750 deposit + $90/mo Care Plan on launch d",
+      "w": 650,
+      "h": 48,
+      "labelH": 48
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "package_display",
+      "text": "",
+      "w": 13,
+      "h": 48,
+      "labelH": 48
+    },
+    {
+      "tag": "label",
+      "type": "",
+      "name": "",
+      "text": "Growth $2,000 / $1,000 deposit + $90/mo Care Plan on launch ",
+      "w": 650,
+      "h": 48,
+      "labelH": 48
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "package_display",
+      "text": "",
+      "w": 13,
+      "h": 48,
+      "labelH": 48
+    },
+    {
+      "tag": "label",
+      "type": "",
+      "name": "",
+      "text": "Flagship $2,500 / $1,250 deposit + $90/mo Care Plan on launc",
+      "w": 650,
+      "h": 48,
+      "labelH": 48
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "package_display",
+      "text": "",
+      "w": 13,
+      "h": 48,
+      "labelH": 48
+    },
+    {
+      "tag": "label",
+      "type": "",
+      "name": "",
+      "text": "Credit/Debit Card for Immediate Start",
+      "w": 650,
+      "h": 48,
+      "labelH": 48
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "payment_method_pref",
+      "text": "",
+      "w": 13,
+      "h": 48,
+      "labelH": 48
+    },
+    {
+      "tag": "label",
+      "type": "",
+      "name": "",
+      "text": "ACH Direct Debit starting after settlement",
+      "w": 650,
+      "h": 48,
+      "labelH": 48
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "payment_method_pref",
+      "text": "",
+      "w": 13,
+      "h": 48,
+      "labelH": 48
+    },
+    {
+      "tag": "label",
+      "type": "",
+      "name": "",
+      "text": "I accept this agreement by electronic signature under the ES",
+      "w": 688,
+      "h": 48,
+      "labelH": 48
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "name": "esign",
+      "text": "",
+      "w": 13,
+      "h": 48,
+      "labelH": 48
+    }
+  ],
+  "sign_390": [
+    {
+      "tag": "label",
+      "type": "",
+      "name": "",
+      "text": "Business Name",
+      "w": 358,
+      "h": 80,
+      "labelH": 80
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "business_name",
+      "text": "",
+      "w": 358,
+      "h": 48,
+      "labelH": 80
+    },
+    {
+      "tag": "label",
+      "type": "",
+      "name": "",
+      "text": "Authorized Signer Full Name",
+      "w": 358,
+      "h": 80,
+      "labelH": 80
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "signer_name",
+      "text": "",
+      "w": 358,
+      "h": 48,
+      "labelH": 80
+    },
+    {
+      "tag": "label",
+      "type": "",
+      "name": "",
+      "text": "Email",
+      "w": 358,
+      "h": 80,
+      "labelH": 80
+    },
+    {
+      "tag": "input",
+      "type": "email",
+      "name": "signer_email",
+      "text": "",
+      "w": 358,
+      "h": 48,
+      "labelH": 80
+    },
+    {
+      "tag": "label",
+      "type": "",
+      "name": "",
+      "text": "Starter $1,500 / $750 deposit + $90/mo Care Plan on launch d",
+      "w": 320,
+      "h": 48,
+      "labelH": 48
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "package_display",
+      "text": "",
+      "w": 13,
+      "h": 48,
+      "labelH": 48
+    },
+    {
+      "tag": "label",
+      "type": "",
+      "name": "",
+      "text": "Growth $2,000 / $1,000 deposit + $90/mo Care Plan on launch ",
+      "w": 320,
+      "h": 48,
+      "labelH": 48
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "package_display",
+      "text": "",
+      "w": 13,
+      "h": 48,
+      "labelH": 48
+    },
+    {
+      "tag": "label",
+      "type": "",
+      "name": "",
+      "text": "Flagship $2,500 / $1,250 deposit + $90/mo Care Plan on launc",
+      "w": 320,
+      "h": 48,
+      "labelH": 48
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "package_display",
+      "text": "",
+      "w": 13,
+      "h": 48,
+      "labelH": 48
+    },
+    {
+      "tag": "label",
+      "type": "",
+      "name": "",
+      "text": "Credit/Debit Card for Immediate Start",
+      "w": 320,
+      "h": 48,
+      "labelH": 48
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "payment_method_pref",
+      "text": "",
+      "w": 13,
+      "h": 48,
+      "labelH": 48
+    },
+    {
+      "tag": "label",
+      "type": "",
+      "name": "",
+      "text": "ACH Direct Debit starting after settlement",
+      "w": 320,
+      "h": 48,
+      "labelH": 48
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "payment_method_pref",
+      "text": "",
+      "w": 13,
+      "h": 48,
+      "labelH": 48
+    },
+    {
+      "tag": "label",
+      "type": "",
+      "name": "",
+      "text": "I accept this agreement by electronic signature under the ES",
+      "w": 358,
+      "h": 48,
+      "labelH": 48
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "name": "esign",
+      "text": "",
+      "w": 13,
+      "h": 48,
+      "labelH": 48
+    }
+  ]
+}

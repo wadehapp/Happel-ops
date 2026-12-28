@@ -397,4 +397,4 @@ Wade's standing engineering & design routing standard for all Grok Build (`Cloud
 3. **Visual Asset & QA Handshake with `@Marketing Bot`:**
    - Before any design-heavy build or redesign, `@Marketing Bot` supplies bespoke high-craft imagery (saved under `/workspace/operations/assets/<slug>/`) plus a tight visual art-direction spec (typography pairing, layout rhythm, editorial spacing, palette, zero generic SaaS template feel).
    - `@Builder` attaches those exact image files when launching or replying to the Grok Build agent so the finished site looks like custom boutique agency work while keeping all verified local facts, click-to-call CTAs, and `/api/events` tracking intact.
-   - After publish/republish, `@Marketing Bot` clears **real visual desktop + mobile screenshot QA** (not just HTTP 200 HTML checks) before outreach goes out.
+   - Before publish/republish: run `/workspace/operations/scripts/qa_layout_gate.mjs` (must exit `0` at `1440px` and `390px` across all touched routes) and visually inspect the rendered PNGs via `Read` (`pre-publish-visual-qa` skill).

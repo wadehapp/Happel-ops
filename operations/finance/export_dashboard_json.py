@@ -20,7 +20,7 @@ REV_CSV = BASE / "revenue_ledger.csv"
 EXP_CSV = BASE / "expense_ledger.csv"
 STRIPE_SNAPSHOT_JSON = BASE / "stripe_snapshot.json"
 OUT_JSON = BASE / "dashboard_summary.json"
-VENTURES = ["happel_digital", "parcelmark", "deadstock", "artex_deal_systems", "shared_ops"]
+VENTURES = ["happel_digital", "parcelmark", "deadstock", "artex_deal_systems", "amazon_fba_private_label", "shared_ops"]
 Q2 = Decimal("0.01")
 ZERO = Decimal("0.00")
 

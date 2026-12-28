@@ -1,0 +1,29 @@
+{
+  "counters": {
+    "events_seen": 23,
+    "changes_detected": 0,
+    "syncs_ok": 0,
+    "syncs_failed": 0,
+    "syncs_skipped_unchanged": 0,
+    "invalid_waits": 0,
+    "leads_changes_observed": 2,
+    "would_sync": 0,
+    "freshness_ok": 2,
+    "freshness_failed": 0,
+    "freshness_would_run": 0,
+    "skipped_dry_run_tag": 0,
+    "remote_check_failed": 0,
+    "leads_synced_ok": 0,
+    "leads_synced_skipped_stale": 0,
+    "leads_synced_failed": 0
+  },
+  "last_synced_fingerprint": "ff3c5c3784a7ceb8a1e277501172a5f43e9705b399d771dc0a27dd290158e9ed",
+  "baseline_parts": {
+    "finance/revenue_ledger.csv": "90b51746a62433af96c9e1534b624c72ef2e366eeaa6fad634912f5196882372",
+    "finance/expense_ledger.csv": "3d5dc6275abbe0e80b1d3c92c69344f802fa3dc5250c37a40b7816ba0c0e7ce5",
+    "finance/stripe_snapshot.json": "498c1307616ecebbc96bf86eef76a8f08074a5cb38620ecf9ae7422c00f0ba94",
+    "finance/monthly_sde_rollup.csv": "500c73dc01b200a8c320728dc0d3c3f921ce06febabe68fefc8a444d9e566977"
+  },
+  "last_leads_fingerprint": "2d12430091139370e13ba5f60c2856c55dfe04206f153e276b2dbc121a6eb0f7",
+  "updated_at_utc": "2026-12-27T19:58:01Z"
+}

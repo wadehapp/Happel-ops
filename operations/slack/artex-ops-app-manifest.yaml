@@ -1,0 +1,25 @@
+display_information:
+  name: ARTEX Ops
+  description: Internal ARTEX Data ops bot for channel invites and team coordination
+  background_color: "#0F172A"
+features:
+  bot_user:
+    display_name: ARTEX Ops
+    always_online: true
+oauth_config:
+  scopes:
+    bot:
+      - channels:manage
+      - channels:read
+      - channels:join
+      - groups:write
+      - groups:read
+      - chat:write
+      - chat:write.public
+      - users:read
+      - im:write
+      - im:read
+settings:
+  org_deploy_enabled: false
+  socket_mode_enabled: false
+  token_rotation_enabled: false
