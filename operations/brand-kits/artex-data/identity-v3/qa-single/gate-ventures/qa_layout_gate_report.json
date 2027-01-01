@@ -1,0 +1,62 @@
+{
+  "tool": "qa_layout_gate.mjs",
+  "startedAt": "2026-12-28T19:57:11.659Z",
+  "baseUrl": "http://127.0.0.1:8766/qa-single",
+  "routes": [
+    "/single-ventures.html"
+  ],
+  "viewports": [
+    "1440x900",
+    "390x844"
+  ],
+  "playwright": "playwright-core",
+  "browser": "chrome",
+  "outDir": "/workspace/operations/brand-kits/artex-data/identity-v3/qa-single/gate-ventures",
+  "results": [
+    {
+      "route": "/single-ventures.html",
+      "viewport": "1440x900",
+      "url": "http://127.0.0.1:8766/qa-single/single-ventures.html",
+      "screenshots": {
+        "fold": "/workspace/operations/brand-kits/artex-data/identity-v3/qa-single/gate-ventures/single-ventures.html-1440-fold.png",
+        "fullPage": "/workspace/operations/brand-kits/artex-data/identity-v3/qa-single/gate-ventures/single-ventures.html-1440.png"
+      },
+      "violations": [],
+      "status": 200
+    },
+    {
+      "route": "/single-ventures.html",
+      "viewport": "390x844",
+      "url": "http://127.0.0.1:8766/qa-single/single-ventures.html",
+      "screenshots": {
+        "fold": "/workspace/operations/brand-kits/artex-data/identity-v3/qa-single/gate-ventures/single-ventures.html-390-fold.png",
+        "fullPage": "/workspace/operations/brand-kits/artex-data/identity-v3/qa-single/gate-ventures/single-ventures.html-390.png",
+        "scrolled": "/workspace/operations/brand-kits/artex-data/identity-v3/qa-single/gate-ventures/single-ventures.html-390-scrolled.png"
+      },
+      "violations": [],
+      "status": 200,
+      "scrollYForHeaderCheck": 300
+    }
+  ],
+  "violations": [],
+  "runtimeErrors": [],
+  "summary": {
+    "status": "PASS",
+    "exitCode": 0,
+    "violationCount": 0,
+    "checksFailed": [],
+    "byCheck": {
+      "horizontal-overflow": 0,
+      "wrapped-control": 0,
+      "mobile-touch-target": 0,
+      "dead-card-void": 0,
+      "orphan-grid-or-mobile-kpi-stack": 0,
+      "redundant-heading": 0,
+      "broken-image-or-runtime-error": 0,
+      "sticky-header-bleed-through": 0,
+      "header-pill-truncation": 0
+    },
+    "runtimeErrors": []
+  },
+  "finishedAt": "2026-12-28T19:57:15.651Z"
+}

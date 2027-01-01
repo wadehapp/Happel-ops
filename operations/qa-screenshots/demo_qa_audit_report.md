@@ -5,19 +5,19 @@
 | Lead | Demo URL | HTTP | `tel:` | Visual QA PNGs | Verdict | Blocking Issues |
 |---|---|---:|---:|---|---|---|
 | `gr-taqueria-san-jose` | https://taqueria-san-jose.apps.grok.bot | 200 | 7 | Yes | **PASS** | None |
-| `gr-sandys-donuts` | https://sandys-donuts-demo.netlify.app | 200 | 2 | No | **FAIL** | legacy netlify.app host; 2 unverified prices ($1.00, $6.00); leaked gmail (sandysdonutsgr@gmail.com); missing desktop QA PNG; missing mobile QA PNG |
-| `gr-touch-nails-spa` | https://touch-nails-spa.apps.grok.bot | 200 | 6 | Yes | **PASS** | None |
-| `dfw-rayos-taqueria` | https://rayos-taqueria-demo.netlify.app | 200 | 4 | No | **FAIL** | legacy netlify.app host; stock photos (unsplash.com); 7 unverified prices ($1.95, $2.25, $3.50, $4.25...); missing desktop QA PNG; missing mobile QA PNG |
+| `gr-sandys-donuts` | https://sandys-donuts.apps.grok.bot | 200 | 5 | No | **FAIL** | missing desktop QA PNG; missing mobile QA PNG |
+| `gr-touch-nails-spa` | https://touch-nails-spa.apps.grok.bot | 200 | 5 | Yes | **PASS** | None |
+| `dfw-rayos-taqueria` | https://rayos-taqueria.apps.grok.bot | 200 | 7 | No | **FAIL** | missing desktop QA PNG; missing mobile QA PNG |
 | `gr-jennys-nails-spa` | https://nails-and-spa.apps.grok.bot | 200 | 6 | Yes | **PASS** | None |
 | `gr-jv-nails-spa` | https://jv-nails-spa.apps.grok.bot | 200 | 4 | Yes | **PASS** | None |
-| `gr-broadway-bar-grill` | https://broadway-bar.apps.grok.bot | 200 | 5 | Yes | **PASS** | None |
+| `gr-broadway-bar-grill` | https://broadway-bar.apps.grok.bot | 200 | 4 | Yes | **PASS** | None |
 | `gr-dvine-nails-downtown` | https://dvine-nails.apps.grok.bot | 200 | 7 | Yes | **PASS** | None |
-| `gr-uniquecutz-barbershop` | https://uniquecutz-barbershop.apps.grok.bot | 200 | 7 | Yes | **PASS** | None |
+| `gr-uniquecutz-barbershop` | https://uniquecutz-barbershop.apps.grok.bot | 200 | 6 | Yes | **PASS** | None |
 | `gr-taquero-mucho` | https://taquero-mucho.apps.grok.bot | 200 | 6 | Yes | **PASS** | None |
 | `gr-fabulous-nails` | https://fabulous-nails.apps.grok.bot | 200 | 6 | Yes | **PASS** | None |
 | `dfw-dream-cut-barber-shop` | https://dream-cut-barber-shop.apps.grok.bot | 200 | 5 | Yes | **PASS** | None |
-| `gr-lush-nail-bar` | https://lush-nail-bar.apps.grok.bot | 200 | 8 | Yes | **PASS** | None |
+| `gr-lush-nail-bar` | https://lush-nail-bar.apps.grok.bot | 200 | 7 | Yes | **PASS** | None |
 | `gr-serenity-nails-spa` | https://serenity-nails.apps.grok.bot | 200 | 7 | Yes | **PASS** | None |
-| `dfw-taqueria-el-aguila-real` | https://aguila-real.apps.grok.bot | 200 | 8 | Yes | **PASS** | None |
-| `dfw-forest-nails-spa` | https://forest-nails.apps.grok.bot | 200 | 0 | No | **FAIL** | private Grok Bot login wall (needs Public publish); 0 visible tel: links; business_name mismatch ('Forest Nails & Spa' not found); missing desktop QA PNG; missing mobile QA PNG |
+| `dfw-taqueria-el-aguila-real` | https://aguila-real.apps.grok.bot | 200 | 7 | Yes | **PASS** | None |
+| `dfw-forest-nails-spa` | https://forest-nails.apps.grok.bot | 200 | 5 | No | **FAIL** | missing desktop QA PNG; missing mobile QA PNG |
 | `dfw-los-portales-taqueria` | https://los-portales.apps.grok.bot | 200 | 5 | Yes | **PASS** | None |

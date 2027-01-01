@@ -1,0 +1,31 @@
+/* ARTEX Data Restrained Institutional Palette (Color-Intensity Revision Only)
+ * Replaces high-saturation electric blue with smoked obsidian, cool steel-slate, and platinum CTA.
+ * Zero layout, typography, spacing, or copy changes.
+ */
+:root,
+[data-theme="dark"] {
+  --artex-bg-canvas: #0B0D12;
+  --artex-bg-elevated: #11141C;
+  --artex-bg-glass: rgba(14, 17, 23, 0.84);
+  --artex-border-subtle: rgba(255, 255, 255, 0.09);
+  --artex-border-strong: rgba(255, 255, 255, 0.16);
+
+  --artex-text-primary: #F3F5F8;
+  --artex-text-secondary: #B4BCC8;
+  --artex-text-muted: #848E9E;
+  --artex-text-accent: #8FA8C8;
+
+  /* Primary CTA: crisp platinum/alabaster with deep obsidian ink (WCAG AAA 16:1) */
+  --artex-cta-primary-bg: #E8EDF5;
+  --artex-cta-primary-hover: #FFFFFF;
+  --artex-cta-primary-text: #0B0D12;
+
+  /* Secondary CTA: neutral hairline glass */
+  --artex-cta-secondary-bg: rgba(17, 20, 28, 0.65);
+  --artex-cta-secondary-border: rgba(255, 255, 255, 0.18);
+  --artex-cta-secondary-text: #EDF1F7;
+
+  /* Ambient radial wash: subtle 8% cool steel-slate */
+  --artex-ambient-glow: rgba(96, 128, 172, 0.08);
+  --artex-brand-accent: #3B5F96;
+}

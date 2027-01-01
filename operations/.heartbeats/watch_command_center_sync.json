@@ -1,12 +1,12 @@
 {
   "job": "watch_command_center_sync",
-  "pid": 1214631,
+  "pid": 1679099,
   "status": "watching",
   "mode": "live",
   "backend": "inotify",
-  "epoch_utc": 1798418532,
-  "timestamp_utc": "2026-12-28T00:42:12Z",
-  "started_at_utc": "2026-12-27T19:58:01Z",
+  "epoch_utc": 1798764121,
+  "timestamp_utc": "2027-01-01T00:42:01Z",
+  "started_at_utc": "2026-12-28T21:56:56Z",
   "root": "/workspace/operations",
   "watched_finance_inputs": [
     "finance/revenue_ledger.csv",
@@ -14,9 +14,8 @@
     "finance/stripe_snapshot.json",
     "finance/monthly_sde_rollup.csv"
   ],
-  "observed_only": [
-    "pipeline/leads.csv"
-  ],
+  "observed_only": [],
+  "leads_endpoint": "POST https://artex-command-center.apps.grok.bot/api/bot/leads",
   "endpoint": "POST https://artex-command-center.apps.grok.bot/api/bot/finance-sync",
   "sync_command": "sync_finance_dashboard.py --payload finance/stripe_snapshot.json --push-command-center",
   "last_synced_fingerprint": "ff3c5c3784a7ceb8a1e277501172a5f43e9705b399d771dc0a27dd290158e9ed",
@@ -26,24 +25,26 @@
   "pending_change": false,
   "last_error": "",
   "counters": {
-    "events_seen": 36,
+    "events_seen": 138,
     "changes_detected": 0,
     "syncs_ok": 0,
     "syncs_failed": 0,
     "syncs_skipped_unchanged": 0,
     "invalid_waits": 0,
-    "leads_changes_observed": 2,
+    "leads_changes_observed": 13,
     "would_sync": 0,
-    "freshness_ok": 8,
+    "freshness_ok": 30,
     "freshness_failed": 0,
     "freshness_would_run": 0,
     "skipped_dry_run_tag": 0,
     "remote_check_failed": 0,
-    "leads_synced_ok": 0,
-    "leads_synced_skipped_stale": 0,
-    "leads_synced_failed": 0
+    "leads_synced_ok": 32,
+    "leads_synced_skipped_stale": 320,
+    "leads_synced_failed": 0,
+    "leads_skipped_edits_flagged": 0,
+    "leads_readback_mismatch": 0
   },
   "freshness_seconds": 2700.0,
-  "last_activity_utc": "2026-12-28T00:05:51Z",
+  "last_activity_utc": "2027-01-01T00:40:00Z",
   "deferred_dry_run_tag": false
 }

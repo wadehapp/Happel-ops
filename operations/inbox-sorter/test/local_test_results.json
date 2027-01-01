@@ -1,0 +1,490 @@
+{
+  "ran_at": "2026-12-28T20:05:05.756Z",
+  "model": "gpt-5.4-nano",
+  "rows": [
+    {
+      "id": "1a2be2181cd4ddfe",
+      "from": "Mail Delivery Subsystem <mailer-daemon@googlemail.com>",
+      "subject": "Delivery Status Notification (Failure)",
+      "spam": false,
+      "category": "bounce",
+      "expected": "bounce",
+      "match": true,
+      "summary": "Delivery failed to info@lushnailbargr.com: because the domain lushnailbargr.com couldn't be found",
+      "lead_id": "gr-lush-nail-bar",
+      "matched_by": "original_subject_or_demo",
+      "classifier": "rule_bounce",
+      "alert": "sent",
+      "gmail_link": "https://mail.google.com/mail/u/0/#all/1a2be217dae008ac"
+    },
+    {
+      "id": "1a2be14d0b41b49e",
+      "from": "Mail Delivery Subsystem <mailer-daemon@googlemail.com>",
+      "subject": "Delivery Status Notification (Failure)",
+      "spam": false,
+      "category": "bounce",
+      "expected": "bounce",
+      "match": true,
+      "summary": "Delivery failed to jennynailsspa14@yahoo.com: because the address couldn't be found, or is unable to receive mail",
+      "lead_id": "gr-jennys-nails-spa",
+      "matched_by": "original_subject_or_demo",
+      "classifier": "rule_bounce",
+      "alert": "sent",
+      "gmail_link": "https://mail.google.com/mail/u/0/#all/1a2be14c48757ac5"
+    },
+    {
+      "id": "1a2bb102b6c228cc",
+      "from": "Fox Honda <sales@foxhondagrandrapids.fmgupdates.com>",
+      "subject": "Celebrate the Season with Year-End Savings at Fox Honda",
+      "spam": true,
+      "category": "noise",
+      "expected": "noise",
+      "match": true,
+      "summary": "Promotional year-end sales email from Fox Honda advertising vehicle offers and savings.",
+      "lead_id": null,
+      "matched_by": null,
+      "classifier": "model",
+      "alert": "none",
+      "gmail_link": "https://mail.google.com/mail/u/0/#all/1a2bb102b6c228cc"
+    },
+    {
+      "id": "1a2ba47aed0c921f",
+      "from": "WMP Eyewear <info@wmpeyewear.com>",
+      "subject": "RE: End of Year Sale",
+      "spam": false,
+      "category": "noise",
+      "expected": "noise",
+      "match": true,
+      "summary": "Promotional marketing email announcing an end-of-year sale and discounts for WMP Eyewear products.",
+      "lead_id": null,
+      "matched_by": null,
+      "classifier": "model",
+      "alert": "none",
+      "gmail_link": "https://mail.google.com/mail/u/0/#all/1a2ba47aed0c921f"
+    },
+    {
+      "id": "1a2be295ec61ab83",
+      "from": "STABLE Support <help@smu.edu>",
+      "subject": "Communication Log Added 12345240.00",
+      "spam": false,
+      "category": "noise",
+      "expected": "noise",
+      "match": true,
+      "summary": "Automated copy of Wade's own reply",
+      "lead_id": null,
+      "matched_by": null,
+      "classifier": "rule_echo_of_own_reply",
+      "alert": "none",
+      "gmail_link": "https://mail.google.com/mail/u/0/#all/1a2be295ec61ab83"
+    },
+    {
+      "id": "1a2baddf5514c206",
+      "from": "Stripe <notifications@stripe.com>",
+      "subject": "A new two-step authentication method has been added for your account",
+      "spam": false,
+      "category": "personal",
+      "expected": "personal",
+      "match": true,
+      "summary": "Stripe notified Wade that a new two-step authentication method was added to his account.",
+      "lead_id": null,
+      "matched_by": null,
+      "classifier": "model",
+      "alert": "sent",
+      "gmail_link": "https://mail.google.com/mail/u/0/#all/1a2baddf5514c206"
+    },
+    {
+      "id": "1a2af390f4c943f6",
+      "from": "Facebook <case++aazkepuawrid7p@support.facebook.com>",
+      "subject": "(no subject)",
+      "spam": false,
+      "category": "personal",
+      "expected": "personal",
+      "match": true,
+      "summary": "Facebook support says they couldn’t confirm your name and asks for ID documents to proceed.",
+      "lead_id": null,
+      "matched_by": null,
+      "classifier": "model",
+      "alert": "sent",
+      "gmail_link": "https://mail.google.com/mail/u/0/#all/1a2af390f4c943f6"
+    },
+    {
+      "id": "1a2af2194fe78fa6",
+      "from": "Facebook <security@facebookmail.com>",
+      "subject": "76134875 is your security code",
+      "spam": false,
+      "category": "personal",
+      "expected": "personal",
+      "match": true,
+      "summary": "Facebook security email asking to confirm your identity with a code for your account.",
+      "lead_id": null,
+      "matched_by": null,
+      "classifier": "model",
+      "alert": "sent",
+      "gmail_link": "https://mail.google.com/mail/u/0/#all/1a2af2194fe78fa6"
+    },
+    {
+      "id": "1a2b9b07256650a8",
+      "from": "Mia Bennett <no-reply@m.higgsfield.ai>",
+      "subject": "Your 3-day free trial is on – here's exactly what happens next",
+      "spam": false,
+      "category": "personal",
+      "expected": "personal",
+      "match": true,
+      "summary": "Higgsfield automated email about your 3-day free trial starting and upcoming subscription charge/auto-renewal.",
+      "lead_id": null,
+      "matched_by": null,
+      "classifier": "model",
+      "alert": "sent",
+      "gmail_link": "https://mail.google.com/mail/u/0/#all/1a2b9b07256650a8"
+    },
+    {
+      "id": "1a2bc41624a15781",
+      "from": "Cursor Support Surveys <support@spacexsi.com>",
+      "subject": "Re: Feature Request: Native custom voice support in Grok Bot's built-in voice mode",
+      "spam": false,
+      "category": "noise",
+      "expected": "noise",
+      "match": true,
+      "summary": "Customer feedback survey",
+      "lead_id": null,
+      "matched_by": null,
+      "classifier": "rule_survey",
+      "alert": "none",
+      "gmail_link": "https://mail.google.com/mail/u/0/#all/1a2abe69fba6e219"
+    },
+    {
+      "id": "1a2bda55a0ccae90",
+      "from": "Glassdoor Community <noreply@glassdoor.com>",
+      "subject": "Does working remotely alone all week ever make you feel weirdly rusty at in...",
+      "spam": false,
+      "category": "noise",
+      "expected": "noise",
+      "match": true,
+      "summary": "Glassdoor community digest/newsletter about tech trends and job posts; not a reply to Wade.",
+      "lead_id": null,
+      "matched_by": null,
+      "classifier": "model",
+      "alert": "none",
+      "gmail_link": "https://mail.google.com/mail/u/0/#all/1a2bda55a0ccae90"
+    },
+    {
+      "id": "1a2ba02bebb423dd",
+      "from": "LinkedIn <notifications-noreply@linkedin.com>",
+      "subject": "You have 3 new invitations",
+      "spam": false,
+      "category": "noise",
+      "expected": "noise",
+      "match": true,
+      "summary": "LinkedIn notifications about new invitations/messages and a daily rundown; not a reply about a website.",
+      "lead_id": null,
+      "matched_by": null,
+      "classifier": "model",
+      "alert": "none",
+      "gmail_link": "https://mail.google.com/mail/u/0/#all/1a2ba02bebb423dd"
+    },
+    {
+      "id": "1a2bcf8c52d4ef78",
+      "from": "Stripe <notifications@stripe.com>",
+      "subject": "Explore optional settings for Payment Links",
+      "spam": false,
+      "category": "personal",
+      "expected": "personal",
+      "match": true,
+      "summary": "Stripe account notification about optional settings for Payment Links for your ARTEX Data Stripe account.",
+      "lead_id": null,
+      "matched_by": null,
+      "classifier": "model",
+      "alert": "sent",
+      "gmail_link": "https://mail.google.com/mail/u/0/#all/1a2bcf8c52d4ef78"
+    },
+    {
+      "id": "1a2af226463915c3",
+      "from": "Facebook <security@facebookmail.com>",
+      "subject": "Did you just log in near East Grand Rapids on a new device?",
+      "spam": false,
+      "category": "personal",
+      "expected": "personal",
+      "match": true,
+      "summary": "Facebook sent a security alert about a new login near East Grand Rapids on a new device.",
+      "lead_id": null,
+      "matched_by": null,
+      "classifier": "model",
+      "alert": "sent",
+      "gmail_link": "https://mail.google.com/mail/u/0/#all/1a2af226463915c3"
+    }
+  ],
+  "queue": [
+    {
+      "message_id": "1a2be14d0b41b49e",
+      "category": "bounce",
+      "lead_id": "gr-jennys-nails-spa",
+      "matched_by": "original_subject_or_demo",
+      "failed_recipients": [
+        "jennynailsspa14@yahoo.com"
+      ],
+      "summary": "Delivery failed to jennynailsspa14@yahoo.com: because the address couldn't be found, or is unable to receive mail"
+    },
+    {
+      "message_id": "1a2be2181cd4ddfe",
+      "category": "bounce",
+      "lead_id": "gr-lush-nail-bar",
+      "matched_by": "original_subject_or_demo",
+      "failed_recipients": [
+        "info@lushnailbargr.com"
+      ],
+      "summary": "Delivery failed to info@lushnailbargr.com: because the domain lushnailbargr.com couldn't be found"
+    }
+  ],
+  "checks": [
+    {
+      "name": "health is public",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ingest rejects missing token",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ingest rejects garbage token",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ingest rejects tampered signature",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ingest rejects wrong email",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ingest rejects unverified email",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ingest rejects bad issuer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ingest rejects expired token",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "failed tokens do not pin an audience",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "log rejects missing admin secret",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "queue rejects missing admin secret",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ingest accepts valid Wade token",
+      "pass": true,
+      "detail": "status 200"
+    },
+    {
+      "name": "first valid token pairs and pins audience",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "after pairing, a different audience is rejected",
+      "pass": true,
+      "detail": "audience_mismatch"
+    },
+    {
+      "name": "after pairing, the pinned audience still works",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "second delivery of same messages is all duplicates",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "duplicates cause no KV writes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "duplicates cause no Slack posts",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "own sent mail skipped",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "own sent mail not logged",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "every incoming message logged once",
+      "pass": true,
+      "detail": "14 logged vs 14 incoming"
+    },
+    {
+      "name": "category 1a2be2181cd4ddfe is bounce",
+      "pass": true,
+      "detail": "got bounce"
+    },
+    {
+      "name": "category 1a2be14d0b41b49e is bounce",
+      "pass": true,
+      "detail": "got bounce"
+    },
+    {
+      "name": "category 1a2bb102b6c228cc is noise",
+      "pass": true,
+      "detail": "got noise"
+    },
+    {
+      "name": "category 1a2ba47aed0c921f is noise",
+      "pass": true,
+      "detail": "got noise"
+    },
+    {
+      "name": "category 1a2be295ec61ab83 is noise",
+      "pass": true,
+      "detail": "got noise"
+    },
+    {
+      "name": "category 1a2baddf5514c206 is personal",
+      "pass": true,
+      "detail": "got personal"
+    },
+    {
+      "name": "category 1a2af390f4c943f6 is personal",
+      "pass": true,
+      "detail": "got personal"
+    },
+    {
+      "name": "category 1a2af2194fe78fa6 is personal",
+      "pass": true,
+      "detail": "got personal"
+    },
+    {
+      "name": "category 1a2b9b07256650a8 is personal",
+      "pass": true,
+      "detail": "got personal"
+    },
+    {
+      "name": "category 1a2bc41624a15781 is noise",
+      "pass": true,
+      "detail": "got noise"
+    },
+    {
+      "name": "category 1a2bda55a0ccae90 is noise",
+      "pass": true,
+      "detail": "got noise"
+    },
+    {
+      "name": "category 1a2ba02bebb423dd is noise",
+      "pass": true,
+      "detail": "got noise"
+    },
+    {
+      "name": "category 1a2bcf8c52d4ef78 is personal",
+      "pass": true,
+      "detail": "got personal"
+    },
+    {
+      "name": "category 1a2af226463915c3 is personal",
+      "pass": true,
+      "detail": "got personal"
+    },
+    {
+      "name": "noise never alerted",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "every non-noise message alerted (stubbed)",
+      "pass": true,
+      "detail": "8 alertable"
+    },
+    {
+      "name": "stubbed Slack posts equal alertable count",
+      "pass": true,
+      "detail": "8 vs 8"
+    },
+    {
+      "name": "alerts prefixed *[Executive Assistant]*",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "alerts go to C0D0X5TP4BA",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "security code not present in alerts or log",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "no em or en dashes in alerts",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "queue holds only customer replies and bounces",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "queue holds both bounces",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "redacts 'X is your security code'",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "redacts 'code: 123456'",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "redacts password",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "valid token rejected when pairing window is closed and nothing is pinned",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "slack_stub_posts": [
+    "*[Executive Assistant]* Bounce\n*From:* Mail Delivery Subsystem <mailer-daemon@googlemail.com>\n*Subject:* Delivery Status Notification (Failure)\n*Summary:* Delivery failed to info@lushnailbargr.com: because the domain lushnailbargr.com couldn't be found\n*Lead:* gr-lush-nail-bar\n*Failed recipient:* info@lushnailbargr.com\n<https://mail.google.com/mail/u/0/#all/1a2be217dae008ac|Open in Gmail>",
+    "*[Executive Assistant]* Bounce\n*From:* Mail Delivery Subsystem <mailer-daemon@googlemail.com>\n*Subject:* Delivery Status Notification (Failure)\n*Summary:* Delivery failed to jennynailsspa14@yahoo.com: because the address couldn't be found, or is unable to receive mail\n*Lead:* gr-jennys-nails-spa\n*Failed recipient:* jennynailsspa14@yahoo.com\n<https://mail.google.com/mail/u/0/#all/1a2be14c48757ac5|Open in Gmail>",
+    "*[Executive Assistant]* Personal email\n*From:* Stripe <notifications@stripe.com>\n*Subject:* A new two-step authentication method has been added for your account\n*Summary:* Stripe notified Wade that a new two-step authentication method was added to his account.\n<https://mail.google.com/mail/u/0/#all/1a2baddf5514c206|Open in Gmail>",
+    "*[Executive Assistant]* Personal email\n*From:* Facebook <case++aazkepuawrid7p@support.facebook.com>\n*Subject:* (no subject)\n*Summary:* Facebook support says they couldn’t confirm your name and asks for ID documents to proceed.\n<https://mail.google.com/mail/u/0/#all/1a2af390f4c943f6|Open in Gmail>",
+    "*[Executive Assistant]* Personal email\n*From:* Facebook <security@facebookmail.com>\n*Subject:* [code hidden] is your security code\n*Summary:* Facebook security email asking to confirm your identity with a code for your account.\n<https://mail.google.com/mail/u/0/#all/1a2af2194fe78fa6|Open in Gmail>",
+    "*[Executive Assistant]* Personal email\n*From:* Mia Bennett <no-reply@m.higgsfield.ai>\n*Subject:* Your 3-day free trial is on - here's exactly what happens next\n*Summary:* Higgsfield automated email about your 3-day free trial starting and upcoming subscription charge/auto-renewal.\n<https://mail.google.com/mail/u/0/#all/1a2b9b07256650a8|Open in Gmail>",
+    "*[Executive Assistant]* Personal email\n*From:* Stripe <notifications@stripe.com>\n*Subject:* Explore optional settings for Payment Links\n*Summary:* Stripe account notification about optional settings for Payment Links for your ARTEX Data Stripe account.\n<https://mail.google.com/mail/u/0/#all/1a2bcf8c52d4ef78|Open in Gmail>",
+    "*[Executive Assistant]* Personal email\n*From:* Facebook <security@facebookmail.com>\n*Subject:* Did you just log in near East Grand Rapids on a new device?\n*Summary:* Facebook sent a security alert about a new login near East Grand Rapids on a new device.\n<https://mail.google.com/mail/u/0/#all/1a2af226463915c3|Open in Gmail>"
+  ]
+}

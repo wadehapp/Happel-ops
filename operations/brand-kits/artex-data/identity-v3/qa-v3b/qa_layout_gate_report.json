@@ -1,0 +1,87 @@
+{
+  "tool": "qa_layout_gate.mjs",
+  "startedAt": "2026-12-28T19:55:55.540Z",
+  "baseUrl": "http://127.0.0.1:8765",
+  "routes": [
+    "/index.html",
+    "/ventures.html"
+  ],
+  "viewports": [
+    "1440x900",
+    "390x844"
+  ],
+  "playwright": "playwright-core",
+  "browser": "chrome",
+  "outDir": "/workspace/operations/brand-kits/artex-data/identity-v3/qa-v3b",
+  "results": [
+    {
+      "route": "/index.html",
+      "viewport": "1440x900",
+      "url": "http://127.0.0.1:8765/index.html",
+      "screenshots": {
+        "fold": "/workspace/operations/brand-kits/artex-data/identity-v3/qa-v3b/index.html-1440-fold.png",
+        "fullPage": "/workspace/operations/brand-kits/artex-data/identity-v3/qa-v3b/index.html-1440.png"
+      },
+      "violations": [],
+      "status": 200
+    },
+    {
+      "route": "/index.html",
+      "viewport": "390x844",
+      "url": "http://127.0.0.1:8765/index.html",
+      "screenshots": {
+        "fold": "/workspace/operations/brand-kits/artex-data/identity-v3/qa-v3b/index.html-390-fold.png",
+        "fullPage": "/workspace/operations/brand-kits/artex-data/identity-v3/qa-v3b/index.html-390.png",
+        "scrolled": "/workspace/operations/brand-kits/artex-data/identity-v3/qa-v3b/index.html-390-scrolled.png"
+      },
+      "violations": [],
+      "status": 200,
+      "scrollYForHeaderCheck": 300
+    },
+    {
+      "route": "/ventures.html",
+      "viewport": "1440x900",
+      "url": "http://127.0.0.1:8765/ventures.html",
+      "screenshots": {
+        "fold": "/workspace/operations/brand-kits/artex-data/identity-v3/qa-v3b/ventures.html-1440-fold.png",
+        "fullPage": "/workspace/operations/brand-kits/artex-data/identity-v3/qa-v3b/ventures.html-1440.png"
+      },
+      "violations": [],
+      "status": 200
+    },
+    {
+      "route": "/ventures.html",
+      "viewport": "390x844",
+      "url": "http://127.0.0.1:8765/ventures.html",
+      "screenshots": {
+        "fold": "/workspace/operations/brand-kits/artex-data/identity-v3/qa-v3b/ventures.html-390-fold.png",
+        "fullPage": "/workspace/operations/brand-kits/artex-data/identity-v3/qa-v3b/ventures.html-390.png",
+        "scrolled": "/workspace/operations/brand-kits/artex-data/identity-v3/qa-v3b/ventures.html-390-scrolled.png"
+      },
+      "violations": [],
+      "status": 200,
+      "scrollYForHeaderCheck": 300
+    }
+  ],
+  "violations": [],
+  "runtimeErrors": [],
+  "summary": {
+    "status": "PASS",
+    "exitCode": 0,
+    "violationCount": 0,
+    "checksFailed": [],
+    "byCheck": {
+      "horizontal-overflow": 0,
+      "wrapped-control": 0,
+      "mobile-touch-target": 0,
+      "dead-card-void": 0,
+      "orphan-grid-or-mobile-kpi-stack": 0,
+      "redundant-heading": 0,
+      "broken-image-or-runtime-error": 0,
+      "sticky-header-bleed-through": 0,
+      "header-pill-truncation": 0
+    },
+    "runtimeErrors": []
+  },
+  "finishedAt": "2026-12-28T19:56:02.669Z"
+}

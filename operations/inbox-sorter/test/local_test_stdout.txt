@@ -1,0 +1,78 @@
+PASS bounce (expected bounce) | Mail Delivery Subsystem <mailer-daemon@googlemail.com> | Delivery Status Notification (Failure)  | lead: gr-lush-nail-bar original_subject_or_demo | rule_bounce | alert: sent 
+     Delivery failed to info@lushnailbargr.com: because the domain lushnailbargr.com couldn't be found
+PASS bounce (expected bounce) | Mail Delivery Subsystem <mailer-daemon@googlemail.com> | Delivery Status Notification (Failure)  | lead: gr-jennys-nails-spa original_subject_or_demo | rule_bounce | alert: sent 
+     Delivery failed to jennynailsspa14@yahoo.com: because the address couldn't be found, or is unable to receive mail
+PASS noise (expected noise) | Fox Honda <sales@foxhondagrandrapids.fmgupdates.com> | Celebrate the Season with Year-End Savings at Fox Honda | SPAM | lead:   | model | alert: none 
+     Promotional year-end sales email from Fox Honda advertising vehicle offers and savings.
+PASS noise (expected noise) | WMP Eyewear <info@wmpeyewear.com> | RE: End of Year Sale  | lead:   | model | alert: none 
+     Promotional marketing email announcing an end-of-year sale and discounts for WMP Eyewear products.
+PASS noise (expected noise) | STABLE Support <help@smu.edu> | Communication Log Added 12345240.00  | lead:   | rule_echo_of_own_reply | alert: none 
+     Automated copy of Wade's own reply
+PASS personal (expected personal) | Stripe <notifications@stripe.com> | A new two-step authentication method has been added for your account  | lead:   | model | alert: sent 
+     Stripe notified Wade that a new two-step authentication method was added to his account.
+PASS personal (expected personal) | Facebook <case++aazkepuawrid7p@support.facebook.com> | (no subject)  | lead:   | model | alert: sent 
+     Facebook support says they couldn’t confirm your name and asks for ID documents to proceed.
+PASS personal (expected personal) | Facebook <security@facebookmail.com> | 76134875 is your security code  | lead:   | model | alert: sent 
+     Facebook security email asking to confirm your identity with a code for your account.
+PASS personal (expected personal) | Mia Bennett <no-reply@m.higgsfield.ai> | Your 3-day free trial is on – here's exactly what happens next  | lead:   | model | alert: sent 
+     Higgsfield automated email about your 3-day free trial starting and upcoming subscription charge/auto-renewal.
+PASS noise (expected noise) | Cursor Support Surveys <support@spacexsi.com> | Re: Feature Request: Native custom voice support in Grok Bot's built-in voice mode  | lead:   | rule_survey | alert: none 
+     Customer feedback survey
+PASS noise (expected noise) | Glassdoor Community <noreply@glassdoor.com> | Does working remotely alone all week ever make you feel weirdly rusty at in...  | lead:   | model | alert: none 
+     Glassdoor community digest/newsletter about tech trends and job posts; not a reply to Wade.
+PASS noise (expected noise) | LinkedIn <notifications-noreply@linkedin.com> | You have 3 new invitations  | lead:   | model | alert: none 
+     LinkedIn notifications about new invitations/messages and a daily rundown; not a reply about a website.
+PASS personal (expected personal) | Stripe <notifications@stripe.com> | Explore optional settings for Payment Links  | lead:   | model | alert: sent 
+     Stripe account notification about optional settings for Payment Links for your ARTEX Data Stripe account.
+PASS personal (expected personal) | Facebook <security@facebookmail.com> | Did you just log in near East Grand Rapids on a new device?  | lead:   | model | alert: sent 
+     Facebook sent a security alert about a new login near East Grand Rapids on a new device.
+
+CHECKS:
+PASS health is public
+PASS ingest rejects missing token
+PASS ingest rejects garbage token
+PASS ingest rejects tampered signature
+PASS ingest rejects wrong email
+PASS ingest rejects unverified email
+PASS ingest rejects bad issuer
+PASS ingest rejects expired token
+PASS failed tokens do not pin an audience
+PASS log rejects missing admin secret
+PASS queue rejects missing admin secret
+PASS ingest accepts valid Wade token (status 200)
+PASS first valid token pairs and pins audience
+PASS after pairing, a different audience is rejected (audience_mismatch)
+PASS after pairing, the pinned audience still works
+PASS second delivery of same messages is all duplicates
+PASS duplicates cause no KV writes
+PASS duplicates cause no Slack posts
+PASS own sent mail skipped
+PASS own sent mail not logged
+PASS every incoming message logged once (14 logged vs 14 incoming)
+PASS category 1a2be2181cd4ddfe is bounce (got bounce)
+PASS category 1a2be14d0b41b49e is bounce (got bounce)
+PASS category 1a2bb102b6c228cc is noise (got noise)
+PASS category 1a2ba47aed0c921f is noise (got noise)
+PASS category 1a2be295ec61ab83 is noise (got noise)
+PASS category 1a2baddf5514c206 is personal (got personal)
+PASS category 1a2af390f4c943f6 is personal (got personal)
+PASS category 1a2af2194fe78fa6 is personal (got personal)
+PASS category 1a2b9b07256650a8 is personal (got personal)
+PASS category 1a2bc41624a15781 is noise (got noise)
+PASS category 1a2bda55a0ccae90 is noise (got noise)
+PASS category 1a2ba02bebb423dd is noise (got noise)
+PASS category 1a2bcf8c52d4ef78 is personal (got personal)
+PASS category 1a2af226463915c3 is personal (got personal)
+PASS noise never alerted
+PASS every non-noise message alerted (stubbed) (8 alertable)
+PASS stubbed Slack posts equal alertable count (8 vs 8)
+PASS alerts prefixed *[Executive Assistant]*
+PASS alerts go to C0D0X5TP4BA
+PASS security code not present in alerts or log
+PASS no em or en dashes in alerts
+PASS queue holds only customer replies and bounces
+PASS queue holds both bounces
+PASS redacts 'X is your security code'
+PASS redacts 'code: 123456'
+PASS redacts password
+PASS valid token rejected when pairing window is closed and nothing is pinned

@@ -1,11 +1,11 @@
 {
   "job": "sync_finance_dashboard",
-  "epoch_utc": 1798416351,
-  "timestamp_utc": "2026-12-28T00:05:51Z",
+  "epoch_utc": 1798764000,
+  "timestamp_utc": "2027-01-01T00:40:00Z",
   "mode": "watcher_freshness",
   "status": "ok",
-  "pid": 1214631,
-  "synced_at_utc": "2026-12-28T00:05:50Z",
+  "pid": 1679099,
+  "synced_at_utc": "2027-01-01T00:40:00Z",
   "trigger": "heartbeat",
-  "dry_run_tag": "sim_1m_available_cash"
+  "dry_run_tag": null
 }

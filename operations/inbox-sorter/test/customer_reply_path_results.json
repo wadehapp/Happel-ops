@@ -1,0 +1,85 @@
+{
+ "results": [
+  {
+   "messageId": "synthetic-cr-1",
+   "status": "processed",
+   "category": "customer_reply",
+   "alert": "sent",
+   "lead_id": "gr-taqueria-san-jose"
+  },
+  {
+   "messageId": "synthetic-cr-2",
+   "status": "processed",
+   "category": "customer_reply",
+   "alert": "sent",
+   "lead_id": "gr-jennys-nails-spa"
+  },
+  {
+   "messageId": "synthetic-cr-3",
+   "status": "processed",
+   "category": "customer_reply",
+   "alert": "sent",
+   "lead_id": "gr-uniquecutz-barbershop"
+  },
+  {
+   "messageId": "synthetic-fail-1",
+   "status": "processed",
+   "category": "uncertain",
+   "alert": "sent",
+   "lead_id": null
+  }
+ ],
+ "log": [
+  {
+   "id": "synthetic-cr-1",
+   "category": "customer_reply",
+   "lead_id": "gr-taqueria-san-jose",
+   "matched_by": "sender_email",
+   "summary": "Taqueria San Jose thanks Wade and asks the cost to move the site to their domain, requesting a call.",
+   "alert": "sent",
+   "in_spam": false,
+   "classifier": "model"
+  },
+  {
+   "id": "synthetic-cr-2",
+   "category": "customer_reply",
+   "lead_id": "gr-jennys-nails-spa",
+   "matched_by": "sample_subject_business_name",
+   "summary": "Jenny’s Nails & Spa confirms the hours and asks Wade to send more information about the sample website.",
+   "alert": "sent",
+   "in_spam": false,
+   "classifier": "model"
+  },
+  {
+   "id": "synthetic-cr-3",
+   "category": "customer_reply",
+   "lead_id": "gr-uniquecutz-barbershop",
+   "matched_by": "sender_email",
+   "summary": "Carlos from UniqueCutz asks if your proposed sample website offer is really free.",
+   "alert": "sent",
+   "in_spam": true,
+   "classifier": "model"
+  },
+  {
+   "id": "synthetic-fail-1",
+   "category": "uncertain",
+   "lead_id": null,
+   "matched_by": null,
+   "summary": "Are you around this weekend?",
+   "alert": "sent",
+   "in_spam": false,
+   "classifier": "classifier_failure"
+  }
+ ],
+ "queue_ids": [
+  "synthetic-cr-1",
+  "synthetic-cr-2",
+  "synthetic-cr-3"
+ ],
+ "slack": [
+  "*[Executive Assistant]* Customer reply\n*From:* Taqueria San Jose <616tsj@gmail.com>\n*Subject:* Re: Free sample website for Taqueria San Jose\n*Summary:* Taqueria San Jose thanks Wade and asks the cost to move the site to their domain, requesting a call.\n*Lead:* gr-taqueria-san-jose\n<https://mail.google.com/mail/u/0/#all/synthetic-thread-1|Open in Gmail>",
+  "*[Executive Assistant]* Customer reply\n*From:* Jenny <jennys.other.address@yahoo.com>\n*Subject:* Re: Free sample website I built for Jenny's Nails & Spa\n*Summary:* Jenny’s Nails & Spa confirms the hours and asks Wade to send more information about the sample website.\n*Lead:* gr-jennys-nails-spa\n<https://mail.google.com/mail/u/0/#all/synthetic-thread-2|Open in Gmail>",
+  "*[Executive Assistant]* Customer reply (in Spam)\n*From:* Carlos <carlosmartinez_616@yahoo.com>\n*Subject:* website\n*Summary:* Carlos from UniqueCutz asks if your proposed sample website offer is really free.\n*Lead:* gr-uniquecutz-barbershop\n<https://mail.google.com/mail/u/0/#all/synthetic-thread-3|Open in Gmail>",
+  "*[Executive Assistant]* Needs review (uncertain)\n*From:* Someone <someone@example.com>\n*Subject:* hello\n*Summary:* Are you around this weekend?\n<https://mail.google.com/mail/u/0/#all/synthetic-thread-4|Open in Gmail>"
+ ]
+}

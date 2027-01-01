@@ -1,0 +1,203 @@
+{
+  "tool": "qa_layout_gate.mjs",
+  "startedAt": "2026-12-28T05:10:57.367Z",
+  "baseUrl": "https://artex-data.apps.grok.bot",
+  "routes": [
+    "/"
+  ],
+  "viewports": [
+    "1440x900",
+    "390x844"
+  ],
+  "playwright": "playwright-core",
+  "browser": "chrome",
+  "outDir": "/workspace/operations/qa-screenshots/artex-data-overhaul-live",
+  "results": [
+    {
+      "route": "/",
+      "viewport": "1440x900",
+      "url": "https://artex-data.apps.grok.bot/",
+      "screenshots": {
+        "fold": "/workspace/operations/qa-screenshots/artex-data-overhaul-live/home-1440-fold.png",
+        "fullPage": "/workspace/operations/qa-screenshots/artex-data-overhaul-live/home-1440.png"
+      },
+      "violations": [
+        {
+          "check": 5,
+          "name": "orphan-grid-or-mobile-kpi-stack",
+          "selector": "#showcase > div.site-shell > div.mt-8 > div.showcase-grid",
+          "text": "Live preview Taqueria San Jose Grand Rapids, MI Live prev...",
+          "detail": "orphan grid row: last row fills 4 of 6 columns (5 items)",
+          "columns": 6,
+          "items": 5,
+          "lastRowItems": 2,
+          "kind": "orphan-row",
+          "route": "/",
+          "viewport": "1440x900"
+        }
+      ],
+      "status": 200
+    },
+    {
+      "route": "/",
+      "viewport": "390x844",
+      "url": "https://artex-data.apps.grok.bot/",
+      "screenshots": {
+        "fold": "/workspace/operations/qa-screenshots/artex-data-overhaul-live/home-390-fold.png",
+        "fullPage": "/workspace/operations/qa-screenshots/artex-data-overhaul-live/home-390.png",
+        "scrolled": "/workspace/operations/qa-screenshots/artex-data-overhaul-live/home-390-scrolled.png"
+      },
+      "violations": [
+        {
+          "check": 2,
+          "name": "wrapped-control",
+          "selector": "header.site-header > div.site-shell.flex > div.flex.items-center > button.menu-button.md:hidden:nth-of-type(2)",
+          "text": "Menu",
+          "detail": "text wraps onto 2 lines (height 44px, line-height 25.6px)",
+          "lines": 2,
+          "route": "/",
+          "viewport": "390x844"
+        },
+        {
+          "check": 3,
+          "name": "mobile-touch-target",
+          "selector": "#top > a.skip-link",
+          "text": "Skip to content",
+          "detail": "touch target 1x1px, height < 44px",
+          "width": 1,
+          "height": 1,
+          "route": "/",
+          "viewport": "390x844"
+        },
+        {
+          "check": 3,
+          "name": "mobile-touch-target",
+          "selector": "div:nth-of-type(1) > div.mt-6 > div.flex.flex-wrap > a.type-body.text-[var(--artex-text-accent)]",
+          "text": "wade@artexdata.co",
+          "detail": "touch target 150.8x25.6px, height < 44px",
+          "width": 150.8,
+          "height": 25.6,
+          "route": "/",
+          "viewport": "390x844"
+        },
+        {
+          "check": 3,
+          "name": "mobile-touch-target",
+          "selector": "div.site-shell.flex > div.space-y-4 > p.type-body.text-[var(--artex-text-muted)]:nth-of-type(2) > a.text-[var(--artex-text-accent)].hover:underline:nth-of-type(1)",
+          "text": "artexdata.co",
+          "detail": "touch target 94.1x20px, height < 44px",
+          "width": 94.1,
+          "height": 20,
+          "route": "/",
+          "viewport": "390x844"
+        },
+        {
+          "check": 3,
+          "name": "mobile-touch-target",
+          "selector": "div.site-shell.flex > div.space-y-4 > p.type-body.text-[var(--artex-text-muted)]:nth-of-type(2) > a.text-[var(--artex-text-accent)].hover:underline:nth-of-type(2)",
+          "text": "wade@artexdata.co",
+          "detail": "touch target 150.8x20px, height < 44px",
+          "width": 150.8,
+          "height": 20,
+          "route": "/",
+          "viewport": "390x844"
+        }
+      ],
+      "status": 200,
+      "scrollYForHeaderCheck": 300
+    }
+  ],
+  "violations": [
+    {
+      "check": 5,
+      "name": "orphan-grid-or-mobile-kpi-stack",
+      "selector": "#showcase > div.site-shell > div.mt-8 > div.showcase-grid",
+      "text": "Live preview Taqueria San Jose Grand Rapids, MI Live prev...",
+      "detail": "orphan grid row: last row fills 4 of 6 columns (5 items)",
+      "columns": 6,
+      "items": 5,
+      "lastRowItems": 2,
+      "kind": "orphan-row",
+      "route": "/",
+      "viewport": "1440x900"
+    },
+    {
+      "check": 2,
+      "name": "wrapped-control",
+      "selector": "header.site-header > div.site-shell.flex > div.flex.items-center > button.menu-button.md:hidden:nth-of-type(2)",
+      "text": "Menu",
+      "detail": "text wraps onto 2 lines (height 44px, line-height 25.6px)",
+      "lines": 2,
+      "route": "/",
+      "viewport": "390x844"
+    },
+    {
+      "check": 3,
+      "name": "mobile-touch-target",
+      "selector": "#top > a.skip-link",
+      "text": "Skip to content",
+      "detail": "touch target 1x1px, height < 44px",
+      "width": 1,
+      "height": 1,
+      "route": "/",
+      "viewport": "390x844"
+    },
+    {
+      "check": 3,
+      "name": "mobile-touch-target",
+      "selector": "div:nth-of-type(1) > div.mt-6 > div.flex.flex-wrap > a.type-body.text-[var(--artex-text-accent)]",
+      "text": "wade@artexdata.co",
+      "detail": "touch target 150.8x25.6px, height < 44px",
+      "width": 150.8,
+      "height": 25.6,
+      "route": "/",
+      "viewport": "390x844"
+    },
+    {
+      "check": 3,
+      "name": "mobile-touch-target",
+      "selector": "div.site-shell.flex > div.space-y-4 > p.type-body.text-[var(--artex-text-muted)]:nth-of-type(2) > a.text-[var(--artex-text-accent)].hover:underline:nth-of-type(1)",
+      "text": "artexdata.co",
+      "detail": "touch target 94.1x20px, height < 44px",
+      "width": 94.1,
+      "height": 20,
+      "route": "/",
+      "viewport": "390x844"
+    },
+    {
+      "check": 3,
+      "name": "mobile-touch-target",
+      "selector": "div.site-shell.flex > div.space-y-4 > p.type-body.text-[var(--artex-text-muted)]:nth-of-type(2) > a.text-[var(--artex-text-accent)].hover:underline:nth-of-type(2)",
+      "text": "wade@artexdata.co",
+      "detail": "touch target 150.8x20px, height < 44px",
+      "width": 150.8,
+      "height": 20,
+      "route": "/",
+      "viewport": "390x844"
+    }
+  ],
+  "runtimeErrors": [],
+  "summary": {
+    "status": "FAIL",
+    "exitCode": 1,
+    "violationCount": 6,
+    "checksFailed": [
+      "2 wrapped-control",
+      "3 mobile-touch-target",
+      "5 orphan-grid-or-mobile-kpi-stack"
+    ],
+    "byCheck": {
+      "horizontal-overflow": 0,
+      "wrapped-control": 1,
+      "mobile-touch-target": 4,
+      "dead-card-void": 0,
+      "orphan-grid-or-mobile-kpi-stack": 1,
+      "redundant-heading": 0,
+      "broken-image-or-runtime-error": 0,
+      "sticky-header-bleed-through": 0,
+      "header-pill-truncation": 0
+    },
+    "runtimeErrors": []
+  },
+  "finishedAt": "2026-12-28T05:11:05.684Z"
+}

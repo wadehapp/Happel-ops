@@ -2,8 +2,9 @@
 
 **Goal:** Turn any Monday prospect reply (Messenger, Gmail, or live phone pickup) into a signed 1-page Service Agreement and a paid 50% Stripe deposit on the spot so Stage 2 starts immediately.
 
-**Required Files & Live Links (Stripe Account: ARTEX Data, `acct_1UqcYrCB0SVsvppd`, ACH + Card Enabled):**
-- **1-Page Service Agreement PDF:** `/workspace/operations/finance/Happel-Digital-Client-Service-Agreement.pdf` (must be signed/confirmed before Stage 2 work begins)
+**Required Files & Live Links (Stripe Account: ARTEX Data, `acct_1UqcYrCB0SVsvppd`, Apple Pay + Card + ACH Enabled; Klarna Off):**
+- **1-Tap Mobile Agreement Link (Primary, Tokenized):** Pull each prospect's exact tokenized link via **Copy Client Sign Link** inside the ARTEX Command Center Agreement & E-Sign modal (never hand-build a bare `/sign?tier=...` URL, since private signing codes are required to load the client's business name and agreement record; auto-routes straight to the matching Stripe 50% deposit link on sign).
+- **1-Page Service Agreement PDF (Fallback):** `/workspace/operations/finance/Happel-Digital-Client-Service-Agreement.pdf` (must be signed/confirmed before Stage 2 work begins)
 - **Starter 50% Deposit ($750 of $1,500):** `https://buy.stripe.com/4gM4gyfSgeIZ76icEOb7y00`
 - **Growth 50% Deposit ($1,000 of $2,000):** `https://buy.stripe.com/7sYaEW49y7gxeyK34eb7y01`
 - **Flagship 50% Deposit ($1,250 of $2,500):** `https://buy.stripe.com/aFacN435ubwNaiu7kub7y03`
@@ -48,13 +49,13 @@ Match the lead's assigned tier from `/workspace/operations/pipeline/leads.csv`:
   > "You own your domain and never get locked in. The $90/mo starts only on launch day and covers hosting, security, uptime monitoring, and minor monthly text, photo, or hours updates (up to 30 minutes a month) so you never have to touch a website builder. Exact cancellation and ownership terms are right on the 1-page agreement."
 
 ### Minute 4 to 5: Close on the Line (Signed Agreement + Live Stripe Deposit Link)
-> "If that sounds good, I will email you two things right now: our 1-page Service Agreement PDF and the Stripe deposit link for **[$750 / $1,000 / $1,250]** (the Stripe page shows our parent company name, ARTEX Data, so you know it is us; card lets us start right away, and ACH Direct Debit starts as soon as the bank transfer clears). Just sign and return the 1-page PDF (iPhone markup or a quick photo works) and submit the deposit, and we start your edits right away."
+> "If that sounds good, I will send you our 1-page Service Agreement link right now so you can sign right on your phone, and it takes you straight to the Stripe deposit page for **[$750 / $1,000 / $1,250]** (it shows our parent company name, ARTEX Data, so you know it is us). You can tap Apple Pay or use a card to start your edits right away, or use ACH bank transfer if you prefer and we start as soon as it clears."
 
 ### Mandatory Close Gate: Executed Agreement & Monday Payment Protocol
 - **Canonical client-facing agreement:** `/workspace/operations/finance/Happel-Digital-Client-Service-Agreement.pdf` (internal reference only: `/workspace/operations/finance/client_terms_and_controls.md`).
 - **Mobile signing & storage:** Client signs on mobile via iPhone/Android PDF Markup, e-sign, or photo of signed page and emails it back to `wade@artexdata.co`. Save executed copy at `/workspace/operations/clients/<lead_id>/agreement-signed.pdf`. A verbal yes or standalone `"Agreed"` reply does **not** satisfy the Day-1 signed-agreement KPI.
 - **Strictly 50/50 Phase 1 Billing:** Disable `100%` upfront in Monday scripts. Use only the 3 live 50% deposit Payment Links above; never create a competing invoice.
-- **ACH vs. Card Gate:** Card is preferred for immediate start. ACH Direct Debit remains available, but `processing` = payment pending (no Stage 2 build, no paid-close KPI). Stage 2 starts only when both `/workspace/operations/clients/<lead_id>/agreement-signed.pdf` and Stripe `Succeeded` deposit are verified.
+- **Apple Pay / Card vs. ACH Gate:** Apple Pay (one-tap on iPhone, iPad, or Mac) and card clear immediately (`Succeeded`) and unlock Stage 2 right away. ACH Direct Debit remains available (`0.8%` fee capped at `$5`), but `processing` stays pending for 3 to 5 business days (no Stage 2 build, no paid-close KPI until `Succeeded`). Stage 2 starts only when both executed agreement (`/sign` record or `/workspace/operations/clients/<lead_id>/agreement-signed.pdf`) and Stripe `Succeeded` deposit are verified.
 
 ---
 
@@ -68,8 +69,8 @@ Match the lead's assigned tier from `/workspace/operations/pipeline/leads.csv`:
 > Great talking with you just now. Here is everything to get the [Business Name] website finalized and live on your own domain:
 >
 > 1. **Sample site link:** [DEMO_URL]
-> 2. **1-page Service Agreement:** Attached as a PDF. Sign it on your phone (Markup or e-sign) or snap a photo of the signed page and reply here with it attached.
-> 3. **50% Kickoff Deposit ([$750 / $1,000 / $1,250], card for immediate start or ACH Direct Debit):** [EXACT_STRIPE_DEPOSIT_LINK]
+> 2. **Sign the 1-page Service Agreement on your phone:** [TOKENIZED_CLIENT_SIGN_LINK_FROM_COMMAND_CENTER] (PDF copy also attached if you prefer to sign and reply with it)
+> 3. **50% Kickoff Deposit ([$750 / $1,000 / $1,250], 1-tap Apple Pay or card for immediate start, or ACH bank transfer):** [EXACT_STRIPE_DEPOSIT_LINK]
 >
 > As soon as both are in, we will knock out the updates we discussed ([edit 1], [edit 2]) and send your final review link before switching your domain live. The separate $90/mo Hosting & Care Plan link only goes out on launch day once you sign off.
 >

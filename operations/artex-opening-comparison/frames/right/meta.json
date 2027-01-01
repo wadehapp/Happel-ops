@@ -1,0 +1,59 @@
+{
+ "side": "right",
+ "timeOrigin": 1798486958558.3,
+ "frames": [
+  {
+   "i": 0,
+   "rel": 9.736083984375
+  },
+  {
+   "i": 1,
+   "rel": 393.053955078125
+  },
+  {
+   "i": 2,
+   "rel": 1409.679931640625
+  },
+  {
+   "i": 3,
+   "rel": 1443.011962890625
+  },
+  {
+   "i": 4,
+   "rel": 1609.672119140625
+  },
+  {
+   "i": 5,
+   "rel": 1676.3369140625
+  }
+ ],
+ "log": [
+  {
+   "t": 227.6000000089407,
+   "why": "created",
+   "cls": "",
+   "display": "none",
+   "opacity": "1",
+   "skip": "skip"
+  },
+  {
+   "t": 408,
+   "why": "paint:first-paint"
+  },
+  {
+   "t": 408,
+   "why": "paint:first-contentful-paint"
+  },
+  {
+   "t": 1076.5,
+   "why": "artex:ready"
+  }
+ ],
+ "state": {
+  "splash": "none",
+  "skip": "skip",
+  "seen": "1",
+  "title": "ARTEX Data | Institutional Operating Studio and Venture Platform",
+  "h1": "ARTEX Data\nOperating Ventures."
+ }
+}

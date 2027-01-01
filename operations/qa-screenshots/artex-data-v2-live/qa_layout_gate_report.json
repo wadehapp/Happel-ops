@@ -1,0 +1,244 @@
+{
+  "tool": "qa_layout_gate.mjs",
+  "startedAt": "2026-12-28T19:32:05.402Z",
+  "baseUrl": "https://artex-data.apps.grok.bot",
+  "routes": [
+    "/"
+  ],
+  "viewports": [
+    "1440x900",
+    "390x844"
+  ],
+  "playwright": "playwright-core",
+  "browser": "chrome",
+  "outDir": "/workspace/operations/qa-screenshots/artex-data-v2-live",
+  "results": [
+    {
+      "route": "/",
+      "viewport": "1440x900",
+      "url": "https://artex-data.apps.grok.bot/",
+      "screenshots": {
+        "fold": "/workspace/operations/qa-screenshots/artex-data-v2-live/home-1440-fold.png",
+        "fullPage": "/workspace/operations/qa-screenshots/artex-data-v2-live/home-1440.png"
+      },
+      "violations": [
+        {
+          "check": 4,
+          "name": "dead-card-void",
+          "selector": "#ventures > div.wrap > div.cards:nth-of-type(2) > article.card:nth-of-type(2)",
+          "text": "DATA INFRASTRUCTURE ParcelMark An operating venture of AR...",
+          "detail": "trailing dead void 153.3px inside 424.8px card (limit 64px to 64px)",
+          "voidPx": 153.3,
+          "cardHeight": 424.8,
+          "route": "/",
+          "viewport": "1440x900"
+        },
+        {
+          "check": 4,
+          "name": "dead-card-void",
+          "selector": "#ventures > div.wrap > div.cards:nth-of-type(2) > article.card:nth-of-type(3)",
+          "text": "COMMERCE INFRASTRUCTURE Deadstock An operating venture of...",
+          "detail": "trailing dead void 153.3px inside 424.8px card (limit 64px to 64px)",
+          "voidPx": 153.3,
+          "cardHeight": 424.8,
+          "route": "/",
+          "viewport": "1440x900"
+        },
+        {
+          "check": 4,
+          "name": "dead-card-void",
+          "selector": "#ventures > div.wrap > div.cards:nth-of-type(2) > article.card:nth-of-type(4)",
+          "text": "DEAL INTELLIGENCE ARTEX Deal Systems An operating venture...",
+          "detail": "trailing dead void 178.1px inside 424.8px card (limit 64px to 64px)",
+          "voidPx": 178.1,
+          "cardHeight": 424.8,
+          "route": "/",
+          "viewport": "1440x900"
+        }
+      ],
+      "status": 200
+    },
+    {
+      "route": "/",
+      "viewport": "390x844",
+      "url": "https://artex-data.apps.grok.bot/",
+      "screenshots": {
+        "fold": "/workspace/operations/qa-screenshots/artex-data-v2-live/home-390-fold.png",
+        "fullPage": "/workspace/operations/qa-screenshots/artex-data-v2-live/home-390.png",
+        "scrolled": "/workspace/operations/qa-screenshots/artex-data-v2-live/home-390-scrolled.png"
+      },
+      "violations": [
+        {
+          "check": 3,
+          "name": "mobile-touch-target",
+          "selector": "#top > a.skip-link",
+          "text": "Skip to content",
+          "detail": "touch target 1x1px, height < 44px",
+          "width": 1,
+          "height": 1,
+          "route": "/",
+          "viewport": "390x844"
+        },
+        {
+          "check": 3,
+          "name": "mobile-touch-target",
+          "selector": "#top > header.site-header > div.wrap.header-wrap > a.brand",
+          "text": "",
+          "detail": "touch target 188.9x40px, height < 44px",
+          "width": 188.9,
+          "height": 40,
+          "route": "/",
+          "viewport": "390x844"
+        },
+        {
+          "check": 3,
+          "name": "mobile-touch-target",
+          "selector": "div.cards:nth-of-type(2) > article.card:nth-of-type(1) > div.callout > a",
+          "text": "Request a Website Preview",
+          "detail": "touch target 170x19.5px, height < 44px",
+          "width": 170,
+          "height": 19.5,
+          "route": "/",
+          "viewport": "390x844"
+        },
+        {
+          "check": 3,
+          "name": "mobile-touch-target",
+          "selector": "div:nth-of-type(1) > div.contact-email > div.copy-email > a",
+          "text": "wade@artexdata.co",
+          "detail": "touch target 150.8x24px, height < 44px",
+          "width": 150.8,
+          "height": 24,
+          "route": "/",
+          "viewport": "390x844"
+        },
+        {
+          "check": 3,
+          "name": "mobile-touch-target",
+          "selector": "#top > footer.site-footer > div.wrap.footer-wrap > a",
+          "text": "wade@artexdata.co",
+          "detail": "touch target 122.5x19.5px, height < 44px",
+          "width": 122.5,
+          "height": 19.5,
+          "route": "/",
+          "viewport": "390x844"
+        }
+      ],
+      "status": 200,
+      "scrollYForHeaderCheck": 300
+    }
+  ],
+  "violations": [
+    {
+      "check": 4,
+      "name": "dead-card-void",
+      "selector": "#ventures > div.wrap > div.cards:nth-of-type(2) > article.card:nth-of-type(2)",
+      "text": "DATA INFRASTRUCTURE ParcelMark An operating venture of AR...",
+      "detail": "trailing dead void 153.3px inside 424.8px card (limit 64px to 64px)",
+      "voidPx": 153.3,
+      "cardHeight": 424.8,
+      "route": "/",
+      "viewport": "1440x900"
+    },
+    {
+      "check": 4,
+      "name": "dead-card-void",
+      "selector": "#ventures > div.wrap > div.cards:nth-of-type(2) > article.card:nth-of-type(3)",
+      "text": "COMMERCE INFRASTRUCTURE Deadstock An operating venture of...",
+      "detail": "trailing dead void 153.3px inside 424.8px card (limit 64px to 64px)",
+      "voidPx": 153.3,
+      "cardHeight": 424.8,
+      "route": "/",
+      "viewport": "1440x900"
+    },
+    {
+      "check": 4,
+      "name": "dead-card-void",
+      "selector": "#ventures > div.wrap > div.cards:nth-of-type(2) > article.card:nth-of-type(4)",
+      "text": "DEAL INTELLIGENCE ARTEX Deal Systems An operating venture...",
+      "detail": "trailing dead void 178.1px inside 424.8px card (limit 64px to 64px)",
+      "voidPx": 178.1,
+      "cardHeight": 424.8,
+      "route": "/",
+      "viewport": "1440x900"
+    },
+    {
+      "check": 3,
+      "name": "mobile-touch-target",
+      "selector": "#top > a.skip-link",
+      "text": "Skip to content",
+      "detail": "touch target 1x1px, height < 44px",
+      "width": 1,
+      "height": 1,
+      "route": "/",
+      "viewport": "390x844"
+    },
+    {
+      "check": 3,
+      "name": "mobile-touch-target",
+      "selector": "#top > header.site-header > div.wrap.header-wrap > a.brand",
+      "text": "",
+      "detail": "touch target 188.9x40px, height < 44px",
+      "width": 188.9,
+      "height": 40,
+      "route": "/",
+      "viewport": "390x844"
+    },
+    {
+      "check": 3,
+      "name": "mobile-touch-target",
+      "selector": "div.cards:nth-of-type(2) > article.card:nth-of-type(1) > div.callout > a",
+      "text": "Request a Website Preview",
+      "detail": "touch target 170x19.5px, height < 44px",
+      "width": 170,
+      "height": 19.5,
+      "route": "/",
+      "viewport": "390x844"
+    },
+    {
+      "check": 3,
+      "name": "mobile-touch-target",
+      "selector": "div:nth-of-type(1) > div.contact-email > div.copy-email > a",
+      "text": "wade@artexdata.co",
+      "detail": "touch target 150.8x24px, height < 44px",
+      "width": 150.8,
+      "height": 24,
+      "route": "/",
+      "viewport": "390x844"
+    },
+    {
+      "check": 3,
+      "name": "mobile-touch-target",
+      "selector": "#top > footer.site-footer > div.wrap.footer-wrap > a",
+      "text": "wade@artexdata.co",
+      "detail": "touch target 122.5x19.5px, height < 44px",
+      "width": 122.5,
+      "height": 19.5,
+      "route": "/",
+      "viewport": "390x844"
+    }
+  ],
+  "runtimeErrors": [],
+  "summary": {
+    "status": "FAIL",
+    "exitCode": 1,
+    "violationCount": 8,
+    "checksFailed": [
+      "3 mobile-touch-target",
+      "4 dead-card-void"
+    ],
+    "byCheck": {
+      "horizontal-overflow": 0,
+      "wrapped-control": 0,
+      "mobile-touch-target": 5,
+      "dead-card-void": 3,
+      "orphan-grid-or-mobile-kpi-stack": 0,
+      "redundant-heading": 0,
+      "broken-image-or-runtime-error": 0,
+      "sticky-header-bleed-through": 0,
+      "header-pill-truncation": 0
+    },
+    "runtimeErrors": []
+  },
+  "finishedAt": "2026-12-28T19:32:13.810Z"
+}

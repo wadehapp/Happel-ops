@@ -1,0 +1,62 @@
+{
+  "tool": "qa_layout_gate.mjs",
+  "startedAt": "2026-12-28T19:47:53.317Z",
+  "baseUrl": "http://127.0.0.1:8765",
+  "routes": [
+    "/"
+  ],
+  "viewports": [
+    "1440x900",
+    "390x844"
+  ],
+  "playwright": "playwright-core",
+  "browser": "chrome",
+  "outDir": "/workspace/operations/brand-kits/artex-data/identity-v3/qa",
+  "results": [
+    {
+      "route": "/",
+      "viewport": "1440x900",
+      "url": "http://127.0.0.1:8765/",
+      "screenshots": {
+        "fold": "/workspace/operations/brand-kits/artex-data/identity-v3/qa/home-1440-fold.png",
+        "fullPage": "/workspace/operations/brand-kits/artex-data/identity-v3/qa/home-1440.png"
+      },
+      "violations": [],
+      "status": 200
+    },
+    {
+      "route": "/",
+      "viewport": "390x844",
+      "url": "http://127.0.0.1:8765/",
+      "screenshots": {
+        "fold": "/workspace/operations/brand-kits/artex-data/identity-v3/qa/home-390-fold.png",
+        "fullPage": "/workspace/operations/brand-kits/artex-data/identity-v3/qa/home-390.png",
+        "scrolled": "/workspace/operations/brand-kits/artex-data/identity-v3/qa/home-390-scrolled.png"
+      },
+      "violations": [],
+      "status": 200,
+      "scrollYForHeaderCheck": 300
+    }
+  ],
+  "violations": [],
+  "runtimeErrors": [],
+  "summary": {
+    "status": "PASS",
+    "exitCode": 0,
+    "violationCount": 0,
+    "checksFailed": [],
+    "byCheck": {
+      "horizontal-overflow": 0,
+      "wrapped-control": 0,
+      "mobile-touch-target": 0,
+      "dead-card-void": 0,
+      "orphan-grid-or-mobile-kpi-stack": 0,
+      "redundant-heading": 0,
+      "broken-image-or-runtime-error": 0,
+      "sticky-header-bleed-through": 0,
+      "header-pill-truncation": 0
+    },
+    "runtimeErrors": []
+  },
+  "finishedAt": "2026-12-28T19:47:57.469Z"
+}

@@ -27,9 +27,9 @@ Change detection
     state file. An unchanged fingerprint never triggers a sync, across restarts.
   * Self-write suppression: files the sync itself rewrites (stripe_snapshot.json,
     monthly_sde_rollup.csv) are re-baselined after each run.
-  * pipeline/leads.csv is observed and counted only. The Command Center exposes no
-    pipeline sync endpoint, and the finance contract forbids pipeline data in
-    finance totals.
+  * pipeline/leads.csv changes are upserted to POST /api/bot/leads only when the CSV
+    row's updated_at is newer than Command Center's. Each push is read back, and
+    skipped edits or readback mismatches are appended to logs/leads_sync_flags.jsonl.
 
 Modes
   (default)   live: runs the sync with --push-command-center on real changes.
@@ -46,6 +46,7 @@ import ctypes
 import errno
 import fcntl
 import hashlib
+import io
 import json
 import contextlib
 import os
@@ -61,6 +62,9 @@ import urllib.error
 import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from _file_lock import LockTimeout, exclusive_lock  # noqa: E402
 
 JOB = "watch_command_center_sync"
 DEFAULT_ROOT = Path("/workspace/operations")
@@ -388,7 +392,7 @@ class Watcher:
         self.counters = self.state.setdefault("counters", {})
         for k in ("events_seen", "changes_detected", "syncs_ok", "syncs_failed", "syncs_skipped_unchanged",
                   "invalid_waits", "leads_changes_observed", "leads_synced_ok", "leads_synced_skipped_stale",
-                  "leads_synced_failed", "would_sync",
+                  "leads_synced_failed", "leads_skipped_edits_flagged", "leads_readback_mismatch", "would_sync",
                   "freshness_ok", "freshness_failed", "freshness_would_run",
                   "skipped_dry_run_tag", "remote_check_failed"):
             self.counters.setdefault(k, 0)
@@ -401,6 +405,10 @@ class Watcher:
         self.backend = "stat_poll"
         self.cc_url = getattr(args, "cc_url", None) or CC_ENDPOINT
         self.leads_url = getattr(args, "leads_url", None) or CC_LEADS_ENDPOINT
+        self.leads_candidate = None
+        self.leads_candidate_since = 0.0
+        self.leads_retry_at = 0.0
+        self.leads_failures = 0
         self.freshness_seconds = float(getattr(args, "freshness_seconds", DEFAULT_FRESHNESS_S) or 0.0)
         self.last_activity_epoch: float | None = None   # last successful sync/freshness (wall clock)
         self.next_freshness_retry = 0.0
@@ -432,7 +440,8 @@ class Watcher:
             "started_at_utc": iso(self.started),
             "root": str(self.root),
             "watched_finance_inputs": list(FINANCE_INPUTS),
-            "observed_only": list(OBSERVED_ONLY),
+            "observed_only": [],
+            "leads_endpoint": f"POST {self.leads_url}",
             "endpoint": f"POST {CC_ENDPOINT}",
             "sync_command": "sync_finance_dashboard.py --payload finance/stripe_snapshot.json"
                             + (" --dry-run" if self.dry_run else " --push-command-center"),
@@ -624,84 +633,178 @@ class Watcher:
             "updated_at": (row.get("updated_at") or "").strip() or iso(),
         }
 
-    def run_leads_sync(self, trigger: str = "file_change") -> bool:
-        """Upsert changed/newer rows from pipeline/leads.csv to POST /api/bot/leads with updated_at safety."""
-        csv_path = self.root / "pipeline" / "leads.csv"
-        if not csv_path.exists():
-            return False
-        try:
-            with csv_path.open("r", encoding="utf-8", newline="") as f:
-                reader = csv.DictReader(f)
-                if not reader.fieldnames or "lead_id" not in reader.fieldnames:
-                    self.log.write("WARN", "leads_sync skipped: missing lead_id header in pipeline/leads.csv")
-                    return False
-                rows = [r for r in reader if (r.get("lead_id") or "").strip()]
-        except OSError as exc:
-            self.log.write("ERROR", f"leads_sync read error: {redact(str(exc))}")
-            return False
+    # demo_status is excluded: Command Center serves it from its bundled CSV snapshot and does not store updates.
+    LEAD_VERIFY_FIELDS = ("stage", "demo_url", "next_action", "next_action_owner",
+                          "last_contacted_at", "owner_email", "owner_phone", "business_name")
 
+    def _norm_lead_val(self, field: str, val) -> str:
+        v = "" if val is None else str(val).strip()
+        if field == "last_contacted_at" and v:
+            d = parse_utc(v)
+            return iso(d.timestamp()) if d else v
+        return v
+
+    def lead_mismatches(self, payload: dict, remote: dict) -> list[str]:
+        return [f for f in self.LEAD_VERIFY_FIELDS
+                if f in remote and self._norm_lead_val(f, payload.get(f)) != self._norm_lead_val(f, remote.get(f))]
+
+    def _read_lead_rows(self) -> list[dict] | None:
+        csv_path = self.root / "pipeline" / "leads.csv"
+        try:
+            with exclusive_lock(csv_path, timeout=15):
+                raw = csv_path.read_text(encoding="utf-8")
+        except (OSError, LockTimeout) as exc:
+            self.log.write("ERROR", f"leads_sync read error: {redact(str(exc))}")
+            return None
+        reader = csv.DictReader(io.StringIO(raw, newline=""))
+        if not reader.fieldnames or "lead_id" not in reader.fieldnames:
+            self.log.write("WARN", "leads_sync skipped: missing lead_id header in pipeline/leads.csv")
+            return None
+        rows = [r for r in reader if (r.get("lead_id") or "").strip()]
+        if not raw.endswith("\n") or any(None in r for r in rows):
+            self.log.write("WARN", "leads_sync skipped: malformed or partial leads.csv row")
+            return None
+        return rows
+
+    @staticmethod
+    def lead_row_hashes(rows: list[dict]) -> dict:
+        return {r["lead_id"].strip(): hashlib.sha256(json.dumps(r, sort_keys=True).encode()).hexdigest()[:16]
+                for r in rows}
+
+    def baseline_lead_rows(self) -> None:
+        if "leads_row_hashes" not in self.state:
+            rows = self._read_lead_rows()
+            if rows is not None:
+                self.state["leads_row_hashes"] = self.lead_row_hashes(rows)
+
+    def _flag_lead(self, flag: dict) -> None:
+        path = self.root / "logs" / ("leads_sync_flags.dryrun.jsonl" if self.dry_run else "leads_sync_flags.jsonl")
+        path.parent.mkdir(parents=True, exist_ok=True)
+        with path.open("a", encoding="utf-8") as f:
+            f.write(json.dumps({"flagged_at_utc": iso(), **flag}) + "\n")
+        self.log.write("WARN", f"leads_sync flag {flag['kind']} lead={flag['lead_id']} "
+                               f"fields={','.join(flag.get('fields') or []) or 'csv_only'}")
+
+    def _fetch_remote_leads(self) -> dict:
+        status, body = cc_request("GET", self.leads_url)
+        if status != 200 or not isinstance(body.get("leads"), list):
+            raise CCError(f"GET leads HTTP {status} (no leads list)")
+        return {str(i["lead_id"]): i for i in body["leads"] if isinstance(i, dict) and i.get("lead_id")}
+
+    def run_leads_sync(self, trigger: str = "file_change") -> bool:
+        """Upsert newer leads.csv rows to POST /api/bot/leads, read them back, and flag skipped edits."""
+        rows = self._read_lead_rows()
+        if rows is None:
+            return False
         if not self.leads_remote_enabled():
             self.log.write("INFO", f"leads_sync (dry-run offline) trigger={trigger}: {len(rows)} rows parsed; no HTTP")
             return True
-
         try:
-            status, remote_body = cc_request("GET", self.leads_url)
-            if status != 200 or not isinstance(remote_body, dict):
-                raise CCError(f"GET leads HTTP {status}")
-            remote_list = remote_body.get("leads") if isinstance(remote_body.get("leads"), list) else []
-            remote_by_id = {
-                str(item.get("lead_id")): item
-                for item in remote_list
-                if isinstance(item, dict) and item.get("lead_id")
-            }
+            remote_by_id = self._fetch_remote_leads()
         except CCError as exc:
             self.counters["leads_synced_failed"] += 1
             self.last_error = redact(str(exc))
             self.log.write("ERROR", f"leads_sync GET failed: {redact(str(exc))}")
             return False
 
+        prev = self.state.get("leads_row_hashes")
+        cur = self.lead_row_hashes(rows)
         to_push: list[dict] = []
         skipped_stale = 0
+        flagged = 0
         for row in rows:
             payload = self._csv_row_to_lead_payload(row)
             lid = payload["lead_id"]
             rem = remote_by_id.get(lid)
             if rem is not None:
                 rem_ts = parse_utc(rem.get("updated_at"))
-                loc_ts = parse_utc(payload.get("updated_at"))
+                loc_ts = parse_utc((row.get("updated_at") or "").strip())
                 if rem_ts is not None and (loc_ts is None or loc_ts <= rem_ts):
                     skipped_stale += 1
+                    if prev is not None and prev.get(lid) != cur[lid]:
+                        flagged += 1
+                        self._flag_lead({"kind": "skipped_edit", "lead_id": lid, "trigger": trigger,
+                                         "csv_updated_at": row.get("updated_at"), "remote_updated_at": rem.get("updated_at"),
+                                         "fields": self.lead_mismatches(payload, rem)})
                     continue
             to_push.append(payload)
-
         self.counters["leads_synced_skipped_stale"] += skipped_stale
+        self.counters["leads_skipped_edits_flagged"] += flagged
+
         if self.dry_run:
-            self.log.write(
-                "INFO",
-                f"leads_sync (dry-run) trigger={trigger}: would_push={len(to_push)} skipped_stale={skipped_stale}",
-            )
+            self.log.write("INFO", f"leads_sync (dry-run) trigger={trigger}: would_push={len(to_push)} "
+                                   f"skipped_stale={skipped_stale} flagged={flagged}")
+            self.state["leads_row_hashes"] = cur
             return True
 
-        pushed = 0
-        failed = 0
+        posted: list[dict] = []
+        failed_ids: set[str] = set()
         for payload in to_push:
             try:
                 p_status, _ = cc_request("POST", self.leads_url, payload)
                 if p_status not in (200, 201):
                     raise CCError(f"POST lead {payload['lead_id']} HTTP {p_status}")
-                pushed += 1
+                posted.append(payload)
             except CCError as exc:
-                failed += 1
+                failed_ids.add(payload["lead_id"])
                 self.last_error = redact(str(exc))
                 self.log.write("ERROR", f"leads_sync POST failed for {payload['lead_id']}: {redact(str(exc))}")
 
-        self.counters["leads_synced_ok"] += pushed
-        self.counters["leads_synced_failed"] += failed
-        self.log.write(
-            "INFO",
-            f"leads_sync trigger={trigger}: pushed={pushed} skipped_stale={skipped_stale} failed={failed}",
-        )
-        return failed == 0
+        verified = 0
+        mismatched = 0
+        if posted:
+            try:
+                after = self._fetch_remote_leads()
+            except CCError as exc:
+                self.last_error = redact(str(exc))
+                self.log.write("ERROR", f"leads_sync readback GET failed: {redact(str(exc))}")
+                after = None
+            for payload in posted:
+                lid = payload["lead_id"]
+                rem = after.get(lid) if after is not None else None
+                bad = self.lead_mismatches(payload, rem) if rem is not None else ["<missing>"]
+                if bad:
+                    mismatched += 1
+                    self._flag_lead({"kind": "readback_mismatch", "lead_id": lid, "trigger": trigger,
+                                     "fields": bad, "remote_updated_at": rem.get("updated_at") if rem else None})
+                else:
+                    verified += 1
+        self.counters["leads_synced_ok"] += verified
+        self.counters["leads_synced_failed"] += len(failed_ids) + mismatched
+        self.counters["leads_readback_mismatch"] += mismatched
+        # Keep the old hash for failed POSTs so a retry still sees them as edits.
+        for lid in failed_ids:
+            if prev and lid in prev:
+                cur[lid] = prev[lid]
+        self.state["leads_row_hashes"] = cur
+        self._save_state()
+        self.log.write("WARN" if (failed_ids or mismatched or flagged) else "INFO",
+                       f"leads_sync trigger={trigger}: pushed={len(posted)} verified={verified} "
+                       f"readback_mismatch={mismatched} skipped_stale={skipped_stale} "
+                       f"flagged_skipped_edits={flagged} failed={len(failed_ids)}")
+        # A readback mismatch cannot be fixed by re-posting the same row, so it is flagged, not retried.
+        return not failed_ids
+
+    def leads_sync_step(self, now_m: float) -> None:
+        new_leads = self.leads_fingerprint()
+        if new_leads == MISSING or new_leads == self.state.get("last_leads_fingerprint"):
+            self.leads_candidate = None
+            return
+        if new_leads != self.leads_candidate:
+            if self.leads_candidate is None:
+                self.counters["leads_changes_observed"] += 1
+            self.leads_candidate, self.leads_candidate_since = new_leads, now_m
+            return
+        if now_m - self.leads_candidate_since < self.args.debounce_seconds or now_m < self.leads_retry_at:
+            return
+        if self.run_leads_sync(trigger="file_change"):
+            self.state["last_leads_fingerprint"] = new_leads
+            self.leads_candidate, self.leads_failures = None, 0
+        else:
+            self.leads_failures += 1
+            delay = min(self.args.max_backoff_seconds, self.args.retry_seconds * (2 ** (self.leads_failures - 1)))
+            self.leads_retry_at = now_m + delay + random.uniform(0, 1)
+        self._save_state()
 
     # ---------- freshness ----------
     def run_freshness(self, trigger: str) -> bool:
@@ -862,6 +965,7 @@ class Watcher:
                 self.log.write("INFO", f"baseline recorded fingerprint={fp[:12]} (no push on first start)")
         if "last_leads_fingerprint" not in self.state:
             self.state["last_leads_fingerprint"] = leads_fp
+        self.baseline_lead_rows()
         self._save_state()
 
         candidate = None          # fingerprint seen but not yet stable
@@ -879,7 +983,7 @@ class Watcher:
                     break
                 # Wait for an event or the next timer.
                 timeout = self.args.poll_seconds if ino is None else min(self.args.safety_poll_seconds, 5.0)
-                if candidate is not None:
+                if candidate is not None or (self.leads_candidate is not None and self.leads_failures == 0):
                     timeout = min(timeout, 0.5)
                 if ino is not None:
                     if ino.wait(timeout):
@@ -891,6 +995,8 @@ class Watcher:
                 self.maybe_freshness()
 
                 now_m = time.monotonic()
+                if self.leads_candidate is not None:
+                    self.leads_sync_step(now_m)
                 cur_stat = stat_signature(self.root, all_rels)
                 safety_due = now_m - last_safety >= self.args.safety_poll_seconds
                 if cur_stat != last_stat or safety_due or candidate is not None:
@@ -898,12 +1004,8 @@ class Watcher:
                     last_stat = cur_stat
                     fp, parts, valid = self.finance_fingerprint()
                     new_leads = self.leads_fingerprint()
-                    if new_leads != self.state.get("last_leads_fingerprint") and new_leads not in (INVALID,):
-                        self.counters["leads_changes_observed"] += 1
-                        leads_ok = self.run_leads_sync(trigger="file_change")
-                        if leads_ok:
-                            self.state["last_leads_fingerprint"] = new_leads
-                        self._save_state()
+                    if new_leads != self.state.get("last_leads_fingerprint") and self.leads_candidate is None:
+                        self.leads_sync_step(now_m)
 
                     synced = self.state.get("last_synced_fingerprint")
                     if not valid:
@@ -1087,7 +1189,11 @@ def main() -> int:
                           "counters": w.counters, "last_error": w.last_error}))
         return 0 if ok else 1
     if args.sync_leads_once:
+        before = w.counters["leads_readback_mismatch"]
         ok = w.run_leads_sync("manual")
+        if w.dry_run:
+            w._save_state()
+        ok = ok and w.counters["leads_readback_mismatch"] == before
         print(json.dumps({"sync_leads_once": "ok" if ok else "failed", "dry_run": w.dry_run,
                           "counters": w.counters, "last_error": w.last_error}))
         return 0 if ok else 1

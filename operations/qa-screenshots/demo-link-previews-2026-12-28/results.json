@@ -1,0 +1,369 @@
+[
+ {
+  "slug": "taqueria-san-jose",
+  "name": "Taqueria San Jose",
+  "issues": [
+   "missing og:type",
+   "missing og:url",
+   "missing og:description"
+  ],
+  "title": "Taqueria San Jose \u00b7 Grand Rapids, MI",
+  "og_title": "Taqueria San Jose",
+  "og_desc": "Taqueria San Jose, 1338 S Division Ave, Grand Rapids, MI 49507. Call (616) 284-2297.",
+  "img": "https://taqueria-san-jose.apps.grok.bot/og.jpg",
+  "dims": [
+   1200,
+   630
+  ],
+  "ctype": "image/jpeg",
+  "ld": [
+   "none"
+  ],
+  "enc": "gzip"
+ },
+ {
+  "slug": "sandys-donuts",
+  "name": "Sandy's Donuts",
+  "issues": [],
+  "title": "Sandy's Donuts, West Side Grand Rapids",
+  "og_title": "Sandy's Donuts, West Side Grand Rapids",
+  "og_desc": "Sandy's Donuts at 2040 Leonard St NW, Grand Rapids, MI 49504. Call (616) 453-4259.",
+  "img": "https://sandys-donuts.apps.grok.bot/og-image.jpg",
+  "dims": [
+   1200,
+   630
+  ],
+  "ctype": "image/jpeg",
+  "ld": [
+   "none"
+  ],
+  "enc": "gzip"
+ },
+ {
+  "slug": "touch-nails-spa",
+  "name": "Touch Nails & Spa",
+  "issues": [
+   "missing og:type",
+   "missing og:url",
+   "missing og:description"
+  ],
+  "title": "Touch Nails & Spa \u00b7 Grand Rapids, MI",
+  "og_title": "Touch Nails & Spa",
+  "og_desc": "Touch Nails & Spa at 2090 Celebration Dr NE Ste 110, Grand Rapids, MI 49525. Call (616) 447-9613.",
+  "img": "https://touch-nails-spa.apps.grok.bot/og.jpg",
+  "dims": [
+   1200,
+   630
+  ],
+  "ctype": "image/jpeg",
+  "ld": [
+   "none"
+  ],
+  "enc": "gzip"
+ },
+ {
+  "slug": "rayos-taqueria",
+  "name": "Rayo's Taqueria",
+  "issues": [],
+  "title": "Rayo's Taqueria \u00b7 East Dallas",
+  "og_title": "Rayo's Taqueria, East Dallas",
+  "og_desc": "Rayo's Taqueria at 11411 E NW Hwy Ste 230, Dallas, TX 75218. Call (469) 399-0472.",
+  "img": "https://rayos-taqueria.apps.grok.bot/og.jpg",
+  "dims": [
+   1200,
+   630
+  ],
+  "ctype": "image/jpeg",
+  "ld": [
+   "none"
+  ],
+  "enc": "gzip"
+ },
+ {
+  "slug": "nails-and-spa",
+  "name": "Jenny's Nails & Spa",
+  "issues": [
+   "missing og:type",
+   "missing og:url",
+   "missing og:description"
+  ],
+  "title": "Jenny's Nails & Spa | Grand Rapids, MI",
+  "og_title": "Jenny's Nails & Spa",
+  "og_desc": "Jenny's Nails & Spa on 28th St SE in Grand Rapids. Medical-grade sterilization, walk-ins welcome. Call (616) 259-7339.",
+  "img": "https://nails-and-spa.apps.grok.bot/og.jpg",
+  "dims": [
+   1200,
+   630
+  ],
+  "ctype": "image/jpeg",
+  "ld": [
+   "none"
+  ],
+  "enc": "gzip"
+ },
+ {
+  "slug": "jv-nails-spa",
+  "name": "JV Nails & Spa",
+  "issues": [
+   "missing og:type",
+   "missing og:url",
+   "missing og:description"
+  ],
+  "title": "JV Nails & Spa | Grand Rapids, MI",
+  "og_title": "JV Nails & Spa",
+  "og_desc": "JV Nails & Spa at Knapp's Corner, Grand Rapids. Manicures, pedicures, gel, dip powder, acrylics, and custom nail art. Call (616) 447-1499.",
+  "img": "https://jv-nails-spa.apps.grok.bot/og.jpg",
+  "dims": [
+   1200,
+   630
+  ],
+  "ctype": "image/jpeg",
+  "ld": [
+   "none"
+  ],
+  "enc": "gzip"
+ },
+ {
+  "slug": "broadway-bar",
+  "name": "Broadway Bar & Grill",
+  "issues": [
+   "missing og:type",
+   "missing og:url",
+   "missing og:description"
+  ],
+  "title": "Broadway Bar \u00b7 Grand Rapids West Side",
+  "og_title": "Broadway Bar",
+  "og_desc": "Heritage West Side tavern at 740 Broadway Ave NW, Grand Rapids. Burgers, cold drinks, dine-in and takeout. Call (616) 454-0565.",
+  "img": "https://broadway-bar.apps.grok.bot/og.jpg",
+  "dims": [
+   1200,
+   630
+  ],
+  "ctype": "image/jpeg",
+  "ld": [
+   "aggregateRating",
+   "priceRange"
+  ],
+  "enc": "gzip"
+ },
+ {
+  "slug": "dvine-nails",
+  "name": "D'Vine Nails & Spa - Downtown",
+  "issues": [
+   "missing og:type",
+   "missing og:url",
+   "missing og:description"
+  ],
+  "title": "D'Vine Nails & Spa - Downtown | Grand Rapids",
+  "og_title": "D'Vine Nails & Spa - Downtown",
+  "og_desc": "D'Vine Nails & Spa - Downtown at 57 Monroe Center St NW, Grand Rapids, MI 49503. Call (616) 341-9071. 4.7 stars across 141 Google reviews.",
+  "img": "https://dvine-nails.apps.grok.bot/og.jpg",
+  "dims": [
+   1200,
+   630
+  ],
+  "ctype": "image/jpeg",
+  "ld": [
+   "none"
+  ],
+  "enc": "gzip"
+ },
+ {
+  "slug": "uniquecutz-barbershop",
+  "name": "UniqueCutz Barbershop",
+  "issues": [
+   "missing og:type",
+   "missing og:url",
+   "missing og:description"
+  ],
+  "title": "UniqueCutz Barbershop \u00b7 Grand Rapids, MI",
+  "og_title": "UniqueCutz Barbershop",
+  "og_desc": "UniqueCutz Barbershop at 144 Burton St SW, Grand Rapids, MI 49507. Call (616) 808-5962.",
+  "img": "https://uniquecutz-barbershop.apps.grok.bot/og.jpg",
+  "dims": [
+   1200,
+   630
+  ],
+  "ctype": "image/jpeg",
+  "ld": [
+   "aggregateRating"
+  ],
+  "enc": "gzip"
+ },
+ {
+  "slug": "taquero-mucho",
+  "name": "Taquero Mucho",
+  "issues": [
+   "missing og:type",
+   "missing og:url",
+   "missing og:description"
+  ],
+  "title": "Taquero Mucho | Grand Rapids, MI",
+  "og_title": "Taquero Mucho",
+  "og_desc": "Taquero Mucho is a Mexican restaurant and taqueria at 3536 Division Ave S, Grand Rapids, MI 49548. Call (616) 600-5002. Rated 4.7 stars across 223 Google reviews.",
+  "img": "https://taquero-mucho.apps.grok.bot/og.jpg",
+  "dims": [
+   1200,
+   630
+  ],
+  "ctype": "image/jpeg",
+  "ld": [
+   "aggregateRating"
+  ],
+  "enc": "gzip"
+ },
+ {
+  "slug": "fabulous-nails",
+  "name": "Fabulous Nails",
+  "issues": [
+   "missing og:type",
+   "missing og:url",
+   "missing og:description"
+  ],
+  "title": "Fabulous Nails | Grand Rapids, MI",
+  "og_title": "Fabulous Nails",
+  "og_desc": "Fabulous Nails is a nail salon at 3862 52nd St SE, Grand Rapids, MI 49512. Call (616) 554-9600. Rated 4.7 stars across 123 Google reviews.",
+  "img": "https://fabulous-nails.apps.grok.bot/og.jpg",
+  "dims": [
+   1200,
+   630
+  ],
+  "ctype": "image/jpeg",
+  "ld": [
+   "aggregateRating"
+  ],
+  "enc": "gzip"
+ },
+ {
+  "slug": "dream-cut-barber-shop",
+  "name": "The Dream Cut Barber Shop",
+  "issues": [
+   "missing og:type",
+   "missing og:url",
+   "missing og:description"
+  ],
+  "title": "The Dream Cut Barber Shop \u00b7 East Dallas",
+  "og_title": "The Dream Cut Barber Shop",
+  "og_desc": "The Dream Cut Barber Shop at 6300 Samuell Blvd #110, Dallas, TX 75228. Call (214) 242-8456. Rated 4.9 on Google from 289 reviews.",
+  "img": "https://dream-cut-barber-shop.apps.grok.bot/og.jpg",
+  "dims": [
+   1200,
+   630
+  ],
+  "ctype": "image/jpeg",
+  "ld": [
+   "aggregateRating"
+  ],
+  "enc": "gzip"
+ },
+ {
+  "slug": "lush-nail-bar",
+  "name": "Lush Nail Bar",
+  "issues": [
+   "missing og:type",
+   "missing og:url",
+   "missing og:description"
+  ],
+  "title": "Lush Nail Bar | Grand Rapids, MI",
+  "og_title": "Lush Nail Bar",
+  "og_desc": "Lush Nail Bar, nail bar and spa at 6080 28th St SE Ste 106, Grand Rapids, MI 49546. Call (616) 323-3277. Rated 4.8 stars across 86 Google reviews.",
+  "img": "https://lush-nail-bar.apps.grok.bot/og.jpg",
+  "dims": [
+   1200,
+   630
+  ],
+  "ctype": "image/jpeg",
+  "ld": [
+   "none"
+  ],
+  "enc": "gzip"
+ },
+ {
+  "slug": "serenity-nails",
+  "name": "Serenity Nails & Spa",
+  "issues": [
+   "missing og:type",
+   "missing og:url",
+   "missing og:description"
+  ],
+  "title": "Serenity Nails & Spa | Grand Rapids, MI",
+  "og_title": "Serenity Nails & Spa",
+  "og_desc": "Serenity Nails & Spa is a nail salon and spa at 5150 Northland Dr NE, Grand Rapids, MI 49525. Call (616) 447-8822. Rated 4.7 stars across 103 Google reviews.",
+  "img": "https://serenity-nails.apps.grok.bot/og.jpg",
+  "dims": [
+   1200,
+   630
+  ],
+  "ctype": "image/jpeg",
+  "ld": [
+   "aggregateRating"
+  ],
+  "enc": "gzip"
+ },
+ {
+  "slug": "aguila-real",
+  "name": "Taqueria El Aguila Real",
+  "issues": [
+   "missing og:type",
+   "missing og:url",
+   "missing og:description"
+  ],
+  "title": "Taqueria El Aguila Real | Dallas, TX",
+  "og_title": "Taqueria El Aguila Real",
+  "og_desc": "Taqueria El Aguila Real is a Mexican restaurant and taqueria at 616 Schooldell Dr, Dallas, TX 75211. Call (214) 613-6676. Rated 4.7 stars across 80 Google reviews.",
+  "img": "https://aguila-real.apps.grok.bot/og.jpg",
+  "dims": [
+   1200,
+   630
+  ],
+  "ctype": "image/jpeg",
+  "ld": [
+   "aggregateRating"
+  ],
+  "enc": "gzip"
+ },
+ {
+  "slug": "forest-nails",
+  "name": "Forest Nails & Spa",
+  "issues": [
+   "missing og:type",
+   "missing og:url",
+   "missing og:description"
+  ],
+  "title": "Forest Nails & Spa | Nail Salon and Spa in Dallas, TX",
+  "og_title": "Forest Nails & Spa",
+  "og_desc": "Forest Nails & Spa is a nail salon and spa at 6059 Forest Ln, Dallas, TX 75230. Call (972) 392-7262. Rated 4.6 stars across 197 Google reviews.",
+  "img": "https://forest-nails.apps.grok.bot/og.jpg",
+  "dims": [
+   1200,
+   630
+  ],
+  "ctype": "image/jpeg",
+  "ld": [
+   "aggregateRating"
+  ],
+  "enc": "gzip"
+ },
+ {
+  "slug": "los-portales",
+  "name": "Los Portales Taqueria",
+  "issues": [
+   "missing og:type",
+   "missing og:url",
+   "missing og:description"
+  ],
+  "title": "Los Portales Taqueria | Dallas, TX",
+  "og_title": "Los Portales Taqueria",
+  "og_desc": "Los Portales Taqueria at 8445 S Lancaster Rd, Dallas, TX 75241. Call (469) 858-7930. 4.5 stars across 79 Google reviews.",
+  "img": "https://los-portales.apps.grok.bot/og.jpg",
+  "dims": [
+   1200,
+   630
+  ],
+  "ctype": "image/jpeg",
+  "ld": [
+   "aggregateRating"
+  ],
+  "enc": "gzip"
+ }
+]

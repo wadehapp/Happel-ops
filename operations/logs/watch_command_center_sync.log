@@ -33,3 +33,39 @@ ERROR: watch_command_center_sync already running (pid 1126427); not starting a d
 2026-12-27T22:35:45Z [INFO] freshness ok trigger=heartbeat path=timestamp_refresh synced_at_utc=2026-12-27T22:35:44Z
 2026-12-27T23:20:47Z [INFO] freshness ok trigger=heartbeat path=timestamp_refresh synced_at_utc=2026-12-27T23:20:46Z
 2026-12-28T00:05:51Z [INFO] freshness ok trigger=heartbeat path=timestamp_refresh_dry_run_tag_preserved synced_at_utc=2026-12-28T00:05:50Z
+2026-12-28T01:08:23Z [INFO] freshness ok trigger=heartbeat path=timestamp_refresh_dry_run_tag_preserved synced_at_utc=2026-12-28T01:08:22Z
+2026-12-28T02:00:42Z [INFO] freshness ok trigger=heartbeat path=timestamp_refresh_dry_run_tag_preserved synced_at_utc=2026-12-28T02:00:41Z
+2026-12-28T03:54:49Z [INFO] freshness ok trigger=heartbeat path=timestamp_refresh_dry_run_tag_preserved synced_at_utc=2026-12-28T03:54:49Z
+2026-12-28T04:39:50Z [INFO] freshness ok trigger=heartbeat path=timestamp_refresh synced_at_utc=2026-12-28T04:39:50Z
+2026-12-28T05:24:54Z [INFO] freshness ok trigger=heartbeat path=timestamp_refresh synced_at_utc=2026-12-28T05:24:54Z
+2026-12-28T08:01:57Z [INFO] freshness ok trigger=heartbeat path=timestamp_refresh synced_at_utc=2026-12-28T08:01:56Z
+2026-12-28T11:01:15Z [INFO] freshness ok trigger=heartbeat path=timestamp_refresh synced_at_utc=2026-12-28T11:01:14Z
+2026-12-28T12:28:59Z [INFO] freshness ok trigger=heartbeat path=timestamp_refresh synced_at_utc=2026-12-28T12:28:59Z
+2026-12-28T13:33:33Z [INFO] freshness ok trigger=heartbeat path=timestamp_refresh synced_at_utc=2026-12-28T13:33:32Z
+2026-12-28T14:30:36Z [INFO] freshness ok trigger=heartbeat path=timestamp_refresh synced_at_utc=2026-12-28T14:30:35Z
+2026-12-28T17:02:23Z [INFO] freshness ok trigger=heartbeat path=timestamp_refresh synced_at_utc=2026-12-28T17:02:23Z
+2026-12-28T18:23:07Z [INFO] freshness ok trigger=heartbeat path=timestamp_refresh synced_at_utc=2026-12-28T18:23:06Z
+2026-12-28T19:12:28Z [INFO] freshness ok trigger=heartbeat path=timestamp_refresh synced_at_utc=2026-12-28T19:12:27Z
+2026-12-28T19:22:12Z [INFO] leads_sync trigger=file_change: pushed=11 skipped_stale=21 failed=0
+2026-12-28T19:23:54Z [INFO] leads_sync trigger=file_change: pushed=2 skipped_stale=30 failed=0
+2026-12-28T19:24:15Z [INFO] leads_sync trigger=file_change: pushed=6 skipped_stale=26 failed=0
+2026-12-28T19:29:49Z [INFO] leads_sync trigger=file_change: pushed=1 skipped_stale=31 failed=0
+2026-12-28T19:30:04Z [INFO] leads_sync trigger=file_change: pushed=3 skipped_stale=29 failed=0
+2026-12-28T19:36:15Z [INFO] leads_sync trigger=file_change: pushed=1 skipped_stale=31 failed=0
+2026-12-28T19:36:16Z [INFO] leads_sync trigger=file_change: pushed=0 skipped_stale=32 failed=0
+2026-12-28T19:57:32Z [INFO] freshness ok trigger=heartbeat path=timestamp_refresh synced_at_utc=2026-12-28T19:57:32Z
+2026-12-28T20:09:47Z [INFO] leads_sync trigger=file_change: pushed=0 skipped_stale=32 failed=0
+2026-12-28T20:52:10Z [INFO] freshness ok trigger=heartbeat path=timestamp_refresh synced_at_utc=2026-12-28T20:52:09Z
+2026-12-28T20:53:41Z [INFO] leads_sync trigger=file_change: pushed=1 skipped_stale=31 failed=0
+2026-12-28T20:53:41Z [INFO] leads_sync trigger=file_change: pushed=1 skipped_stale=31 failed=0
+2026-12-28T21:40:33Z [INFO] freshness ok trigger=heartbeat path=timestamp_refresh synced_at_utc=2026-12-28T21:40:33Z
+2026-12-28T21:54:47Z [INFO] leads_sync trigger=file_change: pushed=6 skipped_stale=26 failed=0
+2026-12-28T21:56:56Z [INFO] stop pid=1214631 counters={"changes_detected": 0, "events_seen": 123, "freshness_failed": 0, "freshness_ok": 24, "freshness_would_run": 0, "invalid_waits": 0, "leads_changes_observed": 13, "leads_synced_failed": 0, "leads_synced_ok": 32, "leads_synced_skipped_stale": 320, "remote_check_failed": 0, "skipped_dry_run_tag": 0, "syncs_failed": 0, "syncs_ok": 0, "syncs_skipped_unchanged": 0, "would_sync": 0}
+2026-12-28T21:56:56Z [INFO] start pid=1679099 mode=live backend=inotify root=/workspace/operations debounce=3.0s
+2026-12-28T21:56:57Z [INFO] startup: Command Center synced_at_utc age 16.4m <= 45m; no refresh
+2026-12-28T22:59:00Z [INFO] freshness ok trigger=heartbeat path=timestamp_refresh synced_at_utc=2026-12-28T22:59:00Z
+2026-12-29T22:21:09Z [INFO] freshness ok trigger=heartbeat path=timestamp_refresh synced_at_utc=2026-12-29T22:21:08Z
+2026-12-31T21:01:20Z [INFO] freshness ok trigger=heartbeat path=timestamp_refresh synced_at_utc=2026-12-31T21:01:20Z
+2026-12-31T21:46:22Z [INFO] freshness ok trigger=heartbeat path=timestamp_refresh synced_at_utc=2026-12-31T21:46:21Z
+2026-12-31T22:42:27Z [INFO] freshness ok trigger=heartbeat path=timestamp_refresh synced_at_utc=2026-12-31T22:42:27Z
+2027-01-01T00:40:00Z [INFO] freshness ok trigger=heartbeat path=timestamp_refresh synced_at_utc=2027-01-01T00:40:00Z

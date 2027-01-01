@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ARTEX Data | Institutional Operating Studio and Venture Platform</title>
+<link rel="stylesheet" href="../website-overhaul-restrained/restrained-palette-tokens.css">
+<style>
+@font-face { font-family: "Plus Jakarta Sans"; src: url("file:///usr/share/fonts/truetype/sand-box/google/Plus%20Jakarta%20Sans/PlusJakartaSans-VariableFont_wght.ttf"); font-weight: 200 800; }
+@font-face { font-family: "Inter"; src: url("file:///usr/share/fonts/truetype/sand-box/google/Inter/Inter-VariableFont_opsz,wght.ttf"); font-weight: 100 900; }
+@font-face { font-family: "JetBrains Mono"; src: url("file:///usr/share/fonts/truetype/sand-box/google/JetBrains%20Mono/JetBrainsMono-VariableFont_wght.ttf"); font-weight: 100 800; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: var(--artex-bg-canvas); color: var(--artex-text-primary); }
+body { font-family: "Inter", system-ui, sans-serif; font-size: 16px; line-height: 1.5; -webkit-font-smoothing: antialiased; }
+a { color: inherit; text-decoration: none; }
+img { display: block; max-width: 100%; }
+
+/* Type scale: 4 sizes on desktop (64 / 32 / 16 / 13) plus display metrics at 32 */
+.eyebrow { font-family: "JetBrains Mono", monospace; font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--artex-text-accent); }
+h1, h2, h3 { font-family: "Plus Jakarta Sans", "Inter", sans-serif; font-weight: 700; letter-spacing: -0.02em; }
+
+/* Header */
+.header { position: relative; z-index: 5; height: 80px; display: flex; align-items: center; border-bottom: 1px solid var(--artex-border-subtle); background: rgba(11,13,18,0.92); }
+.wrap { width: 100%; max-width: 1440px; margin: 0 auto; padding: 0 80px; display: flex; align-items: center; }
+.brand { display: flex; align-items: center; gap: 16px; }
+.brand img { height: 48px; width: auto; }
+.nav { margin-left: auto; display: flex; align-items: center; gap: 32px; font-size: 16px; color: var(--artex-text-secondary); }
+.nav .cta { height: 48px; padding: 0 24px; display: inline-flex; align-items: center; border-radius: 8px; background: var(--artex-cta-primary-bg); color: var(--artex-cta-primary-text); font-weight: 600; }
+.menu { display: none; }
+
+/* Hero: horizontal split */
+.hero { position: relative; height: 456px; overflow: hidden; background: var(--artex-bg-canvas); }
+.hero-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 72% 50%; }
+.hero::after { content: ""; position: absolute; inset: 0; background:
+  linear-gradient(90deg, rgba(11,13,18,0.96) 0%, rgba(11,13,18,0.90) 36%, rgba(11,13,18,0.55) 56%, rgba(11,13,18,0.08) 78%, rgba(11,13,18,0.0) 100%),
+  linear-gradient(0deg, rgba(11,13,18,0.55) 0%, rgba(11,13,18,0) 28%); }
+.hero .wrap { position: relative; z-index: 2; height: 100%; }
+.hero-copy { width: 640px; display: flex; flex-direction: column; align-items: flex-start; }
+.hero h1 { margin-top: 16px; font-size: 64px; line-height: 1.04; color: #F3F5F8; }
+.hero h1 span { display: block; color: #C9D3E0; font-weight: 600; }
+.hero p.lead { margin-top: 24px; max-width: 520px; font-size: 16px; line-height: 1.6; color: var(--artex-text-secondary); }
+.actions { margin-top: 24px; display: flex; gap: 16px; }
+.btn { height: 56px; padding: 0 28px; display: inline-flex; align-items: center; justify-content: center; border-radius: 8px; font-size: 16px; font-weight: 600; white-space: nowrap; }
+.btn-primary { background: var(--artex-cta-primary-bg); color: var(--artex-cta-primary-text); }
+.btn-secondary { background: var(--artex-cta-secondary-bg); border: 1px solid var(--artex-cta-secondary-border); color: var(--artex-cta-secondary-text); backdrop-filter: blur(12px); }
+.support { margin-top: 16px; font-size: 13px; color: var(--artex-text-muted); }
+.ventures-line { display: none; }
+
+/* Metrics bar: horizontal 4 columns at bottom of fold */
+.metrics { position: relative; z-index: 3; height: 112px; border-top: 1px solid var(--artex-border-subtle); border-bottom: 1px solid var(--artex-border-subtle); background: rgba(14,17,23,0.82); backdrop-filter: blur(16px); }
+.metrics .wrap { height: 100%; padding: 0 80px; }
+.metrics-grid { width: 100%; display: grid; grid-template-columns: repeat(4, 1fr); height: 100%; }
+.metric { display: flex; flex-direction: column; justify-content: center; padding: 0 32px; border-left: 1px solid var(--artex-border-subtle); }
+.metric:first-child { padding-left: 0; border-left: 0; }
+.metric b { font-family: "Plus Jakarta Sans", sans-serif; font-size: 32px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.1; }
+.metric span { margin-top: 8px; font-size: 13px; color: var(--artex-text-secondary); font-family: "JetBrains Mono", monospace; letter-spacing: 0.04em; }
+
+/* Ventures: horizontal 4-card row */
+.ventures { padding: 32px 0 80px; background: var(--artex-bg-canvas); }
+.ventures .wrap { display: block; }
+.ventures-head { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: end; margin-bottom: 24px; }
+.ventures h2 { margin-top: 16px; font-size: 32px; line-height: 1.15; }
+.ventures-head > p { font-size: 16px; color: var(--artex-text-secondary); max-width: 520px; justify-self: end; }
+.cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+.card { display: flex; flex-direction: column; min-height: 312px; padding: 24px; border-radius: 12px; background: var(--artex-bg-elevated); border: 1px solid var(--artex-border-subtle); }
+.card .cat { display: flex; align-items: center; gap: 8px; font-family: "JetBrains Mono", monospace; font-size: 13px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--artex-text-accent); }
+.card .cat i { width: 8px; height: 8px; border-radius: 50%; background: #3B5F96; display: inline-block; }
+.card h3 { margin-top: 24px; font-size: 24px; line-height: 1.2; }
+.card p { margin-top: 16px; font-size: 16px; line-height: 1.55; color: var(--artex-text-secondary); }
+.card .parent { margin-top: 16px; font-size: 13px; color: var(--artex-text-muted); }
+.callout { margin-top: auto; padding-top: 16px; border-top: 1px solid var(--artex-border-subtle); }
+.card .parent + .callout { margin-top: 16px; }
+.callout b { display: block; font-size: 13px; font-weight: 600; color: var(--artex-text-primary); }
+.callout p { margin-top: 8px; font-size: 13px; line-height: 1.5; color: var(--artex-text-muted); }
+.callout a { display: inline-block; margin-top: 8px; font-size: 13px; font-weight: 600; color: var(--artex-text-accent); }
+
+/* Studio band */
+.studio { padding: 0 0 96px; }
+.studio .wrap { display: grid; grid-template-columns: 5fr 7fr; gap: 48px; align-items: center; }
+.studio h2 { margin-top: 16px; font-size: 32px; line-height: 1.15; }
+.studio p { margin-top: 16px; color: var(--artex-text-secondary); }
+.studio img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: 80% 50%; -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 22%); mask-image: linear-gradient(90deg, transparent 0%, #000 22%); border-radius: 12px; border: 1px solid var(--artex-border-subtle); }
+
+.footer { border-top: 1px solid var(--artex-border-subtle); padding: 32px 0; }
+.footer .wrap { justify-content: space-between; font-size: 13px; color: var(--artex-text-muted); }
+.footer img { height: 32px; width: auto; }
+
+@media (max-width: 600px) {
+  .wrap { padding: 0 24px; }
+  .header { height: 72px; }
+  .brand img { height: 40px; }
+  .nav { display: none; }
+  .menu { margin-left: auto; display: inline-flex; align-items: center; height: 48px; padding: 0 16px; border-radius: 8px; border: 1px solid var(--artex-cta-secondary-border); font-size: 16px; color: var(--artex-text-primary); }
+  .hero { height: auto; }
+  .hero-img { position: relative; height: 184px; object-position: 78% 50%; }
+  .hero::after { display: none; }
+  .hero .wrap { height: auto; display: block; padding: 24px 24px 24px; }
+  .hero-copy { width: 100%; }
+  .hero h1 { margin-top: 16px; font-size: 40px; }
+  .hero p.lead { margin-top: 16px; line-height: 1.5; }
+  .actions { margin-top: 24px; flex-direction: column; gap: 8px; }
+  .support { margin-top: 16px; }
+  .btn { width: 100%; height: 56px; }
+  .metrics { height: auto; }
+  .metrics .wrap { padding: 0 24px; }
+  .metrics-grid { grid-template-columns: repeat(2, 1fr); }
+  .metric { padding: 24px 16px; border-left: 0; }
+  .metric:nth-child(2), .metric:nth-child(4) { border-left: 1px solid var(--artex-border-subtle); }
+  .metric:nth-child(3), .metric:nth-child(4) { border-top: 1px solid var(--artex-border-subtle); }
+  .metric b { font-size: 24px; }
+  .ventures { padding: 56px 0 64px; }
+  .ventures-head { grid-template-columns: 1fr; gap: 16px; margin-bottom: 24px; }
+  .ventures-head > p { justify-self: start; }
+  .cards { grid-template-columns: 1fr; gap: 16px; }
+  .card { min-height: 0; }
+  .studio .wrap { grid-template-columns: 1fr; gap: 24px; }
+  .ventures-line { display: block; margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--artex-border-subtle); font-family: "JetBrains Mono", monospace; font-size: 12px; line-height: 1.6; letter-spacing: 0.04em; color: var(--artex-text-accent); }
+  .studio img { -webkit-mask-image: none; mask-image: none; }
+  .footer .wrap { flex-direction: column; align-items: flex-start; gap: 16px; }
+}
+</style>
+</head>
+<body>
+<header class="header">
+  <div class="wrap">
+    <a class="brand" href="#" aria-label="ARTEX Data home"><img src="lockup-dark-transparent.svg" alt="ARTEX Data, Faceted Prism A lockup"></a>
+    <nav class="nav" aria-label="Primary">
+      <a href="#studio">Studio</a>
+      <a href="#ventures">Ventures</a>
+      <a href="#approach">Approach</a>
+      <a class="cta" href="#contact">Contact ARTEX</a>
+    </nav>
+    <a class="menu" href="#menu">Menu</a>
+  </div>
+</header>
+
+<section class="hero" aria-labelledby="hero-title">
+  <img class="hero-img" src="hero-v3-grounded.jpg" alt="Modern charcoal stone and brushed steel building entrance with warm timber doors, lit by soft morning daylight">
+  <div class="wrap">
+    <div class="hero-copy">
+      <p class="eyebrow">Institutional Operating Studio</p>
+      <h1 id="hero-title">ARTEX Data<span>Operating Ventures.</span></h1>
+      <p class="lead">ARTEX Data is an institutional operating studio and venture platform building and managing businesses across data infrastructure, software, and local digital systems.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="#ventures">Explore Our Ventures</a>
+        <a class="btn btn-secondary" href="#studio">About the Studio</a>
+      </div>
+      <p class="support">Founded and led by Wade Happel, Founder and CEO.</p>
+      <p class="ventures-line">Operating ventures: Happel Digital, ParcelMark, Deadstock, ARTEX Deal Systems</p>
+    </div>
+  </div>
+</section>
+
+<section class="metrics" aria-label="Studio at a glance">
+  <div class="wrap">
+    <div class="metrics-grid">
+      <div class="metric"><b>Founder-led</b><span>Operating studio</span></div>
+      <div class="metric"><b>2</b><span>Local markets: Grand Rapids and Dallas</span></div>
+      <div class="metric"><b>4</b><span>Operating ventures</span></div>
+      <div class="metric"><b>48 hours</b><span>Local website launch</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="ventures" id="ventures" aria-labelledby="ventures-title">
+  <div class="wrap">
+    <div class="ventures-head">
+      <div>
+        <p class="eyebrow">ARTEX Data Portfolio</p>
+        <h2 id="ventures-title">Our operating ventures.</h2>
+      </div>
+      <p>Four operating ventures focused on distinct markets, built and managed under ARTEX Data.</p>
+    </div>
+    <div class="cards">
+      <article class="card">
+        <p class="cat"><i></i>Local digital systems</p>
+        <h3>Happel Digital</h3>
+        <p class="parent">An operating venture of ARTEX Data</p>
+        <p>Done-for-you websites and managed website care for local service businesses in Grand Rapids and Dallas.</p>
+        <div class="callout">
+          <b>Custom website previews</b>
+          <p>See a custom preview of your local business website first. After you approve the scope, we send a private Stripe payment link to begin onboarding.</p>
+          <a href="#contact">Request a Website Preview</a>
+        </div>
+      </article>
+      <article class="card">
+        <p class="cat"><i></i>Data infrastructure</p>
+        <h3>ParcelMark</h3>
+        <p class="parent">An operating venture of ARTEX Data</p>
+        <p>Structured county parcel, sales, and property-record data for spatial analysis and real estate research.</p>
+      </article>
+      <article class="card">
+        <p class="cat"><i></i>Commerce infrastructure</p>
+        <h3>Deadstock</h3>
+        <p class="parent">An operating venture of ARTEX Data</p>
+        <p>Inventory discovery, normalization, and commerce tools for under-indexed retail and surplus stock.</p>
+      </article>
+      <article class="card">
+        <p class="cat"><i></i>Deal intelligence</p>
+        <h3>ARTEX Deal Systems</h3>
+        <p class="parent">An operating venture of ARTEX Data</p>
+        <p>Diligence and valuation systems for private equity and M&amp;A deal teams.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="studio" id="studio" aria-labelledby="studio-title">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">The Studio</p>
+      <h2 id="studio-title">Precision, built into every venture.</h2>
+      <p>ARTEX Data operates from Grand Rapids, Michigan and Dallas, Texas, with one standard of craft across data infrastructure, software, and local digital systems.</p>
+    </div>
+    <img src="hero-v3-grounded.jpg" alt="Charcoal stone, brushed steel, and warm timber entrance detail in natural daylight">
+  </div>
+</section>
+
+<footer class="footer" id="contact">
+  <div class="wrap">
+    <img src="lockup-dark-transparent.svg" alt="ARTEX Data">
+    <span>Grand Rapids, MI / Dallas, TX</span>
+    <span>wade@artexdata.co</span>
+  </div>
+</footer>
+</body>
+</html>

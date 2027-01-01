@@ -1,0 +1,13 @@
+name = "artex-inbox-sorter"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+[[kv_namespaces]]
+binding = "SORTER_KV"
+id = "88111b6f02d8441da741c5bbf95f0d21"
+
+[vars]
+ALERTS_ENABLED = "true"
+OPENAI_MODEL = "gpt-5.4-nano"
+SLACK_CHANNEL = "C0D0X5TP4BA"
