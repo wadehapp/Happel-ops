@@ -1,0 +1,400 @@
+{
+ "slug": "taqueria-pedrito",
+ "query": "Taqueria Pedrito 321 E Jefferson Blvd Dallas TX 75203",
+ "search_status": 200,
+ "search": {
+  "places": [
+   {
+    "id": "ChIJZdlSxJCZToYRXUeO0lOQEpE",
+    "formattedAddress": "321 E Jefferson Blvd, Dallas, TX 75203, USA",
+    "displayName": {
+     "text": "Taqueria Pedrito",
+     "languageCode": "en"
+    }
+   }
+  ]
+ },
+ "search_fetched_at": "2027-01-01T17:17:30-07:00",
+ "details_status": 200,
+ "details": {
+  "id": "ChIJZdlSxJCZToYRXUeO0lOQEpE",
+  "nationalPhoneNumber": "(214) 941-1864",
+  "formattedAddress": "321 E Jefferson Blvd, Dallas, TX 75203, USA",
+  "rating": 4.3,
+  "googleMapsUri": "https://maps.google.com/?cid=10453576374769567581&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+  "regularOpeningHours": {
+   "openNow": true,
+   "periods": [
+    {
+     "open": {
+      "day": 0,
+      "hour": 10,
+      "minute": 0
+     },
+     "close": {
+      "day": 0,
+      "hour": 19,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 10,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 18,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 10,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 18,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 10,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 18,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 10,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 10,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 20,
+      "minute": 0
+     }
+    }
+   ],
+   "weekdayDescriptions": [
+    "Monday: Closed",
+    "Tuesday: 10:00 AM – 6:00 PM",
+    "Wednesday: 10:00 AM – 6:00 PM",
+    "Thursday: 10:00 AM – 6:00 PM",
+    "Friday: 10:00 AM – 8:00 PM",
+    "Saturday: 10:00 AM – 8:00 PM",
+    "Sunday: 10:00 AM – 7:00 PM"
+   ],
+   "nextCloseTime": "2027-01-02T02:00:00Z"
+  },
+  "businessStatus": "OPERATIONAL",
+  "userRatingCount": 405,
+  "displayName": {
+   "text": "Taqueria Pedrito",
+   "languageCode": "en"
+  },
+  "primaryTypeDisplayName": {
+   "text": "Mexican Restaurant",
+   "languageCode": "en-US"
+  },
+  "takeout": true,
+  "delivery": false,
+  "dineIn": true,
+  "reservable": false,
+  "servesLunch": true,
+  "servesDinner": true,
+  "servesBrunch": true,
+  "currentOpeningHours": {
+   "openNow": true,
+   "periods": [
+    {
+     "open": {
+      "day": 0,
+      "hour": 10,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 3
+      }
+     },
+     "close": {
+      "day": 0,
+      "hour": 19,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 3
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 10,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 5
+      }
+     },
+     "close": {
+      "day": 2,
+      "hour": 18,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 5
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 10,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 6
+      }
+     },
+     "close": {
+      "day": 3,
+      "hour": 18,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 6
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 10,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 7
+      }
+     },
+     "close": {
+      "day": 4,
+      "hour": 18,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 7
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 10,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 1
+      }
+     },
+     "close": {
+      "day": 5,
+      "hour": 20,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 1
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 10,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 2
+      }
+     },
+     "close": {
+      "day": 6,
+      "hour": 20,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 2
+      }
+     }
+    }
+   ],
+   "weekdayDescriptions": [
+    "Monday: Closed",
+    "Tuesday: 10:00 AM – 6:00 PM",
+    "Wednesday: 10:00 AM – 6:00 PM",
+    "Thursday: 10:00 AM – 6:00 PM",
+    "Friday: 10:00 AM – 8:00 PM",
+    "Saturday: 10:00 AM – 8:00 PM",
+    "Sunday: 10:00 AM – 7:00 PM"
+   ],
+   "nextCloseTime": "2027-01-02T02:00:00Z"
+  },
+  "reviews": [
+   {
+    "name": "places/ChIJZdlSxJCZToYRXUeO0lOQEpE/reviews/Ci9DQUlRQUNvZENodHljRjlvT2taNWRURkllRWh6WlVGNmFteHJVRkpEVDFodU9YYxAB",
+    "relativePublishTimeDescription": "2 weeks ago",
+    "rating": 5,
+    "text": {
+     "text": "I live by White Rock Lake and I travel to Oak Cliff for Pedritos! I can’t eat any other tacos! I love them. Very calm vibes, tasty food, clean eating area, clean kitchen, and the guacamole is worth every dime! Please don’t forget to tip the waitress, she’s so sweet and willing to help you get anything you need!!!",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "I live by White Rock Lake and I travel to Oak Cliff for Pedritos! I can’t eat any other tacos! I love them. Very calm vibes, tasty food, clean eating area, clean kitchen, and the guacamole is worth every dime! Please don’t forget to tip the waitress, she’s so sweet and willing to help you get anything you need!!!",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "Monica Montes",
+     "uri": "https://www.google.com/maps/contrib/107279896109310674334/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjX8EyjUIaP24yBzyZWOUMcQC-Y-F--oKwAW4MY4ldNjYL44nhfW-w=s128-c0x00000000-cc-rp-mo-ba3"
+    },
+    "publishTime": "2026-12-17T04:06:36.131342838Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT2taNWRURkllRWh6WlVGNmFteHJVRkpEVDFodU9YYxAB&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2taNWRURkllRWh6WlVGNmFteHJVRkpEVDFodU9YYxAB!2m1!1s0x864e9990c452d965:0x91129053d28e475d"
+   },
+   {
+    "name": "places/ChIJZdlSxJCZToYRXUeO0lOQEpE/reviews/Ci9DQUlRQUNvZENodHljRjlvT21GbGJVRlRaV3hhVjBadVZqZzJiVkkyYlU5Q1JtYxAB",
+    "relativePublishTimeDescription": "a year ago",
+    "rating": 5,
+    "text": {
+     "text": "This place is the truth! The Caldo brought me back to my mother’s cooking.\n\nThe hospitality here is BEAUTIFUL! You are family right when you walk in.\n\nThe tacos de res & pastor were immaculate.",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "This place is the truth! The Caldo brought me back to my mother’s cooking.\n\nThe hospitality here is BEAUTIFUL! You are family right when you walk in.\n\nThe tacos de res & pastor were immaculate.",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "Hector Guerrero Tour Guide",
+     "uri": "https://www.google.com/maps/contrib/102985013127883142931/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjUlTUC2Y4ooXpPNMCxb7xtE3hDqHurmjC_Imo4hiotrq2wHDFoY=s128-c0x00000000-cc-rp-mo-ba2"
+    },
+    "publishTime": "2025-11-04T20:17:32.516790450Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT21GbGJVRlRaV3hhVjBadVZqZzJiVkkyYlU5Q1JtYxAB&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21GbGJVRlRaV3hhVjBadVZqZzJiVkkyYlU5Q1JtYxAB!2m1!1s0x864e9990c452d965:0x91129053d28e475d"
+   },
+   {
+    "name": "places/ChIJZdlSxJCZToYRXUeO0lOQEpE/reviews/ChdDSUhNMG9nS0VJQ0FnSURVa0t2SzFBRRAB",
+    "relativePublishTimeDescription": "7 years ago",
+    "rating": 4,
+    "text": {
+     "text": "Everything was good but the food was a bit cold. I ordered their Lunch Special which is 3 Tacos of your choice with Rice and Beans includes 1 drink for $8.92 + tax. They had forgotten that I was missing 1 of my Tacos which was my Fajita Asada.",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "Everything was good but the food was a bit cold. I ordered their Lunch Special which is 3 Tacos of your choice with Rice and Beans includes 1 drink for $8.92 + tax. They had forgotten that I was missing 1 of my Tacos which was my Fajita Asada.",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "MR. O.G RALPH",
+     "uri": "https://www.google.com/maps/contrib/113018815010181535142/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjXWyvZLRmXOQBkQgDD6xmb-AeL0GWDAb6ThiKKmAk1i0EkYrdu5Ag=s128-c0x00000000-cc-rp-mo-ba6"
+    },
+    "publishTime": "2019-08-11T13:11:46.488122Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=ChdDSUhNMG9nS0VJQ0FnSURVa0t2SzFBRRAB&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSURVa0t2SzFBRRAB!2m1!1s0x864e9990c452d965:0x91129053d28e475d"
+   },
+   {
+    "name": "places/ChIJZdlSxJCZToYRXUeO0lOQEpE/reviews/ChdDSUhNMG9nS0VJQ0FnSUNYMl8zVHpnRRAB",
+    "relativePublishTimeDescription": "2 years ago",
+    "rating": 4,
+    "text": {
+     "text": "Ordered tacos. Carnitas tacos were some of the best I've ever had. Also got pastor, and lengua. Those were good but not noteworthy. I wasn't a fan of the barbacoa. It had a unique flavor that wasn't what I was expecting. Worth trying if you're in Oak Cliff. Speaking Spanish would be helpful as well.",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "Ordered tacos. Carnitas tacos were some of the best I've ever had. Also got pastor, and lengua. Those were good but not noteworthy. I wasn't a fan of the barbacoa. It had a unique flavor that wasn't what I was expecting. Worth trying if you're in Oak Cliff. Speaking Spanish would be helpful as well.",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "Pedro Maldonado",
+     "uri": "https://www.google.com/maps/contrib/102109871804438198065/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjVQSVKUl_xrkwtxY4zTFE-jGfE6Pu8TKMhn7wmM6qH5PF2SVcLV=s128-c0x00000000-cc-rp-mo-ba4"
+    },
+    "publishTime": "2024-10-20T22:41:16.005141Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=ChdDSUhNMG9nS0VJQ0FnSUNYMl8zVHpnRRAB&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUNYMl8zVHpnRRAB!2m1!1s0x864e9990c452d965:0x91129053d28e475d"
+   },
+   {
+    "name": "places/ChIJZdlSxJCZToYRXUeO0lOQEpE/reviews/Ci9DQUlRQUNvZENodHljRjlvT25nMWFHdGxZMkpETlhKbmIxOHRhR2xHWTIweWMyYxAB",
+    "relativePublishTimeDescription": "a year ago",
+    "rating": 5,
+    "text": {
+     "text": "Popped in for a quick bite while I was in the area. Got the 3 taco lunch and it was so good. Each taco was distinctly flavored. Highly recommend.",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "Popped in for a quick bite while I was in the area. Got the 3 taco lunch and it was so good. Each taco was distinctly flavored. Highly recommend.",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "Thomas Long",
+     "uri": "https://www.google.com/maps/contrib/100450249961639285362/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a/ACg8ocKCjLhgtnM0lS1kWWGcYIsSQUJtGv_saaFt8Uj1EPywdFl30Q=s128-c0x00000000-cc-rp-mo-ba4"
+    },
+    "publishTime": "2025-10-07T16:31:39.558009007Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT25nMWFHdGxZMkpETlhKbmIxOHRhR2xHWTIweWMyYxAB&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25nMWFHdGxZMkpETlhKbmIxOHRhR2xHWTIweWMyYxAB!2m1!1s0x864e9990c452d965:0x91129053d28e475d"
+   }
+  ],
+  "paymentOptions": {
+   "acceptsDebitCards": true,
+   "acceptsCashOnly": false
+  },
+  "parkingOptions": {
+   "freeParkingLot": true,
+   "freeStreetParking": true,
+   "paidStreetParking": true
+  },
+  "accessibilityOptions": {
+   "wheelchairAccessibleParking": true,
+   "wheelchairAccessibleEntrance": true,
+   "wheelchairAccessibleRestroom": true,
+   "wheelchairAccessibleSeating": true
+  }
+ },
+ "details_fetched_at": "2027-01-01T17:17:30-07:00"
+}

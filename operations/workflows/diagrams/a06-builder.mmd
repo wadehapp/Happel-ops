@@ -1,0 +1,16 @@
+flowchart TB
+  A["<b>Trigger: new or restyled demo</b><br/>Collect verified facts and the business's<br/>own real photos"]:::trigger
+  B["<b>Write a plan for each site</b><br/>Send to Marketing Bot, which reviews it<br/>as the business owner"]:::step
+  C["<b>Get Quality Control's plan check</b><br/>Build only after the plan review"]:::step
+  D2["<b>Build the website</b><br/>Follow the Abuela's design standard<br/>Add longer content only from recorded sources<br/>Compress images and serve smaller ones on phones"]:::step
+  E["<b>Hand finished demos to Quality Control</b><br/>One message per batch"]:::hand
+  F["<b>Fix and resubmit</b><br/>A Quality Control failure blocks the demo<br/>until Builder fixes it"]:::fail
+  A --> B --> C --> D2 --> E
+  E -->|FAIL| F
+  F -->|Fixed build| E
+
+  classDef trigger fill:#0A101C,stroke:#0A101C,color:#FFFFFF,font-weight:400
+  classDef step fill:#F3F6FC,stroke:#1B4FBF,color:#0A101C,stroke-width:1.5px
+  classDef hand fill:#E8F5EE,stroke:#247A4D,color:#0A101C,stroke-width:1.5px
+  classDef wade fill:#FFF4DC,stroke:#A86B00,color:#0A101C,stroke-width:1.5px
+  classDef fail fill:#FDEEEC,stroke:#B5473A,color:#0A101C,stroke-width:1.5px

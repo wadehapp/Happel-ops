@@ -1,0 +1,382 @@
+{
+ "slug": "atlas-plumbing",
+ "query": "Atlas Plumbing & Heating Co 11311 Harry Hines Blvd Dallas TX 75229",
+ "search_status": 200,
+ "search": {
+  "places": [
+   {
+    "id": "ChIJu-5oHIknTIYRZQPttPdUX-A",
+    "formattedAddress": "11311 Harry Hines Blvd Ste 505, Dallas, TX 75229, USA",
+    "displayName": {
+     "text": "Atlas Plumbing & Heating Co",
+     "languageCode": "en"
+    }
+   }
+  ]
+ },
+ "search_fetched_at": "2027-01-01T17:17:33-07:00",
+ "details_status": 200,
+ "details": {
+  "id": "ChIJu-5oHIknTIYRZQPttPdUX-A",
+  "nationalPhoneNumber": "(972) 243-8051",
+  "formattedAddress": "11311 Harry Hines Blvd Ste 505, Dallas, TX 75229, USA",
+  "rating": 4.5,
+  "googleMapsUri": "https://maps.google.com/?cid=16167734610152457061&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+  "regularOpeningHours": {
+   "openNow": false,
+   "periods": [
+    {
+     "open": {
+      "day": 1,
+      "hour": 8,
+      "minute": 0
+     },
+     "close": {
+      "day": 1,
+      "hour": 17,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 12,
+      "minute": 24
+     },
+     "close": {
+      "day": 2,
+      "hour": 13,
+      "minute": 25
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 12,
+      "minute": 24
+     },
+     "close": {
+      "day": 3,
+      "hour": 13,
+      "minute": 25
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 12,
+      "minute": 24
+     },
+     "close": {
+      "day": 4,
+      "hour": 13,
+      "minute": 25
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 12,
+      "minute": 24
+     },
+     "close": {
+      "day": 5,
+      "hour": 13,
+      "minute": 25
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 12,
+      "minute": 24
+     },
+     "close": {
+      "day": 6,
+      "hour": 13,
+      "minute": 25
+     }
+    }
+   ],
+   "weekdayDescriptions": [
+    "Monday: 8:00 AM – 5:00 PM",
+    "Tuesday: 12:24 – 1:25 PM",
+    "Wednesday: 12:24 – 1:25 PM",
+    "Thursday: 12:24 – 1:25 PM",
+    "Friday: 12:24 – 1:25 PM",
+    "Saturday: 12:24 – 1:25 PM",
+    "Sunday: Closed"
+   ],
+   "nextOpenTime": "2027-01-02T18:24:00Z"
+  },
+  "businessStatus": "OPERATIONAL",
+  "userRatingCount": 210,
+  "displayName": {
+   "text": "Atlas Plumbing & Heating Co",
+   "languageCode": "en"
+  },
+  "primaryTypeDisplayName": {
+   "text": "Plumber",
+   "languageCode": "en-US"
+  },
+  "currentOpeningHours": {
+   "openNow": false,
+   "periods": [
+    {
+     "open": {
+      "day": 1,
+      "hour": 8,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 4
+      }
+     },
+     "close": {
+      "day": 1,
+      "hour": 17,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 4
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 12,
+      "minute": 24,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 5
+      }
+     },
+     "close": {
+      "day": 2,
+      "hour": 13,
+      "minute": 25,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 5
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 12,
+      "minute": 24,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 6
+      }
+     },
+     "close": {
+      "day": 3,
+      "hour": 13,
+      "minute": 25,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 6
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 12,
+      "minute": 24,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 7
+      }
+     },
+     "close": {
+      "day": 4,
+      "hour": 13,
+      "minute": 25,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 7
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 12,
+      "minute": 24,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 1
+      }
+     },
+     "close": {
+      "day": 5,
+      "hour": 13,
+      "minute": 25,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 1
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 12,
+      "minute": 24,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 2
+      }
+     },
+     "close": {
+      "day": 6,
+      "hour": 13,
+      "minute": 25,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 2
+      }
+     }
+    }
+   ],
+   "weekdayDescriptions": [
+    "Monday: 8:00 AM – 5:00 PM",
+    "Tuesday: 12:24 – 1:25 PM",
+    "Wednesday: 12:24 – 1:25 PM",
+    "Thursday: 12:24 – 1:25 PM",
+    "Friday: 12:24 – 1:25 PM",
+    "Saturday: 12:24 – 1:25 PM",
+    "Sunday: Closed"
+   ],
+   "nextOpenTime": "2027-01-02T18:24:00Z"
+  },
+  "reviews": [
+   {
+    "name": "places/ChIJu-5oHIknTIYRZQPttPdUX-A/reviews/ChZDSUhNMG9nS0VJQ0FnSUMyckphT0p3EAE",
+    "relativePublishTimeDescription": "2 years ago",
+    "rating": 1,
+    "text": {
+     "text": "Sewer leaks were recently found under my house in an area Atlas had performed repairs under my slab a few years ago. I have had 4 independent plumbers look at the photos of the work Atlas performed and point out the same issue that has caused new sewer leaks. Unfortunately I was not educated enough at the time to see the obvious issue. They didn't secure the pipes to my slab so of course the pipes collapsed sometime after the tunnel was filled.",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "Sewer leaks were recently found under my house in an area Atlas had performed repairs under my slab a few years ago. I have had 4 independent plumbers look at the photos of the work Atlas performed and point out the same issue that has caused new sewer leaks. Unfortunately I was not educated enough at the time to see the obvious issue. They didn't secure the pipes to my slab so of course the pipes collapsed sometime after the tunnel was filled.",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "Tyler",
+     "uri": "https://www.google.com/maps/contrib/113966719209009232796/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a/ACg8ocJQDIBqhXHZARsRw9kf6niwCY5kS6WR0DlQV2S8WWdfJRS51w=s128-c0x00000000-cc-rp-mo-ba3"
+    },
+    "publishTime": "2024-04-12T19:42:18.604395Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=ChZDSUhNMG9nS0VJQ0FnSUMyckphT0p3EAE&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSUMyckphT0p3EAE!2m1!1s0x864c27891c68eebb:0xe05f54f7b4ed0365"
+   },
+   {
+    "name": "places/ChIJu-5oHIknTIYRZQPttPdUX-A/reviews/ChZDSUhNMG9nS0VJQ0FnSUMwdTZEOU1REAE",
+    "relativePublishTimeDescription": "7 years ago",
+    "rating": 5,
+    "text": {
+     "text": "We got the referral for Atlas from our next door neighbors who had recently had some plumbing issues of their own and they told us they knew Sonny Friedman, the owner, personally and highly recommended his services. That was good enough for us and we were certainly not disappointed. Daniel, the technician that came out both times was everything you would want in a service technician—thorough, careful to explain all he was doing, respectful of our home, and just very polite in all his interactions. Best of all, he pinpointed our leak to a faulty dishwasher which he took care of and when I asked if he would mind removing it and taking it out back for me, he was kindly willing to do . Every person we spoke to connected with Atlas, from the dispatcher to the workmen to the account manager was professional as well as personable. I love finding a plumbing company this competent and trustworthy and will definitely refer my friends and family members their direction. We already knew we had the best neighbors ever but their telling us about Atlas elevated them to rock star status in our estimation!!",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "We got the referral for Atlas from our next door neighbors who had recently had some plumbing issues of their own and they told us they knew Sonny Friedman, the owner, personally and highly recommended his services. That was good enough for us and we were certainly not disappointed. Daniel, the technician that came out both times was everything you would want in a service technician—thorough, careful to explain all he was doing, respectful of our home, and just very polite in all his interactions. Best of all, he pinpointed our leak to a faulty dishwasher which he took care of and when I asked if he would mind removing it and taking it out back for me, he was kindly willing to do . Every person we spoke to connected with Atlas, from the dispatcher to the workmen to the account manager was professional as well as personable. I love finding a plumbing company this competent and trustworthy and will definitely refer my friends and family members their direction. We already knew we had the best neighbors ever but their telling us about Atlas elevated them to rock star status in our estimation!!",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "Bev Godby",
+     "uri": "https://www.google.com/maps/contrib/117662540917804711017/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a/ACg8ocL7heszeUkiNHcpjD9a4FLwfgY3yJYQnfGzEl0_sZF_35yZdw=s128-c0x00000000-cc-rp-mo"
+    },
+    "publishTime": "2019-10-11T20:32:02.409862Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=ChZDSUhNMG9nS0VJQ0FnSUMwdTZEOU1REAE&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSUMwdTZEOU1REAE!2m1!1s0x864c27891c68eebb:0xe05f54f7b4ed0365"
+   },
+   {
+    "name": "places/ChIJu-5oHIknTIYRZQPttPdUX-A/reviews/ChdDSUhNMG9nS0VJQ0FnSURnMHFxOHpBRRAB",
+    "relativePublishTimeDescription": "8 years ago",
+    "rating": 5,
+    "text": {
+     "text": "Great company! Great service! This is my third time using Atlas Plumbing and I wouldn't trust my plumbing repairs to anyone else.\n\nI had a slab leak this time that really had me worried. But Ben from Atlas came to my house and set my mind at ease. He made sure the slab leak was fixed properly and at a great price.\n\nI highly recommend you call Atlas for any of your plumbing needs because you will get professional service from a family owned company that truly cared about its customers!",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "Great company! Great service! This is my third time using Atlas Plumbing and I wouldn't trust my plumbing repairs to anyone else.\n\nI had a slab leak this time that really had me worried. But Ben from Atlas came to my house and set my mind at ease. He made sure the slab leak was fixed properly and at a great price.\n\nI highly recommend you call Atlas for any of your plumbing needs because you will get professional service from a family owned company that truly cared about its customers!",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "Chris Herchenrader",
+     "uri": "https://www.google.com/maps/contrib/110747135993797372988/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a/ACg8ocKHe2NCvQaSmv2DycVOjq4ymON8efLRh-BV32wgJ-0l5reXuQ=s128-c0x00000000-cc-rp-mo"
+    },
+    "publishTime": "2018-05-11T17:14:37.898Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=ChdDSUhNMG9nS0VJQ0FnSURnMHFxOHpBRRAB&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSURnMHFxOHpBRRAB!2m1!1s0x864c27891c68eebb:0xe05f54f7b4ed0365"
+   },
+   {
+    "name": "places/ChIJu-5oHIknTIYRZQPttPdUX-A/reviews/ChdDSUhNMG9nS0VJQ0FnSUM4b04tdDBnRRAB",
+    "relativePublishTimeDescription": "6 years ago",
+    "rating": 5,
+    "text": {
+     "text": "I've used Atlas Plumbing twice now; once to repair a washer and once to repair a toilet and sink fixture.  Both times I was impressed with their professionalism and the quality of their work.  They listened well to understand the situation, and correctly assessed the problems. They did a great job correcting the problems and are very reasonably priced.  I will definitely use them again!",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "I've used Atlas Plumbing twice now; once to repair a washer and once to repair a toilet and sink fixture.  Both times I was impressed with their professionalism and the quality of their work.  They listened well to understand the situation, and correctly assessed the problems. They did a great job correcting the problems and are very reasonably priced.  I will definitely use them again!",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "Connie",
+     "uri": "https://www.google.com/maps/contrib/111097027111225243175/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a/ACg8ocLukm8XnKgid5c3nsCf4vmmWFc0VfwbsBlP4BvEMhOjd7-Aaw=s128-c0x00000000-cc-rp-mo-ba2"
+    },
+    "publishTime": "2020-06-20T22:27:16.127652Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=ChdDSUhNMG9nS0VJQ0FnSUM4b04tdDBnRRAB&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUM4b04tdDBnRRAB!2m1!1s0x864c27891c68eebb:0xe05f54f7b4ed0365"
+   },
+   {
+    "name": "places/ChIJu-5oHIknTIYRZQPttPdUX-A/reviews/ChZDSUhNMG9nS0VJQ0FnSURZc1pXTU53EAE",
+    "relativePublishTimeDescription": "7 years ago",
+    "rating": 5,
+    "text": {
+     "text": "Atlas was the third plumbing company we brought in to find and fix the “1/2 gallon per minute” cold water leak at our home.  One of the first values they brought was a willingness to set aside what others thought they had found and to start over (some at their own expense) to track down the elusive source of the problem.  They willingly brought in an expect in detection from another company who finally was successful.  Throughout this process, we valued the integrity of this company.  They kept us up to date and involved.  they treated my landscape with respect.  they helped me respond to my insurance provider.  Based on this experience, I would recommend Atlas to anyone.",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "Atlas was the third plumbing company we brought in to find and fix the “1/2 gallon per minute” cold water leak at our home.  One of the first values they brought was a willingness to set aside what others thought they had found and to start over (some at their own expense) to track down the elusive source of the problem.  They willingly brought in an expect in detection from another company who finally was successful.  Throughout this process, we valued the integrity of this company.  They kept us up to date and involved.  they treated my landscape with respect.  they helped me respond to my insurance provider.  Based on this experience, I would recommend Atlas to anyone.",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "Ron Powell",
+     "uri": "https://www.google.com/maps/contrib/105598287847916267051/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjVJCVMjlAYor8dE595Xl6W3oqQlnnH6i51bY_SI5HC_liTwDms=s128-c0x00000000-cc-rp-mo"
+    },
+    "publishTime": "2019-05-15T10:53:42.226043Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=ChZDSUhNMG9nS0VJQ0FnSURZc1pXTU53EAE&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSURZc1pXTU53EAE!2m1!1s0x864c27891c68eebb:0xe05f54f7b4ed0365"
+   }
+  ],
+  "paymentOptions": {
+   "acceptsCreditCards": true,
+   "acceptsCashOnly": false
+  }
+ },
+ "details_fetched_at": "2027-01-01T17:17:33-07:00"
+}

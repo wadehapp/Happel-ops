@@ -1,0 +1,138 @@
+CONTENT BUILD BRIEF: Blade 21 Barbershop + Salon
+Live site: https://blade-21-barbershop.apps.grok.bot
+
+Add the following sourced content to the existing page. Follow the order below exactly. Text inside double quotes marked as display text is exact; do not render the surrounding quotation marks unless the text itself is a quotation. If a fact or photo is unavailable, omit it and report the omission. Do not invent anything to fill space.
+
+PRESERVE
+- Keep all existing facts unless this brief explicitly replaces a repeated intro line. Keep the existing name, phone number, address, rating, review count, directions link, booking or ordering links, and footer.
+- Phone: (214) 258-5891. Rating line: "4.9 from 507 Google reviews".
+- Keep the existing analytics beacon and its behavior unchanged. Do not duplicate or remove it.
+- Keep every existing og: and twitter: meta tag exactly once, with its current value. Keep the existing title, meta description, canonical link and structured data unchanged.
+- Keep the existing color palette, typography and footer, except where this brief explicitly says otherwise.
+
+PAGE, TOP TO BOTTOM
+
+1. Existing header and hero
+Keep the existing hero unchanged.
+Keep the existing name "Blade 21 Barbershop + Salon", the existing Call button and the rating line "4.9 from 507 Google reviews". All three must be fully visible without scrolling at 1440x900 and at 390x844.
+
+2. Intro
+Keep the existing intro unchanged: "Blade 21 Barbershop + Salon is a barbershop at 12101 Greenville Ave Ste 108, Dallas, TX 75243."
+
+3. Gallery, heading "From the shop"
+Keep the existing section id "shop" and navigation link.
+Final gallery: exactly 6 photos, in this order:
+  1. Keep existing /photos/cut-fade.jpg (alt: "A haircut at Blade 21 Barbershop + Salon"). Use its current filename if it has changed.
+  2. Keep existing /photos/cut-locs.jpg (alt: "A client hairstyle at Blade 21 Barbershop + Salon"). Use its current filename if it has changed.
+  3. Photo 173554424997975: "Woman photographing a client's haircut"
+  4. Photo 173337381686346: "Fade haircut"
+  5. Photo 165899945763423: "Fade haircut seen from the side"
+  6. Photo 164522422567842: "Two men inside the barbershop"
+Layout: 3 equal columns above 420px (2 full rows); 1 column at 420px and under.
+
+4. Section heading "Hours"
+  Display as a table with columns "Day" and "Hours":
+  | Monday | 10:00 AM to 7:00 PM |
+  | Tuesday | 10:00 AM to 7:00 PM |
+  | Wednesday | 10:00 AM to 7:00 PM |
+  | Thursday | 10:00 AM to 7:00 PM |
+  | Friday | 10:00 AM to 7:00 PM |
+  | Saturday | 10:00 AM to 7:00 PM |
+  | Sunday | 10:00 AM to 7:00 PM |
+  Display below the table: "Hours from Google"
+
+5. Section heading "Reviews"
+  - Quote: "Nice and  Clean place!"
+    Attribution: "Michael, Google review, Nov 2026"
+  - Quote: "Did a last mintute walk in and Mohamed took care of me!"
+    Attribution: "James, Google review, Nov 2026"
+
+6. Visit
+Keep all existing Visit content unchanged, including address, phone, directions, and any booking, ordering or delivery information.
+Add: <a href="mailto:info@blade-21-barbershop.com">info@blade-21-barbershop.com</a>
+Add: <a href="https://www.facebook.com/p/Blade-21-Barbershop-100071528840134/">Facebook</a>
+
+7. Existing footer, unchanged
+
+DO NOT ADD
+- Do not use the Facebook intro about "the essence of Texas grooming". Do not add 428132689581022 or 428132509581040 again; they are the two existing gallery tiles.
+
+PHOTOS TO SELF-HOST
+The local paths below are references on another computer. Cloud agents must download each photo from its public Download URL. Save every photo in the site and serve it from the site itself. Do not hotlink. Check each downloaded image visually against its caption and against the photos already on the page.
+  Photo 173554424997975: caption and alt text: "Woman photographing a client's haircut"
+      Native size: 1440x1467
+      Photo page: https://www.facebook.com/photo/?fbid=173554424997975
+      Download URL: https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=173554424997975
+      Local reference copy (not accessible to cloud agents): /workspace/operations/orchestration/dallas-demos/photo-candidates/blade-21-barbershop/173554424997975.jpg
+      Access: CRAWLER-ONLY. A normal browser request returned HTML, not an image. It returned the image without login only with the user agent facebookexternalhit/1.1. Do not sign in.
+      Download command: curl -fL -A 'facebookexternalhit/1.1' -o photo 'https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=173554424997975'
+      Served format: AVIF. The file may be AVIF despite not having an obvious extension; detect the actual format.
+  Photo 173337381686346: caption and alt text: "Fade haircut"
+      Native size: 1440x1718
+      Photo page: https://www.facebook.com/photo/?fbid=173337381686346
+      Download URL: https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=173337381686346
+      Local reference copy (not accessible to cloud agents): /workspace/operations/orchestration/dallas-demos/photo-candidates/blade-21-barbershop/173337381686346.jpg
+      Access: CRAWLER-ONLY. A normal browser request returned HTML, not an image. It returned the image without login only with the user agent facebookexternalhit/1.1. Do not sign in.
+      Download command: curl -fL -A 'facebookexternalhit/1.1' -o photo 'https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=173337381686346'
+      Served format: AVIF. The file may be AVIF despite not having an obvious extension; detect the actual format.
+  Photo 165899945763423: caption and alt text: "Fade haircut seen from the side"
+      Native size: 1536x1536
+      Photo page: https://www.facebook.com/photo/?fbid=165899945763423
+      Download URL: https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=165899945763423
+      Local reference copy (not accessible to cloud agents): /workspace/operations/orchestration/dallas-demos/photo-candidates/blade-21-barbershop/165899945763423.jpg
+      Access: CRAWLER-ONLY. A normal browser request returned HTML, not an image. It returned the image without login only with the user agent facebookexternalhit/1.1. Do not sign in.
+      Download command: curl -fL -A 'facebookexternalhit/1.1' -o photo 'https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=165899945763423'
+      Served format: AVIF. The file may be AVIF despite not having an obvious extension; detect the actual format.
+  Photo 164522422567842: caption and alt text: "Two men inside the barbershop"
+      Native size: 1440x1795
+      Photo page: https://www.facebook.com/photo/?fbid=164522422567842
+      Download URL: https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=164522422567842
+      Local reference copy (not accessible to cloud agents): /workspace/operations/orchestration/dallas-demos/photo-candidates/blade-21-barbershop/164522422567842.jpg
+      Access: CRAWLER-ONLY. A normal browser request returned HTML, not an image. It returned the image without login only with the user agent facebookexternalhit/1.1. Do not sign in.
+      Download command: curl -fL -A 'facebookexternalhit/1.1' -o photo 'https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=164522422567842'
+      Served format: AVIF. The file may be AVIF despite not having an obvious extension; detect the actual format.
+If a listed photo cannot be downloaded, stop and report it rather than substituting another photo or leaving an incomplete row.
+
+SOURCE RECORD
+Create CONTENT_SOURCES.md in the root of the repository (or update it if it already exists, keeping its existing entries). Copy the entries below into it. These are build notes, not visible page text.
+--- BEGIN CONTENT_SOURCES.md ---
+# Content sources: Blade 21 Barbershop + Salon
+
+- Existing page facts, including name, address, phone and rating: existing live site https://blade-21-barbershop.apps.grok.bot.
+- Hours: Monday 10:00 AM to 7:00 PM; Tuesday 10:00 AM to 7:00 PM; Wednesday 10:00 AM to 7:00 PM; Thursday 10:00 AM to 7:00 PM; Friday 10:00 AM to 7:00 PM; Saturday 10:00 AM to 7:00 PM; Sunday 10:00 AM to 7:00 PM: Google Places API (New), place id ChIJ14XI7IIfTIYRK4A_C89BRVA, https://maps.google.com/?cid=5784101653930016811&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA, fetched Jan 1, 2027, regularOpeningHours
+- Review: Michael, Google review, Nov 2026: "Nice and  Clean place!": Google Places API (New), place id ChIJ14XI7IIfTIYRK4A_C89BRVA, https://maps.google.com/?cid=5784101653930016811&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA, fetched Jan 1, 2027; review https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25BMlFVNDBhbGx1YkRoaGMyWkJYMmQxZWtoaWFHYxAB!2m1!1s0x864c1f82ecc885d7:0x504541cf0b3f802b; published 2026-11-01T00:09:09.391986351Z
+- Review: James, Google review, Nov 2026: "Did a last mintute walk in and Mohamed took care of me!": Google Places API (New), place id ChIJ14XI7IIfTIYRK4A_C89BRVA, https://maps.google.com/?cid=5784101653930016811&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA, fetched Jan 1, 2027; review https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pKaGRUZFRkbGw0VEhvMVIxRTJMVlI2ZUVaMlRFRRAB!2m1!1s0x864c1f82ecc885d7:0x504541cf0b3f802b; published 2026-11-28T18:07:48.915876258Z
+- Visit email: info@blade-21-barbershop.com: ARTEX Data leads.csv, owner_email; contact source https://www.facebook.com/p/Blade-21-Barbershop-100071528840134/
+- Visit Facebook: https://www.facebook.com/p/Blade-21-Barbershop-100071528840134/: Business Facebook page
+- Gallery photo "Woman photographing a client's haircut": https://www.facebook.com/photo/?fbid=173554424997975; download https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=173554424997975
+- Gallery photo "Fade haircut": https://www.facebook.com/photo/?fbid=173337381686346; download https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=173337381686346
+- Gallery photo "Fade haircut seen from the side": https://www.facebook.com/photo/?fbid=165899945763423; download https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=165899945763423
+- Gallery photo "Two men inside the barbershop": https://www.facebook.com/photo/?fbid=164522422567842; download https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=164522422567842
+- Gallery photo retained /photos/cut-fade.jpg: Existing live site https://blade-21-barbershop.apps.grok.bot/photos/cut-fade.jpg
+- Gallery photo retained /photos/cut-locs.jpg: Existing live site https://blade-21-barbershop.apps.grok.bot/photos/cut-locs.jpg
+--- END CONTENT_SOURCES.md ---
+
+REFERENCE: METADATA TO PRESERVE
+- <meta property="og:url" content="https://blade-21-barbershop.apps.grok.bot/">
+- <meta name="description" content="Blade 21 Barbershop + Salon is a barbershop at 12101 Greenville Ave Ste 108, Dallas, TX 75243. Call (214) 258-5891. Rated 4.9 from 507 Google reviews.">
+- <meta property="og:title" content="Blade 21 Barbershop + Salon | Dallas">
+- <meta property="og:description" content="Blade 21 Barbershop + Salon is a barbershop at 12101 Greenville Ave Ste 108, Dallas, TX 75243. Call (214) 258-5891. Rated 4.9 from 507 Google reviews.">
+- <meta property="og:image" content="https://blade-21-barbershop.apps.grok.bot/og.jpg">
+- <meta property="og:image:width" content="1200">
+- <meta property="og:image:height" content="630">
+- <meta property="og:image:alt" content="Blade 21 Barbershop + Salon in Dallas">
+- <meta property="og:type" content="website">
+- <meta name="twitter:card" content="summary_large_image">
+- <meta name="twitter:title" content="Blade 21 Barbershop + Salon | Dallas">
+- <meta name="twitter:description" content="Blade 21 Barbershop + Salon is a barbershop at 12101 Greenville Ave Ste 108, Dallas, TX 75243. Call (214) 258-5891. Rated 4.9 from 507 Google reviews.">
+- <meta name="twitter:image" content="https://blade-21-barbershop.apps.grok.bot/og.jpg">
+- <title>Blade 21 Barbershop + Salon | Dallas</title>
+
+RULES AND CHECKS
+- No em dashes or en dashes anywhere in the page text.
+- No invented copy. Use only the text given here and existing text. Review quotes must be verbatim, with reviewer first name, "Google review" and date.
+- Use only the business's own photos. Never use Google Maps or Google Places photos.
+- Every link and button must have a tap target of at least 44px by 44px.
+- Gallery: 3 across above 420px, 1 column at 420px and under. The only exception is a 2-photo gallery, which is a deliberate 2-up above 420px. Remove conflicting responsive rules that create other column counts. Never leave an orphan tile in the last row.
+- No horizontal scrolling. Allow long email addresses to wrap within their link.
+- Check 1440x900 and 390x844: the business name, Call button and rating line "4.9 from 507 Google reviews" must be on the first screen without scrolling.

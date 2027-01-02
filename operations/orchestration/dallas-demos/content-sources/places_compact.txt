@@ -1,0 +1,142 @@
+===== blade-21-barbershop ChIJ14XI7IIfTIYRK4A_C89BRVA fetched 2027-01-01T17:17:30-07:00
+  rating : 4.9
+  userRatingCount : 507
+  nationalPhoneNumber : "(214) 258-5891"
+  paymentOptions : {"acceptsCreditCards": true, "acceptsCashOnly": false}
+  accessibilityOptions : {"wheelchairAccessibleParking": true, "wheelchairAccessibleEntrance": true, "wheelchairAccessibleRestroom": true}
+  hours: Monday: 10:00 AM - 7:00 PM / Tuesday: 10:00 AM - 7:00 PM / Wednesday: 10:00 AM - 7:00 PM / Thursday: 10:00 AM - 7:00 PM / Friday: 10:00 AM - 7:00 PM / Saturday: 10:00 AM - 7:00 PM / Sunday: 10:00 AM - 7:00 PM
+  REV 5 | Fortune Muningandu Kuverua | 3 months ago | 2026-10-02 | My barber Mohamed, the most humble, gentle and hospitable brother hands down! Even more amazing, he is sooo crispy with his cuts! Every time he never disappoints. Myself, being from NYC area, I have had some of the best barber in Brooklyn, Harlem and the Bronx, and I got to experience that with Mohamed at Blade 21, he is the onl
+  REV 5 | Michael K | 2 months ago | 2026-11-01 | Nice and  Clean place!  Alazar is an excellent barber. I am always looking sharp when I leave the building. Other barbers are also friendly and take good care of their clients. Will definitely continue to come!
+  REV 5 | James II | a month ago | 2026-11-28 | Did a last mintute walk in and Mohamed took care of me! 10/10 cut from a Master Barber, definitely my go-to spot going forward!
+  REV 1 | L May | a month ago | 2026-11-27 | I have come to this shop four times. This time i sit with 2 children. Nobody approaches me or asks me do I have an appointment. Yet they see us. The children get candy but not an appointment. The appointment was for 3:15p online. So this was unacceptable and i wont be returning. I drove for my grandson. I dont understand why cus
+  REV 5 | ADO NAI | 4 months ago | 2026-08-18 | MUSTAFA was my barber I did a drop fade and a beard haircut and thank you to my barber amazing job.
+===== taqueria-pedrito ChIJZdlSxJCZToYRXUeO0lOQEpE fetched 2027-01-01T17:17:30-07:00
+  rating : 4.3
+  userRatingCount : 405
+  nationalPhoneNumber : "(214) 941-1864"
+  paymentOptions : {"acceptsDebitCards": true, "acceptsCashOnly": false}
+  parkingOptions : {"freeParkingLot": true, "freeStreetParking": true, "paidStreetParking": true}
+  delivery : false
+  takeout : true
+  dineIn : true
+  reservable : false
+  servesLunch : true
+  servesDinner : true
+  servesBrunch : true
+  accessibilityOptions : {"wheelchairAccessibleParking": true, "wheelchairAccessibleEntrance": true, "wheelchairAccessibleRestroom": true, "wheelchairAccessibleSeating": true}
+  hours: Monday: Closed / Tuesday: 10:00 AM - 6:00 PM / Wednesday: 10:00 AM - 6:00 PM / Thursday: 10:00 AM - 6:00 PM / Friday: 10:00 AM - 8:00 PM / Saturday: 10:00 AM - 8:00 PM / Sunday: 10:00 AM - 7:00 PM
+  REV 5 | Monica Montes | 2 weeks ago | 2026-12-17 | I live by White Rock Lake and I travel to Oak Cliff for Pedritos! I can’t eat any other tacos! I love them. Very calm vibes, tasty food, clean eating area, clean kitchen, and the guacamole is worth every dime! Please don’t forget to tip the waitress, she’s so sweet and willing to help you get anything you need!!!
+  REV 5 | Hector Guerrero Tour Guide | a year ago | 2025-11-04 | This place is the truth! The Caldo brought me back to my mother’s cooking.  The hospitality here is BEAUTIFUL! You are family right when you walk in.  The tacos de res & pastor were immaculate.
+  REV 4 | MR. O.G RALPH | 7 years ago | 2019-08-11 | Everything was good but the food was a bit cold. I ordered their Lunch Special which is 3 Tacos of your choice with Rice and Beans includes 1 drink for $8.92 + tax. They had forgotten that I was missing 1 of my Tacos which was my Fajita Asada.
+  REV 4 | Pedro Maldonado | 2 years ago | 2024-10-20 | Ordered tacos. Carnitas tacos were some of the best I've ever had. Also got pastor, and lengua. Those were good but not noteworthy. I wasn't a fan of the barbacoa. It had a unique flavor that wasn't what I was expecting. Worth trying if you're in Oak Cliff. Speaking Spanish would be helpful as well.
+  REV 5 | Thomas Long | a year ago | 2025-10-07 | Popped in for a quick bite while I was in the area. Got the 3 taco lunch and it was so good. Each taco was distinctly flavored. Highly recommend.
+===== gbg-auto-repair ChIJ-dkWwLiYToYRy4YeoSKWa7U fetched 2027-01-01T17:17:31-07:00
+  rating : 4.6
+  userRatingCount : 376
+  nationalPhoneNumber : "(214) 370-0375"
+  paymentOptions : {"acceptsCreditCards": true, "acceptsDebitCards": true, "acceptsCashOnly": false, "acceptsNfc": true}
+  accessibilityOptions : {"wheelchairAccessibleParking": true, "wheelchairAccessibleEntrance": true, "wheelchairAccessibleRestroom": true}
+  hours: Monday: 8:30 AM - 6:00 PM / Tuesday: 8:30 AM - 6:00 PM / Wednesday: 8:30 AM - 6:00 PM / Thursday: 8:30 AM - 6:00 PM / Friday: 8:30 AM - 6:00 PM / Saturday: 8:30 AM - 5:30 PM / Sunday: Closed
+  REV 5 | Peter K Hull | 2 months ago | 2026-10-09 | I live nearby and went in for a quick inspection on a Friday around 2p. I parked and was quickly greeted by a young man, I believe his name was Isaac (sorry, I grabbed some bomb chicken wings right after and forgot the kid’s name). He was friendly and approachable.  He took my keys and directed me to a waiting area indoors, then
+  REV 5 | Dezra L | 3 months ago | 2026-10-03 | Had a great experience here. My Civic's problems were quickly assessed and repaired same day, and the total actually ended up a little less than the original estimate. A nice surprise and pretty rare outcome in the world of car repairs. This was a week ago, and my car is running great since then.  While I was at shop, I noticed 
+  REV 1 | Lesha Leggins | a month ago | 2026-11-26 | Manager was rude and unprofessional. I asked the get my car inspected, he was rude ,instead of asking me politely to pull my car into the Garage .He did not apologize,nor did he try to correct himself. I left,and choose not to do business with them, for they did not deserve it. I suggest that you do the same.Good reviews can be 
+  REV 5 | Amparo Dominguez Rogerio | 5 months ago | 2026-07-26 | Five stars for GBG Auto Repair and State Inspection! I needed an oil change for my scooter and was impressed by how helpful and welcoming the entire team was. If you’re looking for a reliable shop with a friendly atmosphere, this is it. I’ll definitely be back!  Greetings Amparo Dominguez
+  REV 5 | M | 3 years ago | 2023-02-13 | I went to this place for my vehicle inspection based on the great reviews.  The neighborhood was a bit sketchy but like all of the reviews say....  These guys are quick, friendly and polite.  It is worth the drive to deal with great folks like these.  I also went here for a battery change on my hybrid car.  They had the best pri
+===== suave-elite-barbershop ChIJ97OZwb6ZToYR3nEduscb3iw fetched 2027-01-01T17:17:31-07:00
+  rating : 4.7
+  userRatingCount : 328
+  websiteUri : "https://booksy.com/en-us/dl/show-business/954976"
+  nationalPhoneNumber : "(214) 200-3375"
+  paymentOptions : {"acceptsCreditCards": true, "acceptsDebitCards": true, "acceptsCashOnly": false}
+  accessibilityOptions : {"wheelchairAccessibleParking": true, "wheelchairAccessibleEntrance": true, "wheelchairAccessibleRestroom": true}
+  hours: Monday: 10:00 AM - 8:00 PM / Tuesday: 10:00 AM - 8:00 PM / Wednesday: 10:00 AM - 8:00 PM / Thursday: 10:00 AM - 8:00 PM / Friday: 10:00 AM - 8:00 PM / Saturday: 10:00 AM - 8:00 PM / Sunday: 10:00 AM - 8:00 PM
+  REV 1 | Clayshun Bradley | 3 weeks ago | 2026-12-10 | Unfortunately, I would not recommend this barbershop, and I will not be returning.  I gave Miguel a second chance after my first experience wasn’t quite what I wanted. This time, I came prepared with a reference photo and clearly explained that I wanted to maintain the length and thickness on top, with only the flyaways cleaned 
+  REV 5 | Tyler Cameron | a week ago | 2026-12-21 | I’ve been going to Fabian for over a year.. and my cuts stay consistent! I go every week, sometimes 2x a week and he keeps me fresh! He’s accomdating, attentive, and super TALENTED! Run to see him!
+  REV 5 | Sister Lily | 2 weeks ago | 2026-12-14 | Definitely recommend! After another barbershop messed up my 3-year-old son's haircut, I drove out of my way to come here. They did an amazing job fixing it! The drive was absolutely worth it. Great service!
+  REV 5 | Mike Braswell | 4 weeks ago | 2026-12-04 | Gotta be the best barber experience I’ve had. Whole staff was pleasant, good vibes and gave you the feeling like it was a pleasure to be of service. ALEXD made sure the cut was perfect and I will be back! 10 out of 10! 🔥
+  REV 5 | Ato Buckman | 2 months ago | 2026-10-05 | It was hard finding a barbershop and a barber who understood my style and preferences till I found Michael “Miguel” Angelo at Suave Elite.  He’s been my go to barber for months now and I’m always elated and satisfied with my cut.  The other barbers at the shop are excellent as well. Give them a shot you won’t be disappointed!
+===== saquic-taco ChIJ2xjlCACfToYRQqXJmE_J9cY fetched 2027-01-01T17:17:32-07:00
+  rating : 4.3
+  userRatingCount : 322
+  websiteUri : "https://saquic-taco.square.site/?location=L76XDMXRJ7MQG#15"
+  nationalPhoneNumber : "(469) 994-4962"
+  paymentOptions : {"acceptsCreditCards": true, "acceptsDebitCards": true, "acceptsCashOnly": false, "acceptsNfc": true}
+  parkingOptions : {"freeParkingLot": true, "freeStreetParking": true}
+  delivery : true
+  takeout : true
+  dineIn : true
+  reservable : true
+  servesBreakfast : true
+  servesLunch : true
+  servesDinner : true
+  accessibilityOptions : {"wheelchairAccessibleParking": true, "wheelchairAccessibleEntrance": true, "wheelchairAccessibleRestroom": true, "wheelchairAccessibleSeating": true}
+  hours: Monday: 11:00 AM - 4:00 AM / Tuesday: 11:00 AM - 4:00 AM / Wednesday: 11:00 AM - 4:00 AM / Thursday: 11:00 AM - 4:00 AM / Friday: 11:00 AM - 4:00 AM / Saturday: 11:00 AM - 4:00 AM / Sunday: 11:00 AM - 4:00 AM
+  REV 1 | Chau Tran | 6 months ago | 2026-07-02 | I genuinely don’t know where to begin, but I’ll start by saying this: my fiancé and I have eaten at a lot of places, and Saquic Taco has managed to claim the title of absolute worst, and that is not an exaggeration. We’re pretty open-minded when it comes to food and generally have a good experience wherever we go and we very rar
+  REV 5 | James Applegate | 7 months ago | 2026-06-05 | Tried this taco spot for lunch the other day and came away pretty impressed. The tacos were packed with flavor, especially the carne asada which had a nice char and tasted fresh. Portions were fair for the price and everything came out pretty quick. The salsa bar had a good variety too, which was a nice bonus. Staff were friendl
+  REV 2 | PROVE ME WRONG | 4 years ago | 2022-08-30 | I was excited to finally dine in on my day off. I ordered the super nacho and they read off there protein list and I was so excited they had pastor so I got that. I must say that was the worst pastor if ever tried and it looked old. Nothing super about it, the chips were stale and was wondering about my teeth. Long string onions
+  REV 5 | Bardin Jorda | 6 months ago | 2026-06-09 | Took a colleague here for a thank-you dinner after he helped me out of a work hole, and the venue made the gesture properly land. The atmosphere is grown-up and warm without being stuffy, the staff are professional and friendly, and the food is genuinely impressive. We worked through three courses each and a couple of glasses of
+  REV 5 | Inabelwetrust | 4 years ago | 2022-07-16 | Never judge a book by its cover!!! I went here not knowing what to expect, the place looked kind of run down and under construction on the inside, the outside didn’t look too welcoming with the bars on the windows.  But we came here for pizza! 🍕 It was on the pricey side, I mean, just to add sausage was like $3, I was like dang!
+===== del-norte-bakery ChIJu7V3JlKZToYRF7NY9krfFQ0 fetched 2027-01-01T17:17:32-07:00
+  rating : 4.5
+  userRatingCount : 295
+  nationalPhoneNumber : "(214) 821-0061"
+  paymentOptions : {"acceptsCreditCards": true, "acceptsDebitCards": true, "acceptsCashOnly": false, "acceptsNfc": true}
+  parkingOptions : {"freeParkingLot": true}
+  delivery : false
+  takeout : true
+  curbsidePickup : false
+  accessibilityOptions : {"wheelchairAccessibleParking": true, "wheelchairAccessibleEntrance": true}
+  hours: Monday: 7:00 AM - 6:30 PM / Tuesday: 7:00 AM - 1:00 PM / Wednesday: 7:00 AM - 6:30 PM / Thursday: 7:00 AM - 6:30 PM / Friday: 7:00 AM - 6:30 PM / Saturday: 7:00 AM - 6:30 PM / Sunday: 7:00 AM - 1:00 PM
+  REV 5 | jessica bowman | 2 months ago | 2026-10-26 | ⭐⭐⭐⭐⭐  We had an absolutely wonderful experience with Del Norte Bakery! Lucy made an extraordinary cake for my parents’ 60th wedding anniversary celebration, and it was not only beautiful but absolutely delicious! She did such an amazing job, and we couldn’t have been happier with how special she made this occasion.  When I went
+  REV 5 | Definitely NOT Nate | 2 months ago | 2026-10-13 | This place is pretty good, I can't lie. It's not like the other panaderias that have a lot of sugar on the conchas. This is probably the closest thing to authentic Mexican bread I've had in Dallas!
+  REV 1 | Debra Ochoa | 2 weeks ago | 2026-12-13 | I purchased pan dulce yesterday and it was the worse I have ever had. Everything I purchased tatse burnt. I cannot believe it, I have always gone there for pan dulce. I drove all the way from Plano and was so disappointed.
+  REV 5 | Lulu | 3 years ago | 2023-09-29 | Drl Norte bakery has tamales from Thursday/  Sunday . One of my favorite places to come get tamales  ,sweet bread 🍞😀 . They have great costumer service . Let's not forget their cakes 🎂 . Come check them out I recommend them .
+  REV 5 | Leslie Davis | 4 years ago | 2022-06-26 | Del Norte Bakery is absolutely fantastic.  We first tasted a bakery well known for wedding cakes and were completely underwhelmed.  Then I found Del Norte, contacted them, and even picking up samples was so very easy.  The cakes were so tasty we looked no further.  Lucy bakes the most amazing cakes, she is super communicative, a
+===== la-roca-bakery ChIJNX2xhvSaToYRcA_9zmJ31hM fetched 2027-01-01T17:17:33-07:00
+  rating : 4.7
+  userRatingCount : 282
+  websiteUri : "https://www.facebook.com/pastelerialaroca/"
+  nationalPhoneNumber : "(214) 238-2056"
+  paymentOptions : {"acceptsCreditCards": true, "acceptsDebitCards": true, "acceptsCashOnly": false, "acceptsNfc": true}
+  parkingOptions : {"freeParkingLot": true, "paidParkingLot": false, "freeStreetParking": true, "paidStreetParking": false, "freeGarageParking": false, "paidGarageParking": false}
+  delivery : false
+  takeout : true
+  dineIn : false
+  servesBreakfast : true
+  curbsidePickup : true
+  accessibilityOptions : {"wheelchairAccessibleParking": true, "wheelchairAccessibleEntrance": true, "wheelchairAccessibleRestroom": false, "wheelchairAccessibleSeating": true}
+  hours: Monday: 8:00 AM - 6:00 PM / Tuesday: 8:00 AM - 6:30 PM / Wednesday: 8:00 AM - 6:30 PM / Thursday: 8:00 AM - 6:00 PM / Friday: 9:00 AM - 5:00 PM / Saturday: 8:00 AM - 5:30 PM / Sunday: 8:00 AM - 3:00 PM
+  REV 5 | Daniela Alvarez | 6 months ago | 2026-06-12 | I searched for top rated places for Tres leches cake, & this pastelería popped up on my recommendations. I was concerned for the timing, given that the birthday was 4 days away, BUT they without issue affirmed to me that they could have it ready. Truly best last minute decision made 👌🏻I’m very impressed with how it all came out.
+  REV 5 | Rose Reyes | 4 months ago | 2026-08-24 | Amazing local pastry/ cake shop! Tons of amazing selections to pick from, as well as custom cake orders! When I went the other morning, the gentleman at the front was super helpful and patient, as I was so indecisive about which one to go with! The cakes are ADORBS and the flavor is amazing! I ended up getting the 8” strawberry 
+  REV 5 | Genny Mariah | 4 months ago | 2026-08-10 | We came to spend my son birthday weekend in Dallas and didn’t have a chance to order a custom cake for him on time, thankfully la Roca bakery was able to get my order in same day within a few hours. The cake was freshly made and was exactly like the inspo picture muchisimas gracias la roca bakery i highly recommend 💖💖
+  REV 5 | Ruben | 8 months ago | 2026-04-22 | Went in for a custom cake that was a variation of a cake that they had done before. The pricing was very reasonable and the staff very friendly. The cake came out incredible and is probably the best tres leches cake I’ve ever tasted. We went with the strawberry tres leches flavor and it was prefect.
+  REV 5 | Elizabeth Aviles | 10 months ago | 2026-03-06 | "I had an amazing experience with this bakery! They created the exact cake that I asked them to make for my fiancé birthday it tasted absolutely delicious and It looked  awesome. I LOVED IT❤️ You can tell they put so much love and craftsmanship into their work. The flavor was perfect, moist, and flavorful all my friends and fami
+===== atlas-plumbing ChIJu-5oHIknTIYRZQPttPdUX-A fetched 2027-01-01T17:17:33-07:00
+  rating : 4.5
+  userRatingCount : 210
+  nationalPhoneNumber : "(972) 243-8051"
+  paymentOptions : {"acceptsCreditCards": true, "acceptsCashOnly": false}
+  hours: Monday: 8:00 AM - 5:00 PM / Tuesday: 12:24 - 1:25 PM / Wednesday: 12:24 - 1:25 PM / Thursday: 12:24 - 1:25 PM / Friday: 12:24 - 1:25 PM / Saturday: 12:24 - 1:25 PM / Sunday: Closed
+  REV 1 | Tyler | 2 years ago | 2024-04-12 | Sewer leaks were recently found under my house in an area Atlas had performed repairs under my slab a few years ago. I have had 4 independent plumbers look at the photos of the work Atlas performed and point out the same issue that has caused new sewer leaks. Unfortunately I was not educated enough at the time to see the obvious
+  REV 5 | Bev Godby | 7 years ago | 2019-10-11 | We got the referral for Atlas from our next door neighbors who had recently had some plumbing issues of their own and they told us they knew Sonny Friedman, the owner, personally and highly recommended his services. That was good enough for us and we were certainly not disappointed. Daniel, the technician that came out both time
+  REV 5 | Chris Herchenrader | 8 years ago | 2018-05-11 | Great company! Great service! This is my third time using Atlas Plumbing and I wouldn't trust my plumbing repairs to anyone else.  I had a slab leak this time that really had me worried. But Ben from Atlas came to my house and set my mind at ease. He made sure the slab leak was fixed properly and at a great price.  I highly reco
+  REV 5 | Connie | 6 years ago | 2020-06-20 | I've used Atlas Plumbing twice now; once to repair a washer and once to repair a toilet and sink fixture.  Both times I was impressed with their professionalism and the quality of their work.  They listened well to understand the situation, and correctly assessed the problems. They did a great job correcting the problems and are
+  REV 5 | Ron Powell | 7 years ago | 2019-05-15 | Atlas was the third plumbing company we brought in to find and fix the “1/2 gallon per minute” cold water leak at our home.  One of the first values they brought was a willingness to set aside what others thought they had found and to start over (some at their own expense) to track down the elusive source of the problem.  They w
+===== abuelas-taqueria ChIJgypjP4KZToYRi3jTCMCc3Ic fetched 2027-01-01T17:17:34-07:00
+  rating : 4.6
+  userRatingCount : 179
+  nationalPhoneNumber : "(214) 272-7620"
+  paymentOptions : {"acceptsCreditCards": true, "acceptsDebitCards": true, "acceptsCashOnly": false}
+  parkingOptions : {"freeParkingLot": true, "freeStreetParking": true}
+  delivery : true
+  takeout : true
+  dineIn : true
+  reservable : false
+  curbsidePickup : false
+  accessibilityOptions : {"wheelchairAccessibleParking": true, "wheelchairAccessibleEntrance": true}
+  hours: Monday: 9:00 AM - 9:00 PM / Tuesday: 9:00 AM - 9:00 PM / Wednesday: 9:00 AM - 9:00 PM / Thursday: 9:00 AM - 9:00 PM / Friday: 9:00 AM - 10:00 PM / Saturday: 9:00 AM - 10:00 PM / Sunday: 9:00 AM - 9:00 PM
+  REV 3 | Shay Davis | 10 months ago | 2026-02-09 | The staff was so nice and the inside was cute I ordered to-go. Now for the food, it was just okay. The barbacoa was nice and tender but lacked flavor. I’ve definitely had better, and I love barbacoa so this was a little disappointing I added salt and got a little satisfaction from that. The chicken appeared to be maybe marinated
+  REV 3 | Jesus Cisneros | a month ago | 2026-11-05 | Food was good, portions sucked, they weren’t willing to make more than two types of breakfast tacos so it had to be in order of two or more for different ingredients. The Gordita was good but super small.  $12 for two tacos and a gordita when the portions were subpar isn’t worth. I’ll stick to the tacos spots in the PG.
+  REV 5 | Kevin W | 6 months ago | 2026-06-28 | Great food. Great flavor. Great staff. I would recommend this place. It's awesome and delicious.
+  REV 2 | Lula | 5 months ago | 2026-07-23 | Got the barbacoa tacos have a lot of grease and had no taste had to put a lot of salt and lime to taste ok , rice tasted good and the quesadilla was good
+  REV 3 | Maria Granados | 8 months ago | 2026-05-05 | The staff was friendly and food was good but a bit pricey considering the pupusa and sope portions were small for the $4 charged.

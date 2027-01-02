@@ -1,0 +1,430 @@
+{
+ "slug": "abuelas-taqueria",
+ "query": "Abuela's Taqueria 2503 S Beckley Ave Dallas TX 75224",
+ "search_status": 200,
+ "search": {
+  "places": [
+   {
+    "id": "ChIJgypjP4KZToYRi3jTCMCc3Ic",
+    "formattedAddress": "2503 S Beckley Ave #100, Dallas, TX 75224, USA",
+    "displayName": {
+     "text": "Abuela's Taqueria Dallas Beckley",
+     "languageCode": "en"
+    }
+   }
+  ]
+ },
+ "search_fetched_at": "2027-01-01T17:17:34-07:00",
+ "details_status": 200,
+ "details": {
+  "id": "ChIJgypjP4KZToYRi3jTCMCc3Ic",
+  "nationalPhoneNumber": "(214) 272-7620",
+  "formattedAddress": "2503 S Beckley Ave #100, Dallas, TX 75224, USA",
+  "rating": 4.6,
+  "googleMapsUri": "https://maps.google.com/?cid=9789872038592346251&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+  "regularOpeningHours": {
+   "openNow": true,
+   "periods": [
+    {
+     "open": {
+      "day": 0,
+      "hour": 9,
+      "minute": 0
+     },
+     "close": {
+      "day": 0,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 1,
+      "hour": 9,
+      "minute": 0
+     },
+     "close": {
+      "day": 1,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 9,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 9,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 9,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 9,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 22,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 9,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 22,
+      "minute": 0
+     }
+    }
+   ],
+   "weekdayDescriptions": [
+    "Monday: 9:00 AM – 9:00 PM",
+    "Tuesday: 9:00 AM – 9:00 PM",
+    "Wednesday: 9:00 AM – 9:00 PM",
+    "Thursday: 9:00 AM – 9:00 PM",
+    "Friday: 9:00 AM – 10:00 PM",
+    "Saturday: 9:00 AM – 10:00 PM",
+    "Sunday: 9:00 AM – 9:00 PM"
+   ],
+   "nextCloseTime": "2027-01-02T04:00:00Z"
+  },
+  "businessStatus": "OPERATIONAL",
+  "userRatingCount": 179,
+  "displayName": {
+   "text": "Abuela's Taqueria Dallas Beckley",
+   "languageCode": "en"
+  },
+  "primaryTypeDisplayName": {
+   "text": "Mexican Restaurant",
+   "languageCode": "en-US"
+  },
+  "takeout": true,
+  "delivery": true,
+  "dineIn": true,
+  "curbsidePickup": false,
+  "reservable": false,
+  "currentOpeningHours": {
+   "openNow": true,
+   "periods": [
+    {
+     "open": {
+      "day": 0,
+      "hour": 9,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 3
+      }
+     },
+     "close": {
+      "day": 0,
+      "hour": 21,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 3
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 1,
+      "hour": 9,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 4
+      }
+     },
+     "close": {
+      "day": 1,
+      "hour": 21,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 4
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 9,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 5
+      }
+     },
+     "close": {
+      "day": 2,
+      "hour": 21,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 5
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 9,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 6
+      }
+     },
+     "close": {
+      "day": 3,
+      "hour": 21,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 6
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 9,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 7
+      }
+     },
+     "close": {
+      "day": 4,
+      "hour": 21,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 7
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 9,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 1
+      }
+     },
+     "close": {
+      "day": 5,
+      "hour": 22,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 1
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 9,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 2
+      }
+     },
+     "close": {
+      "day": 6,
+      "hour": 22,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 2
+      }
+     }
+    }
+   ],
+   "weekdayDescriptions": [
+    "Monday: 9:00 AM – 9:00 PM",
+    "Tuesday: 9:00 AM – 9:00 PM",
+    "Wednesday: 9:00 AM – 9:00 PM",
+    "Thursday: 9:00 AM – 9:00 PM",
+    "Friday: 9:00 AM – 10:00 PM",
+    "Saturday: 9:00 AM – 10:00 PM",
+    "Sunday: 9:00 AM – 9:00 PM"
+   ],
+   "nextCloseTime": "2027-01-02T04:00:00Z"
+  },
+  "reviews": [
+   {
+    "name": "places/ChIJgypjP4KZToYRi3jTCMCc3Ic/reviews/Ci9DQUlRQUNvZENodHljRjlvT2kxS2JYWm9XVGRDZFhwNVFsWkhTRmhIWXpGSFFuYxAB",
+    "relativePublishTimeDescription": "10 months ago",
+    "rating": 3,
+    "text": {
+     "text": "The staff was so nice and the inside was cute I ordered to-go. Now for the food, it was just okay. The barbacoa was nice and tender but lacked flavor. I’ve definitely had better, and I love barbacoa so this was a little disappointing I added salt and got a little satisfaction from that. The chicken appeared to be maybe marinated and had some flavor but the chicken I got MUST have been cooked yesterday or something! It was so dry it felt like I bit into a taco filled with pebbles from the playground and there was nothing I could do to make it taste better. I probably won’t be returning simply because I love tacos and I know what a taco tastes like when it’s made with love! So I’ll stick to my usual spots. Thanks guys keep up the wonderful customer service! I hope this review helps you all improve!",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "The staff was so nice and the inside was cute I ordered to-go. Now for the food, it was just okay. The barbacoa was nice and tender but lacked flavor. I’ve definitely had better, and I love barbacoa so this was a little disappointing I added salt and got a little satisfaction from that. The chicken appeared to be maybe marinated and had some flavor but the chicken I got MUST have been cooked yesterday or something! It was so dry it felt like I bit into a taco filled with pebbles from the playground and there was nothing I could do to make it taste better. I probably won’t be returning simply because I love tacos and I know what a taco tastes like when it’s made with love! So I’ll stick to my usual spots. Thanks guys keep up the wonderful customer service! I hope this review helps you all improve!",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "Shay Davis",
+     "uri": "https://www.google.com/maps/contrib/103544416648520084405/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a/ACg8ocJqup-cBjjU3ezHU4lilP4Q14VV6frm5TEwwrypiNbWN1Y4bQ=s128-c0x00000000-cc-rp-mo-ba2"
+    },
+    "publishTime": "2026-02-09T17:55:03.432385542Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT2kxS2JYWm9XVGRDZFhwNVFsWkhTRmhIWXpGSFFuYxAB&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2kxS2JYWm9XVGRDZFhwNVFsWkhTRmhIWXpGSFFuYxAB!2m1!1s0x864e99823f632a83:0x87dc9cc008d3788b"
+   },
+   {
+    "name": "places/ChIJgypjP4KZToYRi3jTCMCc3Ic/reviews/Ci9DQUlRQUNvZENodHljRjlvT2toNVdsUnJURFJmU3kwMk1WcDVlWGw0ZGpSRFMzYxAB",
+    "relativePublishTimeDescription": "a month ago",
+    "rating": 3,
+    "text": {
+     "text": "Food was good, portions sucked, they weren’t willing to make more than two types of breakfast tacos so it had to be in order of two or more for different ingredients. The Gordita was good but super small.  $12 for two tacos and a gordita when the portions were subpar isn’t worth. I’ll stick to the tacos spots in the PG.",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "Food was good, portions sucked, they weren’t willing to make more than two types of breakfast tacos so it had to be in order of two or more for different ingredients. The Gordita was good but super small.  $12 for two tacos and a gordita when the portions were subpar isn’t worth. I’ll stick to the tacos spots in the PG.",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "Jesus Cisneros",
+     "uri": "https://www.google.com/maps/contrib/106000653612378533155/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjUYIMuO8aQOd9boBe4wm7jkhudpqGfzLWld2pOhwtygPUtRQ7s=s128-c0x00000000-cc-rp-mo-ba3"
+    },
+    "publishTime": "2026-11-05T15:41:30.115768524Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT2toNVdsUnJURFJmU3kwMk1WcDVlWGw0ZGpSRFMzYxAB&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2toNVdsUnJURFJmU3kwMk1WcDVlWGw0ZGpSRFMzYxAB!2m1!1s0x864e99823f632a83:0x87dc9cc008d3788b"
+   },
+   {
+    "name": "places/ChIJgypjP4KZToYRi3jTCMCc3Ic/reviews/Ci9DQUlRQUNvZENodHljRjlvT25VelMySnljRUprVEY5WFFteDFkVEJGUmxreVFrRRAB",
+    "relativePublishTimeDescription": "6 months ago",
+    "rating": 5,
+    "text": {
+     "text": "Great food. Great flavor. Great staff. I would recommend this place. It's awesome and delicious.",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "Great food. Great flavor. Great staff. I would recommend this place. It's awesome and delicious.",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "Kevin W",
+     "uri": "https://www.google.com/maps/contrib/113607675756763050629/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjVekUHeMteaqDzC3-TDNsqa4QW8Cv-UOfgNQNzu_uUpgjhu6hKc=s128-c0x00000000-cc-rp-mo-ba5"
+    },
+    "publishTime": "2026-06-28T17:40:19.540340073Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT25VelMySnljRUprVEY5WFFteDFkVEJGUmxreVFrRRAB&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25VelMySnljRUprVEY5WFFteDFkVEJGUmxreVFrRRAB!2m1!1s0x864e99823f632a83:0x87dc9cc008d3788b"
+   },
+   {
+    "name": "places/ChIJgypjP4KZToYRi3jTCMCc3Ic/reviews/Ci9DQUlRQUNvZENodHljRjlvT21aelUxQlhWbWxaYTFFNU4xcHBRelZKWlhKVGExRRAB",
+    "relativePublishTimeDescription": "5 months ago",
+    "rating": 2,
+    "text": {
+     "text": "Got the barbacoa tacos have a lot of grease and had no taste had to put a lot of salt and lime to taste ok , rice tasted good and the quesadilla was good",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "Got the barbacoa tacos have a lot of grease and had no taste had to put a lot of salt and lime to taste ok , rice tasted good and the quesadilla was good",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "Lula",
+     "uri": "https://www.google.com/maps/contrib/103867947266212009642/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjVkRxpIxqJmilJ7Zmj6XJNTzllgqx9tVexB-Ew53YXuygUd8sk=s128-c0x00000000-cc-rp-mo"
+    },
+    "publishTime": "2026-07-23T22:16:47.355399110Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT21aelUxQlhWbWxaYTFFNU4xcHBRelZKWlhKVGExRRAB&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21aelUxQlhWbWxaYTFFNU4xcHBRelZKWlhKVGExRRAB!2m1!1s0x864e99823f632a83:0x87dc9cc008d3788b"
+   },
+   {
+    "name": "places/ChIJgypjP4KZToYRi3jTCMCc3Ic/reviews/Ci9DQUlRQUNvZENodHljRjlvT2xrMkxWSlVTSGN5Y1VKelVXZDRVQzAzUkdaalNsRRAB",
+    "relativePublishTimeDescription": "8 months ago",
+    "rating": 3,
+    "text": {
+     "text": "The staff was friendly and food was good but a bit pricey considering the pupusa and sope portions were small for the $4 charged.",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "The staff was friendly and food was good but a bit pricey considering the pupusa and sope portions were small for the $4 charged.",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "Maria Granados",
+     "uri": "https://www.google.com/maps/contrib/104637019779512184616/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjVnG6cHWEth7Xpw9Sa51gudICNpGAYoYYvEG6MKv6cRNidwMdgq=s128-c0x00000000-cc-rp-mo-ba5"
+    },
+    "publishTime": "2026-05-05T12:55:53.875563256Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT2xrMkxWSlVTSGN5Y1VKelVXZDRVQzAzUkdaalNsRRAB&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xrMkxWSlVTSGN5Y1VKelVXZDRVQzAzUkdaalNsRRAB!2m1!1s0x864e99823f632a83:0x87dc9cc008d3788b"
+   }
+  ],
+  "paymentOptions": {
+   "acceptsCreditCards": true,
+   "acceptsDebitCards": true,
+   "acceptsCashOnly": false
+  },
+  "parkingOptions": {
+   "freeParkingLot": true,
+   "freeStreetParking": true
+  },
+  "accessibilityOptions": {
+   "wheelchairAccessibleParking": true,
+   "wheelchairAccessibleEntrance": true
+  }
+ },
+ "details_fetched_at": "2027-01-01T17:17:34-07:00"
+}

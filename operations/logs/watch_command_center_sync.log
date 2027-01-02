@@ -130,3 +130,4 @@ ERROR: watch_command_center_sync already running (pid 1126427); not starting a d
 2027-01-01T23:45:06Z [INFO] leads_sync trigger=file_change: pushed=1 verified=1 readback_mismatch=0 skipped_stale=61 flagged_skipped_edits=0 failed=0
 2027-01-01T23:47:00Z [INFO] leads_sync trigger=file_change: pushed=1 verified=1 readback_mismatch=0 skipped_stale=61 flagged_skipped_edits=0 failed=0
 2027-01-01T23:48:12Z [INFO] leads_sync trigger=file_change: pushed=2 verified=2 readback_mismatch=0 skipped_stale=60 flagged_skipped_edits=0 failed=0
+2027-01-02T00:26:50Z [INFO] freshness ok trigger=heartbeat path=timestamp_refresh synced_at_utc=2027-01-02T00:26:49Z

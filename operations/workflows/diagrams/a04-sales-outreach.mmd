@@ -1,0 +1,16 @@
+flowchart TB
+  A["<b>Trigger: weekday outreach</b><br/>Work local business leads"]:::trigger
+  B["<b>Write first-touch draft</b><br/>Include postal address and opt-out<br/>Hold until website checks are complete"]:::step
+  C["<b>Remove draft hold</b><br/>After the Executive Assistant's final check"]:::step
+  D2["<b>Trigger: Facebook prospect reply</b><br/>Update pipeline/leads.csv<br/>Draft a reply or call booking<br/>Log the update in #sales-pipeline"]:::trigger
+  E["<b>Hand to Wade</b><br/>Wade approves and sends<br/>Sales also books calls"]:::wade
+  F["<b>Hand to Builder if needed</b><br/>Demo changes or<br/>onboarding after closing"]:::hand
+  A --> B --> C --> E
+  D2 --> E
+  D2 --> F
+
+  classDef trigger fill:#0A101C,stroke:#0A101C,color:#FFFFFF,font-weight:400
+  classDef step fill:#F3F6FC,stroke:#1B4FBF,color:#0A101C,stroke-width:1.5px
+  classDef hand fill:#E8F5EE,stroke:#247A4D,color:#0A101C,stroke-width:1.5px
+  classDef wade fill:#FFF4DC,stroke:#A86B00,color:#0A101C,stroke-width:1.5px
+  classDef fail fill:#FDEEEC,stroke:#B5473A,color:#0A101C,stroke-width:1.5px

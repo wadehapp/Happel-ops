@@ -1,0 +1,92 @@
+CONTENT BUILD BRIEF: Atlas Plumbing & Heating Co
+Live site: https://atlas-plumbing.apps.grok.bot
+
+Add the following sourced content to the existing page. Follow the order below exactly. Text inside double quotes marked as display text is exact; do not render the surrounding quotation marks unless the text itself is a quotation. If a fact or photo is unavailable, omit it and report the omission. Do not invent anything to fill space.
+
+PRESERVE
+- Keep all existing facts unless this brief explicitly replaces a repeated intro line. Keep the existing name, phone number, address, rating, review count, directions link, booking or ordering links, and footer.
+- Phone: (972) 243-8051. Rating line: "4.5 from 210 Google reviews".
+- Keep the existing analytics beacon and its behavior unchanged. Do not duplicate or remove it.
+- Keep every existing og: and twitter: meta tag exactly once, with its current value. Keep the existing title, meta description, canonical link and structured data unchanged.
+- Keep the existing color palette, typography and footer, except where this brief explicitly says otherwise.
+
+PAGE, TOP TO BOTTOM
+
+1. Existing header and hero
+Keep the existing hero unchanged.
+Keep the existing name "Atlas Plumbing & Heating Co", the existing Call button and the rating line "4.5 from 210 Google reviews". All three must be fully visible without scrolling at 1440x900 and at 390x844.
+
+2. Intro
+Keep the existing intro unchanged: "Atlas Plumbing & Heating Co provides service, repair, and installation of plumbing products from 11311 Harry Hines Blvd Ste 505 , Dallas, TX 75229 ."
+
+3. Section heading "About"
+  - Display as a quotation: "Atlas Plumbing is a Dallas-based Green Plumber that believes by employing both current and new technology you can save and impact the environment."
+  - Display as a quotation: "a licensed and insured service technician will arrive to conduct a skilled analysis and assessment of your needs, provide you with a written estimate prior to making any repairs"
+
+4. Section heading "Amenities"
+  - Display as a quotation: "100% financing on our plumbing and repair services"
+
+5. Section heading "Reviews"
+  - Quote: "Great company! Great service!"
+    Attribution: "Chris, Google review, May 2018"
+  - Quote: "Both times I was impressed with their professionalism and the quality of their work."
+    Attribution: "Connie, Google review, Jun 2020"
+
+6. Visit
+Keep all existing Visit content unchanged, including address, phone, directions, and any booking, ordering or delivery information.
+Keep the existing email link: <a href="mailto:service@atlasplumbing.com">service@atlasplumbing.com</a>. Do not duplicate it.
+Keep: <a href="https://www.facebook.com/atlasplumbingcompany">Facebook</a>
+
+7. Existing footer, unchanged
+
+DO NOT ADD
+- Do not add other Facebook images as a gallery.
+- Do not add an hours section.
+- Do not add a gallery or any new photos.
+
+PHOTOS TO SELF-HOST
+None. Keep the existing images and download no new photos.
+
+SOURCE RECORD
+Create CONTENT_SOURCES.md in the root of the repository (or update it if it already exists, keeping its existing entries). Copy the entries below into it. These are build notes, not visible page text.
+--- BEGIN CONTENT_SOURCES.md ---
+# Content sources: Atlas Plumbing & Heating Co
+
+- Existing page facts, including name, address, phone and rating: existing live site https://atlas-plumbing.apps.grok.bot.
+- About: Atlas Plumbing is a Dallas-based Green Plumber that believes by employing both current and new technology you can save and impact the environment.: https://www.facebook.com/atlasplumbingcompany (Facebook post)
+- About: a licensed and insured service technician will arrive to conduct a skilled analysis and assessment of your needs, provide you with a written estimate prior to making any repairs: https://www.facebook.com/atlasplumbingcompany (Facebook post)
+- Amenities: 100% financing on our plumbing and repair services: https://www.facebook.com/atlasplumbingcompany (Facebook post)
+- Review: Chris, Google review, May 2018: "Great company! Great service!": Google Places API (New), place id ChIJu-5oHIknTIYRZQPttPdUX-A, https://maps.google.com/?cid=16167734610152457061&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA, fetched Jan 1, 2027; review https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSURnMHFxOHpBRRAB!2m1!1s0x864c27891c68eebb:0xe05f54f7b4ed0365; published 2018-05-11T17:14:37.898Z
+- Review: Connie, Google review, Jun 2020: "Both times I was impressed with their professionalism and the quality of their work.": Google Places API (New), place id ChIJu-5oHIknTIYRZQPttPdUX-A, https://maps.google.com/?cid=16167734610152457061&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA, fetched Jan 1, 2027; review https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUM4b04tdDBnRRAB!2m1!1s0x864c27891c68eebb:0xe05f54f7b4ed0365; published 2020-06-20T22:27:16.127652Z
+- Visit email: service@atlasplumbing.com: ARTEX Data leads.csv, owner_email; contact source https://www.facebook.com/atlasplumbingcompany
+- Visit Facebook: https://www.facebook.com/atlasplumbingcompany: Business Facebook page
+--- END CONTENT_SOURCES.md ---
+
+REFERENCE: METADATA TO PRESERVE
+- <meta property="og:url" content="https://atlas-plumbing.apps.grok.bot/">
+- <meta name="description" content="Atlas Plumbing & Heating Co is a plumbing company at 11311 Harry Hines Blvd Ste 505, Dallas, TX 75229. Call (972) 243-8051. Rated 4.5 from 210 Google reviews.">
+- <meta property="og:title" content="Atlas Plumbing & Heating Co | Dallas">
+- <meta property="og:description" content="Atlas Plumbing & Heating Co is a plumbing company at 11311 Harry Hines Blvd Ste 505, Dallas, TX 75229. Call (972) 243-8051. Rated 4.5 from 210 Google reviews.">
+- <meta property="og:site_name" content="Atlas Plumbing & Heating Co">
+- <meta property="og:image" content="https://atlas-plumbing.apps.grok.bot/og.jpg">
+- <meta property="og:image:width" content="1200">
+- <meta property="og:image:height" content="630">
+- <meta property="og:image:alt" content="Atlas Plumbing trucks from the company Facebook page">
+- <meta property="og:type" content="website">
+- <meta name="twitter:card" content="summary_large_image">
+- <meta name="twitter:title" content="Atlas Plumbing & Heating Co | Dallas">
+- <meta name="twitter:description" content="Atlas Plumbing & Heating Co is a plumbing company at 11311 Harry Hines Blvd Ste 505, Dallas, TX 75229. Call (972) 243-8051. Rated 4.5 from 210 Google reviews.">
+- <meta name="twitter:image" content="https://atlas-plumbing.apps.grok.bot/og.jpg">
+- <meta name="twitter:image:alt" content="Atlas Plumbing trucks from the company Facebook page">
+- <meta name="twitter:image:width" content="1200">
+- <meta name="twitter:image:height" content="630">
+- <title>Atlas Plumbing & Heating Co | Dallas</title>
+
+RULES AND CHECKS
+- No em dashes or en dashes anywhere in the page text.
+- No invented copy. Use only the text given here and existing text. Review quotes must be verbatim, with reviewer first name, "Google review" and date.
+- Use only the business's own photos. Never use Google Maps or Google Places photos.
+- Every link and button must have a tap target of at least 44px by 44px.
+- Gallery: 3 across above 420px, 1 column at 420px and under. The only exception is a 2-photo gallery, which is a deliberate 2-up above 420px. Remove conflicting responsive rules that create other column counts. Never leave an orphan tile in the last row.
+- No horizontal scrolling. Allow long email addresses to wrap within their link.
+- Check 1440x900 and 390x844: the business name, Call button and rating line "4.5 from 210 Google reviews" must be on the first screen without scrolling.

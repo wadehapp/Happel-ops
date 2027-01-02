@@ -1,0 +1,21 @@
+flowchart TB
+  A["<b>1. Builder writes the plan</b><br/>Verified facts and the business's own real photos"]:::step
+  B["<b>2. Marketing Bot reviews as the business owner</b><br/>Sends Builder specific, sourced changes"]:::step
+  C["<b>3. Quality Control checks the plan</b><br/>Compares it with the Abuela's design standard"]:::step
+  D2["<b>4. Builder builds the website</b><br/>Adds only real, sourced content"]:::step
+  E["<b>5. Quality Control inspects the live site</b><br/>Own evidence at 1440px and 390px"]:::step
+  X["<b>Blocked until fixed</b><br/>Numbered defects and required fixes"]:::fail
+  F["<b>6. Executive Assistant does the final check</b>"]:::step
+  G["<b>7. Sales & Outreach removes the draft hold</b>"]:::step
+  H["<b>8. Wade approves and sends</b>"]:::wade
+  A --> B --> C --> D2 --> E
+  E -->|FAIL| X
+  X -->|Fix| D2
+  E -->|PASS| F
+  F --> G --> H
+
+  classDef trigger fill:#0A101C,stroke:#0A101C,color:#FFFFFF,font-weight:400
+  classDef step fill:#F3F6FC,stroke:#1B4FBF,color:#0A101C,stroke-width:1.5px
+  classDef hand fill:#E8F5EE,stroke:#247A4D,color:#0A101C,stroke-width:1.5px
+  classDef wade fill:#FFF4DC,stroke:#A86B00,color:#0A101C,stroke-width:1.5px
+  classDef fail fill:#FDEEEC,stroke:#B5473A,color:#0A101C,stroke-width:1.5px

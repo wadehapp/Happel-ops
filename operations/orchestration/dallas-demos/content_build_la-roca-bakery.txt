@@ -1,0 +1,98 @@
+CONTENT BUILD BRIEF: La Roca Bakery
+Live site: https://la-roca-bakery.apps.grok.bot
+
+Add the following sourced content to the existing page. Follow the order below exactly. Text inside double quotes marked as display text is exact; do not render the surrounding quotation marks unless the text itself is a quotation. If a fact or photo is unavailable, omit it and report the omission. Do not invent anything to fill space.
+
+PRESERVE
+- Keep all existing facts unless this brief explicitly replaces a repeated intro line. Keep the existing name, phone number, address, rating, review count, directions link, booking or ordering links, and footer.
+- Phone: (214) 238-2056. Rating line: "4.7 from 282 Google reviews".
+- Keep the existing analytics beacon and its behavior unchanged. Do not duplicate or remove it.
+- Keep every existing og: and twitter: meta tag exactly once, with its current value. Keep the existing title, meta description, canonical link and structured data unchanged.
+- Keep the existing color palette, typography and footer, except where this brief explicitly says otherwise.
+
+PAGE, TOP TO BOTTOM
+
+1. Existing header and hero
+Keep the existing hero unchanged.
+Keep the existing name "La Roca Bakery", the existing Call button and the rating line "4.7 from 282 Google reviews". All three must be fully visible without scrolling at 1440x900 and at 390x844.
+
+2. Intro
+Keep the existing intro unchanged: "La Roca Bakery / Panadería y Pastelería makes custom cakes for any occasion and Mexican bread at 3812 W Clarendon Dr, Dallas, TX 75211."
+
+3. Gallery, heading "From the bakery"
+Keep the existing section id "cakes" and navigation link.
+Final gallery: exactly 6 photos, in this order:
+  1. Keep existing /photos/conchas.jpg (alt: "Trays of conchas from La Roca Bakery"). Use its current filename if it has changed.
+  2. Keep existing /photos/bread.jpg (alt: "Glazed Mexican bread from La Roca Bakery"). Use its current filename if it has changed.
+  3. Keep existing /photos/cupcakes.jpg (alt: "Assorted cupcakes from La Roca Bakery"). Use its current filename if it has changed.
+  4. Keep existing /photos/cake-roses.jpg (alt: "Two tier custom cake with pink and white roses"). Use its current filename if it has changed.
+  5. Keep existing /photos/cake-wedding.jpg (alt: "Four tier white cake with roses and ivy"). Use its current filename if it has changed.
+  6. Keep existing /photos/cake-horse.jpg (alt: "Two tier custom cake with a horse silhouette"). Use its current filename if it has changed.
+Layout: 3 equal columns above 420px (2 full rows); 1 column at 420px and under.
+
+4. Section heading "About"
+  - Display as a quotation: "Custom cakes for any occasion and the best mexican bread."
+
+5. Section heading "Reviews"
+  - Quote: "Truly best last minute decision made"
+    Attribution: "Daniela, Google review, Jun 2026"
+  - Quote: "The pricing was very reasonable and the staff very friendly."
+    Attribution: "Ruben, Google review, Apr 2026"
+
+6. Visit
+Keep all existing Visit content unchanged, including address, phone, directions, and any booking, ordering or delivery information.
+Add: <a href="mailto:pastelerialaroca3812@gmail.com">pastelerialaroca3812@gmail.com</a>
+Keep: <a href="https://www.facebook.com/pastelerialaroca/">Facebook</a>
+
+7. Existing footer, unchanged
+
+DO NOT ADD
+- Hours conflict: the business Facebook post gives Saturday 8 AM to 5 PM; Google gives 8 AM to 5:30 PM.
+- Do not add an hours section.
+
+PHOTOS TO SELF-HOST
+None. Keep the existing images and download no new photos.
+
+SOURCE RECORD
+Create CONTENT_SOURCES.md in the root of the repository (or update it if it already exists, keeping its existing entries). Copy the entries below into it. These are build notes, not visible page text.
+--- BEGIN CONTENT_SOURCES.md ---
+# Content sources: La Roca Bakery
+
+- Existing page facts, including name, address, phone and rating: existing live site https://la-roca-bakery.apps.grok.bot.
+- About: Custom cakes for any occasion and the best mexican bread.: https://www.facebook.com/pastelerialaroca/ (Facebook intro)
+- Review: Daniela, Google review, Jun 2026: "Truly best last minute decision made": Google Places API (New), place id ChIJNX2xhvSaToYRcA_9zmJ31hM, https://maps.google.com/?cid=1429461197999902576&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA, fetched Jan 1, 2027; review https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2paZmVWbFhNVmxHZFVzMk5WQXdka04zZUY5TFVsRRAB!2m1!1s0x864e9af486b17d35:0x13d67762cefd0f70; published 2026-06-12T23:28:38.520622129Z
+- Review: Ruben, Google review, Apr 2026: "The pricing was very reasonable and the staff very friendly.": Google Places API (New), place id ChIJNX2xhvSaToYRcA_9zmJ31hM, https://maps.google.com/?cid=1429461197999902576&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA, fetched Jan 1, 2027; review https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xJemEycElVa0puVGtKblF6QkNOamx3Tm01eVpuYxAB!2m1!1s0x864e9af486b17d35:0x13d67762cefd0f70; published 2026-04-22T23:36:00.181631686Z
+- Visit email: pastelerialaroca3812@gmail.com: ARTEX Data leads.csv, owner_email; contact source https://www.facebook.com/pastelerialaroca/
+- Visit Facebook: https://www.facebook.com/pastelerialaroca/: Business Facebook page
+- Gallery photo retained /photos/conchas.jpg: Existing live site https://la-roca-bakery.apps.grok.bot/photos/conchas.jpg
+- Gallery photo retained /photos/bread.jpg: Existing live site https://la-roca-bakery.apps.grok.bot/photos/bread.jpg
+- Gallery photo retained /photos/cupcakes.jpg: Existing live site https://la-roca-bakery.apps.grok.bot/photos/cupcakes.jpg
+- Gallery photo retained /photos/cake-roses.jpg: Existing live site https://la-roca-bakery.apps.grok.bot/photos/cake-roses.jpg
+- Gallery photo retained /photos/cake-wedding.jpg: Existing live site https://la-roca-bakery.apps.grok.bot/photos/cake-wedding.jpg
+- Gallery photo retained /photos/cake-horse.jpg: Existing live site https://la-roca-bakery.apps.grok.bot/photos/cake-horse.jpg
+--- END CONTENT_SOURCES.md ---
+
+REFERENCE: METADATA TO PRESERVE
+- <meta name="description" content="La Roca Bakery / Panadería y Pastelería is a bakery at 3812 W Clarendon Dr, Dallas, TX 75211. Call (214) 238-2056. Rated 4.7 from 282 Google reviews.">
+- <meta property="og:title" content="La Roca Bakery / Panadería y Pastelería | Dallas">
+- <meta property="og:type" content="website">
+- <meta property="og:url" content="https://la-roca-bakery.apps.grok.bot/">
+- <meta property="og:description" content="La Roca Bakery / Panadería y Pastelería is a bakery at 3812 W Clarendon Dr, Dallas, TX 75211. Call (214) 238-2056. Rated 4.7 from 282 Google reviews.">
+- <meta property="og:image" content="https://la-roca-bakery.apps.grok.bot/og.jpg">
+- <meta property="og:image:width" content="1200">
+- <meta property="og:image:height" content="630">
+- <meta property="og:image:type" content="image/jpeg">
+- <meta name="twitter:card" content="summary_large_image">
+- <meta name="twitter:title" content="La Roca Bakery / Panadería y Pastelería | Dallas">
+- <meta name="twitter:description" content="La Roca Bakery / Panadería y Pastelería is a bakery at 3812 W Clarendon Dr, Dallas, TX 75211. Call (214) 238-2056. Rated 4.7 from 282 Google reviews.">
+- <meta name="twitter:image" content="https://la-roca-bakery.apps.grok.bot/og.jpg">
+- <title>La Roca Bakery / Panadería y Pastelería | Dallas</title>
+
+RULES AND CHECKS
+- No em dashes or en dashes anywhere in the page text.
+- No invented copy. Use only the text given here and existing text. Review quotes must be verbatim, with reviewer first name, "Google review" and date.
+- Use only the business's own photos. Never use Google Maps or Google Places photos.
+- Every link and button must have a tap target of at least 44px by 44px.
+- Gallery: 3 across above 420px, 1 column at 420px and under. The only exception is a 2-photo gallery, which is a deliberate 2-up above 420px. Remove conflicting responsive rules that create other column counts. Never leave an orphan tile in the last row.
+- No horizontal scrolling. Allow long email addresses to wrap within their link.
+- Check 1440x900 and 390x844: the business name, Call button and rating line "4.7 from 282 Google reviews" must be on the first screen without scrolling.

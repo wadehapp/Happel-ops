@@ -1,0 +1,17 @@
+flowchart TB
+  W["<b>Wade has a request</b>"]:::trigger
+  S["<b>Single-owner work</b><br/>One bot owns the work"]:::step
+  M["<b>Multi-bot work</b><br/>Several bots are involved"]:::step
+  O["<b>Wade talks directly<br/>to the owning bot</b>"]:::hand
+  E["<b>Goes through Executive Assistant</b><br/>Forwards Wade's exact words<br/>and done checks"]:::step
+  T["<b>Bots involved receive<br/>the coordinated request</b>"]:::hand
+  P["<b>Approvals come only from Wade directly</b><br/>Executive Assistant never relays an approval"]:::wade
+  W --> S --> O
+  W --> M --> E --> T
+  T ~~~ P
+
+  classDef trigger fill:#0A101C,stroke:#0A101C,color:#FFFFFF,font-weight:400
+  classDef step fill:#F3F6FC,stroke:#1B4FBF,color:#0A101C,stroke-width:1.5px
+  classDef hand fill:#E8F5EE,stroke:#247A4D,color:#0A101C,stroke-width:1.5px
+  classDef wade fill:#FFF4DC,stroke:#A86B00,color:#0A101C,stroke-width:1.5px
+  classDef fail fill:#FDEEEC,stroke:#B5473A,color:#0A101C,stroke-width:1.5px

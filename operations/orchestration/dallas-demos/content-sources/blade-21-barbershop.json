@@ -1,0 +1,421 @@
+{
+ "slug": "blade-21-barbershop",
+ "query": "Blade 21 Barbershop + Salon 12101 Greenville Ave Dallas TX 75243",
+ "search_status": 200,
+ "search": {
+  "places": [
+   {
+    "id": "ChIJ14XI7IIfTIYRK4A_C89BRVA",
+    "formattedAddress": "12101 Greenville Ave Ste 108, Dallas, TX 75243, USA",
+    "displayName": {
+     "text": "BLADE 21 BARBERSHOP + SALON",
+     "languageCode": "en"
+    }
+   }
+  ]
+ },
+ "search_fetched_at": "2027-01-01T17:17:30-07:00",
+ "details_status": 200,
+ "details": {
+  "id": "ChIJ14XI7IIfTIYRK4A_C89BRVA",
+  "nationalPhoneNumber": "(214) 258-5891",
+  "formattedAddress": "12101 Greenville Ave Ste 108, Dallas, TX 75243, USA",
+  "rating": 4.9,
+  "googleMapsUri": "https://maps.google.com/?cid=5784101653930016811&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+  "regularOpeningHours": {
+   "openNow": true,
+   "periods": [
+    {
+     "open": {
+      "day": 0,
+      "hour": 10,
+      "minute": 0
+     },
+     "close": {
+      "day": 0,
+      "hour": 19,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 1,
+      "hour": 10,
+      "minute": 0
+     },
+     "close": {
+      "day": 1,
+      "hour": 19,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 10,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 19,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 10,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 19,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 10,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 19,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 10,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 19,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 10,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 19,
+      "minute": 0
+     }
+    }
+   ],
+   "weekdayDescriptions": [
+    "Monday: 10:00 AM – 7:00 PM",
+    "Tuesday: 10:00 AM – 7:00 PM",
+    "Wednesday: 10:00 AM – 7:00 PM",
+    "Thursday: 10:00 AM – 7:00 PM",
+    "Friday: 10:00 AM – 7:00 PM",
+    "Saturday: 10:00 AM – 7:00 PM",
+    "Sunday: 10:00 AM – 7:00 PM"
+   ],
+   "nextCloseTime": "2027-01-02T01:00:00Z"
+  },
+  "businessStatus": "OPERATIONAL",
+  "userRatingCount": 507,
+  "displayName": {
+   "text": "BLADE 21 BARBERSHOP + SALON",
+   "languageCode": "en"
+  },
+  "primaryTypeDisplayName": {
+   "text": "Barber shop",
+   "languageCode": "en-US"
+  },
+  "currentOpeningHours": {
+   "openNow": true,
+   "periods": [
+    {
+     "open": {
+      "day": 0,
+      "hour": 10,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 3
+      }
+     },
+     "close": {
+      "day": 0,
+      "hour": 19,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 3
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 1,
+      "hour": 10,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 4
+      }
+     },
+     "close": {
+      "day": 1,
+      "hour": 19,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 4
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 10,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 5
+      }
+     },
+     "close": {
+      "day": 2,
+      "hour": 19,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 5
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 10,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 6
+      }
+     },
+     "close": {
+      "day": 3,
+      "hour": 19,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 6
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 10,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 7
+      }
+     },
+     "close": {
+      "day": 4,
+      "hour": 19,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 7
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 10,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 1
+      }
+     },
+     "close": {
+      "day": 5,
+      "hour": 19,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 1
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 10,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 2
+      }
+     },
+     "close": {
+      "day": 6,
+      "hour": 19,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 2
+      }
+     }
+    }
+   ],
+   "weekdayDescriptions": [
+    "Monday: 10:00 AM – 7:00 PM",
+    "Tuesday: 10:00 AM – 7:00 PM",
+    "Wednesday: 10:00 AM – 7:00 PM",
+    "Thursday: 10:00 AM – 7:00 PM",
+    "Friday: 10:00 AM – 7:00 PM",
+    "Saturday: 10:00 AM – 7:00 PM",
+    "Sunday: 10:00 AM – 7:00 PM"
+   ],
+   "nextCloseTime": "2027-01-02T01:00:00Z"
+  },
+  "reviews": [
+   {
+    "name": "places/ChIJ14XI7IIfTIYRK4A_C89BRVA/reviews/Ci9DQUlRQUNvZENodHljRjlvT21aVlNYaHpXblY2WTFwbVkxSnBXRWw1VTNkTWVXYxAB",
+    "relativePublishTimeDescription": "3 months ago",
+    "rating": 5,
+    "text": {
+     "text": "My barber Mohamed, the most humble, gentle and hospitable brother hands down! Even more amazing, he is sooo crispy with his cuts! Every time he never disappoints. Myself, being from NYC area, I have had some of the best barber in Brooklyn, Harlem and the Bronx, and I got to experience that with Mohamed at Blade 21, he is the only barber in Texas that gets it down like that! And the friendliness and heart of the owner sister Heaven is beautiful thing to experience and chat with.  This joint comes highly recommended and asks for  Mohamed, he will get you right!",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "My barber Mohamed, the most humble, gentle and hospitable brother hands down! Even more amazing, he is sooo crispy with his cuts! Every time he never disappoints. Myself, being from NYC area, I have had some of the best barber in Brooklyn, Harlem and the Bronx, and I got to experience that with Mohamed at Blade 21, he is the only barber in Texas that gets it down like that! And the friendliness and heart of the owner sister Heaven is beautiful thing to experience and chat with.  This joint comes highly recommended and asks for  Mohamed, he will get you right!",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "Fortune Muningandu Kuverua",
+     "uri": "https://www.google.com/maps/contrib/107102027425878563718/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjU9nPknKMaeq2zg1g0Sp77c36mnzZLQ69rJ13zJIw2YyKIXkXy2fg=s128-c0x00000000-cc-rp-mo-ba3"
+    },
+    "publishTime": "2026-10-02T17:08:10.538244885Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT21aVlNYaHpXblY2WTFwbVkxSnBXRWw1VTNkTWVXYxAB&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21aVlNYaHpXblY2WTFwbVkxSnBXRWw1VTNkTWVXYxAB!2m1!1s0x864c1f82ecc885d7:0x504541cf0b3f802b"
+   },
+   {
+    "name": "places/ChIJ14XI7IIfTIYRK4A_C89BRVA/reviews/Ci9DQUlRQUNvZENodHljRjlvT25BMlFVNDBhbGx1YkRoaGMyWkJYMmQxZWtoaWFHYxAB",
+    "relativePublishTimeDescription": "2 months ago",
+    "rating": 5,
+    "text": {
+     "text": "Nice and  Clean place!  Alazar is an excellent barber. I am always looking sharp when I leave the building. Other barbers are also friendly and take good care of their clients. Will definitely continue to come!",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "Nice and  Clean place!  Alazar is an excellent barber. I am always looking sharp when I leave the building. Other barbers are also friendly and take good care of their clients. Will definitely continue to come!",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "Michael K",
+     "uri": "https://www.google.com/maps/contrib/110474652638063421209/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjWbnHIzvlelbGiaZUjLspChydKYEi4U71n8DENVUMdAVVuYwM7s=s128-c0x00000000-cc-rp-mo"
+    },
+    "publishTime": "2026-11-01T00:09:09.391986351Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT25BMlFVNDBhbGx1YkRoaGMyWkJYMmQxZWtoaWFHYxAB&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25BMlFVNDBhbGx1YkRoaGMyWkJYMmQxZWtoaWFHYxAB!2m1!1s0x864c1f82ecc885d7:0x504541cf0b3f802b"
+   },
+   {
+    "name": "places/ChIJ14XI7IIfTIYRK4A_C89BRVA/reviews/Ci9DQUlRQUNvZENodHljRjlvT2pKaGRUZFRkbGw0VEhvMVIxRTJMVlI2ZUVaMlRFRRAB",
+    "relativePublishTimeDescription": "a month ago",
+    "rating": 5,
+    "text": {
+     "text": "Did a last mintute walk in and Mohamed took care of me! 10/10 cut from a Master Barber, definitely my go-to spot going forward!",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "Did a last mintute walk in and Mohamed took care of me! 10/10 cut from a Master Barber, definitely my go-to spot going forward!",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "James II",
+     "uri": "https://www.google.com/maps/contrib/105832731127507745639/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjVLZmKOEMFsi7nL-AAQSviRggWe5EdqgkXKNE7G8vAv8-JnG3CA5g=s128-c0x00000000-cc-rp-mo-ba2"
+    },
+    "publishTime": "2026-11-28T18:07:48.915876258Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT2pKaGRUZFRkbGw0VEhvMVIxRTJMVlI2ZUVaMlRFRRAB&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pKaGRUZFRkbGw0VEhvMVIxRTJMVlI2ZUVaMlRFRRAB!2m1!1s0x864c1f82ecc885d7:0x504541cf0b3f802b"
+   },
+   {
+    "name": "places/ChIJ14XI7IIfTIYRK4A_C89BRVA/reviews/Ci9DQUlRQUNvZENodHljRjlvT25ob1FYaFBXV2d0Y21GZlMweHZiR0Z3ZVZNMlZsRRAB",
+    "relativePublishTimeDescription": "a month ago",
+    "rating": 1,
+    "text": {
+     "text": "I have come to this shop four times. This time i sit with 2 children. Nobody approaches me or asks me do I have an appointment. Yet they see us. The children get candy but not an appointment. The appointment was for 3:15p online. So this was unacceptable and i wont be returning. I drove for my grandson. I dont understand why customer service is not valued.",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "I have come to this shop four times. This time i sit with 2 children. Nobody approaches me or asks me do I have an appointment. Yet they see us. The children get candy but not an appointment. The appointment was for 3:15p online. So this was unacceptable and i wont be returning. I drove for my grandson. I dont understand why customer service is not valued.",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "L May",
+     "uri": "https://www.google.com/maps/contrib/107140499877298761310/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a/ACg8ocL-jjR57BMroHHhHJqP18X_VoKNo7YeE7cIXGyyCSW_tekw3Q=s128-c0x00000000-cc-rp-mo"
+    },
+    "publishTime": "2026-11-27T21:59:06.051063933Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT25ob1FYaFBXV2d0Y21GZlMweHZiR0Z3ZVZNMlZsRRAB&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25ob1FYaFBXV2d0Y21GZlMweHZiR0Z3ZVZNMlZsRRAB!2m1!1s0x864c1f82ecc885d7:0x504541cf0b3f802b"
+   },
+   {
+    "name": "places/ChIJ14XI7IIfTIYRK4A_C89BRVA/reviews/Ci9DQUlRQUNvZENodHljRjlvT21SRlJWaFdNMUJwWVhoT1NVZDZkWFJmV2toTlNWRRAB",
+    "relativePublishTimeDescription": "4 months ago",
+    "rating": 5,
+    "text": {
+     "text": "MUSTAFA was my barber\nI did a drop fade and a beard haircut and thank you to my barber amazing job.",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "MUSTAFA was my barber\nI did a drop fade and a beard haircut and thank you to my barber amazing job.",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "ADO NAI",
+     "uri": "https://www.google.com/maps/contrib/102395588563098559760/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjVGSzPAbx0MlPlkEvxjWkrok50TmIt8WpzT2P8O0TrJc3QknI4=s128-c0x00000000-cc-rp-mo"
+    },
+    "publishTime": "2026-08-18T18:17:08.474141710Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT21SRlJWaFdNMUJwWVhoT1NVZDZkWFJmV2toTlNWRRAB&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21SRlJWaFdNMUJwWVhoT1NVZDZkWFJmV2toTlNWRRAB!2m1!1s0x864c1f82ecc885d7:0x504541cf0b3f802b"
+   }
+  ],
+  "paymentOptions": {
+   "acceptsCreditCards": true,
+   "acceptsCashOnly": false
+  },
+  "accessibilityOptions": {
+   "wheelchairAccessibleParking": true,
+   "wheelchairAccessibleEntrance": true,
+   "wheelchairAccessibleRestroom": true
+  }
+ },
+ "details_fetched_at": "2027-01-01T17:17:30-07:00"
+}

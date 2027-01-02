@@ -1,0 +1,22 @@
+0	6161297990556002	None	Liegea Lopez	2023-02-04	https://www.facebook.com/photo/?fbid=6161297990556002	https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=6161297990556002
+1	609872730946827	[1080, 1080]	Chad West for Dallas City Council	2023-01-12	https://www.facebook.com/photo/?fbid=609872730946827	https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=609872730946827
+2	606626417938125	[1080, 1080]	Chad West for Dallas City Council	2023-01-07	https://www.facebook.com/photo/?fbid=606626417938125	https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=606626417938125
+3	605904228010344	[1080, 1080]	Chad West for Dallas City Council	2023-01-06	https://www.facebook.com/photo/?fbid=605904228010344	https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=605904228010344
+4	862598881747731	[1536, 2048]	OZ Barber and Piercing Academy	2023-01-02	https://www.facebook.com/photo/?fbid=862598881747731	https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=862598881747731
+5	862598891747730	[1536, 2048]	OZ Barber and Piercing Academy	2023-01-02	https://www.facebook.com/photo/?fbid=862598891747730	https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=862598891747730
+6	613718207421599	[1170, 1496]	Bishop Barbers	2023-01-02	https://www.facebook.com/photo/?fbid=613718207421599	https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=613718207421599
+7	603364804930953	[1080, 1080]	Chad West for Dallas City Council	2023-01-02	https://www.facebook.com/photo/?fbid=603364804930953	https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=603364804930953
+8	6055680667784402	None	Liegea Lopez	2023-01-01	https://www.facebook.com/photo/?fbid=6055680667784402	https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=6055680667784402
+9	10159497980383163	[1536, 2048]	Chad West	2022-12-30	https://www.facebook.com/photo/?fbid=10159497980383163	https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=10159497980383163
+10	10159497980518163	[2048, 1536]	Chad West	2022-12-30	https://www.facebook.com/photo/?fbid=10159497980518163	https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=10159497980518163
+11	10159497980553163	[1536, 2048]	Chad West	2022-12-30	https://www.facebook.com/photo/?fbid=10159497980553163	https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=10159497980553163
+12	610973151029438	[1098, 1404]	Bishop Barbers	2022-12-30	https://www.facebook.com/photo/?fbid=610973151029438	https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=610973151029438
+13	606114424848644	[1098, 1404]	Bishop Barbers	2022-12-24	https://www.facebook.com/photo/?fbid=606114424848644	https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=606114424848644
+14	604241201702633	[720, 846]	Bishop Barbers	2022-12-22	https://www.facebook.com/photo/?fbid=604241201702633	https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=604241201702633
+15	604232538370166	[549, 702]	Bishop Barbers	2022-12-22	https://www.facebook.com/photo/?fbid=604232538370166	https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=604232538370166
+16	604232451703508	[1080, 1380]	Bishop Barbers	2022-12-22	https://www.facebook.com/photo/?fbid=604232451703508	https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=604232451703508
+17	5973475392671597	None	Liegea Lopez	2022-12-08	https://www.facebook.com/photo/?fbid=5973475392671597	https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=5973475392671597
+18	5973475429338260	None	Liegea Lopez	2022-12-08	https://www.facebook.com/photo/?fbid=5973475429338260	https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=5973475429338260
+19	107040291422729	None			https://www.facebook.com/photo/?fbid=107040291422729	https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=107040291422729
+20	503584805101607	[480, 480]			https://www.facebook.com/photo/?fbid=503584805101607	https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=503584805101607
+21	100063502752872	[480, 480]			https://www.facebook.com/photo/?fbid=100063502752872	https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=100063502752872

@@ -1,0 +1,423 @@
+{
+ "slug": "suave-elite-barbershop",
+ "query": "Suave Elite Barbershop 4540 Ross Ave Dallas TX 75204",
+ "search_status": 200,
+ "search": {
+  "places": [
+   {
+    "id": "ChIJ97OZwb6ZToYR3nEduscb3iw",
+    "formattedAddress": "4540 Ross Ave Ste 110, Dallas, TX 75204, USA",
+    "displayName": {
+     "text": "Suave Elite Barbershop",
+     "languageCode": "en"
+    }
+   }
+  ]
+ },
+ "search_fetched_at": "2027-01-01T17:17:31-07:00",
+ "details_status": 200,
+ "details": {
+  "id": "ChIJ97OZwb6ZToYR3nEduscb3iw",
+  "nationalPhoneNumber": "(214) 200-3375",
+  "formattedAddress": "4540 Ross Ave Ste 110, Dallas, TX 75204, USA",
+  "rating": 4.7,
+  "googleMapsUri": "https://maps.google.com/?cid=3233052127133528542&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+  "websiteUri": "https://booksy.com/en-us/dl/show-business/954976",
+  "regularOpeningHours": {
+   "openNow": true,
+   "periods": [
+    {
+     "open": {
+      "day": 0,
+      "hour": 10,
+      "minute": 0
+     },
+     "close": {
+      "day": 0,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 1,
+      "hour": 10,
+      "minute": 0
+     },
+     "close": {
+      "day": 1,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 10,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 10,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 10,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 10,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 10,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 20,
+      "minute": 0
+     }
+    }
+   ],
+   "weekdayDescriptions": [
+    "Monday: 10:00 AM – 8:00 PM",
+    "Tuesday: 10:00 AM – 8:00 PM",
+    "Wednesday: 10:00 AM – 8:00 PM",
+    "Thursday: 10:00 AM – 8:00 PM",
+    "Friday: 10:00 AM – 8:00 PM",
+    "Saturday: 10:00 AM – 8:00 PM",
+    "Sunday: 10:00 AM – 8:00 PM"
+   ],
+   "nextCloseTime": "2027-01-02T02:00:00Z"
+  },
+  "businessStatus": "OPERATIONAL",
+  "userRatingCount": 328,
+  "displayName": {
+   "text": "Suave Elite Barbershop",
+   "languageCode": "en"
+  },
+  "primaryTypeDisplayName": {
+   "text": "Barber shop",
+   "languageCode": "en-US"
+  },
+  "currentOpeningHours": {
+   "openNow": true,
+   "periods": [
+    {
+     "open": {
+      "day": 0,
+      "hour": 10,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 3
+      }
+     },
+     "close": {
+      "day": 0,
+      "hour": 20,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 3
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 1,
+      "hour": 10,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 4
+      }
+     },
+     "close": {
+      "day": 1,
+      "hour": 20,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 4
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 10,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 5
+      }
+     },
+     "close": {
+      "day": 2,
+      "hour": 20,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 5
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 10,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 6
+      }
+     },
+     "close": {
+      "day": 3,
+      "hour": 20,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 6
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 10,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 7
+      }
+     },
+     "close": {
+      "day": 4,
+      "hour": 20,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 7
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 10,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 1
+      }
+     },
+     "close": {
+      "day": 5,
+      "hour": 20,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 1
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 10,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 2
+      }
+     },
+     "close": {
+      "day": 6,
+      "hour": 20,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 2
+      }
+     }
+    }
+   ],
+   "weekdayDescriptions": [
+    "Monday: 10:00 AM – 8:00 PM",
+    "Tuesday: 10:00 AM – 8:00 PM",
+    "Wednesday: 10:00 AM – 8:00 PM",
+    "Thursday: 10:00 AM – 8:00 PM",
+    "Friday: 10:00 AM – 8:00 PM",
+    "Saturday: 10:00 AM – 8:00 PM",
+    "Sunday: 10:00 AM – 8:00 PM"
+   ],
+   "nextCloseTime": "2027-01-02T02:00:00Z"
+  },
+  "reviews": [
+   {
+    "name": "places/ChIJ97OZwb6ZToYR3nEduscb3iw/reviews/Ci9DQUlRQUNvZENodHljRjlvT2pkWE4yZGhiWFpFUm1sRmRYQXlTakptUTFWcVQzYxAB",
+    "relativePublishTimeDescription": "3 weeks ago",
+    "rating": 1,
+    "text": {
+     "text": "Unfortunately, I would not recommend this barbershop, and I will not be returning.\n\nI gave Miguel a second chance after my first experience wasn’t quite what I wanted. This time, I came prepared with a reference photo and clearly explained that I wanted to maintain the length and thickness on top, with only the flyaways cleaned up.\n\nTo make matters worse, I initially showed up for my scheduled appointment the previous day, only to find that Miguel wasn’t there, with no communication beforehand. After he apologized the following morning, I decided to give him another opportunity.\n\nDuring the haircut, we agreed to wash my hair so he could work with it properly. I showed him my reference photo again, and he acknowledged what I wanted. Despite that, he proceeded to put a number two guard on the top of my hair and cut into an area I had specifically asked him NOT to touch.\n\nWhen I questioned him, instead of acknowledging that he wasn’t following my instructions, he tried to justify the haircut by saying the style required him to go higher. I pulled the reference photo back up, and he then tried to dismiss the comparison by claiming the picture had enhancements. The enhancements were on the front hairline, not the sides or the haircut itself. Rather than listen and take accountability, he doubled down and attempted to explain away what was clearly not what I requested.\n\nThe finished haircut was nowhere near my reference photo. He butchered the style I came in asking for, and I was left visibly disappointed.\n\nI paid $45 for a service that did not reflect my instructions or expectations. Mistakes happen, but communication, listening, and accountability are what separate a good barber from a bad experience. If you cannot execute a requested style, communicate that BEFORE cutting someone’s hair.\n\nI’ve included both my reference photo and the finished result so prospective customers can make their own comparison.\n\nUnfortunately, a second chance was given, and there won’t be a third.",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "Unfortunately, I would not recommend this barbershop, and I will not be returning.\n\nI gave Miguel a second chance after my first experience wasn’t quite what I wanted. This time, I came prepared with a reference photo and clearly explained that I wanted to maintain the length and thickness on top, with only the flyaways cleaned up.\n\nTo make matters worse, I initially showed up for my scheduled appointment the previous day, only to find that Miguel wasn’t there, with no communication beforehand. After he apologized the following morning, I decided to give him another opportunity.\n\nDuring the haircut, we agreed to wash my hair so he could work with it properly. I showed him my reference photo again, and he acknowledged what I wanted. Despite that, he proceeded to put a number two guard on the top of my hair and cut into an area I had specifically asked him NOT to touch.\n\nWhen I questioned him, instead of acknowledging that he wasn’t following my instructions, he tried to justify the haircut by saying the style required him to go higher. I pulled the reference photo back up, and he then tried to dismiss the comparison by claiming the picture had enhancements. The enhancements were on the front hairline, not the sides or the haircut itself. Rather than listen and take accountability, he doubled down and attempted to explain away what was clearly not what I requested.\n\nThe finished haircut was nowhere near my reference photo. He butchered the style I came in asking for, and I was left visibly disappointed.\n\nI paid $45 for a service that did not reflect my instructions or expectations. Mistakes happen, but communication, listening, and accountability are what separate a good barber from a bad experience. If you cannot execute a requested style, communicate that BEFORE cutting someone’s hair.\n\nI’ve included both my reference photo and the finished result so prospective customers can make their own comparison.\n\nUnfortunately, a second chance was given, and there won’t be a third.",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "Clayshun Bradley",
+     "uri": "https://www.google.com/maps/contrib/111082878180151614532/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjXVIhi8lIYlSUurwqFDSw0ayeOJh_PL8aW0EJIlx3WRkUxmbhq-=s128-c0x00000000-cc-rp-mo-ba3"
+    },
+    "publishTime": "2026-12-10T01:58:25.970248241Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT2pkWE4yZGhiWFpFUm1sRmRYQXlTakptUTFWcVQzYxAB&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pkWE4yZGhiWFpFUm1sRmRYQXlTakptUTFWcVQzYxAB!2m1!1s0x864e99bec199b3f7:0x2cde1bc7ba1d71de"
+   },
+   {
+    "name": "places/ChIJ97OZwb6ZToYR3nEduscb3iw/reviews/Ci9DQUlRQUNvZENodHljRjlvT21kTVpHRkpVR0pWUW5kTVp6QXhaVEZ6U0RodVdrRRAB",
+    "relativePublishTimeDescription": "a week ago",
+    "rating": 5,
+    "text": {
+     "text": "I’ve been going to Fabian for over a year.. and my cuts stay consistent! I go every week, sometimes 2x a week and he keeps me fresh! He’s accomdating, attentive, and super TALENTED! Run to see him!",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "I’ve been going to Fabian for over a year.. and my cuts stay consistent! I go every week, sometimes 2x a week and he keeps me fresh! He’s accomdating, attentive, and super TALENTED! Run to see him!",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "Tyler Cameron",
+     "uri": "https://www.google.com/maps/contrib/107595080460514510969/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjUqhw7wEMJ4xEmgZEoGPdl5yf9XuqAggow5Yr7laJR-A1RCydk=s128-c0x00000000-cc-rp-mo"
+    },
+    "publishTime": "2026-12-21T21:45:22.041430161Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT21kTVpHRkpVR0pWUW5kTVp6QXhaVEZ6U0RodVdrRRAB&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21kTVpHRkpVR0pWUW5kTVp6QXhaVEZ6U0RodVdrRRAB!2m1!1s0x864e99bec199b3f7:0x2cde1bc7ba1d71de"
+   },
+   {
+    "name": "places/ChIJ97OZwb6ZToYR3nEduscb3iw/reviews/Ci9DQUlRQUNvZENodHljRjlvT25WR1QyRlJRemc1VmxvdGNrdEpYMnRSYlVKTmFsRRAB",
+    "relativePublishTimeDescription": "2 weeks ago",
+    "rating": 5,
+    "text": {
+     "text": "Definitely recommend! After another barbershop messed up my 3-year-old son's haircut, I drove out of my way to come here. They did an amazing job fixing it! The drive was absolutely worth it. Great service!",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "Definitely recommend! After another barbershop messed up my 3-year-old son's haircut, I drove out of my way to come here. They did an amazing job fixing it! The drive was absolutely worth it. Great service!",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "Sister Lily",
+     "uri": "https://www.google.com/maps/contrib/101941250845557922491/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a/ACg8ocKC8tmMNFF9ulMlw9Y9lXqty7UFW7UfXlrurcbFxgCDtGJhiw=s128-c0x00000000-cc-rp-mo"
+    },
+    "publishTime": "2026-12-14T23:28:36.528844982Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT25WR1QyRlJRemc1VmxvdGNrdEpYMnRSYlVKTmFsRRAB&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25WR1QyRlJRemc1VmxvdGNrdEpYMnRSYlVKTmFsRRAB!2m1!1s0x864e99bec199b3f7:0x2cde1bc7ba1d71de"
+   },
+   {
+    "name": "places/ChIJ97OZwb6ZToYR3nEduscb3iw/reviews/Ci9DQUlRQUNvZENodHljRjlvT2xaTk1rUnNkVkpqY0ROUVZXWnlkazEwYWpocVZtYxAB",
+    "relativePublishTimeDescription": "4 weeks ago",
+    "rating": 5,
+    "text": {
+     "text": "Gotta be the best barber experience I’ve had. Whole staff was pleasant, good vibes and gave you the feeling like it was a pleasure to be of service. ALEXD made sure the cut was perfect and I will be back! 10 out of 10! 🔥",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "Gotta be the best barber experience I’ve had. Whole staff was pleasant, good vibes and gave you the feeling like it was a pleasure to be of service. ALEXD made sure the cut was perfect and I will be back! 10 out of 10! 🔥",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "Mike Braswell",
+     "uri": "https://www.google.com/maps/contrib/102209161211934509871/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjUsQ6uFeJxiC408hWgi0fuYRaHnUMJNRPT0jSR30BMbfcyRB8Kg=s128-c0x00000000-cc-rp-mo"
+    },
+    "publishTime": "2026-12-04T16:23:45.815450145Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT2xaTk1rUnNkVkpqY0ROUVZXWnlkazEwYWpocVZtYxAB&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xaTk1rUnNkVkpqY0ROUVZXWnlkazEwYWpocVZtYxAB!2m1!1s0x864e99bec199b3f7:0x2cde1bc7ba1d71de"
+   },
+   {
+    "name": "places/ChIJ97OZwb6ZToYR3nEduscb3iw/reviews/Ci9DQUlRQUNvZENodHljRjlvT21zM1UzSk5iR1pzYWxOT2VWZHFVRXRTTUVkaE9FRRAB",
+    "relativePublishTimeDescription": "2 months ago",
+    "rating": 5,
+    "text": {
+     "text": "It was hard finding a barbershop and a barber who understood my style and preferences till I found Michael “Miguel” Angelo at Suave Elite.\n\nHe’s been my go to barber for months now and I’m always elated and satisfied with my cut.\n\nThe other barbers at the shop are excellent as well. Give them a shot you won’t be disappointed!",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "It was hard finding a barbershop and a barber who understood my style and preferences till I found Michael “Miguel” Angelo at Suave Elite.\n\nHe’s been my go to barber for months now and I’m always elated and satisfied with my cut.\n\nThe other barbers at the shop are excellent as well. Give them a shot you won’t be disappointed!",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "Ato Buckman",
+     "uri": "https://www.google.com/maps/contrib/113018984657912869612/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjVxA91FWzGtU7H6gdC-l1DoZzPqW2zpmWLV4o7KurkfLJiI3k8-=s128-c0x00000000-cc-rp-mo"
+    },
+    "publishTime": "2026-10-05T23:51:25.456495648Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT21zM1UzSk5iR1pzYWxOT2VWZHFVRXRTTUVkaE9FRRAB&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21zM1UzSk5iR1pzYWxOT2VWZHFVRXRTTUVkaE9FRRAB!2m1!1s0x864e99bec199b3f7:0x2cde1bc7ba1d71de"
+   }
+  ],
+  "paymentOptions": {
+   "acceptsCreditCards": true,
+   "acceptsDebitCards": true,
+   "acceptsCashOnly": false
+  },
+  "accessibilityOptions": {
+   "wheelchairAccessibleParking": true,
+   "wheelchairAccessibleEntrance": true,
+   "wheelchairAccessibleRestroom": true
+  }
+ },
+ "details_fetched_at": "2027-01-01T17:17:31-07:00"
+}

@@ -1,0 +1,19 @@
+flowchart TB
+  A["<b>Every night</b><br/>Systems Manager's backup runs"]:::trigger
+  B["<b>backup_workspace.sh</b><br/>Workspace files, including leads.csv"]:::step
+  C["<b>Command Center export</b><br/>Command Center database data"]:::step
+  D2["<b>Private GitHub repository</b><br/>wadehapp/Happel-ops"]:::hand
+  E["<b>Restore tested</b><br/>A restore from the backup was tested"]:::hand
+  F["<b>If either backup fails</b><br/>Systems Manager posts an alert to #ops-systems"]:::fail
+  G["<b>Hand off the alert</b><br/>Builder for app or code issues<br/>Executive Assistant for operations or token blockers"]:::hand
+  A --> B --> D2
+  A --> C --> D2
+  D2 --> E
+  E ~~~ F
+  F --> G
+
+  classDef trigger fill:#0A101C,stroke:#0A101C,color:#FFFFFF,font-weight:400
+  classDef step fill:#F3F6FC,stroke:#1B4FBF,color:#0A101C,stroke-width:1.5px
+  classDef hand fill:#E8F5EE,stroke:#247A4D,color:#0A101C,stroke-width:1.5px
+  classDef wade fill:#FFF4DC,stroke:#A86B00,color:#0A101C,stroke-width:1.5px
+  classDef fail fill:#FDEEEC,stroke:#B5473A,color:#0A101C,stroke-width:1.5px

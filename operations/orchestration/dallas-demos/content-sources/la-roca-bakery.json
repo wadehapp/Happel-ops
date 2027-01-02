@@ -1,0 +1,438 @@
+{
+ "slug": "la-roca-bakery",
+ "query": "La Roca Bakery 3812 W Clarendon Dr Dallas TX 75211",
+ "search_status": 200,
+ "search": {
+  "places": [
+   {
+    "id": "ChIJNX2xhvSaToYRcA_9zmJ31hM",
+    "formattedAddress": "3812 W Clarendon Dr, Dallas, TX 75211, USA",
+    "displayName": {
+     "text": "La Roca Bakery /panaderia y pasteleria.",
+     "languageCode": "en"
+    }
+   }
+  ]
+ },
+ "search_fetched_at": "2027-01-01T17:17:33-07:00",
+ "details_status": 200,
+ "details": {
+  "id": "ChIJNX2xhvSaToYRcA_9zmJ31hM",
+  "nationalPhoneNumber": "(214) 238-2056",
+  "formattedAddress": "3812 W Clarendon Dr, Dallas, TX 75211, USA",
+  "rating": 4.7,
+  "googleMapsUri": "https://maps.google.com/?cid=1429461197999902576&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+  "websiteUri": "https://www.facebook.com/pastelerialaroca/",
+  "regularOpeningHours": {
+   "openNow": false,
+   "periods": [
+    {
+     "open": {
+      "day": 0,
+      "hour": 8,
+      "minute": 0
+     },
+     "close": {
+      "day": 0,
+      "hour": 15,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 1,
+      "hour": 8,
+      "minute": 0
+     },
+     "close": {
+      "day": 1,
+      "hour": 18,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 8,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 18,
+      "minute": 30
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 8,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 18,
+      "minute": 30
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 8,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 18,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 9,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 17,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 8,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 17,
+      "minute": 30
+     }
+    }
+   ],
+   "weekdayDescriptions": [
+    "Monday: 8:00 AM – 6:00 PM",
+    "Tuesday: 8:00 AM – 6:30 PM",
+    "Wednesday: 8:00 AM – 6:30 PM",
+    "Thursday: 8:00 AM – 6:00 PM",
+    "Friday: 9:00 AM – 5:00 PM",
+    "Saturday: 8:00 AM – 5:30 PM",
+    "Sunday: 8:00 AM – 3:00 PM"
+   ],
+   "nextOpenTime": "2027-01-02T14:00:00Z"
+  },
+  "businessStatus": "OPERATIONAL",
+  "userRatingCount": 282,
+  "displayName": {
+   "text": "La Roca Bakery /panaderia y pasteleria.",
+   "languageCode": "en"
+  },
+  "primaryTypeDisplayName": {
+   "text": "Cake Shop",
+   "languageCode": "en-US"
+  },
+  "takeout": true,
+  "delivery": false,
+  "dineIn": false,
+  "curbsidePickup": true,
+  "servesBreakfast": true,
+  "currentOpeningHours": {
+   "openNow": false,
+   "periods": [
+    {
+     "open": {
+      "day": 0,
+      "hour": 8,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 3
+      }
+     },
+     "close": {
+      "day": 0,
+      "hour": 15,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 3
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 1,
+      "hour": 8,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 4
+      }
+     },
+     "close": {
+      "day": 1,
+      "hour": 18,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 4
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 8,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 5
+      }
+     },
+     "close": {
+      "day": 2,
+      "hour": 18,
+      "minute": 30,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 5
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 8,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 6
+      }
+     },
+     "close": {
+      "day": 3,
+      "hour": 18,
+      "minute": 30,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 6
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 8,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 7
+      }
+     },
+     "close": {
+      "day": 4,
+      "hour": 18,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 7
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 9,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 1
+      }
+     },
+     "close": {
+      "day": 5,
+      "hour": 17,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 1
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 8,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 2
+      }
+     },
+     "close": {
+      "day": 6,
+      "hour": 17,
+      "minute": 30,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 2
+      }
+     }
+    }
+   ],
+   "weekdayDescriptions": [
+    "Monday: 8:00 AM – 6:00 PM",
+    "Tuesday: 8:00 AM – 6:30 PM",
+    "Wednesday: 8:00 AM – 6:30 PM",
+    "Thursday: 8:00 AM – 6:00 PM",
+    "Friday: 9:00 AM – 5:00 PM",
+    "Saturday: 8:00 AM – 5:30 PM",
+    "Sunday: 8:00 AM – 3:00 PM"
+   ],
+   "nextOpenTime": "2027-01-02T14:00:00Z"
+  },
+  "reviews": [
+   {
+    "name": "places/ChIJNX2xhvSaToYRcA_9zmJ31hM/reviews/Ci9DQUlRQUNvZENodHljRjlvT2paZmVWbFhNVmxHZFVzMk5WQXdka04zZUY5TFVsRRAB",
+    "relativePublishTimeDescription": "6 months ago",
+    "rating": 5,
+    "text": {
+     "text": "I searched for top rated places for Tres leches cake, & this pastelería popped up on my recommendations. I was concerned for the timing, given that the birthday was 4 days away, BUT they without issue affirmed to me that they could have it ready. Truly best last minute decision made 👌🏻I’m very impressed with how it all came out. My cousin loved it, gave it a 10/10 ✨In terms of timing, decoration, & taste this was fabulous! I definitely recommend, they did an amazing job 👏🏻",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "I searched for top rated places for Tres leches cake, & this pastelería popped up on my recommendations. I was concerned for the timing, given that the birthday was 4 days away, BUT they without issue affirmed to me that they could have it ready. Truly best last minute decision made 👌🏻I’m very impressed with how it all came out. My cousin loved it, gave it a 10/10 ✨In terms of timing, decoration, & taste this was fabulous! I definitely recommend, they did an amazing job 👏🏻",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "Daniela Alvarez",
+     "uri": "https://www.google.com/maps/contrib/106918741065838117660/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a/ACg8ocKpoStUwRvQn21AcVuUcyTWe7VAUAYe1P4MMzu8qw43bpfXBvw=s128-c0x00000000-cc-rp-mo"
+    },
+    "publishTime": "2026-06-12T23:28:38.520622129Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT2paZmVWbFhNVmxHZFVzMk5WQXdka04zZUY5TFVsRRAB&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2paZmVWbFhNVmxHZFVzMk5WQXdka04zZUY5TFVsRRAB!2m1!1s0x864e9af486b17d35:0x13d67762cefd0f70"
+   },
+   {
+    "name": "places/ChIJNX2xhvSaToYRcA_9zmJ31hM/reviews/Ci9DQUlRQUNvZENodHljRjlvT2xwaVNrODFRbW94T1hoUlJuVk5OV2h0UVZWVlZIYxAB",
+    "relativePublishTimeDescription": "4 months ago",
+    "rating": 5,
+    "text": {
+     "text": "Amazing local pastry/ cake shop!\nTons of amazing selections to pick from, as well as custom cake orders!\nWhen I went the other morning, the gentleman at the front was super helpful and patient, as I was so indecisive about which one to go with!\nThe cakes are ADORBS and the flavor is amazing! I ended up getting the 8” strawberry tres leches triple-layer cake (not custom ordered) for my partners bday, and omg it was so decadent, very moist and flavorful, and the icing isn’t overly sweet either! They have pre-made cakes for birthdays, special occasions, etc.\nNeedless to say I’m coming back to grab some cake pops and cookies later. ☺️💖",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "Amazing local pastry/ cake shop!\nTons of amazing selections to pick from, as well as custom cake orders!\nWhen I went the other morning, the gentleman at the front was super helpful and patient, as I was so indecisive about which one to go with!\nThe cakes are ADORBS and the flavor is amazing! I ended up getting the 8” strawberry tres leches triple-layer cake (not custom ordered) for my partners bday, and omg it was so decadent, very moist and flavorful, and the icing isn’t overly sweet either! They have pre-made cakes for birthdays, special occasions, etc.\nNeedless to say I’m coming back to grab some cake pops and cookies later. ☺️💖",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "Rose Reyes",
+     "uri": "https://www.google.com/maps/contrib/112096673410876803424/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjXw5nUpez6lcEmobz3oDnXwolaSr3atK3h0XzKL4xoZemmdsqc=s128-c0x00000000-cc-rp-mo-ba3"
+    },
+    "publishTime": "2026-08-24T02:42:25.562963555Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT2xwaVNrODFRbW94T1hoUlJuVk5OV2h0UVZWVlZIYxAB&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xwaVNrODFRbW94T1hoUlJuVk5OV2h0UVZWVlZIYxAB!2m1!1s0x864e9af486b17d35:0x13d67762cefd0f70"
+   },
+   {
+    "name": "places/ChIJNX2xhvSaToYRcA_9zmJ31hM/reviews/Ci9DQUlRQUNvZENodHljRjlvT21kT2JYSlhTRTR6ZGtwQ2IyeEtXR296VkY5ak5rRRAB",
+    "relativePublishTimeDescription": "4 months ago",
+    "rating": 5,
+    "text": {
+     "text": "We came to spend my son birthday weekend in Dallas and didn’t have a chance to order a custom cake for him on time, thankfully la Roca bakery was able to get my order in same day within a few hours.\nThe cake was freshly made and was exactly like the inspo picture muchisimas gracias la roca bakery i highly recommend 💖💖",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "We came to spend my son birthday weekend in Dallas and didn’t have a chance to order a custom cake for him on time, thankfully la Roca bakery was able to get my order in same day within a few hours.\nThe cake was freshly made and was exactly like the inspo picture muchisimas gracias la roca bakery i highly recommend 💖💖",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "Genny Mariah",
+     "uri": "https://www.google.com/maps/contrib/107644589119339841058/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjW1oYXz0jiKiMgRkDU7lpUmRtDXgyIJgJYsnJDuUt6n5F5WuA2d=s128-c0x00000000-cc-rp-mo-ba2"
+    },
+    "publishTime": "2026-08-10T01:02:36.445604658Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT21kT2JYSlhTRTR6ZGtwQ2IyeEtXR296VkY5ak5rRRAB&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21kT2JYSlhTRTR6ZGtwQ2IyeEtXR296VkY5ak5rRRAB!2m1!1s0x864e9af486b17d35:0x13d67762cefd0f70"
+   },
+   {
+    "name": "places/ChIJNX2xhvSaToYRcA_9zmJ31hM/reviews/Ci9DQUlRQUNvZENodHljRjlvT2xJemEycElVa0puVGtKblF6QkNOamx3Tm01eVpuYxAB",
+    "relativePublishTimeDescription": "8 months ago",
+    "rating": 5,
+    "text": {
+     "text": "Went in for a custom cake that was a variation of a cake that they had done before. The pricing was very reasonable and the staff very friendly. The cake came out incredible and is probably the best tres leches cake I’ve ever tasted. We went with the strawberry tres leches flavor and it was prefect.",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "Went in for a custom cake that was a variation of a cake that they had done before. The pricing was very reasonable and the staff very friendly. The cake came out incredible and is probably the best tres leches cake I’ve ever tasted. We went with the strawberry tres leches flavor and it was prefect.",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "Ruben",
+     "uri": "https://www.google.com/maps/contrib/108270555520885387258/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjWxFVF1ghN_kIuhCzmufaBhuigtYFivXPb8WxqjBSj_1D3FN84y=s128-c0x00000000-cc-rp-mo"
+    },
+    "publishTime": "2026-04-22T23:36:00.181631686Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT2xJemEycElVa0puVGtKblF6QkNOamx3Tm01eVpuYxAB&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xJemEycElVa0puVGtKblF6QkNOamx3Tm01eVpuYxAB!2m1!1s0x864e9af486b17d35:0x13d67762cefd0f70"
+   },
+   {
+    "name": "places/ChIJNX2xhvSaToYRcA_9zmJ31hM/reviews/Ci9DQUlRQUNvZENodHljRjlvT21NM2IzVlFjbmxPY20weWFteDZlR1pKTWpoWWVYYxAB",
+    "relativePublishTimeDescription": "10 months ago",
+    "rating": 5,
+    "text": {
+     "text": "\"I had an amazing experience with this bakery! They created the exact cake that I asked them to make for my fiancé birthday it tasted absolutely delicious and It looked  awesome. I LOVED IT❤️ You can tell they put so much love and craftsmanship into their work. The flavor was perfect, moist, and flavorful all my friends and family loved it. Highly recommend this bakery for any special occasion or just a sweet treat. I'll definitely be coming back for more!\" Thank You Again",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "\"I had an amazing experience with this bakery! They created the exact cake that I asked them to make for my fiancé birthday it tasted absolutely delicious and It looked  awesome. I LOVED IT❤️ You can tell they put so much love and craftsmanship into their work. The flavor was perfect, moist, and flavorful all my friends and family loved it. Highly recommend this bakery for any special occasion or just a sweet treat. I'll definitely be coming back for more!\" Thank You Again",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "Elizabeth Aviles",
+     "uri": "https://www.google.com/maps/contrib/117564316020788165685/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjUHufJEpR5J-XSQm0AOmgRicltAU0CLuA96dMRcBQn-9nuwCzeuMg=s128-c0x00000000-cc-rp-mo"
+    },
+    "publishTime": "2026-03-06T10:27:03.540492456Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT21NM2IzVlFjbmxPY20weWFteDZlR1pKTWpoWWVYYxAB&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21NM2IzVlFjbmxPY20weWFteDZlR1pKTWpoWWVYYxAB!2m1!1s0x864e9af486b17d35:0x13d67762cefd0f70"
+   }
+  ],
+  "paymentOptions": {
+   "acceptsCreditCards": true,
+   "acceptsDebitCards": true,
+   "acceptsCashOnly": false,
+   "acceptsNfc": true
+  },
+  "parkingOptions": {
+   "freeParkingLot": true,
+   "paidParkingLot": false,
+   "freeStreetParking": true,
+   "paidStreetParking": false,
+   "freeGarageParking": false,
+   "paidGarageParking": false
+  },
+  "accessibilityOptions": {
+   "wheelchairAccessibleParking": true,
+   "wheelchairAccessibleEntrance": true,
+   "wheelchairAccessibleRestroom": false,
+   "wheelchairAccessibleSeating": true
+  }
+ },
+ "details_fetched_at": "2027-01-01T17:17:33-07:00"
+}

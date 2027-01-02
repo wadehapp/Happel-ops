@@ -2,7 +2,7 @@
 """Nightly Command Center data export for offsite backup.
 
 Pulls every table the bot API key can read (leads, outreach events, CRM CSV export,
-finance-sync snapshot) into operations/cc-export/ with a manifest of row
+finance-sync snapshot, agreements and demo view counts) into operations/cc-export/ with a manifest of row
 counts and sha256s. backup_workspace.sh runs it, commits it, and pushes it to GitHub.
 
   export_command_center.py [--dry-run] [--out DIR]
@@ -21,6 +21,7 @@ SOURCES = {  # file -> (path, kind, row key)
     "outreach_events.json": ("/api/v1/outreach-events", "json", "events"),
     "leads_export.csv": ("/api/v1/export-csv", "csv", None),
     "finance_sync.json": ("/api/bot/finance-sync", "json", None),
+    "backup_export.json": ("/api/bot/backup-export", "json", ("agreements", "views")),
 }
 
 
@@ -43,14 +44,16 @@ def fetch(path: str) -> bytes:
     raise RuntimeError(err)
 
 
-def count(body: bytes, kind: str, key: str | None) -> int:
+def count(body: bytes, kind: str, key) -> int:
     if kind == "csv":
         return sum(1 for _ in csv.DictReader(io.StringIO(body.decode("utf-8"))))
     data = json.loads(body)
     if key:
-        if not isinstance(data.get(key), list):
-            raise RuntimeError(f"missing list {key}")
-        return len(data[key])
+        keys = key if isinstance(key, tuple) else (key,)
+        for k in keys:
+            if not isinstance(data.get(k), list):
+                raise RuntimeError(f"missing list {k}")
+        return sum(len(data[k]) for k in keys)
     return 1
 
 

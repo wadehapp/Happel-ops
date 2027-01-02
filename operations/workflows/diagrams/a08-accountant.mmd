@@ -1,0 +1,15 @@
+flowchart TB
+  A["<b>Trigger: Stripe payment or finance activity</b><br/>Payment Links, invoices, webhooks,<br/>and reconciliation"]:::trigger
+  B["<b>Reconcile the live ledgers</b><br/>Revenue and expenses in<br/>/workspace/operations/finance/"]:::step
+  C["<b>Apply accounting rules</b><br/>Keep 50% deposits unearned until delivery<br/>Keep MRR at zero until subscription activation"]:::step
+  D2["<b>Calculate profit</b><br/>First $75.76 of profit repays startup costs<br/>Maintain SDE accounting"]:::step
+  E["<b>Update Command Center</b><br/>Keep finance data and funds graphs accurate"]:::hand
+  F["<b>Ask Wade before external money actions</b><br/>No external messages, refunds, or payouts<br/>without Wade's explicit approval"]:::wade
+  A --> B --> C --> D2 --> E
+  B -->|Refund or payout needed| F
+
+  classDef trigger fill:#0A101C,stroke:#0A101C,color:#FFFFFF,font-weight:400
+  classDef step fill:#F3F6FC,stroke:#1B4FBF,color:#0A101C,stroke-width:1.5px
+  classDef hand fill:#E8F5EE,stroke:#247A4D,color:#0A101C,stroke-width:1.5px
+  classDef wade fill:#FFF4DC,stroke:#A86B00,color:#0A101C,stroke-width:1.5px
+  classDef fail fill:#FDEEEC,stroke:#B5473A,color:#0A101C,stroke-width:1.5px

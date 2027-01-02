@@ -1,0 +1,389 @@
+{
+ "slug": "gbg-auto-repair",
+ "query": "GBG Auto Repair & Inspection 110 N Peak St Dallas TX 75226",
+ "search_status": 200,
+ "search": {
+  "places": [
+   {
+    "id": "ChIJ-dkWwLiYToYRy4YeoSKWa7U",
+    "formattedAddress": "110 N Peak St, Dallas, TX 75226, USA",
+    "displayName": {
+     "text": "GBG Auto Repair & Inspection",
+     "languageCode": "en"
+    }
+   }
+  ]
+ },
+ "search_fetched_at": "2027-01-01T17:17:31-07:00",
+ "details_status": 200,
+ "details": {
+  "id": "ChIJ-dkWwLiYToYRy4YeoSKWa7U",
+  "nationalPhoneNumber": "(214) 370-0375",
+  "formattedAddress": "110 N Peak St, Dallas, TX 75226, USA",
+  "rating": 4.6,
+  "googleMapsUri": "https://maps.google.com/?cid=13072707418849183435&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+  "regularOpeningHours": {
+   "openNow": false,
+   "periods": [
+    {
+     "open": {
+      "day": 1,
+      "hour": 8,
+      "minute": 30
+     },
+     "close": {
+      "day": 1,
+      "hour": 18,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 8,
+      "minute": 30
+     },
+     "close": {
+      "day": 2,
+      "hour": 18,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 8,
+      "minute": 30
+     },
+     "close": {
+      "day": 3,
+      "hour": 18,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 8,
+      "minute": 30
+     },
+     "close": {
+      "day": 4,
+      "hour": 18,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 8,
+      "minute": 30
+     },
+     "close": {
+      "day": 5,
+      "hour": 18,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 8,
+      "minute": 30
+     },
+     "close": {
+      "day": 6,
+      "hour": 17,
+      "minute": 30
+     }
+    }
+   ],
+   "weekdayDescriptions": [
+    "Monday: 8:30 AM – 6:00 PM",
+    "Tuesday: 8:30 AM – 6:00 PM",
+    "Wednesday: 8:30 AM – 6:00 PM",
+    "Thursday: 8:30 AM – 6:00 PM",
+    "Friday: 8:30 AM – 6:00 PM",
+    "Saturday: 8:30 AM – 5:30 PM",
+    "Sunday: Closed"
+   ],
+   "nextOpenTime": "2027-01-02T14:30:00Z"
+  },
+  "businessStatus": "OPERATIONAL",
+  "userRatingCount": 376,
+  "displayName": {
+   "text": "GBG Auto Repair & Inspection",
+   "languageCode": "en"
+  },
+  "primaryTypeDisplayName": {
+   "text": "Car repair and maintenance service",
+   "languageCode": "en-US"
+  },
+  "currentOpeningHours": {
+   "openNow": false,
+   "periods": [
+    {
+     "open": {
+      "day": 1,
+      "hour": 8,
+      "minute": 30,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 4
+      }
+     },
+     "close": {
+      "day": 1,
+      "hour": 18,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 4
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 8,
+      "minute": 30,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 5
+      }
+     },
+     "close": {
+      "day": 2,
+      "hour": 18,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 5
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 8,
+      "minute": 30,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 6
+      }
+     },
+     "close": {
+      "day": 3,
+      "hour": 18,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 6
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 8,
+      "minute": 30,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 7
+      }
+     },
+     "close": {
+      "day": 4,
+      "hour": 18,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 7
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 8,
+      "minute": 30,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 1
+      }
+     },
+     "close": {
+      "day": 5,
+      "hour": 18,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 1
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 8,
+      "minute": 30,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 2
+      }
+     },
+     "close": {
+      "day": 6,
+      "hour": 17,
+      "minute": 30,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 2
+      }
+     }
+    }
+   ],
+   "weekdayDescriptions": [
+    "Monday: 8:30 AM – 6:00 PM",
+    "Tuesday: 8:30 AM – 6:00 PM",
+    "Wednesday: 8:30 AM – 6:00 PM",
+    "Thursday: 8:30 AM – 6:00 PM",
+    "Friday: 8:30 AM – 6:00 PM",
+    "Saturday: 8:30 AM – 5:30 PM",
+    "Sunday: Closed"
+   ],
+   "nextOpenTime": "2027-01-02T14:30:00Z"
+  },
+  "reviews": [
+   {
+    "name": "places/ChIJ-dkWwLiYToYRy4YeoSKWa7U/reviews/Ci9DQUlRQUNvZENodHljRjlvT25Cck0zY3dTM1F0YTE4MVgwVlVaRlJCYlROUU5tYxAB",
+    "relativePublishTimeDescription": "2 months ago",
+    "rating": 5,
+    "text": {
+     "text": "I live nearby and went in for a quick inspection on a Friday around 2p. I parked and was quickly greeted by a young man, I believe his name was Isaac (sorry, I grabbed some bomb chicken wings right after and forgot the kid’s name). He was friendly and approachable.\n\nHe took my keys and directed me to a waiting area indoors, then he pulled my car into the bay. I gave him my insurance info and he and another cat named Mo started working on the inspection. I sat down, opened a game on my phone, matched with an opp, started playing, then Mo stepped into the waiting area and told me he was done.\n\nI followed him out, paid, shook hands and left (that’s when I went and got that chicken). I was on-site for less than 15 minutes. Fastest inspection I’ve ever witnessed. Big thanks to the fellas at the shop.",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "I live nearby and went in for a quick inspection on a Friday around 2p. I parked and was quickly greeted by a young man, I believe his name was Isaac (sorry, I grabbed some bomb chicken wings right after and forgot the kid’s name). He was friendly and approachable.\n\nHe took my keys and directed me to a waiting area indoors, then he pulled my car into the bay. I gave him my insurance info and he and another cat named Mo started working on the inspection. I sat down, opened a game on my phone, matched with an opp, started playing, then Mo stepped into the waiting area and told me he was done.\n\nI followed him out, paid, shook hands and left (that’s when I went and got that chicken). I was on-site for less than 15 minutes. Fastest inspection I’ve ever witnessed. Big thanks to the fellas at the shop.",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "Peter K Hull",
+     "uri": "https://www.google.com/maps/contrib/102528116507200727312/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjV6CpZFgPzp8vMRf9mLefqeHmEjRMwuIKgKAyx0OhMJRiYFSFHO=s128-c0x00000000-cc-rp-mo"
+    },
+    "publishTime": "2026-10-09T20:17:26.903774528Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT25Cck0zY3dTM1F0YTE4MVgwVlVaRlJCYlROUU5tYxAB&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25Cck0zY3dTM1F0YTE4MVgwVlVaRlJCYlROUU5tYxAB!2m1!1s0x864e98b8c016d9f9:0xb56b9622a11e86cb"
+   },
+   {
+    "name": "places/ChIJ-dkWwLiYToYRy4YeoSKWa7U/reviews/Ci9DQUlRQUNvZENodHljRjlvT2xaWlpVaEVVbDlZVVU5Zk4yTmFSRGxIU1hseVExRRAB",
+    "relativePublishTimeDescription": "3 months ago",
+    "rating": 5,
+    "text": {
+     "text": "Had a great experience here. My Civic's problems were quickly assessed and repaired same day, and the total actually ended up a little less than the original estimate. A nice surprise and pretty rare outcome in the world of car repairs. This was a week ago, and my car is running great since then.  While I was at shop, I noticed several other customers seemed to be returning ones, whose trust the mechanics had earned- a good sign! I'm grateful to have a new mechanic I can feel confident in.",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "Had a great experience here. My Civic's problems were quickly assessed and repaired same day, and the total actually ended up a little less than the original estimate. A nice surprise and pretty rare outcome in the world of car repairs. This was a week ago, and my car is running great since then.  While I was at shop, I noticed several other customers seemed to be returning ones, whose trust the mechanics had earned- a good sign! I'm grateful to have a new mechanic I can feel confident in.",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "Dezra L",
+     "uri": "https://www.google.com/maps/contrib/104937399499324513395/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjW6NvCzYvoEgHDeHtPCcmiM7xcTLfqrjbSV9OkDB6IrDHXfViJ_aw=s128-c0x00000000-cc-rp-mo"
+    },
+    "publishTime": "2026-10-03T22:37:11.369159008Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT2xaWlpVaEVVbDlZVVU5Zk4yTmFSRGxIU1hseVExRRAB&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xaWlpVaEVVbDlZVVU5Zk4yTmFSRGxIU1hseVExRRAB!2m1!1s0x864e98b8c016d9f9:0xb56b9622a11e86cb"
+   },
+   {
+    "name": "places/ChIJ-dkWwLiYToYRy4YeoSKWa7U/reviews/Ci9DQUlRQUNvZENodHljRjlvT2xkUFdtOWFWbkUyUm10SUxVbFdkSFoxVjFSZmJXYxAB",
+    "relativePublishTimeDescription": "a month ago",
+    "rating": 1,
+    "text": {
+     "text": "Manager was rude and unprofessional. I asked the get my car inspected, he was rude ,instead of asking me politely to pull my car into the Garage .He did not apologize,nor did he try to correct himself. I left,and choose not to do business with them, for they did not deserve it. I suggest that you do the same.Good reviews can be manipulated by the employees.",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "Manager was rude and unprofessional. I asked the get my car inspected, he was rude ,instead of asking me politely to pull my car into the Garage .He did not apologize,nor did he try to correct himself. I left,and choose not to do business with them, for they did not deserve it. I suggest that you do the same.Good reviews can be manipulated by the employees.",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "Lesha Leggins",
+     "uri": "https://www.google.com/maps/contrib/109587602777069569131/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a/ACg8ocIHLRMrevXMJ7MfmcbZRUUyS6u9S3LAhMx0UPCVwUXpH5aEyA=s128-c0x00000000-cc-rp-mo-ba4"
+    },
+    "publishTime": "2026-11-26T03:25:16.864952083Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT2xkUFdtOWFWbkUyUm10SUxVbFdkSFoxVjFSZmJXYxAB&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xkUFdtOWFWbkUyUm10SUxVbFdkSFoxVjFSZmJXYxAB!2m1!1s0x864e98b8c016d9f9:0xb56b9622a11e86cb"
+   },
+   {
+    "name": "places/ChIJ-dkWwLiYToYRy4YeoSKWa7U/reviews/Ci9DQUlRQUNvZENodHljRjlvT205UVkyaDVXRFpzUnpBNWFrNUlMV3hxY2tGV05YYxAB",
+    "relativePublishTimeDescription": "5 months ago",
+    "rating": 5,
+    "text": {
+     "text": "Five stars for GBG Auto Repair and State Inspection! I needed an oil change for my scooter and was impressed by how helpful and welcoming the entire team was. If you’re looking for a reliable shop with a friendly atmosphere, this is it. I’ll definitely be back!\n\nGreetings Amparo Dominguez",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "Five stars for GBG Auto Repair and State Inspection! I needed an oil change for my scooter and was impressed by how helpful and welcoming the entire team was. If you’re looking for a reliable shop with a friendly atmosphere, this is it. I’ll definitely be back!\n\nGreetings Amparo Dominguez",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "Amparo Dominguez Rogerio",
+     "uri": "https://www.google.com/maps/contrib/104417451131593202823/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a/ACg8ocI9IS3wEfMVVTYVPZgASLJ6FF5VglMvaizjzB0-ja5alnSS5Q=s128-c0x00000000-cc-rp-mo"
+    },
+    "publishTime": "2026-07-26T12:49:22.291476909Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT205UVkyaDVXRFpzUnpBNWFrNUlMV3hxY2tGV05YYxAB&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT205UVkyaDVXRFpzUnpBNWFrNUlMV3hxY2tGV05YYxAB!2m1!1s0x864e98b8c016d9f9:0xb56b9622a11e86cb"
+   },
+   {
+    "name": "places/ChIJ-dkWwLiYToYRy4YeoSKWa7U/reviews/ChZDSUhNMG9nS0VJQ0FnSURvcFBQTmN3EAE",
+    "relativePublishTimeDescription": "3 years ago",
+    "rating": 5,
+    "text": {
+     "text": "I went to this place for my vehicle inspection based on the great reviews.  The neighborhood was a bit sketchy but like all of the reviews say....  These guys are quick, friendly and polite.  It is worth the drive to deal with great folks like these.  I also went here for a battery change on my hybrid car.  They had the best price and they were quick, courteous and efficient.",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "I went to this place for my vehicle inspection based on the great reviews.  The neighborhood was a bit sketchy but like all of the reviews say....  These guys are quick, friendly and polite.  It is worth the drive to deal with great folks like these.  I also went here for a battery change on my hybrid car.  They had the best price and they were quick, courteous and efficient.",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "M",
+     "uri": "https://www.google.com/maps/contrib/115522714088577421605/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a/ACg8ocKSUYsaqBnvjpGZw05N_5nUV7lfllNOS5Cw9wi5WpSlOlWEEQ=s128-c0x00000000-cc-rp-mo-ba6"
+    },
+    "publishTime": "2023-02-13T17:31:04.237158Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=ChZDSUhNMG9nS0VJQ0FnSURvcFBQTmN3EAE&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSURvcFBQTmN3EAE!2m1!1s0x864e98b8c016d9f9:0xb56b9622a11e86cb"
+   }
+  ],
+  "paymentOptions": {
+   "acceptsCreditCards": true,
+   "acceptsDebitCards": true,
+   "acceptsCashOnly": false,
+   "acceptsNfc": true
+  },
+  "accessibilityOptions": {
+   "wheelchairAccessibleParking": true,
+   "wheelchairAccessibleEntrance": true,
+   "wheelchairAccessibleRestroom": true
+  }
+ },
+ "details_fetched_at": "2027-01-01T17:17:31-07:00"
+}

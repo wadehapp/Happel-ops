@@ -1,0 +1,460 @@
+{
+ "slug": "saquic-taco",
+ "query": "Saquic Taco 4817 Ross Ave Dallas TX 75204",
+ "search_status": 200,
+ "search": {
+  "places": [
+   {
+    "id": "ChIJ2xjlCACfToYRQqXJmE_J9cY",
+    "formattedAddress": "4817 Ross Ave, Dallas, TX 75204, USA",
+    "displayName": {
+     "text": "Saquic Taco",
+     "languageCode": "en"
+    }
+   }
+  ]
+ },
+ "search_fetched_at": "2027-01-01T17:17:32-07:00",
+ "details_status": 200,
+ "details": {
+  "id": "ChIJ2xjlCACfToYRQqXJmE_J9cY",
+  "nationalPhoneNumber": "(469) 994-4962",
+  "formattedAddress": "4817 Ross Ave, Dallas, TX 75204, USA",
+  "rating": 4.3,
+  "googleMapsUri": "https://maps.google.com/?cid=14336586332506793282&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+  "websiteUri": "https://saquic-taco.square.site/?location=L76XDMXRJ7MQG#15",
+  "regularOpeningHours": {
+   "openNow": true,
+   "periods": [
+    {
+     "open": {
+      "day": 0,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 1,
+      "hour": 4,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 1,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 4,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 4,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 4,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 4,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 4,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 0,
+      "hour": 4,
+      "minute": 0
+     }
+    }
+   ],
+   "weekdayDescriptions": [
+    "Monday: 11:00 AM – 4:00 AM",
+    "Tuesday: 11:00 AM – 4:00 AM",
+    "Wednesday: 11:00 AM – 4:00 AM",
+    "Thursday: 11:00 AM – 4:00 AM",
+    "Friday: 11:00 AM – 4:00 AM",
+    "Saturday: 11:00 AM – 4:00 AM",
+    "Sunday: 11:00 AM – 4:00 AM"
+   ],
+   "nextCloseTime": "2027-01-02T10:00:00Z"
+  },
+  "businessStatus": "OPERATIONAL",
+  "userRatingCount": 322,
+  "displayName": {
+   "text": "Saquic Taco",
+   "languageCode": "en"
+  },
+  "primaryTypeDisplayName": {
+   "text": "Taco Restaurant",
+   "languageCode": "en-US"
+  },
+  "takeout": true,
+  "delivery": true,
+  "dineIn": true,
+  "reservable": true,
+  "servesBreakfast": true,
+  "servesLunch": true,
+  "servesDinner": true,
+  "currentOpeningHours": {
+   "openNow": true,
+   "periods": [
+    {
+     "open": {
+      "day": 0,
+      "hour": 11,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 3
+      }
+     },
+     "close": {
+      "day": 1,
+      "hour": 4,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 4
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 1,
+      "hour": 11,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 4
+      }
+     },
+     "close": {
+      "day": 2,
+      "hour": 4,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 5
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 11,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 5
+      }
+     },
+     "close": {
+      "day": 3,
+      "hour": 4,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 6
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 11,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 6
+      }
+     },
+     "close": {
+      "day": 4,
+      "hour": 4,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 7
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 11,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 7
+      }
+     },
+     "close": {
+      "day": 4,
+      "hour": 23,
+      "minute": 59,
+      "truncated": true,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 7
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 0,
+      "minute": 0,
+      "truncated": true,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 1
+      }
+     },
+     "close": {
+      "day": 5,
+      "hour": 4,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 1
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 11,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 1
+      }
+     },
+     "close": {
+      "day": 6,
+      "hour": 4,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 2
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 11,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 2
+      }
+     },
+     "close": {
+      "day": 0,
+      "hour": 4,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 3
+      }
+     }
+    }
+   ],
+   "weekdayDescriptions": [
+    "Monday: 11:00 AM – 4:00 AM",
+    "Tuesday: 11:00 AM – 4:00 AM",
+    "Wednesday: 11:00 AM – 4:00 AM",
+    "Thursday: 11:00 AM – 4:00 AM",
+    "Friday: 11:00 AM – 4:00 AM",
+    "Saturday: 11:00 AM – 4:00 AM",
+    "Sunday: 11:00 AM – 4:00 AM"
+   ],
+   "nextCloseTime": "2027-01-02T10:00:00Z"
+  },
+  "reviews": [
+   {
+    "name": "places/ChIJ2xjlCACfToYRQqXJmE_J9cY/reviews/Ci9DQUlRQUNvZENodHljRjlvT21scE5GWTFabUpaWkc4MWFYVjJSV1p0YmxNNGRWRRAB",
+    "relativePublishTimeDescription": "6 months ago",
+    "rating": 1,
+    "text": {
+     "text": "I genuinely don’t know where to begin, but I’ll start by saying this: my fiancé and I have eaten at a lot of places, and Saquic Taco has managed to claim the title of absolute worst, and that is not an exaggeration. We’re pretty open-minded when it comes to food and generally have a good experience wherever we go and we very rarely leave negative reviews. But this place was so bad, we felt the need to warn others.\n\nWe ordered a street taco platter to-go. The moment we opened the bag, we were hit with an odor that can only be described as dirty socks mixed with food that had been left out for far too long. It was an immediate and unmistakable smell, which was a red flag we unfortunately ignored because we’d already spent $30 and were hoping for the best.\n\nWe each took a single bite and called it. The al pastor was so salty and overcooked it was nearly inedible. The chicken tacos were bone dry and completely flavorless, like chewing on cardboard. The side of rice was so bland it felt like eating a wet towel. After one bite each, we made the unanimous decision to throw the entire platter in the trash, making sure to double-bag it so the smell wouldn’t escape.\n\n$30 for a bag of garbage we had to seal shut.\n\nAnd before anyone looks at their glowing 5-star reviews and thinks otherwise: do your research! The owner/staff have been known to offer customers a free taco in exchange for a 5-star review. Take those ratings with a massive grain of salt (unlike the al pastor, which had enough for all of us).\n\nTo top it all off, their responses to honest, critical reviews are shockingly rude and unprofessional. If you dare leave a real review, expect to be met with hostility rather than accountability. A business that can’t handle criticism and has to bribe for ratings says everything you need to know.",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "I genuinely don’t know where to begin, but I’ll start by saying this: my fiancé and I have eaten at a lot of places, and Saquic Taco has managed to claim the title of absolute worst, and that is not an exaggeration. We’re pretty open-minded when it comes to food and generally have a good experience wherever we go and we very rarely leave negative reviews. But this place was so bad, we felt the need to warn others.\n\nWe ordered a street taco platter to-go. The moment we opened the bag, we were hit with an odor that can only be described as dirty socks mixed with food that had been left out for far too long. It was an immediate and unmistakable smell, which was a red flag we unfortunately ignored because we’d already spent $30 and were hoping for the best.\n\nWe each took a single bite and called it. The al pastor was so salty and overcooked it was nearly inedible. The chicken tacos were bone dry and completely flavorless, like chewing on cardboard. The side of rice was so bland it felt like eating a wet towel. After one bite each, we made the unanimous decision to throw the entire platter in the trash, making sure to double-bag it so the smell wouldn’t escape.\n\n$30 for a bag of garbage we had to seal shut.\n\nAnd before anyone looks at their glowing 5-star reviews and thinks otherwise: do your research! The owner/staff have been known to offer customers a free taco in exchange for a 5-star review. Take those ratings with a massive grain of salt (unlike the al pastor, which had enough for all of us).\n\nTo top it all off, their responses to honest, critical reviews are shockingly rude and unprofessional. If you dare leave a real review, expect to be met with hostility rather than accountability. A business that can’t handle criticism and has to bribe for ratings says everything you need to know.",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "Chau Tran",
+     "uri": "https://www.google.com/maps/contrib/100819880429367856730/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjVH0iL0-Qni9tGlqmV4SHAPYeEGDw3hCsIlXrkD0bhLW8VEh_Wm7g=s128-c0x00000000-cc-rp-mo"
+    },
+    "publishTime": "2026-07-02T07:03:08.559362483Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT21scE5GWTFabUpaWkc4MWFYVjJSV1p0YmxNNGRWRRAB&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21scE5GWTFabUpaWkc4MWFYVjJSV1p0YmxNNGRWRRAB!2m1!1s0x864e9f0008e518db:0xc6f5c94f98c9a542"
+   },
+   {
+    "name": "places/ChIJ2xjlCACfToYRQqXJmE_J9cY/reviews/Ci9DQUlRQUNvZENodHljRjlvT21neVQwOXRSbEF6UVhwV2FrWjJaa2R4VkRsRU5FRRAB",
+    "relativePublishTimeDescription": "7 months ago",
+    "rating": 5,
+    "text": {
+     "text": "Tried this taco spot for lunch the other day and came away pretty impressed. The tacos were packed with flavor, especially the carne asada which had a nice char and tasted fresh. Portions were fair for the price and everything came out pretty quick. The salsa bar had a good variety too, which was a nice bonus. Staff were friendly and checked on us a couple times without being overbearing. Place was clean and had a relaxed vibe. Not every item was perfect, but overall it was a really solid meal and I'd def come back when I'm in the area again.",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "Tried this taco spot for lunch the other day and came away pretty impressed. The tacos were packed with flavor, especially the carne asada which had a nice char and tasted fresh. Portions were fair for the price and everything came out pretty quick. The salsa bar had a good variety too, which was a nice bonus. Staff were friendly and checked on us a couple times without being overbearing. Place was clean and had a relaxed vibe. Not every item was perfect, but overall it was a really solid meal and I'd def come back when I'm in the area again.",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "James Applegate",
+     "uri": "https://www.google.com/maps/contrib/116989942305341610614/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a/ACg8ocJ35OjsO7M2nrw0iXCjI_M8KCS-J2ewLHDl61RXLd13pvs1rA=s128-c0x00000000-cc-rp-mo"
+    },
+    "publishTime": "2026-06-05T14:55:20.760702616Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT21neVQwOXRSbEF6UVhwV2FrWjJaa2R4VkRsRU5FRRAB&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21neVQwOXRSbEF6UVhwV2FrWjJaa2R4VkRsRU5FRRAB!2m1!1s0x864e9f0008e518db:0xc6f5c94f98c9a542"
+   },
+   {
+    "name": "places/ChIJ2xjlCACfToYRQqXJmE_J9cY/reviews/ChdDSUhNMG9nS0VJQ0FnSUR1NjVtTC1RRRAB",
+    "relativePublishTimeDescription": "4 years ago",
+    "rating": 2,
+    "text": {
+     "text": "I was excited to finally dine in on my day off. I ordered the super nacho and they read off there protein list and I was so excited they had pastor so I got that. I must say that was the worst pastor if ever tried and it looked old. Nothing super about it, the chips were stale and was wondering about my teeth. Long string onions, cheese and jalapenos. I got a few bites in and was worried about this meat quality. The cooks say how I reacted to my order cause they try ignoring the fact that my face said disappoint.\nI took another chance and placed me a double burger and I surprisingly I really enjoyed it but why I gave it a really low star I that it took them 10 minutes me my food from the window after it was cooked and I was the only customer dining in 🤔. That's one other reason why I knew they tried to avoid me. I would really advise you to keep your meats kept better and freshest. I ate all the burger but had plenty of nachos to take photos",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "I was excited to finally dine in on my day off. I ordered the super nacho and they read off there protein list and I was so excited they had pastor so I got that. I must say that was the worst pastor if ever tried and it looked old. Nothing super about it, the chips were stale and was wondering about my teeth. Long string onions, cheese and jalapenos. I got a few bites in and was worried about this meat quality. The cooks say how I reacted to my order cause they try ignoring the fact that my face said disappoint.\nI took another chance and placed me a double burger and I surprisingly I really enjoyed it but why I gave it a really low star I that it took them 10 minutes me my food from the window after it was cooked and I was the only customer dining in 🤔. That's one other reason why I knew they tried to avoid me. I would really advise you to keep your meats kept better and freshest. I ate all the burger but had plenty of nachos to take photos",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "PROVE ME WRONG",
+     "uri": "https://www.google.com/maps/contrib/107855487130640623443/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjVlgACBVvuqxgtW64R5ye4aSkLLLDo2yLuOnNmd7UUFeFScVHvi=s128-c0x00000000-cc-rp-mo-ba2"
+    },
+    "publishTime": "2022-08-30T01:45:46.183763Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=ChdDSUhNMG9nS0VJQ0FnSUR1NjVtTC1RRRAB&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUR1NjVtTC1RRRAB!2m1!1s0x864e9f0008e518db:0xc6f5c94f98c9a542"
+   },
+   {
+    "name": "places/ChIJ2xjlCACfToYRQqXJmE_J9cY/reviews/Ci9DQUlRQUNvZENodHljRjlvT2xobVVVaHVRWFY2ZVRocFNtRlpURjg0WkdKek5FRRAB",
+    "relativePublishTimeDescription": "6 months ago",
+    "rating": 5,
+    "text": {
+     "text": "Took a colleague here for a thank-you dinner after he helped me out of a work hole, and the venue made the gesture properly land. The atmosphere is grown-up and warm without being stuffy, the staff are professional and friendly, and the food is genuinely impressive. We worked through three courses each and a couple of glasses of wine. My colleague was visibly happy, which is what I'd been hoping for. The bill at the end was very fair for the quality of the whole experience. Adding it to my mental list for these kind of evenings. The kind of place that makes you look generous and thoughtful. Brilliant.",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "Took a colleague here for a thank-you dinner after he helped me out of a work hole, and the venue made the gesture properly land. The atmosphere is grown-up and warm without being stuffy, the staff are professional and friendly, and the food is genuinely impressive. We worked through three courses each and a couple of glasses of wine. My colleague was visibly happy, which is what I'd been hoping for. The bill at the end was very fair for the quality of the whole experience. Adding it to my mental list for these kind of evenings. The kind of place that makes you look generous and thoughtful. Brilliant.",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "Bardin Jorda",
+     "uri": "https://www.google.com/maps/contrib/115296587554529768762/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjVTDU_TMKvCzI3_g-Qkq4HiFlIspQQE3H4_YaJBjzqh1m13Y44=s128-c0x00000000-cc-rp-mo"
+    },
+    "publishTime": "2026-06-09T06:35:28.686343028Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT2xobVVVaHVRWFY2ZVRocFNtRlpURjg0WkdKek5FRRAB&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xobVVVaHVRWFY2ZVRocFNtRlpURjg0WkdKek5FRRAB!2m1!1s0x864e9f0008e518db:0xc6f5c94f98c9a542"
+   },
+   {
+    "name": "places/ChIJ2xjlCACfToYRQqXJmE_J9cY/reviews/ChdDSUhNMG9nS0VJQ0FnSURPOTlMeXdnRRAB",
+    "relativePublishTimeDescription": "4 years ago",
+    "rating": 5,
+    "text": {
+     "text": "Never judge a book by its cover!!!\nI went here not knowing what to expect, the place looked kind of run down and under construction on the inside, the outside didn’t look too welcoming with the bars on the windows.\n\nBut we came here for pizza! 🍕\nIt was on the pricey side, I mean, just to add sausage was like $3, I was like dang!!!\n\nMy personal small pepperoni and sausage pizza came out to be like $20, but my oh my!\nIt was 🤌🏽🍕!!’\n\nThe crust was strong enough to not fall apart when you picked the pizza up and the ingredients tasted FRESH! And the sauce was perfect! I love it when a pizza doesn’t fall apart the moment you pick it up! Definitely coming back, as soon as I get a raise at work! 😂",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "Never judge a book by its cover!!!\nI went here not knowing what to expect, the place looked kind of run down and under construction on the inside, the outside didn’t look too welcoming with the bars on the windows.\n\nBut we came here for pizza! 🍕\nIt was on the pricey side, I mean, just to add sausage was like $3, I was like dang!!!\n\nMy personal small pepperoni and sausage pizza came out to be like $20, but my oh my!\nIt was 🤌🏽🍕!!’\n\nThe crust was strong enough to not fall apart when you picked the pizza up and the ingredients tasted FRESH! And the sauce was perfect! I love it when a pizza doesn’t fall apart the moment you pick it up! Definitely coming back, as soon as I get a raise at work! 😂",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "Inabelwetrust",
+     "uri": "https://www.google.com/maps/contrib/109443801623839586738/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjWsbuNvKHmIcwnryggIByo7XStMuWVQMYOFrBYfFTjkquk8Z8w=s128-c0x00000000-cc-rp-mo-ba3"
+    },
+    "publishTime": "2022-07-16T18:45:58.067936Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=ChdDSUhNMG9nS0VJQ0FnSURPOTlMeXdnRRAB&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSURPOTlMeXdnRRAB!2m1!1s0x864e9f0008e518db:0xc6f5c94f98c9a542"
+   }
+  ],
+  "paymentOptions": {
+   "acceptsCreditCards": true,
+   "acceptsDebitCards": true,
+   "acceptsCashOnly": false,
+   "acceptsNfc": true
+  },
+  "parkingOptions": {
+   "freeParkingLot": true,
+   "freeStreetParking": true
+  },
+  "accessibilityOptions": {
+   "wheelchairAccessibleParking": true,
+   "wheelchairAccessibleEntrance": true,
+   "wheelchairAccessibleRestroom": true,
+   "wheelchairAccessibleSeating": true
+  }
+ },
+ "details_fetched_at": "2027-01-01T17:17:32-07:00"
+}

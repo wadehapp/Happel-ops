@@ -1,0 +1,132 @@
+CONTENT BUILD BRIEF: JMajor Cutz & Mobile Barber
+Live site: https://jmajor-cutz.apps.grok.bot
+
+Add the following sourced content to the existing page. Follow the order below exactly. Text inside double quotes marked as display text is exact; do not render the surrounding quotation marks unless the text itself is a quotation. If a fact or photo is unavailable, omit it and report the omission. Do not invent anything to fill space.
+
+PRESERVE
+- Keep all existing facts unless this brief explicitly replaces a repeated intro line. Keep the existing name, phone number, address, rating, review count, directions link, booking or ordering links, and footer.
+- Phone: (214) 756-0299. Rating line: "4.9 from 580 Google reviews".
+- Keep the existing analytics beacon and its behavior unchanged. Do not duplicate or remove it.
+- Keep every existing og: and twitter: meta tag exactly once, with its current value. Keep the existing title, meta description, canonical link and structured data unchanged.
+- Keep the existing color palette, typography and footer, except where this brief explicitly says otherwise.
+
+PAGE, TOP TO BOTTOM
+
+1. Existing header and hero
+Replace the hero image with booksy_11 (see PHOTOS). Show it as a full-width banner using object-fit: cover; object-position: center 50%.
+Above 420px: aspect-ratio 21 / 9, max-height 420px. At 420px and under: aspect-ratio 4 / 3, max-height 220px. Override the existing fixed hero height (.hero-photo) at every breakpoint with width: 100%; height: auto; object-fit: cover. Where the max-height applies, the result is a wider crop. Keep the barber chair visible. Update or remove any old picture sources, srcset and preload links for the previous hero so only the new hero is shown.
+Keep the existing name "JMajor Cutz & Mobile Barber", the existing Call button and the rating line "4.9 from 580 Google reviews". All three must be fully visible without scrolling at 1440x900 and at 390x844.
+
+2. Intro
+Keep the existing intro unchanged: "JMajor Cutz & Mobile Barber is a barbershop at 4100 Commerce St Unit 4 , Dallas, TX 75226 ."
+
+3. Gallery, heading "Photos"
+Keep the existing section id "photos" and navigation link.
+Final gallery: exactly 6 photos, in this order:
+  1. Keep existing /photos/cut-waves-1073.jpg (alt: "Waves haircut from JMajor Cutz"). Use its current filename if it has changed.
+  2. Photo ig_6: "Barber checking a fade haircut"
+  3. Keep existing /photos/cut-cape-1290.jpg (alt: "Fade haircut in a barber cape from JMajor Cutz"). Use its current filename if it has changed.
+  4. Keep existing /photos/cut-lineup-1290.jpg (alt: "Lineup and fade from JMajor Cutz"). Use its current filename if it has changed.
+  5. Keep existing /photos/cut-design-810.jpg (alt: "Haircut with a shaved design from JMajor Cutz"). Use its current filename if it has changed.
+  6. Keep existing /photos/cut-blonde-810.jpg (alt: "Fade and beard from JMajor Cutz"). Use its current filename if it has changed.
+Layout: 3 equal columns above 420px (2 full rows); 1 column at 420px and under.
+
+4. Section heading "Services"
+  - Display list item: "MAJOR HAIRCUT (Haircut Line Up Fade Razor): $55"
+  - Display list item: "MAJOR HAIRCUT/BEARD: $65"
+  - Display list item: "Kids Cut / Line Up / Taper W/Braids or Locs: $25 and up"
+  - Display as a quotation: "All the services that are not a full cut range between 25-50$ including kids haircut"
+
+5. Section heading "Amenities"
+  - Display list item: "Mobile service"
+  - Display list item: "Parking space"
+  - Display list item: "Credit cards accepted"
+  - Display list item: "Child-friendly"
+
+6. Section heading "About"
+  - Display text: "Licensed Professional"
+  - Display text: "PLEASE COME WITH HAIR WASHED AND DRY"
+  - Display text: "Please call or text when booking same day"
+
+7. Section heading "Reviews"
+  - Quote: "I had a great first experience, J major is a master at his craft, great conversation, positive energy I will definitely become a regular"
+    Attribution: "Benjamin, Google review, Oct 2025"
+
+8. Visit
+Keep all existing Visit content unchanged, including address, phone, directions, and any booking, ordering or delivery information.
+Add: <a href="mailto:jalenmajors@gmail.com">jalenmajors@gmail.com</a>
+No Facebook page for this business was found. Do not add a Facebook link.
+
+9. Existing footer, unchanged
+
+DO NOT ADD
+- Do not use Booksy reviews. Do not use booksy_5; it duplicates the current cut-cape tile. Do not use the Google review by Matthew. Hours sources conflict.
+- Do not add an hours section.
+
+PHOTOS TO SELF-HOST
+The local paths below are references on another computer. Cloud agents must download each photo from its public Download URL. Save every photo in the site and serve it from the site itself. Do not hotlink. Check each downloaded image visually against its caption and against the photos already on the page.
+  Photo booksy_11: caption and alt text: "Barber chair and mirrors inside JMajor Cutz"
+      Native size: 2340x1755
+      Photo page: https://booksy.com/en-us/650483_jmajorcutz_barber-shop_134786_dallas
+      Download URL: https://d2zdpiztbgorvt.cloudfront.net/region1/us/650483/biz_photo/ebda3188f6ef4badaeabb2010fc133-majors-cutz-biz-photo-59bce2a442aa405b82609bb3e1c4be-booksy.jpeg
+      Local reference copy (not accessible to cloud agents): /workspace/operations/orchestration/dallas-demos/photo-candidates/jmajor-cutz/booksy_11.jpg
+      Access: public direct download without login using a normal request.
+  Photo ig_6: caption and alt text: "Barber checking a fade haircut"
+      Native size: 1320x2347
+      Photo page: https://www.instagram.com/Jmajorcutz/
+      Download URL: https://scontent-den2-1.cdninstagram.com/v/t51.82787-15/828616049_18439433716135042_7400122881713302948_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=Mzk5Njg3MTgyMTA3MjI2MzQ3OTE4NDM5NDMzNzEwMTM1MDQy.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEzMjAuc2RyLnZpZGVvX3VzZXJfc2VsZWN0ZWRfdGh1bWJuYWlsLkMzLiFBYkNRcEFOV2ZvVyJ9&_nc_ohc=qVKTkoZoNl4Q7kNvwHvtJQ-&_nc_oc=Adr1YqBk5drnfN4IjuiYkVRJzSE8ZxSEyRyDsU_Dxw6t7_4lUR6XKF-qxVQzsAgosH97-fj1ukHti_EbRGZuLPmK&_nc_zt=23&_nc_ht=scontent-den2-1.cdninstagram.com&_nc_gid=lFwVlve1DLdtzHrYf5vG7A&_nc_ss=7b70f&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQZCqDyFKHK0qnATojNsq4XCwyEZtYavRidPt73-AqiKEQ&oe=6B3E0BBD
+      Local reference copy (not accessible to cloud agents): /workspace/operations/orchestration/dallas-demos/photo-candidates/jmajor-cutz/ig_6.jpg
+      Access: public direct download without login, but this is a SIGNED, EXPIRING CDN link. It expires at 2:39 AM MT on Jan 6, 2027. Download it promptly and self-host it. If it has expired, the public profile may provide a fresh link; do not sign in.
+If a listed photo cannot be downloaded, stop and report it rather than substituting another photo or leaving an incomplete row.
+
+SOURCE RECORD
+Create CONTENT_SOURCES.md in the root of the repository (or update it if it already exists, keeping its existing entries). Copy the entries below into it. These are build notes, not visible page text.
+--- BEGIN CONTENT_SOURCES.md ---
+# Content sources: JMajor Cutz & Mobile Barber
+
+- Existing page facts, including name, address, phone and rating: existing live site https://jmajor-cutz.apps.grok.bot.
+- Services: MAJOR HAIRCUT (Haircut Line Up Fade Razor): $55: https://booksy.com/en-us/650483_jmajorcutz_barber-shop_134786_dallas (Booksy profile).
+- Services: MAJOR HAIRCUT/BEARD: $65: https://booksy.com/en-us/650483_jmajorcutz_barber-shop_134786_dallas (Booksy profile).
+- Services: Kids Cut / Line Up / Taper W/Braids or Locs: $25 and up: https://booksy.com/en-us/650483_jmajorcutz_barber-shop_134786_dallas (Booksy profile) (+ Square: https://book.squareup.com/appointments/tso4dokgq41rm5/location/L9BPFGEK3DPY5 (Square booking page)). Booksy lists $25.00+; Square lists 25-50$.
+- Services: All the services that are not a full cut range between 25-50$ including kids haircut: https://booksy.com/en-us/650483_jmajorcutz_barber-shop_134786_dallas (Booksy profile)
+- Amenities: Mobile service: https://booksy.com/en-us/650483_jmajorcutz_barber-shop_134786_dallas (Booksy profile).
+- Amenities: Parking space: https://booksy.com/en-us/650483_jmajorcutz_barber-shop_134786_dallas (Booksy profile).
+- Amenities: Credit cards accepted: https://booksy.com/en-us/650483_jmajorcutz_barber-shop_134786_dallas (Booksy profile).
+- Amenities: Child-friendly: https://booksy.com/en-us/650483_jmajorcutz_barber-shop_134786_dallas (Booksy profile).
+- About: Licensed Professional: https://booksy.com/en-us/650483_jmajorcutz_barber-shop_134786_dallas (Booksy profile)
+- About: PLEASE COME WITH HAIR WASHED AND DRY: https://booksy.com/en-us/650483_jmajorcutz_barber-shop_134786_dallas (Booksy profile)
+- About: Please call or text when booking same day: https://booksy.com/en-us/650483_jmajorcutz_barber-shop_134786_dallas (Booksy profile)
+- Review: Benjamin, Google review, Oct 2025: "I had a great first experience, J major is a master at his craft, great conversation, positive energy I will definitely become a regular": Google Places API (New), place id ChIJQ--kVnaZToYRKYAngiwIv9w, https://maps.google.com/?cid=15906441396151091241&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA, fetched Jan 1, 2027; review https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21JMGFrZzBRMUZ5Y0V0SExURldUbVZpV1RSbFkyYxAB!2m1!1s0x864e997656a4ef43:0xdcbf082c82278029; published 2025-10-29T18:25:48.919759368Z
+- Visit email: jalenmajors@gmail.com: ARTEX Data leads.csv, owner_email; contact source https://book.squareup.com/appointments/tso4dokgq41rm5/location/L9BPFGEK3DPY5
+- Hero "Barber chair and mirrors inside JMajor Cutz": https://booksy.com/en-us/650483_jmajorcutz_barber-shop_134786_dallas; download https://d2zdpiztbgorvt.cloudfront.net/region1/us/650483/biz_photo/ebda3188f6ef4badaeabb2010fc133-majors-cutz-biz-photo-59bce2a442aa405b82609bb3e1c4be-booksy.jpeg
+- Gallery photo "Barber checking a fade haircut": https://www.instagram.com/Jmajorcutz/; download https://www.instagram.com/Jmajorcutz/
+- Gallery photo retained /photos/cut-waves-1073.jpg: Existing live site https://jmajor-cutz.apps.grok.bot/photos/cut-waves-1073.jpg
+- Gallery photo retained /photos/cut-cape-1290.jpg: Existing live site https://jmajor-cutz.apps.grok.bot/photos/cut-cape-1290.jpg
+- Gallery photo retained /photos/cut-lineup-1290.jpg: Existing live site https://jmajor-cutz.apps.grok.bot/photos/cut-lineup-1290.jpg
+- Gallery photo retained /photos/cut-design-810.jpg: Existing live site https://jmajor-cutz.apps.grok.bot/photos/cut-design-810.jpg
+- Gallery photo retained /photos/cut-blonde-810.jpg: Existing live site https://jmajor-cutz.apps.grok.bot/photos/cut-blonde-810.jpg
+--- END CONTENT_SOURCES.md ---
+
+REFERENCE: METADATA TO PRESERVE
+- <meta property="og:title" content="JMajor Cutz & Mobile Barber | Dallas">
+- <meta property="og:type" content="website">
+- <meta property="og:url" content="https://jmajor-cutz.apps.grok.bot/">
+- <meta property="og:description" content="JMajor Cutz & Mobile Barber is a barbershop at 4100 Commerce St Unit 4, Dallas, TX 75226. Call (214) 756-0299. Rated 4.9 from 580 Google reviews.">
+- <meta property="og:image" content="https://jmajor-cutz.apps.grok.bot/og.jpg">
+- <meta property="og:image:width" content="1200">
+- <meta property="og:image:height" content="630">
+- <meta name="twitter:card" content="summary_large_image">
+- <meta name="twitter:title" content="JMajor Cutz & Mobile Barber | Dallas">
+- <meta name="twitter:description" content="JMajor Cutz & Mobile Barber is a barbershop at 4100 Commerce St Unit 4, Dallas, TX 75226. Call (214) 756-0299. Rated 4.9 from 580 Google reviews.">
+- <meta name="twitter:image" content="https://jmajor-cutz.apps.grok.bot/og.jpg">
+- <meta name="description" content="JMajor Cutz & Mobile Barber is a barbershop at 4100 Commerce St Unit 4, Dallas, TX 75226. Call (214) 756-0299. Rated 4.9 from 580 Google reviews.">
+- <title>JMajor Cutz & Mobile Barber | Dallas</title>
+
+RULES AND CHECKS
+- No em dashes or en dashes anywhere in the page text.
+- No invented copy. Use only the text given here and existing text. Review quotes must be verbatim, with reviewer first name, "Google review" and date.
+- Use only the business's own photos. Never use Google Maps or Google Places photos.
+- Every link and button must have a tap target of at least 44px by 44px.
+- Gallery: 3 across above 420px, 1 column at 420px and under. The only exception is a 2-photo gallery, which is a deliberate 2-up above 420px. Remove conflicting responsive rules that create other column counts. Never leave an orphan tile in the last row.
+- No horizontal scrolling. Allow long email addresses to wrap within their link.
+- Check 1440x900 and 390x844: the business name, Call button and rating line "4.9 from 580 Google reviews" must be on the first screen without scrolling.

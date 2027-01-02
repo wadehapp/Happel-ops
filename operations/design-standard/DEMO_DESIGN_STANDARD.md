@@ -247,3 +247,13 @@ The live CSS has two breakpoints: 860px and 420px.
 - Do not add nested cards, pill-shaped uppercase labels, colored side borders on text, heavy shadows, filler statistic strips, decorative emojis, or generic marketing phrases.
 - Do not write about where information was found, such as "the kitchen list on the shop cover". State verified facts naturally.
 - Do not report a demo as verified without visually inspecting both desktop and mobile screenshots.
+
+## Page length (Wade, Jan 1, 2027)
+Wade: "the length of the websites are a little small. they can be a bit longer with more content if its available. if its not dont fake it"
+- Make pages a bit longer using real content only. Good additions when a real source exists: hours, menu or services with prices, verbatim review quotes with first name and source, a full six-photo gallery of the business's own photos, amenities the business itself states (parking, payment, delivery, booking), an about section in the business's own words, and a map.
+- No source, no section. Never invent copy, prices, hours, quotes or photos to fill space.
+- Record the source of every added fact in the build notes so Quality Control can check it.
+
+
+## Copy ownership (per Wade, Jan 1, 2027)
+Marketing Bot writes all website text from sourced facts only (no invented claims, no em or en dashes). Builder places it verbatim and never writes or rewrites copy. If copy breaks a layout, Builder sends it back to Marketing to shorten.

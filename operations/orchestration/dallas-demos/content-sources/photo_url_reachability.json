@@ -1,0 +1,726 @@
+[
+ {
+  "slug": "dallas-auto-body-repair",
+  "id": "717405623719758",
+  "caption": "Red Bronco with front-end damage",
+  "kind": "facebook",
+  "local": "/workspace/operations/orchestration/dallas-demos/photo-candidates/dallas-auto-body-repair/717405623719758.jpg",
+  "page": "https://www.facebook.com/photo/?fbid=717405623719758",
+  "url": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=717405623719758",
+  "native": "1440x1080",
+  "browser": {
+   "status": "200",
+   "content_type": "text/html;",
+   "size": null,
+   "format": null,
+   "final": "charset=\"utf-8\" https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=717405623719758"
+  },
+  "crawler": {
+   "status": "200",
+   "content_type": "image/jpeg",
+   "size": "1440x1080",
+   "format": "AVIF",
+   "final": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=717405623719758"
+  }
+ },
+ {
+  "slug": "dallas-auto-body-repair",
+  "id": "4928948597184784",
+  "caption": "White Lexus with rear collision damage",
+  "kind": "facebook",
+  "local": "/workspace/operations/orchestration/dallas-demos/photo-candidates/dallas-auto-body-repair/4928948597184784.jpg",
+  "page": "https://www.facebook.com/photo/?fbid=4928948597184784",
+  "url": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=4928948597184784",
+  "native": "1200x1200",
+  "browser": {
+   "status": "200",
+   "content_type": "text/html;",
+   "size": null,
+   "format": null,
+   "final": "charset=\"utf-8\" https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=4928948597184784"
+  },
+  "crawler": {
+   "status": "200",
+   "content_type": "image/jpeg",
+   "size": "1200x1200",
+   "format": "AVIF",
+   "final": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=4928948597184784"
+  }
+ },
+ {
+  "slug": "dallas-auto-body-repair",
+  "id": "5343392412407065",
+  "caption": "Teal BMW with the hood open",
+  "kind": "facebook",
+  "local": "/workspace/operations/orchestration/dallas-demos/photo-candidates/dallas-auto-body-repair/5343392412407065.jpg",
+  "page": "https://www.facebook.com/photo/?fbid=5343392412407065",
+  "url": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=5343392412407065",
+  "native": "960x960",
+  "browser": {
+   "status": "200",
+   "content_type": "text/html;",
+   "size": null,
+   "format": null,
+   "final": "charset=\"utf-8\" https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=5343392412407065"
+  },
+  "crawler": {
+   "status": "200",
+   "content_type": "image/jpeg",
+   "size": "960x960",
+   "format": "AVIF",
+   "final": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=5343392412407065"
+  }
+ },
+ {
+  "slug": "dallas-auto-body-repair",
+  "id": "613767200750268",
+  "caption": "White sedan on a flatbed tow truck",
+  "kind": "facebook",
+  "local": "/workspace/operations/orchestration/dallas-demos/photo-candidates/dallas-auto-body-repair/613767200750268.jpg",
+  "page": "https://www.facebook.com/photo/?fbid=613767200750268",
+  "url": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=613767200750268",
+  "native": "1440x1794",
+  "browser": {
+   "status": "200",
+   "content_type": "text/html;",
+   "size": null,
+   "format": null,
+   "final": "charset=\"utf-8\" https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=613767200750268"
+  },
+  "crawler": {
+   "status": "200",
+   "content_type": "image/jpeg",
+   "size": "1440x1794",
+   "format": "AVIF",
+   "final": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=613767200750268"
+  }
+ },
+ {
+  "slug": "dallas-auto-body-repair",
+  "id": "742333364560317",
+  "caption": "Car interior with white seats",
+  "kind": "facebook",
+  "local": "/workspace/operations/orchestration/dallas-demos/photo-candidates/dallas-auto-body-repair/742333364560317.jpg",
+  "page": "https://www.facebook.com/photo/?fbid=742333364560317",
+  "url": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=742333364560317",
+  "native": "1440x1086",
+  "browser": {
+   "status": "200",
+   "content_type": "text/html;",
+   "size": null,
+   "format": null,
+   "final": "charset=\"utf-8\" https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=742333364560317"
+  },
+  "crawler": {
+   "status": "200",
+   "content_type": "image/jpeg",
+   "size": "1440x1086",
+   "format": "AVIF",
+   "final": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=742333364560317"
+  }
+ },
+ {
+  "slug": "dallas-auto-body-repair",
+  "id": "659954626131525",
+  "caption": "White Dodge Charger at the open bay",
+  "kind": "facebook",
+  "local": "/workspace/operations/orchestration/dallas-demos/photo-candidates/dallas-auto-body-repair/659954626131525.jpg",
+  "page": "https://www.facebook.com/photo/?fbid=659954626131525",
+  "url": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=659954626131525",
+  "native": "1440x1080",
+  "browser": {
+   "status": "200",
+   "content_type": "text/html;",
+   "size": null,
+   "format": null,
+   "final": "charset=\"utf-8\" https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=659954626131525"
+  },
+  "crawler": {
+   "status": "200",
+   "content_type": "image/jpeg",
+   "size": "1440x1080",
+   "format": "AVIF",
+   "final": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=659954626131525"
+  }
+ },
+ {
+  "slug": "martinez-taqueria",
+  "id": "122140473074305448",
+  "caption": "Torta with fries",
+  "kind": "facebook",
+  "local": "/workspace/operations/orchestration/dallas-demos/photo-candidates/martinez-taqueria/122140473074305448.jpg",
+  "page": "https://www.facebook.com/photo/?fbid=122140473074305448",
+  "url": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=122140473074305448",
+  "native": "2048x973",
+  "browser": {
+   "status": "200",
+   "content_type": "text/html;",
+   "size": null,
+   "format": null,
+   "final": "charset=\"utf-8\" https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=122140473074305448"
+  },
+  "crawler": {
+   "status": "200",
+   "content_type": "image/jpeg",
+   "size": "2048x973",
+   "format": "AVIF",
+   "final": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=122140473074305448"
+  }
+ },
+ {
+  "slug": "martinez-taqueria",
+  "id": "122140472744305448",
+  "caption": "Plate with rice, vegetables and enchiladas",
+  "kind": "facebook",
+  "local": "/workspace/operations/orchestration/dallas-demos/photo-candidates/martinez-taqueria/122140472744305448.jpg",
+  "page": "https://www.facebook.com/photo/?fbid=122140472744305448",
+  "url": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=122140472744305448",
+  "native": "2048x1317",
+  "browser": {
+   "status": "200",
+   "content_type": "text/html;",
+   "size": null,
+   "format": null,
+   "final": "charset=\"utf-8\" https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=122140472744305448"
+  },
+  "crawler": {
+   "status": "200",
+   "content_type": "image/jpeg",
+   "size": "2048x1317",
+   "format": "AVIF",
+   "final": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=122140472744305448"
+  }
+ },
+ {
+  "slug": "martinez-taqueria",
+  "id": "122140472054305448",
+  "caption": "Quesadillas",
+  "kind": "facebook",
+  "local": "/workspace/operations/orchestration/dallas-demos/photo-candidates/martinez-taqueria/122140472054305448.jpg",
+  "page": "https://www.facebook.com/photo/?fbid=122140472054305448",
+  "url": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=122140472054305448",
+  "native": "2048x1293",
+  "browser": {
+   "status": "200",
+   "content_type": "text/html;",
+   "size": null,
+   "format": null,
+   "final": "charset=\"utf-8\" https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=122140472054305448"
+  },
+  "crawler": {
+   "status": "200",
+   "content_type": "image/jpeg",
+   "size": "2048x1293",
+   "format": "AVIF",
+   "final": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=122140472054305448"
+  }
+ },
+ {
+  "slug": "martinez-taqueria",
+  "id": "122140472090305448",
+  "caption": "Quesadillas with crema",
+  "kind": "facebook",
+  "local": "/workspace/operations/orchestration/dallas-demos/photo-candidates/martinez-taqueria/122140472090305448.jpg",
+  "page": "https://www.facebook.com/photo/?fbid=122140472090305448",
+  "url": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=122140472090305448",
+  "native": "1912x1396",
+  "browser": {
+   "status": "200",
+   "content_type": "text/html;",
+   "size": null,
+   "format": null,
+   "final": "charset=\"utf-8\" https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=122140472090305448"
+  },
+  "crawler": {
+   "status": "200",
+   "content_type": "image/jpeg",
+   "size": "1912x1396",
+   "format": "JPEG",
+   "final": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=122140472090305448"
+  }
+ },
+ {
+  "slug": "martinez-taqueria",
+  "id": "122140471424305448",
+  "caption": "Pambazo",
+  "kind": "facebook",
+  "local": "/workspace/operations/orchestration/dallas-demos/photo-candidates/martinez-taqueria/122140471424305448.jpg",
+  "page": "https://www.facebook.com/photo/?fbid=122140471424305448",
+  "url": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=122140471424305448",
+  "native": "1851x1005",
+  "browser": {
+   "status": "200",
+   "content_type": "text/html;",
+   "size": null,
+   "format": null,
+   "final": "charset=\"utf-8\" https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=122140471424305448"
+  },
+  "crawler": {
+   "status": "200",
+   "content_type": "image/jpeg",
+   "size": "1851x1005",
+   "format": "AVIF",
+   "final": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=122140471424305448"
+  }
+ },
+ {
+  "slug": "martinez-taqueria",
+  "id": "122102478596305448",
+  "caption": "Sopes",
+  "kind": "facebook",
+  "local": "/workspace/operations/orchestration/dallas-demos/photo-candidates/martinez-taqueria/122102478596305448.jpg",
+  "page": "https://www.facebook.com/photo/?fbid=122102478596305448",
+  "url": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=122102478596305448",
+  "native": "1741x1435",
+  "browser": {
+   "status": "200",
+   "content_type": "text/html;",
+   "size": null,
+   "format": null,
+   "final": "charset=\"utf-8\" https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=122102478596305448"
+  },
+  "crawler": {
+   "status": "200",
+   "content_type": "image/jpeg",
+   "size": "1741x1435",
+   "format": "JPEG",
+   "final": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=122102478596305448"
+  }
+ },
+ {
+  "slug": "blade-21-barbershop",
+  "id": "173554424997975",
+  "caption": "Barber taking a photo of a haircut",
+  "kind": "facebook",
+  "local": "/workspace/operations/orchestration/dallas-demos/photo-candidates/blade-21-barbershop/173554424997975.jpg",
+  "page": "https://www.facebook.com/photo/?fbid=173554424997975",
+  "url": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=173554424997975",
+  "native": "1440x1467",
+  "browser": {
+   "status": "200",
+   "content_type": "text/html;",
+   "size": null,
+   "format": null,
+   "final": "charset=\"utf-8\" https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=173554424997975"
+  },
+  "crawler": {
+   "status": "200",
+   "content_type": "image/jpeg",
+   "size": "1440x1467",
+   "format": "AVIF",
+   "final": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=173554424997975"
+  }
+ },
+ {
+  "slug": "blade-21-barbershop",
+  "id": "173337381686346",
+  "caption": "Fade haircut",
+  "kind": "facebook",
+  "local": "/workspace/operations/orchestration/dallas-demos/photo-candidates/blade-21-barbershop/173337381686346.jpg",
+  "page": "https://www.facebook.com/photo/?fbid=173337381686346",
+  "url": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=173337381686346",
+  "native": "1440x1718",
+  "browser": {
+   "status": "200",
+   "content_type": "text/html;",
+   "size": null,
+   "format": null,
+   "final": "charset=\"utf-8\" https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=173337381686346"
+  },
+  "crawler": {
+   "status": "200",
+   "content_type": "image/jpeg",
+   "size": "1440x1718",
+   "format": "AVIF",
+   "final": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=173337381686346"
+  }
+ },
+ {
+  "slug": "blade-21-barbershop",
+  "id": "165899945763423",
+  "caption": "Client with a styled fade",
+  "kind": "facebook",
+  "local": "/workspace/operations/orchestration/dallas-demos/photo-candidates/blade-21-barbershop/165899945763423.jpg",
+  "page": "https://www.facebook.com/photo/?fbid=165899945763423",
+  "url": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=165899945763423",
+  "native": "1536x1536",
+  "browser": {
+   "status": "200",
+   "content_type": "text/html;",
+   "size": null,
+   "format": null,
+   "final": "charset=\"utf-8\" https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=165899945763423"
+  },
+  "crawler": {
+   "status": "200",
+   "content_type": "image/jpeg",
+   "size": "1536x1536",
+   "format": "AVIF",
+   "final": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=165899945763423"
+  }
+ },
+ {
+  "slug": "blade-21-barbershop",
+  "id": "164522422567842",
+  "caption": "Two men inside the barbershop",
+  "kind": "facebook",
+  "local": "/workspace/operations/orchestration/dallas-demos/photo-candidates/blade-21-barbershop/164522422567842.jpg",
+  "page": "https://www.facebook.com/photo/?fbid=164522422567842",
+  "url": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=164522422567842",
+  "native": "1440x1795",
+  "browser": {
+   "status": "200",
+   "content_type": "text/html;",
+   "size": null,
+   "format": null,
+   "final": "charset=\"utf-8\" https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=164522422567842"
+  },
+  "crawler": {
+   "status": "200",
+   "content_type": "image/jpeg",
+   "size": "1440x1795",
+   "format": "AVIF",
+   "final": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=164522422567842"
+  }
+ },
+ {
+  "slug": "gbg-auto-repair",
+  "id": "476178602894149",
+  "caption": "Open engine bay",
+  "kind": "facebook",
+  "local": "/workspace/operations/orchestration/dallas-demos/photo-candidates/gbg-auto-repair/476178602894149.jpg",
+  "page": "https://www.facebook.com/photo/?fbid=476178602894149",
+  "url": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=476178602894149",
+  "native": "960x720",
+  "browser": {
+   "status": "200",
+   "content_type": "text/html;",
+   "size": null,
+   "format": null,
+   "final": "charset=\"utf-8\" https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=476178602894149"
+  },
+  "crawler": {
+   "status": "200",
+   "content_type": "image/jpeg",
+   "size": "960x720",
+   "format": "JPEG",
+   "final": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=476178602894149"
+  }
+ },
+ {
+  "slug": "gbg-auto-repair",
+  "id": "476178629560813",
+  "caption": "Engine compartment",
+  "kind": "facebook",
+  "local": "/workspace/operations/orchestration/dallas-demos/photo-candidates/gbg-auto-repair/476178629560813.jpg",
+  "page": "https://www.facebook.com/photo/?fbid=476178629560813",
+  "url": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=476178629560813",
+  "native": "960x720",
+  "browser": {
+   "status": "200",
+   "content_type": "text/html;",
+   "size": null,
+   "format": null,
+   "final": "charset=\"utf-8\" https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=476178629560813"
+  },
+  "crawler": {
+   "status": "200",
+   "content_type": "image/jpeg",
+   "size": "960x720",
+   "format": "JPEG",
+   "final": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=476178629560813"
+  }
+ },
+ {
+  "slug": "gbg-auto-repair",
+  "id": "983797782132226",
+  "caption": "Mechanic working under an open hood",
+  "kind": "facebook",
+  "local": "/workspace/operations/orchestration/dallas-demos/photo-candidates/gbg-auto-repair/983797782132226.jpg",
+  "page": "https://www.facebook.com/photo/?fbid=983797782132226",
+  "url": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=983797782132226",
+  "native": "1078x1440",
+  "browser": {
+   "status": "200",
+   "content_type": "text/html;",
+   "size": null,
+   "format": null,
+   "final": "charset=\"utf-8\" https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=983797782132226"
+  },
+  "crawler": {
+   "status": "200",
+   "content_type": "image/jpeg",
+   "size": "1078x1440",
+   "format": "JPEG",
+   "final": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=983797782132226"
+  }
+ },
+ {
+  "slug": "gbg-auto-repair",
+  "id": "927164151128923",
+  "caption": "Mechanic working on an engine",
+  "kind": "facebook",
+  "local": "/workspace/operations/orchestration/dallas-demos/photo-candidates/gbg-auto-repair/927164151128923.jpg",
+  "page": "https://www.facebook.com/photo/?fbid=927164151128923",
+  "url": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=927164151128923",
+  "native": "1146x2048",
+  "browser": {
+   "status": "200",
+   "content_type": "text/html;",
+   "size": null,
+   "format": null,
+   "final": "charset=\"utf-8\" https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=927164151128923"
+  },
+  "crawler": {
+   "status": "200",
+   "content_type": "image/jpeg",
+   "size": "1146x2048",
+   "format": "JPEG",
+   "final": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=927164151128923"
+  }
+ },
+ {
+  "slug": "suave-elite-barbershop",
+  "id": "106459988528391",
+  "caption": "Barber and client in the shop",
+  "kind": "facebook",
+  "local": "/workspace/operations/orchestration/dallas-demos/photo-candidates/suave-elite-barbershop/106459988528391.jpg",
+  "page": "https://www.facebook.com/photo/?fbid=106459988528391",
+  "url": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=106459988528391",
+  "native": "1284x1564",
+  "browser": {
+   "status": "200",
+   "content_type": "text/html;",
+   "size": null,
+   "format": null,
+   "final": "charset=\"utf-8\" https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=106459988528391"
+  },
+  "crawler": {
+   "status": "200",
+   "content_type": "image/jpeg",
+   "size": "1284x1564",
+   "format": "AVIF",
+   "final": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=106459988528391"
+  }
+ },
+ {
+  "slug": "suave-elite-barbershop",
+  "id": "106459681861755",
+  "caption": "Finished haircut",
+  "kind": "facebook",
+  "local": "/workspace/operations/orchestration/dallas-demos/photo-candidates/suave-elite-barbershop/106459681861755.jpg",
+  "page": "https://www.facebook.com/photo/?fbid=106459681861755",
+  "url": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=106459681861755",
+  "native": "1284x1313",
+  "browser": {
+   "status": "200",
+   "content_type": "text/html;",
+   "size": null,
+   "format": null,
+   "final": "charset=\"utf-8\" https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=106459681861755"
+  },
+  "crawler": {
+   "status": "200",
+   "content_type": "image/jpeg",
+   "size": "1284x1313",
+   "format": "AVIF",
+   "final": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=106459681861755"
+  }
+ },
+ {
+  "slug": "suave-elite-barbershop",
+  "id": "106459245195132",
+  "caption": "Haircut in the barber chair",
+  "kind": "facebook",
+  "local": "/workspace/operations/orchestration/dallas-demos/photo-candidates/suave-elite-barbershop/106459245195132.jpg",
+  "page": "https://www.facebook.com/photo/?fbid=106459245195132",
+  "url": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=106459245195132",
+  "native": "1263x1259",
+  "browser": {
+   "status": "200",
+   "content_type": "text/html;",
+   "size": null,
+   "format": null,
+   "final": "charset=\"utf-8\" https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=106459245195132"
+  },
+  "crawler": {
+   "status": "200",
+   "content_type": "image/jpeg",
+   "size": "1263x1259",
+   "format": "AVIF",
+   "final": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=106459245195132"
+  }
+ },
+ {
+  "slug": "saquic-taco",
+  "id": "500058675995739",
+  "caption": "Pepperoni pizza slice",
+  "kind": "facebook",
+  "local": "/workspace/operations/orchestration/dallas-demos/photo-candidates/saquic-taco/500058675995739.jpg",
+  "page": "https://www.facebook.com/photo/?fbid=500058675995739",
+  "url": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=500058675995739",
+  "native": "736x920",
+  "browser": {
+   "status": "200",
+   "content_type": "text/html;",
+   "size": null,
+   "format": null,
+   "final": "charset=\"utf-8\" https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=500058675995739"
+  },
+  "crawler": {
+   "status": "200",
+   "content_type": "image/jpeg",
+   "size": "736x920",
+   "format": "AVIF",
+   "final": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=500058675995739"
+  }
+ },
+ {
+  "slug": "saquic-taco",
+  "id": "339013372100271",
+  "caption": "Pepperoni and vegetable pizza",
+  "kind": "facebook",
+  "local": "/workspace/operations/orchestration/dallas-demos/photo-candidates/saquic-taco/339013372100271.jpg",
+  "page": "https://www.facebook.com/photo/?fbid=339013372100271",
+  "url": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=339013372100271",
+  "native": "736x920",
+  "browser": {
+   "status": "200",
+   "content_type": "text/html;",
+   "size": null,
+   "format": null,
+   "final": "charset=\"utf-8\" https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=339013372100271"
+  },
+  "crawler": {
+   "status": "200",
+   "content_type": "image/jpeg",
+   "size": "736x920",
+   "format": "AVIF",
+   "final": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=339013372100271"
+  }
+ },
+ {
+  "slug": "saquic-taco",
+  "id": "317607710907504",
+  "caption": "Tacos",
+  "kind": "facebook",
+  "local": "/workspace/operations/orchestration/dallas-demos/photo-candidates/saquic-taco/317607710907504.jpg",
+  "page": "https://www.facebook.com/photo/?fbid=317607710907504",
+  "url": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=317607710907504",
+  "native": "736x919",
+  "browser": {
+   "status": "200",
+   "content_type": "text/html;",
+   "size": null,
+   "format": null,
+   "final": "charset=\"utf-8\" https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=317607710907504"
+  },
+  "crawler": {
+   "status": "200",
+   "content_type": "image/jpeg",
+   "size": "736x919",
+   "format": "AVIF",
+   "final": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=317607710907504"
+  }
+ },
+ {
+  "slug": "del-norte-bakery",
+  "id": "1668617338600220",
+  "caption": "Two tier white birthday cake",
+  "kind": "facebook",
+  "local": "/workspace/operations/orchestration/dallas-demos/photo-candidates/del-norte-bakery/1668617338600220.jpg",
+  "page": "https://www.facebook.com/photo/?fbid=1668617338600220",
+  "url": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1668617338600220",
+  "native": "1440x1440",
+  "browser": {
+   "status": "200",
+   "content_type": "text/html;",
+   "size": null,
+   "format": null,
+   "final": "charset=\"utf-8\" https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1668617338600220"
+  },
+  "crawler": {
+   "status": "200",
+   "content_type": "image/jpeg",
+   "size": "1440x1440",
+   "format": "JPEG",
+   "final": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1668617338600220"
+  }
+ },
+ {
+  "slug": "del-norte-bakery",
+  "id": "1772414148220538",
+  "caption": "Cake with an American flag",
+  "kind": "facebook",
+  "local": "/workspace/operations/orchestration/dallas-demos/photo-candidates/del-norte-bakery/1772414148220538.jpg",
+  "page": "https://www.facebook.com/photo/?fbid=1772414148220538",
+  "url": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1772414148220538",
+  "native": "1440x1128",
+  "browser": {
+   "status": "200",
+   "content_type": "text/html;",
+   "size": null,
+   "format": null,
+   "final": "charset=\"utf-8\" https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1772414148220538"
+  },
+  "crawler": {
+   "status": "200",
+   "content_type": "image/jpeg",
+   "size": "1440x1128",
+   "format": "JPEG",
+   "final": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1772414148220538"
+  }
+ },
+ {
+  "slug": "miguel-barber",
+  "id": "ig_2",
+  "caption": "Miguel cutting a client's hair in the barbershop",
+  "kind": "instagram",
+  "local": "/workspace/operations/orchestration/dallas-demos/photo-candidates/miguel-barber/ig_2.jpg",
+  "page": "https://www.instagram.com/pintorelbarber/",
+  "url": "https://scontent-den2-1.cdninstagram.com/v/t51.82787-15/802120500_18623956147003613_3194402390538507714_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=Mzk4MzI4NTc0MzgxOTU4NDQzMg\\u00253D\\u00253D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTQ0OC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0hWZ0cifQ\\u00253D\\u00253D&_nc_ohc=HFvFldu_35cQ7kNvwE0oF8f&_nc_oc=AdryNmhugUloCiA234jGcMViTedbF0Pogi-4kmNUosEtUT10nO6FpCUrhB_fAgFyylDlQ_dBQqYvz1xme7EmFmEV&_nc_zt=23&_nc_ht=scontent-den2-1.cdninstagram.com&_nc_gid=GEQJ0PTNsazo1KIfTAQVIQ&_nc_ss=7b70f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQbDK4Tlf515sGdLkaVoVnHVp4Jg7oBAk0Z8NN9cgTYz1Q&oe=6B3DFD29",
+  "native": "1448x1931",
+  "browser": {
+   "status": "200",
+   "content_type": "image/jpeg",
+   "size": "1448x1931",
+   "format": "JPEG",
+   "final": "https://scontent-den2-1.cdninstagram.com/v/t51.82787-15/802120500_18623956147003613_3194402390538507714_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=Mzk4MzI4NTc0MzgxOTU4NDQzMg\\u00253D\\u00253D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTQ0OC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0hWZ0cifQ\\u00253D\\u00253D&_nc_ohc=HFvFldu_35cQ7kNvwE0oF8f&_nc_oc=AdryNmhugUloCiA234jGcMViTedbF0Pogi-4kmNUosEtUT10nO6FpCUrhB_fAgFyylDlQ_dBQqYvz1xme7EmFmEV&_nc_zt=23&_nc_ht=scontent-den2-1.cdninstagram.com&_nc_gid=GEQJ0PTNsazo1KIfTAQVIQ&_nc_ss=7b70f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQbDK4Tlf515sGdLkaVoVnHVp4Jg7oBAk0Z8NN9cgTYz1Q&oe=6B3DFD29"
+  }
+ },
+ {
+  "slug": "jmajor-cutz",
+  "id": "booksy_11",
+  "hero": true,
+  "caption": "Barber chair and mirrors inside JMajor Cutz",
+  "kind": "booksy",
+  "local": "/workspace/operations/orchestration/dallas-demos/photo-candidates/jmajor-cutz/booksy_11.jpg",
+  "page": "https://booksy.com/en-us/650483_jmajorcutz_barber-shop_134786_dallas",
+  "url": "https://d2zdpiztbgorvt.cloudfront.net/region1/us/650483/biz_photo/ebda3188f6ef4badaeabb2010fc133-majors-cutz-biz-photo-59bce2a442aa405b82609bb3e1c4be-booksy.jpeg",
+  "native": "2340x1755",
+  "browser": {
+   "status": "200",
+   "content_type": "image",
+   "size": "2340x1755",
+   "format": "JPEG",
+   "final": "https://d2zdpiztbgorvt.cloudfront.net/region1/us/650483/biz_photo/ebda3188f6ef4badaeabb2010fc133-majors-cutz-biz-photo-59bce2a442aa405b82609bb3e1c4be-booksy.jpeg"
+  }
+ },
+ {
+  "slug": "jmajor-cutz",
+  "id": "ig_6",
+  "caption": "Checking a fade haircut in the barbershop",
+  "kind": "instagram",
+  "local": "/workspace/operations/orchestration/dallas-demos/photo-candidates/jmajor-cutz/ig_6.jpg",
+  "page": "https://www.instagram.com/Jmajorcutz/",
+  "url": "https://scontent-den2-1.cdninstagram.com/v/t51.82787-15/828616049_18439433716135042_7400122881713302948_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=Mzk5Njg3MTgyMTA3MjI2MzQ3OTE4NDM5NDMzNzEwMTM1MDQy.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEzMjAuc2RyLnZpZGVvX3VzZXJfc2VsZWN0ZWRfdGh1bWJuYWlsLkMzLiFBYkNRcEFOV2ZvVyJ9&_nc_ohc=qVKTkoZoNl4Q7kNvwHvtJQ-&_nc_oc=Adr1YqBk5drnfN4IjuiYkVRJzSE8ZxSEyRyDsU_Dxw6t7_4lUR6XKF-qxVQzsAgosH97-fj1ukHti_EbRGZuLPmK&_nc_zt=23&_nc_ht=scontent-den2-1.cdninstagram.com&_nc_gid=lFwVlve1DLdtzHrYf5vG7A&_nc_ss=7b70f&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQZCqDyFKHK0qnATojNsq4XCwyEZtYavRidPt73-AqiKEQ&oe=6B3E0BBD",
+  "native": "1320x2347",
+  "browser": {
+   "status": "200",
+   "content_type": "image/jpeg",
+   "size": "1320x2347",
+   "format": "JPEG",
+   "final": "https://scontent-den2-1.cdninstagram.com/v/t51.82787-15/828616049_18439433716135042_7400122881713302948_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=Mzk5Njg3MTgyMTA3MjI2MzQ3OTE4NDM5NDMzNzEwMTM1MDQy.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEzMjAuc2RyLnZpZGVvX3VzZXJfc2VsZWN0ZWRfdGh1bWJuYWlsLkMzLiFBYkNRcEFOV2ZvVyJ9&_nc_ohc=qVKTkoZoNl4Q7kNvwHvtJQ-&_nc_oc=Adr1YqBk5drnfN4IjuiYkVRJzSE8ZxSEyRyDsU_Dxw6t7_4lUR6XKF-qxVQzsAgosH97-fj1ukHti_EbRGZuLPmK&_nc_zt=23&_nc_ht=scontent-den2-1.cdninstagram.com&_nc_gid=lFwVlve1DLdtzHrYf5vG7A&_nc_ss=7b70f&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQZCqDyFKHK0qnATojNsq4XCwyEZtYavRidPt73-AqiKEQ&oe=6B3E0BBD"
+  }
+ }
+]

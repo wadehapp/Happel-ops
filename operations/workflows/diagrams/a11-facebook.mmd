@@ -1,0 +1,16 @@
+flowchart TB
+  A["<b>Keep Wade's Facebook profile ready</b><br/>Wade Happel, Founder & CEO of ARTEX Data,<br/>with his Google headshot"]:::step
+  B["<b>Trigger: scheduled Messenger check</b><br/>Active launch or outbound days:<br/>every 15 minutes, 9:15 AM to 7:00 PM ET<br/>Steady state: hourly, 8:00 AM to 7:00 PM ET"]:::trigger
+  C["<b>Detect a new prospect reply</b><br/>Post a prospect reply notice to #sales-pipeline"]:::step
+  D2["<b>Priority handoff</b><br/>Notify Sales & Outreach<br/>and Executive Assistant"]:::hand
+  E["<b>Surface reply to Wade</b><br/>Wade approves any message,<br/>reply, comment, or post<br/>before sending"]:::wade
+  A ~~~ B
+  B --> C
+  C --> D2
+  C --> E
+
+  classDef trigger fill:#0A101C,stroke:#0A101C,color:#FFFFFF,font-weight:400
+  classDef step fill:#F3F6FC,stroke:#1B4FBF,color:#0A101C,stroke-width:1.5px
+  classDef hand fill:#E8F5EE,stroke:#247A4D,color:#0A101C,stroke-width:1.5px
+  classDef wade fill:#FFF4DC,stroke:#A86B00,color:#0A101C,stroke-width:1.5px
+  classDef fail fill:#FDEEEC,stroke:#B5473A,color:#0A101C,stroke-width:1.5px

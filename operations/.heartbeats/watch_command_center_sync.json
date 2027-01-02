@@ -4,8 +4,8 @@
   "status": "watching",
   "mode": "live",
   "backend": "inotify",
-  "epoch_utc": 1798848697,
-  "timestamp_utc": "2027-01-02T00:11:37Z",
+  "epoch_utc": 1798850516,
+  "timestamp_utc": "2027-01-02T00:41:56Z",
   "started_at_utc": "2027-01-01T18:23:57Z",
   "root": "/workspace/operations",
   "watched_finance_inputs": [
@@ -25,7 +25,7 @@
   "pending_change": false,
   "last_error": "",
   "counters": {
-    "events_seen": 322,
+    "events_seen": 329,
     "changes_detected": 0,
     "syncs_ok": 0,
     "syncs_failed": 0,
@@ -33,7 +33,7 @@
     "invalid_waits": 0,
     "leads_changes_observed": 25,
     "would_sync": 0,
-    "freshness_ok": 45,
+    "freshness_ok": 46,
     "freshness_failed": 0,
     "freshness_would_run": 0,
     "skipped_dry_run_tag": 0,
@@ -45,6 +45,6 @@
     "leads_readback_mismatch": 31
   },
   "freshness_seconds": 2700.0,
-  "last_activity_utc": "2027-01-01T23:41:45Z",
+  "last_activity_utc": "2027-01-02T00:26:50Z",
   "deferred_dry_run_tag": false
 }

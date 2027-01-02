@@ -1,0 +1,121 @@
+CONTENT BUILD BRIEF: Del Norte Bakery
+Live site: https://del-norte-bakery.apps.grok.bot
+
+Add the following sourced content to the existing page. Follow the order below exactly. Text inside double quotes marked as display text is exact; do not render the surrounding quotation marks unless the text itself is a quotation. If a fact or photo is unavailable, omit it and report the omission. Do not invent anything to fill space.
+
+PRESERVE
+- Keep all existing facts unless this brief explicitly replaces a repeated intro line. Keep the existing name, phone number, address, rating, review count, directions link, booking or ordering links, and footer.
+- Phone: (214) 821-0061. Rating line: "4.5 from 295 Google reviews".
+- Keep the existing analytics beacon and its behavior unchanged. Do not duplicate or remove it.
+- Keep every existing og: and twitter: meta tag exactly once, with its current value. Keep the existing title, meta description, canonical link and structured data unchanged.
+- Keep the existing color palette, typography and footer, except where this brief explicitly says otherwise.
+
+PAGE, TOP TO BOTTOM
+
+1. Existing header and hero
+Keep the existing hero unchanged.
+Keep the existing name "Del Norte Bakery", the existing Call button and the rating line "4.5 from 295 Google reviews". All three must be fully visible without scrolling at 1440x900 and at 390x844.
+
+2. Intro
+Keep the existing intro unchanged: "Bienvenidos. Del Norte Bakery is a family-owned bakery at 5507 Lindsley Ave, Dallas, TX 75223. Cakes are a specialty."
+
+3. Gallery, heading "From the bakery"
+Keep the existing section id "cakes" and navigation link.
+Final gallery: exactly 6 photos, in this order:
+  1. Keep existing /photos/cake-burgundy-800.jpg (alt: "Tiered cake with burgundy, peach, and coral flowers"). Use its current filename if it has changed.
+  2. Keep existing /photos/cake-green-800.jpg (alt: "Three tier cake with green and white roses and a 15 topper"). Use its current filename if it has changed.
+  3. Keep existing /photos/cookies-800.jpg (alt: "Tray of decorated fall cookies"). Use its current filename if it has changed.
+  4. Keep existing /photos/cookie-apple-800.jpg (alt: "Decorated apple shaped cookie held in a hand"). Use its current filename if it has changed.
+  5. Photo 1668617338600220: "Two tier white birthday cake"
+  6. Photo 1772414148220538: "Cake with an American flag"
+Layout: 3 equal columns above 420px (2 full rows); 1 column at 420px and under.
+
+4. Section heading "Hours"
+  Display as a table with columns "Day" and "Hours":
+  | Monday | 7:00 AM to 6:30 PM |
+  | Tuesday | 7:00 AM to 1:00 PM |
+  | Wednesday | 7:00 AM to 6:30 PM |
+  | Thursday | 7:00 AM to 6:30 PM |
+  | Friday | 7:00 AM to 6:30 PM |
+  | Saturday | 7:00 AM to 6:30 PM |
+  | Sunday | 7:00 AM to 1:00 PM |
+  Display below the table: "Hours from Google"
+
+5. Section heading "About"
+  - Display as a quotation: "Bienvenidos! Del Norte Bakery is a family-owned and operated bakery."
+
+6. Section heading "Reviews"
+  - Quote: "Del Norte Bakery is absolutely fantastic."
+    Attribution: "Leslie, Google review, Jun 2022"
+
+7. Visit
+Keep all existing Visit content unchanged, including address, phone, directions, and any booking, ordering or delivery information.
+Add: <a href="mailto:Luciadelnortebakery@gmail.com">Luciadelnortebakery@gmail.com</a>
+Keep: <a href="https://www.facebook.com/bakerydelnorte/">Facebook</a>
+
+8. Existing footer, unchanged
+
+DO NOT ADD
+
+PHOTOS TO SELF-HOST
+The local paths below are references on another computer. Cloud agents must download each photo from its public Download URL. Save every photo in the site and serve it from the site itself. Do not hotlink. Check each downloaded image visually against its caption and against the photos already on the page.
+  Photo 1668617338600220: caption and alt text: "Two tier white birthday cake"
+      Native size: 1440x1440
+      Photo page: https://www.facebook.com/photo/?fbid=1668617338600220
+      Download URL: https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1668617338600220
+      Local reference copy (not accessible to cloud agents): /workspace/operations/orchestration/dallas-demos/photo-candidates/del-norte-bakery/1668617338600220.jpg
+      Access: CRAWLER-ONLY. A normal browser request returned HTML, not an image. It returned the image without login only with the user agent facebookexternalhit/1.1. Do not sign in.
+      Download command: curl -fL -A 'facebookexternalhit/1.1' -o photo 'https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1668617338600220'
+      Served format: JPEG. The file may be AVIF despite not having an obvious extension; detect the actual format.
+  Photo 1772414148220538: caption and alt text: "Cake with an American flag"
+      Native size: 1440x1128
+      Photo page: https://www.facebook.com/photo/?fbid=1772414148220538
+      Download URL: https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1772414148220538
+      Local reference copy (not accessible to cloud agents): /workspace/operations/orchestration/dallas-demos/photo-candidates/del-norte-bakery/1772414148220538.jpg
+      Access: CRAWLER-ONLY. A normal browser request returned HTML, not an image. It returned the image without login only with the user agent facebookexternalhit/1.1. Do not sign in.
+      Download command: curl -fL -A 'facebookexternalhit/1.1' -o photo 'https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1772414148220538'
+      Served format: JPEG. The file may be AVIF despite not having an obvious extension; detect the actual format.
+If a listed photo cannot be downloaded, stop and report it rather than substituting another photo or leaving an incomplete row.
+
+SOURCE RECORD
+Create CONTENT_SOURCES.md in the root of the repository (or update it if it already exists, keeping its existing entries). Copy the entries below into it. These are build notes, not visible page text.
+--- BEGIN CONTENT_SOURCES.md ---
+# Content sources: Del Norte Bakery
+
+- Existing page facts, including name, address, phone and rating: existing live site https://del-norte-bakery.apps.grok.bot.
+- Hours: Monday 7:00 AM to 6:30 PM; Tuesday 7:00 AM to 1:00 PM; Wednesday 7:00 AM to 6:30 PM; Thursday 7:00 AM to 6:30 PM; Friday 7:00 AM to 6:30 PM; Saturday 7:00 AM to 6:30 PM; Sunday 7:00 AM to 1:00 PM: Google Places API (New), place id ChIJu7V3JlKZToYRF7NY9krfFQ0, https://maps.google.com/?cid=942905210057569047&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA, fetched Jan 1, 2027, regularOpeningHours
+- About: Bienvenidos! Del Norte Bakery is a family-owned and operated bakery.: https://www.facebook.com/bakerydelnorte/ (Facebook intro)
+- Review: Leslie, Google review, Jun 2022: "Del Norte Bakery is absolutely fantastic.": Google Places API (New), place id ChIJu7V3JlKZToYRF7NY9krfFQ0, https://maps.google.com/?cid=942905210057569047&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA, fetched Jan 1, 2027; review https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSURPNlBXS293RRAB!2m1!1s0x864e99522677b5bb:0xd15df4af658b317; published 2022-06-26T17:24:07.659203Z
+- Visit email: Luciadelnortebakery@gmail.com: ARTEX Data leads.csv, owner_email; contact source https://www.facebook.com/bakerydelnorte/
+- Visit Facebook: https://www.facebook.com/bakerydelnorte/: Business Facebook page
+- Gallery photo "Two tier white birthday cake": https://www.facebook.com/photo/?fbid=1668617338600220; download https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1668617338600220
+- Gallery photo "Cake with an American flag": https://www.facebook.com/photo/?fbid=1772414148220538; download https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1772414148220538
+- Gallery photo retained /photos/cake-burgundy-800.jpg: Existing live site https://del-norte-bakery.apps.grok.bot/photos/cake-burgundy-800.jpg
+- Gallery photo retained /photos/cake-green-800.jpg: Existing live site https://del-norte-bakery.apps.grok.bot/photos/cake-green-800.jpg
+- Gallery photo retained /photos/cookies-800.jpg: Existing live site https://del-norte-bakery.apps.grok.bot/photos/cookies-800.jpg
+- Gallery photo retained /photos/cookie-apple-800.jpg: Existing live site https://del-norte-bakery.apps.grok.bot/photos/cookie-apple-800.jpg
+--- END CONTENT_SOURCES.md ---
+
+REFERENCE: METADATA TO PRESERVE
+- <meta property="og:title" content="Del Norte Bakery | Dallas">
+- <meta property="og:type" content="website">
+- <meta property="og:url" content="https://del-norte-bakery.apps.grok.bot/">
+- <meta property="og:description" content="Del Norte Bakery is a family-owned bakery at 5507 Lindsley Ave, Dallas, TX 75223. Call (214) 821-0061. Rated 4.5 from 295 Google reviews.">
+- <meta property="og:image" content="https://del-norte-bakery.apps.grok.bot/og.jpg">
+- <meta property="og:image:width" content="1200">
+- <meta property="og:image:height" content="630">
+- <meta name="twitter:card" content="summary_large_image">
+- <meta name="twitter:title" content="Del Norte Bakery | Dallas">
+- <meta name="twitter:description" content="Del Norte Bakery is a family-owned bakery at 5507 Lindsley Ave, Dallas, TX 75223. Call (214) 821-0061. Rated 4.5 from 295 Google reviews.">
+- <meta name="twitter:image" content="https://del-norte-bakery.apps.grok.bot/og.jpg">
+- <meta name="description" content="Del Norte Bakery is a family-owned bakery at 5507 Lindsley Ave, Dallas, TX 75223. Call (214) 821-0061. Rated 4.5 from 295 Google reviews.">
+- <title>Del Norte Bakery | Dallas</title>
+
+RULES AND CHECKS
+- No em dashes or en dashes anywhere in the page text.
+- No invented copy. Use only the text given here and existing text. Review quotes must be verbatim, with reviewer first name, "Google review" and date.
+- Use only the business's own photos. Never use Google Maps or Google Places photos.
+- Every link and button must have a tap target of at least 44px by 44px.
+- Gallery: 3 across above 420px, 1 column at 420px and under. The only exception is a 2-photo gallery, which is a deliberate 2-up above 420px. Remove conflicting responsive rules that create other column counts. Never leave an orphan tile in the last row.
+- No horizontal scrolling. Allow long email addresses to wrap within their link.
+- Check 1440x900 and 390x844: the business name, Call button and rating line "4.5 from 295 Google reviews" must be on the first screen without scrolling.

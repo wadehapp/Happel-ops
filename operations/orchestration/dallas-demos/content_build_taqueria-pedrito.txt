@@ -1,0 +1,95 @@
+CONTENT BUILD BRIEF: Taqueria Pedrito
+Live site: https://taqueria-pedrito.apps.grok.bot
+
+Add the following sourced content to the existing page. Follow the order below exactly. Text inside double quotes marked as display text is exact; do not render the surrounding quotation marks unless the text itself is a quotation. If a fact or photo is unavailable, omit it and report the omission. Do not invent anything to fill space.
+
+PRESERVE
+- Keep all existing facts unless this brief explicitly replaces a repeated intro line. Keep the existing name, phone number, address, rating, review count, directions link, booking or ordering links, and footer.
+- Phone: (214) 941-1864. Rating line: "4.3 from 405 Google reviews".
+- Keep the existing analytics beacon and its behavior unchanged. Do not duplicate or remove it.
+- Keep every existing og: and twitter: meta tag exactly once, with its current value. Keep the existing title, meta description, canonical link and structured data unchanged.
+- Keep the existing color palette, typography and footer, except where this brief explicitly says otherwise.
+
+PAGE, TOP TO BOTTOM
+
+1. Existing header and hero
+Keep the existing hero unchanged.
+Keep the existing name "Taqueria Pedrito", the existing Call button and the rating line "4.3 from 405 Google reviews". All three must be fully visible without scrolling at 1440x900 and at 390x844.
+
+2. Intro
+Keep the existing intro unchanged: "Taqueria Pedrito is a Mexican restaurant at 321 E Jefferson Blvd, Dallas, TX 75203. Authentic Mexican food, with dine-in and in-store pickup."
+
+3. Section heading "Hours"
+  Display as a table with columns "Day" and "Hours":
+  | Monday | Closed |
+  | Tuesday | 10:00 AM to 6:00 PM |
+  | Wednesday | 10:00 AM to 6:00 PM |
+  | Thursday | 10:00 AM to 6:00 PM |
+  | Friday | 10:00 AM to 8:00 PM |
+  | Saturday | 10:00 AM to 8:00 PM |
+  | Sunday | 10:00 AM to 7:00 PM |
+  Display below the table: "Hours from Google"
+
+4. Section heading "Amenities"
+  - Display list item: "Dine-in"
+  - Display list item: "In-store pickup"
+
+5. Section heading "Reviews"
+  - Quote: "Very calm vibes, tasty food, clean eating area, clean kitchen, and the guacamole is worth every dime!"
+    Attribution: "Monica, Google review, Dec 2026"
+  - Quote: "Got the 3 taco lunch and it was so good. Each taco was distinctly flavored."
+    Attribution: "Thomas, Google review, Oct 2025"
+
+6. Visit
+Keep all existing Visit content unchanged, including address, phone, directions, and any booking, ordering or delivery information.
+Add: <a href="mailto:taqueriaspedritos@yahoo.com">taqueriaspedritos@yahoo.com</a>
+Keep: <a href="https://www.facebook.com/taquerias.pedritos">Facebook</a>
+
+7. Existing footer, unchanged
+
+DO NOT ADD
+- Do not use the visitor photos or the photos by Radio Ritmo Latino.
+- Do not add a gallery or any new photos.
+
+PHOTOS TO SELF-HOST
+None. Keep the existing images and download no new photos.
+
+SOURCE RECORD
+Create CONTENT_SOURCES.md in the root of the repository (or update it if it already exists, keeping its existing entries). Copy the entries below into it. These are build notes, not visible page text.
+--- BEGIN CONTENT_SOURCES.md ---
+# Content sources: Taqueria Pedrito
+
+- Existing page facts, including name, address, phone and rating: existing live site https://taqueria-pedrito.apps.grok.bot.
+- Hours: Monday Closed; Tuesday 10:00 AM to 6:00 PM; Wednesday 10:00 AM to 6:00 PM; Thursday 10:00 AM to 6:00 PM; Friday 10:00 AM to 8:00 PM; Saturday 10:00 AM to 8:00 PM; Sunday 10:00 AM to 7:00 PM: Google Places API (New), place id ChIJZdlSxJCZToYRXUeO0lOQEpE, https://maps.google.com/?cid=10453576374769567581&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA, fetched Jan 1, 2027, regularOpeningHours
+- Amenities: Dine-in: https://www.facebook.com/taquerias.pedritos (Facebook page).
+- Amenities: In-store pickup: https://www.facebook.com/taquerias.pedritos (Facebook page).
+- Review: Monica, Google review, Dec 2026: "Very calm vibes, tasty food, clean eating area, clean kitchen, and the guacamole is worth every dime!": Google Places API (New), place id ChIJZdlSxJCZToYRXUeO0lOQEpE, https://maps.google.com/?cid=10453576374769567581&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA, fetched Jan 1, 2027; review https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2taNWRURkllRWh6WlVGNmFteHJVRkpEVDFodU9YYxAB!2m1!1s0x864e9990c452d965:0x91129053d28e475d; published 2026-12-17T04:06:36.131342838Z
+- Review: Thomas, Google review, Oct 2025: "Got the 3 taco lunch and it was so good. Each taco was distinctly flavored.": Google Places API (New), place id ChIJZdlSxJCZToYRXUeO0lOQEpE, https://maps.google.com/?cid=10453576374769567581&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA, fetched Jan 1, 2027; review https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25nMWFHdGxZMkpETlhKbmIxOHRhR2xHWTIweWMyYxAB!2m1!1s0x864e9990c452d965:0x91129053d28e475d; published 2025-10-07T16:31:39.558009007Z
+- Visit email: taqueriaspedritos@yahoo.com: ARTEX Data leads.csv, owner_email; contact source https://www.facebook.com/taquerias.pedritos
+- Visit Facebook: https://www.facebook.com/taquerias.pedritos: Business Facebook page
+--- END CONTENT_SOURCES.md ---
+
+REFERENCE: METADATA TO PRESERVE
+- <meta property="og:url" content="https://taqueria-pedrito.apps.grok.bot/">
+- <meta name="description" content="Taqueria Pedrito is a restaurant at 321 E Jefferson Blvd, Dallas, TX 75203. Call (214) 941-1864. Rated 4.3 from 405 Google reviews.">
+- <meta property="og:title" content="Taqueria Pedrito | Dallas">
+- <meta property="og:description" content="Taqueria Pedrito is a restaurant at 321 E Jefferson Blvd, Dallas, TX 75203. Call (214) 941-1864. Rated 4.3 from 405 Google reviews.">
+- <meta property="og:image" content="https://taqueria-pedrito.apps.grok.bot/og.jpg">
+- <meta property="og:image:width" content="1200">
+- <meta property="og:image:height" content="630">
+- <meta property="og:image:alt" content="Taqueria Pedrito in Dallas">
+- <meta property="og:type" content="website">
+- <meta name="twitter:card" content="summary_large_image">
+- <meta name="twitter:title" content="Taqueria Pedrito | Dallas">
+- <meta name="twitter:description" content="Taqueria Pedrito is a restaurant at 321 E Jefferson Blvd, Dallas, TX 75203. Call (214) 941-1864. Rated 4.3 from 405 Google reviews.">
+- <meta name="twitter:image" content="https://taqueria-pedrito.apps.grok.bot/og.jpg">
+- <title>Taqueria Pedrito | Dallas</title>
+
+RULES AND CHECKS
+- No em dashes or en dashes anywhere in the page text.
+- No invented copy. Use only the text given here and existing text. Review quotes must be verbatim, with reviewer first name, "Google review" and date.
+- Use only the business's own photos. Never use Google Maps or Google Places photos.
+- Every link and button must have a tap target of at least 44px by 44px.
+- Gallery: 3 across above 420px, 1 column at 420px and under. The only exception is a 2-photo gallery, which is a deliberate 2-up above 420px. Remove conflicting responsive rules that create other column counts. Never leave an orphan tile in the last row.
+- No horizontal scrolling. Allow long email addresses to wrap within their link.
+- Check 1440x900 and 390x844: the business name, Call button and rating line "4.3 from 405 Google reviews" must be on the first screen without scrolling.

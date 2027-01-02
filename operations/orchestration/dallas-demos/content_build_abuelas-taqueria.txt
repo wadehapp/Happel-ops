@@ -1,0 +1,101 @@
+CONTENT BUILD BRIEF: Abuela's Taqueria
+Live site: https://abuelas-taqueria.apps.grok.bot
+
+Add the following sourced content to the existing page. Follow the order below exactly. Text inside double quotes marked as display text is exact; do not render the surrounding quotation marks unless the text itself is a quotation. If a fact or photo is unavailable, omit it and report the omission. Do not invent anything to fill space.
+
+PRESERVE
+- Keep all existing facts unless this brief explicitly replaces a repeated intro line. Keep the existing name, phone number, address, rating, review count, directions link, booking or ordering links, and footer.
+- Phone: (214) 272-7620. Rating line: "4.6 from 179 Google reviews".
+- Keep the existing analytics beacon and its behavior unchanged. Do not duplicate or remove it.
+- Keep every existing og: and twitter: meta tag exactly once, with its current value. Keep the existing title, meta description, canonical link and structured data unchanged.
+- Keep the existing color palette, typography and footer, except where this brief explicitly says otherwise.
+
+PAGE, TOP TO BOTTOM
+
+1. Existing header and hero
+Keep the existing hero unchanged.
+Keep the existing name "Abuela's Taqueria", the existing Call button and the rating line "4.6 from 179 Google reviews". All three must be fully visible without scrolling at 1440x900 and at 390x844.
+
+2. Intro
+Keep the existing intro unchanged: "Abuela's Taqueria Dallas Beckley serves tacos to go from 2503 S Beckley Ave #100, Dallas, TX 75224 . The kitchen list on the shop cover names tacos, burritos, quesadillas, tortas, gorditas, sopes, pupusas, platillos, and desayunos."
+
+3. Gallery, heading "From the kitchen"
+Keep the existing section id "plates" and navigation link.
+Final gallery: exactly 6 photos, in this order:
+  1. Keep existing /photos/tacos-900.jpg (alt: "Carne asada tacos from Abuela's Taqueria"). Use its current filename if it has changed.
+  2. Keep existing /photos/taquitos-900.jpg (alt: "Taquitos plate from Abuela's Taqueria"). Use its current filename if it has changed.
+  3. Keep existing /photos/menudo-900.jpg (alt: "Menudo bowl from Abuela's Taqueria"). Use its current filename if it has changed.
+  4. Keep existing /photos/chilaquiles-720.jpg (alt: "Chilaquiles plate from Abuela's Taqueria"). Use its current filename if it has changed.
+  5. Keep existing /photos/gorditas-900.jpg (alt: "Gordita from Abuela's Taqueria"). Use its current filename if it has changed.
+  6. Keep existing /photos/tamales-900.jpg (alt: "Tamales and champurrado from Abuela's Taqueria"). Use its current filename if it has changed.
+Layout: 3 equal columns above 420px (2 full rows); 1 column at 420px and under.
+
+4. Section heading "Hours"
+  Display as a table with columns "Day" and "Hours":
+  | Monday | 9:00 AM to 9:00 PM |
+  | Tuesday | 9:00 AM to 9:00 PM |
+  | Wednesday | 9:00 AM to 9:00 PM |
+  | Thursday | 9:00 AM to 9:00 PM |
+  | Friday | 9:00 AM to 10:00 PM |
+  | Saturday | 9:00 AM to 10:00 PM |
+  | Sunday | 9:00 AM to 9:00 PM |
+  Display below the table: "Hours from Google"
+
+5. Section heading "Reviews"
+  - Quote: "Great food. Great flavor. Great staff. I would recommend this place."
+    Attribution: "Kevin, Google review, Jun 2026"
+
+6. Visit
+Keep all existing Visit content unchanged, including address, phone, directions, and any booking, ordering or delivery information.
+The existing Visit email link is mailto:abuelataqueria2503@gmail.com. Use the capitalization in leads.csv: <a href="mailto:Abuelataqueria2503@gmail.com">Abuelataqueria2503@gmail.com</a>. Keep only one email link.
+Keep: <a href="https://www.facebook.com/100090234818358/">Facebook</a>
+
+7. Existing footer, unchanged
+
+DO NOT ADD
+
+PHOTOS TO SELF-HOST
+None. Keep the existing images and download no new photos.
+
+SOURCE RECORD
+Create CONTENT_SOURCES.md in the root of the repository (or update it if it already exists, keeping its existing entries). Copy the entries below into it. These are build notes, not visible page text.
+--- BEGIN CONTENT_SOURCES.md ---
+# Content sources: Abuela's Taqueria
+
+- Existing page facts, including name, address, phone and rating: existing live site https://abuelas-taqueria.apps.grok.bot.
+- Hours: Monday 9:00 AM to 9:00 PM; Tuesday 9:00 AM to 9:00 PM; Wednesday 9:00 AM to 9:00 PM; Thursday 9:00 AM to 9:00 PM; Friday 9:00 AM to 10:00 PM; Saturday 9:00 AM to 10:00 PM; Sunday 9:00 AM to 9:00 PM: Google Places API (New), place id ChIJgypjP4KZToYRi3jTCMCc3Ic, https://maps.google.com/?cid=9789872038592346251&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA, fetched Jan 1, 2027, regularOpeningHours
+- Review: Kevin, Google review, Jun 2026: "Great food. Great flavor. Great staff. I would recommend this place.": Google Places API (New), place id ChIJgypjP4KZToYRi3jTCMCc3Ic, https://maps.google.com/?cid=9789872038592346251&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA, fetched Jan 1, 2027; review https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25VelMySnljRUprVEY5WFFteDFkVEJGUmxreVFrRRAB!2m1!1s0x864e99823f632a83:0x87dc9cc008d3788b; published 2026-06-28T17:40:19.540340073Z
+- Visit email: Abuelataqueria2503@gmail.com: ARTEX Data leads.csv, owner_email; contact source https://www.facebook.com/100090234818358/
+- Visit Facebook: https://www.facebook.com/100090234818358/: Business Facebook page
+- Gallery photo retained /photos/tacos-900.jpg: Existing live site https://abuelas-taqueria.apps.grok.bot/photos/tacos-900.jpg
+- Gallery photo retained /photos/taquitos-900.jpg: Existing live site https://abuelas-taqueria.apps.grok.bot/photos/taquitos-900.jpg
+- Gallery photo retained /photos/menudo-900.jpg: Existing live site https://abuelas-taqueria.apps.grok.bot/photos/menudo-900.jpg
+- Gallery photo retained /photos/chilaquiles-720.jpg: Existing live site https://abuelas-taqueria.apps.grok.bot/photos/chilaquiles-720.jpg
+- Gallery photo retained /photos/gorditas-900.jpg: Existing live site https://abuelas-taqueria.apps.grok.bot/photos/gorditas-900.jpg
+- Gallery photo retained /photos/tamales-900.jpg: Existing live site https://abuelas-taqueria.apps.grok.bot/photos/tamales-900.jpg
+--- END CONTENT_SOURCES.md ---
+
+REFERENCE: METADATA TO PRESERVE
+- <meta property="og:title" content="Abuela's Taqueria Dallas Beckley | Dallas">
+- <meta property="og:type" content="website">
+- <meta property="og:url" content="https://abuelas-taqueria.apps.grok.bot/">
+- <meta property="og:description" content="Abuela's Taqueria Dallas Beckley is a restaurant at 2503 S Beckley Ave #100, Dallas, TX 75224. Call (214) 272-7620. Rated 4.6 from 179 Google reviews.">
+- <meta property="og:image" content="https://abuelas-taqueria.apps.grok.bot/og.jpg">
+- <meta property="og:image:width" content="1200">
+- <meta property="og:image:height" content="630">
+- <meta property="og:image:type" content="image/jpeg">
+- <meta name="twitter:card" content="summary_large_image">
+- <meta name="twitter:title" content="Abuela's Taqueria Dallas Beckley | Dallas">
+- <meta name="twitter:description" content="Abuela's Taqueria Dallas Beckley is a restaurant at 2503 S Beckley Ave #100, Dallas, TX 75224. Call (214) 272-7620. Rated 4.6 from 179 Google reviews.">
+- <meta name="twitter:image" content="https://abuelas-taqueria.apps.grok.bot/og.jpg">
+- <meta name="description" content="Abuela's Taqueria Dallas Beckley is a restaurant at 2503 S Beckley Ave #100, Dallas, TX 75224. Call (214) 272-7620. Rated 4.6 from 179 Google reviews.">
+- <title>Abuela's Taqueria Dallas Beckley | Dallas</title>
+
+RULES AND CHECKS
+- No em dashes or en dashes anywhere in the page text.
+- No invented copy. Use only the text given here and existing text. Review quotes must be verbatim, with reviewer first name, "Google review" and date.
+- Use only the business's own photos. Never use Google Maps or Google Places photos.
+- Every link and button must have a tap target of at least 44px by 44px.
+- Gallery: 3 across above 420px, 1 column at 420px and under. The only exception is a 2-photo gallery, which is a deliberate 2-up above 420px. Remove conflicting responsive rules that create other column counts. Never leave an orphan tile in the last row.
+- No horizontal scrolling. Allow long email addresses to wrap within their link.
+- Check 1440x900 and 390x844: the business name, Call button and rating line "4.6 from 179 Google reviews" must be on the first screen without scrolling.

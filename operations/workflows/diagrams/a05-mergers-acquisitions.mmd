@@ -1,0 +1,18 @@
+flowchart TB
+  A["<b>Trigger: monthly audit</b><br/>Use live financials"]:::trigger
+  B["<b>Audit venture financials</b><br/>Monthly revenue, margin, churn,<br/>and funnel metrics"]:::step
+  C["<b>Run the eight-agent research desk</b><br/>Full valuation and exit-readiness audit<br/>with deterministic arithmetic"]:::step
+  D2["<b>Flag valuation gaps</b><br/>Compare against exit benchmarks:<br/>Flippa 2.5x to 4.5x SDE, or PE 5x or more EBITDA"]:::step
+  E["<b>Produce Investment Memos</b><br/>Every memo is backed by sources<br/>Post the milestone to #pe-valuations"]:::step
+  F["<b>Return valuation memos and exit gaps</b><br/>Identify what to fix months before a sale"]:::hand
+  A --> B --> C --> D2 --> E --> F
+
+  classDef trigger fill:#0A101C,stroke:#0A101C,color:#FFFFFF,font-weight:400
+  classDef step fill:#F3F6FC,stroke:#1B4FBF,color:#0A101C,stroke-width:1.5px
+  classDef hand fill:#E8F5EE,stroke:#247A4D,color:#0A101C,stroke-width:1.5px
+  classDef wade fill:#FFF4DC,stroke:#A86B00,color:#0A101C,stroke-width:1.5px
+  classDef fail fill:#FDEEEC,stroke:#B5473A,color:#0A101C,stroke-width:1.5px
+
+  Z["Based on team charter"]:::note
+  F ~~~ Z
+  classDef note fill:#FFFFFF,stroke:#FFFFFF,color:#1B4FBF,font-weight:bold

@@ -1,0 +1,14 @@
+flowchart TB
+  A["<b>Trigger: rejection, objection,<br/>or non-converting reply</b>"]:::trigger
+  B["<b>Draft a zero-pressure follow-up</b><br/>Ask whether the reason was price, timing, vendor,<br/>trust, or value. Wade approves before sending."]:::step
+  C["<b>Log the evidence</b><br/>Save the raw quote and objection category<br/>in research/objections.csv"]:::step
+  E["<b>Research the objection pattern</b><br/>Competitors, pricing, and the local market"]:::step
+  F["<b>Summarize findings</b><br/>Update research/customer_feedback.md"]:::step
+  G["<b>Hand off evidence-backed fixes</b><br/>Wade, Executive Assistant, Sales & Outreach,<br/>Marketing Bot, and Builder"]:::hand
+  A --> B --> C --> E --> F --> G
+
+  classDef trigger fill:#0A101C,stroke:#0A101C,color:#FFFFFF,font-weight:400
+  classDef step fill:#F3F6FC,stroke:#1B4FBF,color:#0A101C,stroke-width:1.5px
+  classDef hand fill:#E8F5EE,stroke:#247A4D,color:#0A101C,stroke-width:1.5px
+  classDef wade fill:#FFF4DC,stroke:#A86B00,color:#0A101C,stroke-width:1.5px
+  classDef fail fill:#FDEEEC,stroke:#B5473A,color:#0A101C,stroke-width:1.5px

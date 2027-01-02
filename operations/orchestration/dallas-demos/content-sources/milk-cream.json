@@ -1,0 +1,435 @@
+{
+ "slug": "milk-cream",
+ "query": "Milk Cream 1929 Greenville Ave Dallas TX 75206",
+ "search_status": 200,
+ "search": {
+  "places": [
+   {
+    "id": "ChIJ1f-TCUqfToYR3t-vUQEQOi0",
+    "formattedAddress": "1929 Greenville Ave, Dallas, TX 75206, USA",
+    "displayName": {
+     "text": "Milk • Cream",
+     "languageCode": "en"
+    }
+   }
+  ]
+ },
+ "search_fetched_at": "2027-01-01T17:17:29-07:00",
+ "details_status": 200,
+ "details": {
+  "id": "ChIJ1f-TCUqfToYR3t-vUQEQOi0",
+  "nationalPhoneNumber": "(214) 434-1739",
+  "formattedAddress": "1929 Greenville Ave, Dallas, TX 75206, USA",
+  "rating": 4.6,
+  "googleMapsUri": "https://maps.google.com/?cid=3258934878207467486&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+  "websiteUri": "https://m.facebook.com/Milk-Cream-1701500420159072/",
+  "regularOpeningHours": {
+   "openNow": true,
+   "periods": [
+    {
+     "open": {
+      "day": 0,
+      "hour": 13,
+      "minute": 0
+     },
+     "close": {
+      "day": 0,
+      "hour": 23,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 1,
+      "hour": 13,
+      "minute": 0
+     },
+     "close": {
+      "day": 1,
+      "hour": 23,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 13,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 23,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 13,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 23,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 13,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 23,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 13,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 0,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 13,
+      "minute": 0
+     },
+     "close": {
+      "day": 0,
+      "hour": 0,
+      "minute": 0
+     }
+    }
+   ],
+   "weekdayDescriptions": [
+    "Monday: 1:00 – 11:00 PM",
+    "Tuesday: 1:00 – 11:00 PM",
+    "Wednesday: 1:00 – 11:00 PM",
+    "Thursday: 1:00 – 11:00 PM",
+    "Friday: 1:00 PM – 12:00 AM",
+    "Saturday: 1:00 PM – 12:00 AM",
+    "Sunday: 1:00 – 11:00 PM"
+   ],
+   "nextCloseTime": "2027-01-02T06:00:00Z"
+  },
+  "businessStatus": "OPERATIONAL",
+  "userRatingCount": 1296,
+  "displayName": {
+   "text": "Milk • Cream",
+   "languageCode": "en"
+  },
+  "primaryTypeDisplayName": {
+   "text": "Ice Cream Shop",
+   "languageCode": "en-US"
+  },
+  "takeout": true,
+  "delivery": false,
+  "currentOpeningHours": {
+   "openNow": true,
+   "periods": [
+    {
+     "open": {
+      "day": 0,
+      "hour": 13,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 3
+      }
+     },
+     "close": {
+      "day": 0,
+      "hour": 23,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 3
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 1,
+      "hour": 13,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 4
+      }
+     },
+     "close": {
+      "day": 1,
+      "hour": 23,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 4
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 13,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 5
+      }
+     },
+     "close": {
+      "day": 2,
+      "hour": 23,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 5
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 13,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 6
+      }
+     },
+     "close": {
+      "day": 3,
+      "hour": 23,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 6
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 13,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 7
+      }
+     },
+     "close": {
+      "day": 4,
+      "hour": 23,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 7
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 13,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 1
+      }
+     },
+     "close": {
+      "day": 6,
+      "hour": 0,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 2
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 13,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 2
+      }
+     },
+     "close": {
+      "day": 0,
+      "hour": 0,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 3
+      }
+     }
+    }
+   ],
+   "weekdayDescriptions": [
+    "Monday: 1:00 – 11:00 PM",
+    "Tuesday: 1:00 – 11:00 PM",
+    "Wednesday: 1:00 – 11:00 PM",
+    "Thursday: 1:00 – 11:00 PM",
+    "Friday: 1:00 PM – 12:00 AM",
+    "Saturday: 1:00 PM – 12:00 AM",
+    "Sunday: 1:00 – 11:00 PM"
+   ],
+   "nextCloseTime": "2027-01-02T06:00:00Z"
+  },
+  "editorialSummary": {
+   "text": "Dessert shop specializing in donut sandwiches filled with ice cream & mix-ins like candy & cereal.",
+   "languageCode": "en"
+  },
+  "reviews": [
+   {
+    "name": "places/ChIJ1f-TCUqfToYR3t-vUQEQOi0/reviews/Ci9DQUlRQUNvZENodHljRjlvT21OcVVtNUdORFF0V2tvdFZFRlhZM0ZOTUhZM2FsRRAB",
+    "relativePublishTimeDescription": "2 weeks ago",
+    "rating": 5,
+    "text": {
+     "text": "Great customer service, very fast! Matcha ice cream is a 10/10 i recommend to mix flavors & get a glazed donut if you like extra sweet! Will be coming back!",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "Great customer service, very fast! Matcha ice cream is a 10/10 i recommend to mix flavors & get a glazed donut if you like extra sweet! Will be coming back!",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "Hennessy",
+     "uri": "https://www.google.com/maps/contrib/103073260337256264698/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjWEmCG4OmuZ7hsLvJWcUPnVhvySFGhCI62GtyMUeHGVkv8djA=s128-c0x00000000-cc-rp-mo-ba2"
+    },
+    "publishTime": "2026-12-15T03:47:47.711614877Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT21OcVVtNUdORFF0V2tvdFZFRlhZM0ZOTUhZM2FsRRAB&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21OcVVtNUdORFF0V2tvdFZFRlhZM0ZOTUhZM2FsRRAB!2m1!1s0x864e9f4a0993ffd5:0x2d3a100151afdfde"
+   },
+   {
+    "name": "places/ChIJ1f-TCUqfToYR3t-vUQEQOi0/reviews/Ci9DQUlRQUNvZENodHljRjlvT2pkUWMxTklSV3RUUjJVNWVsSkVaV3hOTjFkMFluYxAB",
+    "relativePublishTimeDescription": "10 months ago",
+    "rating": 5,
+    "text": {
+     "text": "Cute little quirky ice cream shop! We’re not in lower Greenville a lot, so we figured why not stop by this place I had seen online!\n\nWe both got the glazed donut with their Cookie Monster flavor, and it was delicious! I was worried it would be too sweet, but the moistness of the donut balanced the sweetness of the ice cream out completely. I also love that they warm the donut a bit with the ice cream in it. There was a bit of a wait since they only had one person working the register, but nothing unbearable. Overall, it’s a delicious Sunday treat!",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "Cute little quirky ice cream shop! We’re not in lower Greenville a lot, so we figured why not stop by this place I had seen online!\n\nWe both got the glazed donut with their Cookie Monster flavor, and it was delicious! I was worried it would be too sweet, but the moistness of the donut balanced the sweetness of the ice cream out completely. I also love that they warm the donut a bit with the ice cream in it. There was a bit of a wait since they only had one person working the register, but nothing unbearable. Overall, it’s a delicious Sunday treat!",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "Valerie Lima",
+     "uri": "https://www.google.com/maps/contrib/109881927938543180166/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjVfaiMKLadT9aTaYhnTPmbENZLpbLG7d73cUUXdn4Kyo5GXpB7kfg=s128-c0x00000000-cc-rp-mo-ba4"
+    },
+    "publishTime": "2026-02-19T01:20:42.376073626Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT2pkUWMxTklSV3RUUjJVNWVsSkVaV3hOTjFkMFluYxAB&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pkUWMxTklSV3RUUjJVNWVsSkVaV3hOTjFkMFluYxAB!2m1!1s0x864e9f4a0993ffd5:0x2d3a100151afdfde"
+   },
+   {
+    "name": "places/ChIJ1f-TCUqfToYR3t-vUQEQOi0/reviews/Ci9DQUlRQUNvZENodHljRjlvT2pRMVExOU5WM0JhUlROaWNrbHZTbU5JWlhKaFZWRRAB",
+    "relativePublishTimeDescription": "a month ago",
+    "rating": 5,
+    "text": {
+     "text": "I absolutely love this place! We stopped by on a whim (on a Tuesday evening) for ice cream after dinner & unfortunately when we went in, there were several flavors that were out (good news cause they had just finished making more with the freshest of ingredients and would be ready tomorrow for consumption, but the bad news was that my favorite flavor was not available.\nWe brought guests with us from out of town to show them how lovely the flavors are (everyone loved their flavors from bananna pudding & cereal milk to horchata & salted caramel) and to my surprise, the man behind the counter scooped out enough of the lavender ice cream for a small cup (which was perfect for me). Both people behind the counter were friendly and went above and beyond.The lavender ice cream is the reason I visit Milk•Cream. This made my night, thank you for the delicious treats!",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "I absolutely love this place! We stopped by on a whim (on a Tuesday evening) for ice cream after dinner & unfortunately when we went in, there were several flavors that were out (good news cause they had just finished making more with the freshest of ingredients and would be ready tomorrow for consumption, but the bad news was that my favorite flavor was not available.\nWe brought guests with us from out of town to show them how lovely the flavors are (everyone loved their flavors from bananna pudding & cereal milk to horchata & salted caramel) and to my surprise, the man behind the counter scooped out enough of the lavender ice cream for a small cup (which was perfect for me). Both people behind the counter were friendly and went above and beyond.The lavender ice cream is the reason I visit Milk•Cream. This made my night, thank you for the delicious treats!",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "Mindy Davis",
+     "uri": "https://www.google.com/maps/contrib/104201687797433827444/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjXpY4Z5zuuFey9u_9hGnVyIMXg4Dyj3Ejkbd0_BFfdophg-3Iyzow=s128-c0x00000000-cc-rp-mo-ba3"
+    },
+    "publishTime": "2026-11-11T04:42:33.413463651Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT2pRMVExOU5WM0JhUlROaWNrbHZTbU5JWlhKaFZWRRAB&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pRMVExOU5WM0JhUlROaWNrbHZTbU5JWlhKaFZWRRAB!2m1!1s0x864e9f4a0993ffd5:0x2d3a100151afdfde"
+   },
+   {
+    "name": "places/ChIJ1f-TCUqfToYR3t-vUQEQOi0/reviews/Ci9DQUlRQUNvZENodHljRjlvT21FNWEyeFNSWFZUZW1jMVQwZHNTME5OZVcxTVgxRRAB",
+    "relativePublishTimeDescription": "5 months ago",
+    "rating": 5,
+    "text": {
+     "text": "Super kind staff and tasty desserts!! 10/10 would come again. Shout to Sarah the owner, she’s the true MVP (also not pricey for the quality)",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "Super kind staff and tasty desserts!! 10/10 would come again. Shout to Sarah the owner, she’s the true MVP (also not pricey for the quality)",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "Dylan Guillen",
+     "uri": "https://www.google.com/maps/contrib/103128294255616806568/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjWDXIU8nlONiUNJUYKAR7HPzmZOgbCr1T2Skt_D5GNzK2Yrq8w=s128-c0x00000000-cc-rp-mo"
+    },
+    "publishTime": "2026-07-20T20:06:28.004170462Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT21FNWEyeFNSWFZUZW1jMVQwZHNTME5OZVcxTVgxRRAB&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21FNWEyeFNSWFZUZW1jMVQwZHNTME5OZVcxTVgxRRAB!2m1!1s0x864e9f4a0993ffd5:0x2d3a100151afdfde"
+   },
+   {
+    "name": "places/ChIJ1f-TCUqfToYR3t-vUQEQOi0/reviews/Ci9DQUlRQUNvZENodHljRjlvT25VeFozZHlUbTVHWlhOdlEyZE1aV3BpZG5CTk4yYxAB",
+    "relativePublishTimeDescription": "3 months ago",
+    "rating": 5,
+    "text": {
+     "text": "Really enjoyed this ice cream spot! The place was clean, the staff was friendly, and the strawberry cheesecake flavor was delicious!",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "Really enjoyed this ice cream spot! The place was clean, the staff was friendly, and the strawberry cheesecake flavor was delicious!",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "Karley Zamora",
+     "uri": "https://www.google.com/maps/contrib/102283188078344041876/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjXUE-I2gphqQsTZlfganyjpJEa2oTaitOj8YMfv3-cxwYRVUJdw=s128-c0x00000000-cc-rp-mo-ba2"
+    },
+    "publishTime": "2026-09-17T19:28:46.841178302Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT25VeFozZHlUbTVHWlhOdlEyZE1aV3BpZG5CTk4yYxAB&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25VeFozZHlUbTVHWlhOdlEyZE1aV3BpZG5CTk4yYxAB!2m1!1s0x864e9f4a0993ffd5:0x2d3a100151afdfde"
+   }
+  ],
+  "paymentOptions": {
+   "acceptsCreditCards": true,
+   "acceptsDebitCards": true,
+   "acceptsCashOnly": false,
+   "acceptsNfc": true
+  },
+  "parkingOptions": {
+   "freeParkingLot": true,
+   "paidParkingLot": true,
+   "freeStreetParking": true
+  },
+  "accessibilityOptions": {
+   "wheelchairAccessibleParking": true,
+   "wheelchairAccessibleEntrance": true,
+   "wheelchairAccessibleRestroom": true
+  }
+ },
+ "details_fetched_at": "2027-01-01T17:17:29-07:00"
+}

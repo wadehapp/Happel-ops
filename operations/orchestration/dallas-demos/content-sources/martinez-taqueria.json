@@ -1,0 +1,433 @@
+{
+ "slug": "martinez-taqueria",
+ "query": "Martinez Taqueria 6666 Skillman St Dallas TX 75231",
+ "search_status": 200,
+ "search": {
+  "places": [
+   {
+    "id": "ChIJ5ytAHSWgToYROaZKJhXlCI4",
+    "formattedAddress": "6666 Skillman St, Dallas, TX 75231, USA",
+    "displayName": {
+     "text": "Martínez Taqueria",
+     "languageCode": "en"
+    }
+   }
+  ]
+ },
+ "search_fetched_at": "2027-01-01T17:17:28-07:00",
+ "details_status": 200,
+ "details": {
+  "id": "ChIJ5ytAHSWgToYROaZKJhXlCI4",
+  "nationalPhoneNumber": "(214) 914-6849",
+  "formattedAddress": "6666 Skillman St, Dallas, TX 75231, USA",
+  "rating": 4.3,
+  "googleMapsUri": "https://maps.google.com/?cid=10234682032198952505&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+  "regularOpeningHours": {
+   "openNow": true,
+   "periods": [
+    {
+     "open": {
+      "day": 0,
+      "hour": 7,
+      "minute": 0
+     },
+     "close": {
+      "day": 0,
+      "hour": 22,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 1,
+      "hour": 7,
+      "minute": 0
+     },
+     "close": {
+      "day": 1,
+      "hour": 22,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 7,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 22,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 7,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 22,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 7,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 22,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 7,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 22,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 7,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 22,
+      "minute": 0
+     }
+    }
+   ],
+   "weekdayDescriptions": [
+    "Monday: 7:00 AM – 10:00 PM",
+    "Tuesday: 7:00 AM – 10:00 PM",
+    "Wednesday: 7:00 AM – 10:00 PM",
+    "Thursday: 7:00 AM – 10:00 PM",
+    "Friday: 7:00 AM – 10:00 PM",
+    "Saturday: 7:00 AM – 10:00 PM",
+    "Sunday: 7:00 AM – 10:00 PM"
+   ],
+   "nextCloseTime": "2027-01-02T04:00:00Z"
+  },
+  "businessStatus": "OPERATIONAL",
+  "userRatingCount": 172,
+  "displayName": {
+   "text": "Martínez Taqueria",
+   "languageCode": "en"
+  },
+  "primaryTypeDisplayName": {
+   "text": "Mexican Restaurant",
+   "languageCode": "en-US"
+  },
+  "takeout": true,
+  "delivery": false,
+  "dineIn": true,
+  "curbsidePickup": false,
+  "reservable": false,
+  "servesBreakfast": true,
+  "servesLunch": true,
+  "servesDinner": true,
+  "currentOpeningHours": {
+   "openNow": true,
+   "periods": [
+    {
+     "open": {
+      "day": 0,
+      "hour": 7,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 3
+      }
+     },
+     "close": {
+      "day": 0,
+      "hour": 22,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 3
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 1,
+      "hour": 7,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 4
+      }
+     },
+     "close": {
+      "day": 1,
+      "hour": 22,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 4
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 7,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 5
+      }
+     },
+     "close": {
+      "day": 2,
+      "hour": 22,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 5
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 7,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 6
+      }
+     },
+     "close": {
+      "day": 3,
+      "hour": 22,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 6
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 7,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 7
+      }
+     },
+     "close": {
+      "day": 4,
+      "hour": 22,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 7
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 7,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 1
+      }
+     },
+     "close": {
+      "day": 5,
+      "hour": 22,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 1
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 7,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 2
+      }
+     },
+     "close": {
+      "day": 6,
+      "hour": 22,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 2
+      }
+     }
+    }
+   ],
+   "weekdayDescriptions": [
+    "Monday: 7:00 AM – 10:00 PM",
+    "Tuesday: 7:00 AM – 10:00 PM",
+    "Wednesday: 7:00 AM – 10:00 PM",
+    "Thursday: 7:00 AM – 10:00 PM",
+    "Friday: 7:00 AM – 10:00 PM",
+    "Saturday: 7:00 AM – 10:00 PM",
+    "Sunday: 7:00 AM – 10:00 PM"
+   ],
+   "nextCloseTime": "2027-01-02T04:00:00Z"
+  },
+  "reviews": [
+   {
+    "name": "places/ChIJ5ytAHSWgToYROaZKJhXlCI4/reviews/Ci9DQUlRQUNvZENodHljRjlvT2pCWFptdEtOME5pYkVFeFFqQldPVlF4UnpKV2JIYxAB",
+    "relativePublishTimeDescription": "a week ago",
+    "rating": 5,
+    "text": {
+     "text": "Delicious tacos, conveniently located inside the gas station with tables and chairs. My favorite place to grab tacos. Can’t wait to try their other items on the menu.",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "Delicious tacos, conveniently located inside the gas station with tables and chairs. My favorite place to grab tacos. Can’t wait to try their other items on the menu.",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "Gwan CHOW",
+     "uri": "https://www.google.com/maps/contrib/100190107102586720381/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjW4y6jsct21y6aUG89TWgP94x4QGwDRwEWBo-liGAL75hkzGNsECw=s128-c0x00000000-cc-rp-mo-ba3"
+    },
+    "publishTime": "2026-12-24T20:05:44.720091579Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT2pCWFptdEtOME5pYkVFeFFqQldPVlF4UnpKV2JIYxAB&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pCWFptdEtOME5pYkVFeFFqQldPVlF4UnpKV2JIYxAB!2m1!1s0x864ea0251d402be7:0x8e08e515264aa639"
+   },
+   {
+    "name": "places/ChIJ5ytAHSWgToYROaZKJhXlCI4/reviews/Ci9DQUlRQUNvZENodHljRjlvT21WRlFVTkNZMDk2YldaTmJYbE9URVpwZUdGTVVsRRAB",
+    "relativePublishTimeDescription": "a year ago",
+    "rating": 5,
+    "text": {
+     "text": "Chilaquiles was great! My favorite thing about them is their tortillas — looks home made",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "Chilaquiles was great! My favorite thing about them is their tortillas — looks home made",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "Dai",
+     "uri": "https://www.google.com/maps/contrib/112051782556980287961/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjVwiHP_tdXBgNFO6X3xXn_uWq62w_ecS4ldMG68nYgdd1d0KeDT=s128-c0x00000000-cc-rp-mo-ba5"
+    },
+    "publishTime": "2025-08-20T22:53:51.790004516Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT21WRlFVTkNZMDk2YldaTmJYbE9URVpwZUdGTVVsRRAB&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21WRlFVTkNZMDk2YldaTmJYbE9URVpwZUdGTVVsRRAB!2m1!1s0x864ea0251d402be7:0x8e08e515264aa639"
+   },
+   {
+    "name": "places/ChIJ5ytAHSWgToYROaZKJhXlCI4/reviews/ChdDSUhNMG9nS0VJQ0FnSUNaOGZudThRRRAB",
+    "relativePublishTimeDescription": "3 years ago",
+    "rating": 2,
+    "text": {
+     "text": "Be sure to ask all questions before picking up order. Ordered about 20 tacos knowing they are not that large in size. They are average.\nUpon getting there to pay, it came out to $80. Menu prices are not true. It notes 1.75 per corn taco and $2 per flour taco.\nMax it should have come out to $50. I feel ripped off.\nThe tacos were dry and minimal taste. No taco is worth $80 at a gas station!!\nBeware and steer clear!!",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "Be sure to ask all questions before picking up order. Ordered about 20 tacos knowing they are not that large in size. They are average.\nUpon getting there to pay, it came out to $80. Menu prices are not true. It notes 1.75 per corn taco and $2 per flour taco.\nMax it should have come out to $50. I feel ripped off.\nThe tacos were dry and minimal taste. No taco is worth $80 at a gas station!!\nBeware and steer clear!!",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "Michelle P",
+     "uri": "https://www.google.com/maps/contrib/101151941317816783548/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjW7UxfnI83ByW7--7KH6r6ZzXKClVY7AYRIp8Zacm2WJDPbRxAn=s128-c0x00000000-cc-rp-mo-ba4"
+    },
+    "publishTime": "2023-09-12T19:56:50.863234Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=ChdDSUhNMG9nS0VJQ0FnSUNaOGZudThRRRAB&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUNaOGZudThRRRAB!2m1!1s0x864ea0251d402be7:0x8e08e515264aa639"
+   },
+   {
+    "name": "places/ChIJ5ytAHSWgToYROaZKJhXlCI4/reviews/Ci9DQUlRQUNvZENodHljRjlvT21oTFEwWk1SRXRHUjBsTGJHRjNVMng1VjA1YU9YYxAB",
+    "relativePublishTimeDescription": "2 months ago",
+    "rating": 4,
+    "text": {
+     "text": "Very nice/friendly gentleman that works there. Food was pretty good.",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "Very nice/friendly gentleman that works there. Food was pretty good.",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "Rebecca Martinez",
+     "uri": "https://www.google.com/maps/contrib/103419776202759575556/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a/ACg8ocLz6lVhzDDHi3Qncqvw7NhFOhCElFlSf_7cE5_TCCpejvXJ5g=s128-c0x00000000-cc-rp-mo-ba3"
+    },
+    "publishTime": "2026-10-15T04:43:11.450408901Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT21oTFEwWk1SRXRHUjBsTGJHRjNVMng1VjA1YU9YYxAB&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21oTFEwWk1SRXRHUjBsTGJHRjNVMng1VjA1YU9YYxAB!2m1!1s0x864ea0251d402be7:0x8e08e515264aa639"
+   },
+   {
+    "name": "places/ChIJ5ytAHSWgToYROaZKJhXlCI4/reviews/Ci9DQUlRQUNvZENodHljRjlvT25sb1Z6QjFVMW81YzFZeFkwSTVVMkZFVGpGSE5uYxAB",
+    "relativePublishTimeDescription": "5 months ago",
+    "rating": 4,
+    "text": {
+     "text": "Family who runs the taqueria area really nice. Food is good. But because it's in a gas stain the atmosphere fluctuates.",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "Family who runs the taqueria area really nice. Food is good. But because it's in a gas stain the atmosphere fluctuates.",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "Lashawn Butler",
+     "uri": "https://www.google.com/maps/contrib/101452799404511565381/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjV2FLILI_BV3qHFYwW0uYAYaCuX8TQz7yay-a22RpPQaHD3Bs_VSg=s128-c0x00000000-cc-rp-mo-ba3"
+    },
+    "publishTime": "2026-07-08T07:37:27.234185485Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT25sb1Z6QjFVMW81YzFZeFkwSTVVMkZFVGpGSE5uYxAB&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25sb1Z6QjFVMW81YzFZeFkwSTVVMkZFVGpGSE5uYxAB!2m1!1s0x864ea0251d402be7:0x8e08e515264aa639"
+   }
+  ],
+  "paymentOptions": {
+   "acceptsCreditCards": true,
+   "acceptsDebitCards": true,
+   "acceptsCashOnly": false
+  },
+  "parkingOptions": {
+   "freeParkingLot": true,
+   "freeStreetParking": true
+  },
+  "accessibilityOptions": {
+   "wheelchairAccessibleParking": true,
+   "wheelchairAccessibleSeating": true
+  }
+ },
+ "details_fetched_at": "2027-01-01T17:17:29-07:00"
+}

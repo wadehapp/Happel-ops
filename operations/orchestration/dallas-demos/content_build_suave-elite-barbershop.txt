@@ -1,0 +1,117 @@
+CONTENT BUILD BRIEF: Suave Elite Barbershop
+Live site: https://suave-elite-barbershop.apps.grok.bot
+
+Add the following sourced content to the existing page. Follow the order below exactly. Text inside double quotes marked as display text is exact; do not render the surrounding quotation marks unless the text itself is a quotation. If a fact or photo is unavailable, omit it and report the omission. Do not invent anything to fill space.
+
+PRESERVE
+- Keep all existing facts unless this brief explicitly replaces a repeated intro line. Keep the existing name, phone number, address, rating, review count, directions link, booking or ordering links, and footer.
+- Phone: (214) 200-3375. Rating line: "4.7 from 328 Google reviews".
+- Keep the existing analytics beacon and its behavior unchanged. Do not duplicate or remove it.
+- Keep every existing og: and twitter: meta tag exactly once, with its current value. Keep the existing title, meta description, canonical link and structured data unchanged.
+- Keep the existing color palette, typography and footer, except where this brief explicitly says otherwise.
+- Keep phone (214) 200-3375. Booksy and Facebook show different numbers.
+
+PAGE, TOP TO BOTTOM
+
+1. Existing header and hero
+Keep the existing hero unchanged.
+Keep the existing name "Suave Elite Barbershop", the existing Call button and the rating line "4.7 from 328 Google reviews". All three must be fully visible without scrolling at 1440x900 and at 390x844.
+
+2. Intro
+Keep the existing intro unchanged: "Suave Elite Barbershop is a modern barber shop in Old East Dallas, family oriented, with a relaxed modern aesthetic. The shop specializes in men's haircuts."
+
+3. Gallery, heading "Photos"
+Final gallery: exactly 3 photos, in this order:
+  1. Photo 106459988528391: "Barber and client in the shop"
+  2. Photo 106459681861755: "Finished haircut"
+  3. Photo 106459245195132: "Haircut in the barber chair"
+Layout: 3 equal columns above 420px (1 full row); 1 column at 420px and under.
+
+4. Section heading "About"
+  - Display as a quotation: "We specialize in men's haircuts, fades, and styling, traditional straight razor shaves, and hot towel shaves to leave a clean, sharp look. We are also beard experts."
+
+5. Section heading "Reviews"
+  - Quote: "They did an amazing job fixing it! The drive was absolutely worth it. Great service!"
+    Attribution: "Lily, Google review, Dec 2026"
+  - Quote: "Whole staff was pleasant, good vibes and gave you the feeling like it was a pleasure to be of service."
+    Attribution: "Mike, Google review, Dec 2026"
+
+6. Visit
+Keep all existing Visit content unchanged, including address, phone, directions, and any booking, ordering or delivery information.
+Add: <a href="mailto:Suaveelitebarbershop@gmail.com">Suaveelitebarbershop@gmail.com</a>
+Add: <a href="https://www.facebook.com/suaveelitebarbershop">Facebook</a>
+
+7. Existing footer, unchanged
+
+DO NOT ADD
+- Use exactly the 3 listed photos. Hours sources conflict.
+- Do not add an hours section.
+
+PHOTOS TO SELF-HOST
+The local paths below are references on another computer. Cloud agents must download each photo from its public Download URL. Save every photo in the site and serve it from the site itself. Do not hotlink. Check each downloaded image visually against its caption and against the photos already on the page.
+  Photo 106459988528391: caption and alt text: "Barber and client in the shop"
+      Native size: 1284x1564
+      Photo page: https://www.facebook.com/photo/?fbid=106459988528391
+      Download URL: https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=106459988528391
+      Local reference copy (not accessible to cloud agents): /workspace/operations/orchestration/dallas-demos/photo-candidates/suave-elite-barbershop/106459988528391.jpg
+      Access: CRAWLER-ONLY. A normal browser request returned HTML, not an image. It returned the image without login only with the user agent facebookexternalhit/1.1. Do not sign in.
+      Download command: curl -fL -A 'facebookexternalhit/1.1' -o photo 'https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=106459988528391'
+      Served format: AVIF. The file may be AVIF despite not having an obvious extension; detect the actual format.
+  Photo 106459681861755: caption and alt text: "Finished haircut"
+      Native size: 1284x1313
+      Photo page: https://www.facebook.com/photo/?fbid=106459681861755
+      Download URL: https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=106459681861755
+      Local reference copy (not accessible to cloud agents): /workspace/operations/orchestration/dallas-demos/photo-candidates/suave-elite-barbershop/106459681861755.jpg
+      Access: CRAWLER-ONLY. A normal browser request returned HTML, not an image. It returned the image without login only with the user agent facebookexternalhit/1.1. Do not sign in.
+      Download command: curl -fL -A 'facebookexternalhit/1.1' -o photo 'https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=106459681861755'
+      Served format: AVIF. The file may be AVIF despite not having an obvious extension; detect the actual format.
+  Photo 106459245195132: caption and alt text: "Haircut in the barber chair"
+      Native size: 1263x1259
+      Photo page: https://www.facebook.com/photo/?fbid=106459245195132
+      Download URL: https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=106459245195132
+      Local reference copy (not accessible to cloud agents): /workspace/operations/orchestration/dallas-demos/photo-candidates/suave-elite-barbershop/106459245195132.jpg
+      Access: CRAWLER-ONLY. A normal browser request returned HTML, not an image. It returned the image without login only with the user agent facebookexternalhit/1.1. Do not sign in.
+      Download command: curl -fL -A 'facebookexternalhit/1.1' -o photo 'https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=106459245195132'
+      Served format: AVIF. The file may be AVIF despite not having an obvious extension; detect the actual format.
+If a listed photo cannot be downloaded, stop and report it rather than substituting another photo or leaving an incomplete row.
+
+SOURCE RECORD
+Create CONTENT_SOURCES.md in the root of the repository (or update it if it already exists, keeping its existing entries). Copy the entries below into it. These are build notes, not visible page text.
+--- BEGIN CONTENT_SOURCES.md ---
+# Content sources: Suave Elite Barbershop
+
+- Existing page facts, including name, address, phone and rating: existing live site https://suave-elite-barbershop.apps.grok.bot.
+- About: We specialize in men's haircuts, fades, and styling, traditional straight razor shaves, and hot towel shaves to leave a clean, sharp look. We are also beard experts.: https://booksy.com/en-us/954976_suave-elite-barbershop_barber-shop_134786_dallas (Booksy profile)
+- Review: Lily, Google review, Dec 2026: "They did an amazing job fixing it! The drive was absolutely worth it. Great service!": Google Places API (New), place id ChIJ97OZwb6ZToYR3nEduscb3iw, https://maps.google.com/?cid=3233052127133528542&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA, fetched Jan 1, 2027; review https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25WR1QyRlJRemc1VmxvdGNrdEpYMnRSYlVKTmFsRRAB!2m1!1s0x864e99bec199b3f7:0x2cde1bc7ba1d71de; published 2026-12-14T23:28:36.528844982Z
+- Review: Mike, Google review, Dec 2026: "Whole staff was pleasant, good vibes and gave you the feeling like it was a pleasure to be of service.": Google Places API (New), place id ChIJ97OZwb6ZToYR3nEduscb3iw, https://maps.google.com/?cid=3233052127133528542&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA, fetched Jan 1, 2027; review https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xaTk1rUnNkVkpqY0ROUVZXWnlkazEwYWpocVZtYxAB!2m1!1s0x864e99bec199b3f7:0x2cde1bc7ba1d71de; published 2026-12-04T16:23:45.815450145Z
+- Visit email: Suaveelitebarbershop@gmail.com: ARTEX Data leads.csv, owner_email; contact source https://www.facebook.com/suaveelitebarbershop
+- Visit Facebook: https://www.facebook.com/suaveelitebarbershop: Business Facebook page
+- Gallery photo "Barber and client in the shop": https://www.facebook.com/photo/?fbid=106459988528391; download https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=106459988528391
+- Gallery photo "Finished haircut": https://www.facebook.com/photo/?fbid=106459681861755; download https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=106459681861755
+- Gallery photo "Haircut in the barber chair": https://www.facebook.com/photo/?fbid=106459245195132; download https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=106459245195132
+--- END CONTENT_SOURCES.md ---
+
+REFERENCE: METADATA TO PRESERVE
+- <meta property="og:url" content="https://suave-elite-barbershop.apps.grok.bot/">
+- <meta name="description" content="Suave Elite Barbershop is a barbershop at 4540 Ross Ave Ste 110, Dallas, TX 75204. Call (214) 200-3375. Rated 4.7 from 328 Google reviews.">
+- <meta property="og:title" content="Suave Elite Barbershop | Dallas">
+- <meta property="og:description" content="Suave Elite Barbershop is a barbershop at 4540 Ross Ave Ste 110, Dallas, TX 75204. Call (214) 200-3375. Rated 4.7 from 328 Google reviews.">
+- <meta property="og:image" content="https://suave-elite-barbershop.apps.grok.bot/og.jpg">
+- <meta property="og:image:width" content="1200">
+- <meta property="og:image:height" content="630">
+- <meta property="og:image:alt" content="Suave Elite Barbershop in Dallas">
+- <meta property="og:type" content="website">
+- <meta name="twitter:card" content="summary_large_image">
+- <meta name="twitter:title" content="Suave Elite Barbershop | Dallas">
+- <meta name="twitter:description" content="Suave Elite Barbershop is a barbershop at 4540 Ross Ave Ste 110, Dallas, TX 75204. Call (214) 200-3375. Rated 4.7 from 328 Google reviews.">
+- <meta name="twitter:image" content="https://suave-elite-barbershop.apps.grok.bot/og.jpg">
+- <title>Suave Elite Barbershop | Dallas</title>
+
+RULES AND CHECKS
+- No em dashes or en dashes anywhere in the page text.
+- No invented copy. Use only the text given here and existing text. Review quotes must be verbatim, with reviewer first name, "Google review" and date.
+- Use only the business's own photos. Never use Google Maps or Google Places photos.
+- Every link and button must have a tap target of at least 44px by 44px.
+- Gallery: 3 across above 420px, 1 column at 420px and under. The only exception is a 2-photo gallery, which is a deliberate 2-up above 420px. Remove conflicting responsive rules that create other column counts. Never leave an orphan tile in the last row.
+- No horizontal scrolling. Allow long email addresses to wrap within their link.
+- Check 1440x900 and 390x844: the business name, Call button and rating line "4.7 from 328 Google reviews" must be on the first screen without scrolling.

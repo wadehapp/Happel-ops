@@ -1,0 +1,119 @@
+CONTENT BUILD BRIEF: Miguel Barber
+Live site: https://miguel-barber.apps.grok.bot
+
+Add the following sourced content to the existing page. Follow the order below exactly. Text inside double quotes marked as display text is exact; do not render the surrounding quotation marks unless the text itself is a quotation. If a fact or photo is unavailable, omit it and report the omission. Do not invent anything to fill space.
+
+PRESERVE
+- Keep all existing facts unless this brief explicitly replaces a repeated intro line. Keep the existing name, phone number, address, rating, review count, directions link, booking or ordering links, and footer.
+- Phone: (469) 274-3587. Rating line: "5.0 from 272 Google reviews".
+- Keep the existing analytics beacon and its behavior unchanged. Do not duplicate or remove it.
+- Keep every existing og: and twitter: meta tag exactly once, with its current value. Keep the existing title, meta description, canonical link and structured data unchanged.
+- Keep the existing color palette, typography and footer, except where this brief explicitly says otherwise.
+
+PAGE, TOP TO BOTTOM
+
+1. Existing header and hero
+Replace the hero image with ig_2 (see PHOTOS). Crop it from the full original as a wide banner: 21:9 above 420px (max-height 420px), 16:9 at 420px and under. Use object-fit: cover and position the crop so Miguel and the client remain visible. At 1440px, keep the hero within its native 1448px width. Display width must not exceed 1448px. Update or remove old picture sources, srcset and preload links for the previous hero.
+Colors: replace the green #24302c with #3f3333. Use #9f7e6b only as a secondary tone, keeping text contrast readable.
+Keep the existing name "Miguel Barber", the existing Call button and the rating line "5.0 from 272 Google reviews". All three must be fully visible without scrolling at 1440x900 and at 390x844.
+
+2. Intro
+Keep the existing intro unchanged: "Miguel Barber is a barbershop at 1011 S Pearl Expy Ste 150 , Dallas, TX 75201 . Call (469) 274-3587 ."
+
+3. Gallery, heading "Photos"
+Final gallery: exactly 2 photos, in this order:
+  1. Keep existing /photos/fade-back.jpg (alt: "Fade haircut by Miguel Barber, seen from behind"). Use its current filename if it has changed.
+  2. Keep existing /photos/fade-side.jpg (alt: "Side view of a fade haircut by Miguel Barber"). Use its current filename if it has changed.
+Layout: a deliberate 2-up grid, 2 equal columns above 420px; 1 column at 420px and under.
+
+4. Section heading "Services"
+  - Display list item: "Haircut: $45"
+  - Display list item: "Kid Haircut (12 & Under): $40"
+  - Display list item: "Haircut & Beard Trim: $55"
+  - Display list item: "Beard Trim: $30"
+  - Display list item: "Hot Towel Shave (Clean Face): $35"
+  - Display list item: "Premium Package (Haircut, Eyebrows, Shampoo & Conditioner): $80"
+  - Display list item: "Premium Package (Haircut, Beard Trim, Eyebrows, Shampoo & Conditioner): $100"
+  - Display list item: "Private Service VIP Package (Haircut, Facial, Eyebrow Cleanup, includes Beard Trim or Shave if needed): $300"
+
+5. Section heading "About"
+  - Display as a quotation: "Enjoy your private grooming experience in the East Quarter area of Downtown Dallas, with beautiful views of the Dallas skyline"
+  - Display text: "14 Years of Experience"
+
+6. Section heading "Reviews"
+  - Quote: "Miguel is awesome! Strong attention to detail, and actually knows what he is doing with the clippers."
+    Attribution: "Anthony, Google review, Jul 2026"
+  - Quote: "Miguel gave me a 5 star haircut."
+    Attribution: "Ethan, Google review, May 2026"
+  - Quote: "He was thorough when talking to my nephew about his haircut 10/10!"
+    Attribution: "Jen, Google review, Sep 2026"
+
+7. Visit
+Keep all existing Visit content unchanged, including address, phone, directions, and any booking, ordering or delivery information.
+Add: <a href="mailto:eastquarterbarber@gmail.com">eastquarterbarber@gmail.com</a>
+No Facebook page for this business was found. Do not add a Facebook link.
+
+8. Existing footer, unchanged
+
+DO NOT ADD
+- Google and Square hours conflict. Remove shop.jpg from the gallery because it repeats the hero.
+- Do not add an hours section.
+
+PHOTOS TO SELF-HOST
+The local paths below are references on another computer. Cloud agents must download each photo from its public Download URL. Save every photo in the site and serve it from the site itself. Do not hotlink. Check each downloaded image visually against its caption and against the photos already on the page.
+  Photo ig_2: caption and alt text: "Miguel cutting a client's hair in the barbershop"
+      Native size: 1448x1931
+      Photo page: https://www.instagram.com/pintorelbarber/
+      Download URL: https://scontent-den2-1.cdninstagram.com/v/t51.82787-15/802120500_18623956147003613_3194402390538507714_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=Mzk4MzI4NTc0MzgxOTU4NDQzMg\u00253D\u00253D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTQ0OC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0hWZ0cifQ\u00253D\u00253D&_nc_ohc=HFvFldu_35cQ7kNvwE0oF8f&_nc_oc=AdryNmhugUloCiA234jGcMViTedbF0Pogi-4kmNUosEtUT10nO6FpCUrhB_fAgFyylDlQ_dBQqYvz1xme7EmFmEV&_nc_zt=23&_nc_ht=scontent-den2-1.cdninstagram.com&_nc_gid=GEQJ0PTNsazo1KIfTAQVIQ&_nc_ss=7b70f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQbDK4Tlf515sGdLkaVoVnHVp4Jg7oBAk0Z8NN9cgTYz1Q&oe=6B3DFD29
+      Local reference copy (not accessible to cloud agents): /workspace/operations/orchestration/dallas-demos/photo-candidates/miguel-barber/ig_2.jpg
+      Access: public direct download without login, but this is a SIGNED, EXPIRING CDN link. It expires at 1:36 AM MT on Jan 6, 2027. Download it promptly and self-host it. If it has expired, the public profile may provide a fresh link; do not sign in.
+If a listed photo cannot be downloaded, stop and report it rather than substituting another photo or leaving an incomplete row.
+
+SOURCE RECORD
+Create CONTENT_SOURCES.md in the root of the repository (or update it if it already exists, keeping its existing entries). Copy the entries below into it. These are build notes, not visible page text.
+--- BEGIN CONTENT_SOURCES.md ---
+# Content sources: Miguel Barber
+
+- Existing page facts, including name, address, phone and rating: existing live site https://miguel-barber.apps.grok.bot.
+- Services: Haircut: $45: https://book.squareup.com/appointments/pblfbzteh6qjob/location/L6BHDSXR2JMRJ (Square booking page).
+- Services: Kid Haircut (12 & Under): $40: https://book.squareup.com/appointments/pblfbzteh6qjob/location/L6BHDSXR2JMRJ (Square booking page).
+- Services: Haircut & Beard Trim: $55: https://book.squareup.com/appointments/pblfbzteh6qjob/location/L6BHDSXR2JMRJ (Square booking page).
+- Services: Beard Trim: $30: https://book.squareup.com/appointments/pblfbzteh6qjob/location/L6BHDSXR2JMRJ (Square booking page).
+- Services: Hot Towel Shave (Clean Face): $35: https://book.squareup.com/appointments/pblfbzteh6qjob/location/L6BHDSXR2JMRJ (Square booking page).
+- Services: Premium Package (Haircut, Eyebrows, Shampoo & Conditioner): $80: https://book.squareup.com/appointments/pblfbzteh6qjob/location/L6BHDSXR2JMRJ (Square booking page).
+- Services: Premium Package (Haircut, Beard Trim, Eyebrows, Shampoo & Conditioner): $100: https://book.squareup.com/appointments/pblfbzteh6qjob/location/L6BHDSXR2JMRJ (Square booking page).
+- Services: Private Service VIP Package (Haircut, Facial, Eyebrow Cleanup, includes Beard Trim or Shave if needed): $300: https://book.squareup.com/appointments/pblfbzteh6qjob/location/L6BHDSXR2JMRJ (Square booking page).
+- About: Enjoy your private grooming experience in the East Quarter area of Downtown Dallas, with beautiful views of the Dallas skyline: https://book.squareup.com/appointments/pblfbzteh6qjob/location/L6BHDSXR2JMRJ (Square booking page)
+- About: 14 Years of Experience: https://www.instagram.com/pintorelbarber/ (Instagram bio)
+- Review: Anthony, Google review, Jul 2026: "Miguel is awesome! Strong attention to detail, and actually knows what he is doing with the clippers.": Google Places API (New), place id ChIJLWPo9O2ZToYRgXLW4X5RiYk, https://maps.google.com/?cid=9910542060402143873&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA, fetched Jan 1, 2027; review https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25CTlNEYzBaekZZVkhremFYRXlZMmhoVjJOWGVGRRAB!2m1!1s0x864e99edf4e8632d:0x8989517ee1d67281; published 2026-07-26T00:39:59.727041264Z
+- Review: Ethan, Google review, May 2026: "Miguel gave me a 5 star haircut.": Google Places API (New), place id ChIJLWPo9O2ZToYRgXLW4X5RiYk, https://maps.google.com/?cid=9910542060402143873&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA, fetched Jan 1, 2027; review https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2kxc1NsRmxRVXRTWTBGaVJsVkVSakJuTkcwMk1tYxAB!2m1!1s0x864e99edf4e8632d:0x8989517ee1d67281; published 2026-05-20T22:59:16.250132544Z
+- Review: Jen, Google review, Sep 2026: "He was thorough when talking to my nephew about his haircut 10/10!": Google Places API (New), place id ChIJLWPo9O2ZToYRgXLW4X5RiYk, https://maps.google.com/?cid=9910542060402143873&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA, fetched Jan 1, 2027; review https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21GRlpGYzVOM28zU2prd1ZUaGtOMDFYY204dGIwRRAB!2m1!1s0x864e99edf4e8632d:0x8989517ee1d67281; published 2026-09-19T03:59:42.587443997Z
+- Visit email: eastquarterbarber@gmail.com: ARTEX Data leads.csv, owner_email; contact source https://book.squareup.com/appointments/pblfbzteh6qjob/location/L6BHDSXR2JMRJ
+- Hero "Miguel cutting a client's hair in the barbershop": https://www.instagram.com/pintorelbarber/; download https://www.instagram.com/pintorelbarber/
+- Gallery photo retained /photos/fade-back.jpg: Existing live site https://miguel-barber.apps.grok.bot/photos/fade-back.jpg
+- Gallery photo retained /photos/fade-side.jpg: Existing live site https://miguel-barber.apps.grok.bot/photos/fade-side.jpg
+--- END CONTENT_SOURCES.md ---
+
+REFERENCE: METADATA TO PRESERVE
+- <meta property="og:title" content="Miguel Barber | Downtown Dallas">
+- <meta property="og:type" content="website">
+- <meta property="og:url" content="https://miguel-barber.apps.grok.bot/">
+- <meta property="og:description" content="Miguel Barber is a barbershop at 1011 S Pearl Expy Ste 150, Dallas, TX 75201. Call (469) 274-3587. Rated 5 from 272 Google reviews.">
+- <meta property="og:image" content="https://miguel-barber.apps.grok.bot/og.jpg">
+- <meta property="og:image:width" content="1200">
+- <meta property="og:image:height" content="630">
+- <meta name="twitter:card" content="summary_large_image">
+- <meta name="twitter:title" content="Miguel Barber | Downtown Dallas">
+- <meta name="twitter:description" content="Miguel Barber is a barbershop at 1011 S Pearl Expy Ste 150, Dallas, TX 75201. Call (469) 274-3587. Rated 5 from 272 Google reviews.">
+- <meta name="twitter:image" content="https://miguel-barber.apps.grok.bot/og.jpg">
+- <meta name="description" content="Miguel Barber is a barbershop at 1011 S Pearl Expy Ste 150, Dallas, TX 75201. Call (469) 274-3587. Rated 5 from 272 Google reviews.">
+- <title>Miguel Barber | Downtown Dallas</title>
+
+RULES AND CHECKS
+- No em dashes or en dashes anywhere in the page text.
+- No invented copy. Use only the text given here and existing text. Review quotes must be verbatim, with reviewer first name, "Google review" and date.
+- Use only the business's own photos. Never use Google Maps or Google Places photos.
+- Every link and button must have a tap target of at least 44px by 44px.
+- Gallery: 3 across above 420px, 1 column at 420px and under. The only exception is a 2-photo gallery, which is a deliberate 2-up above 420px. Remove conflicting responsive rules that create other column counts. Never leave an orphan tile in the last row.
+- No horizontal scrolling. Allow long email addresses to wrap within their link.
+- Check 1440x900 and 390x844: the business name, Call button and rating line "5.0 from 272 Google reviews" must be on the first screen without scrolling.

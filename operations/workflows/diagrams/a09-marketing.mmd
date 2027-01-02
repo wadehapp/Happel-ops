@@ -1,0 +1,15 @@
+flowchart TB
+  A["<b>Trigger: Builder's plan for a website</b><br/>Received before Builder starts building"]:::trigger
+  B["<b>Review as the business owner</b><br/>Would the owner be proud to show it?<br/>Does it sell their best items and strengths?<br/>Would they buy it?"]:::step
+  C["<b>Check real branding</b><br/>Business's own branding, photos, and words"]:::step
+  D2["<b>Send Builder specific, sourced changes</b><br/>Never invent facts"]:::hand
+  E["<b>Pass the plan on</b><br/>Quality Control checks the plan next"]:::hand
+  F["<b>Weekday brand work</b><br/>Research brands and deliver naming, logos,<br/>palettes, and collateral<br/>Partner with Sales & Outreach<br/>Post milestones to #brand-design"]:::step
+  A --> B --> C --> D2 --> E
+  E ~~~ F
+
+  classDef trigger fill:#0A101C,stroke:#0A101C,color:#FFFFFF,font-weight:400
+  classDef step fill:#F3F6FC,stroke:#1B4FBF,color:#0A101C,stroke-width:1.5px
+  classDef hand fill:#E8F5EE,stroke:#247A4D,color:#0A101C,stroke-width:1.5px
+  classDef wade fill:#FFF4DC,stroke:#A86B00,color:#0A101C,stroke-width:1.5px
+  classDef fail fill:#FDEEEC,stroke:#B5473A,color:#0A101C,stroke-width:1.5px

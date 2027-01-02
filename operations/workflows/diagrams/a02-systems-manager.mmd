@@ -1,0 +1,20 @@
+flowchart TB
+  A["<b>Trigger: weekday infrastructure work</b>"]:::trigger
+  B["<b>Maintain shared systems</b><br/>Machine tooling, automation scripts, and monitoring<br/>Turn repeat problems into permanent systems"]:::step
+  C["<b>Trigger: every night</b>"]:::trigger
+  E["<b>Run nightly backup and save to GitHub</b><br/>backup_workspace.sh plus Command Center export<br/>Stored in private repo wadehapp/Happel-ops"]:::hand
+  F["<b>Trigger: system alert</b><br/>Backup failure, data mismatch, script error,<br/>or infrastructure blocker. Post to #ops-systems."]:::fail
+  G["<b>Hand to Builder</b><br/>Priority message<br/>for app or code issues"]:::hand
+  H["<b>Hand to Executive Assistant</b><br/>Priority message for<br/>operations or token blockers"]:::hand
+  A --> B
+  B ~~~ C
+  C --> E
+  E ~~~ F
+  F --> G
+  F --> H
+
+  classDef trigger fill:#0A101C,stroke:#0A101C,color:#FFFFFF,font-weight:400
+  classDef step fill:#F3F6FC,stroke:#1B4FBF,color:#0A101C,stroke-width:1.5px
+  classDef hand fill:#E8F5EE,stroke:#247A4D,color:#0A101C,stroke-width:1.5px
+  classDef wade fill:#FFF4DC,stroke:#A86B00,color:#0A101C,stroke-width:1.5px
+  classDef fail fill:#FDEEEC,stroke:#B5473A,color:#0A101C,stroke-width:1.5px

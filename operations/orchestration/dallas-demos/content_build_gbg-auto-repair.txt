@@ -1,0 +1,133 @@
+CONTENT BUILD BRIEF: GBG Auto Repair & Inspection
+Live site: https://gbg-auto-repair.apps.grok.bot
+
+Add the following sourced content to the existing page. Follow the order below exactly. Text inside double quotes marked as display text is exact; do not render the surrounding quotation marks unless the text itself is a quotation. If a fact or photo is unavailable, omit it and report the omission. Do not invent anything to fill space.
+
+PRESERVE
+- Keep all existing facts unless this brief explicitly replaces a repeated intro line. Keep the existing name, phone number, address, rating, review count, directions link, booking or ordering links, and footer.
+- Phone: (214) 370-0375. Rating line: "4.6 from 376 Google reviews".
+- Keep the existing analytics beacon and its behavior unchanged. Do not duplicate or remove it.
+- Keep every existing og: and twitter: meta tag exactly once, with its current value. Keep the existing title, meta description, canonical link and structured data unchanged.
+- Keep the existing color palette, typography and footer, except where this brief explicitly says otherwise.
+
+PAGE, TOP TO BOTTOM
+
+1. Existing header and hero
+Keep the existing hero unchanged.
+Keep the existing name "GBG Auto Repair & Inspection", the existing Call button and the rating line "4.6 from 376 Google reviews". All three must be fully visible without scrolling at 1440x900 and at 390x844.
+
+2. Intro
+Keep the existing intro unchanged: "GBG Auto Repair & Inspection is an auto repair shop at 110 N Peak St, Dallas, TX 75226. Call (214) 370-0375 for state inspections, air conditioning service, steering and suspension, and radiator work."
+
+3. Section heading "Services"
+Keep the existing Services section and all 9 existing services: State inspections, Air conditioning service, Steering and suspension, Radiator, Brakes, Tune up, Oil change, Mufflers, Alignments. Add the following prices below that list:
+  - Display list item: "VEHICLE inspections: $25"
+  - Display list item: "TRAILER and MOTORCYCLE inspections: $7"
+
+4. Gallery, heading "The shop"
+Keep the existing section id "photos" and navigation link.
+Final gallery: exactly 6 photos, in this order:
+  1. Keep existing /hero.jpg (alt: "Angled view of the GBG Inspections storefront and open service bay"). Use its current filename if it has changed.
+  2. Keep existing /hero-front.jpg (alt: "Front view of the GBG Inspections shop with cars at the bays"). Use its current filename if it has changed.
+  3. Photo 476178602894149: "Open engine bay"
+  4. Photo 476178629560813: "Engine compartment"
+  5. Photo 983797782132226: "Mechanic working under an open hood"
+  6. Photo 927164151128923: "Mechanic working on an engine"
+Layout: 3 equal columns above 420px (2 full rows); 1 column at 420px and under.
+
+5. Section heading "Reviews"
+  - Quote: "Had a great experience here."
+    Attribution: "Dezra, Google review, Oct 2026"
+  - Quote: "I needed an oil change for my scooter and was impressed by how helpful and welcoming the entire team was."
+    Attribution: "Amparo, Google review, Jul 2026"
+
+6. Visit
+Keep all existing Visit content unchanged, including address, phone, directions, and any booking, ordering or delivery information.
+Add: <a href="mailto:gbgautorepair@gmail.com">gbgautorepair@gmail.com</a>
+Keep: <a href="https://www.facebook.com/gbgautorepair">Facebook</a>
+
+7. Existing footer, unchanged
+
+DO NOT ADD
+- Do not add any oil change price; the business posts conflict. Hours sources conflict.
+- Do not add an hours section.
+
+PHOTOS TO SELF-HOST
+The local paths below are references on another computer. Cloud agents must download each photo from its public Download URL. Save every photo in the site and serve it from the site itself. Do not hotlink. Check each downloaded image visually against its caption and against the photos already on the page.
+  Photo 476178602894149: caption and alt text: "Open engine bay"
+      Native size: 960x720
+      Photo page: https://www.facebook.com/photo/?fbid=476178602894149
+      Download URL: https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=476178602894149
+      Local reference copy (not accessible to cloud agents): /workspace/operations/orchestration/dallas-demos/photo-candidates/gbg-auto-repair/476178602894149.jpg
+      Access: CRAWLER-ONLY. A normal browser request returned HTML, not an image. It returned the image without login only with the user agent facebookexternalhit/1.1. Do not sign in.
+      Download command: curl -fL -A 'facebookexternalhit/1.1' -o photo 'https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=476178602894149'
+      Served format: JPEG. The file may be AVIF despite not having an obvious extension; detect the actual format.
+  Photo 476178629560813: caption and alt text: "Engine compartment"
+      Native size: 960x720
+      Photo page: https://www.facebook.com/photo/?fbid=476178629560813
+      Download URL: https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=476178629560813
+      Local reference copy (not accessible to cloud agents): /workspace/operations/orchestration/dallas-demos/photo-candidates/gbg-auto-repair/476178629560813.jpg
+      Access: CRAWLER-ONLY. A normal browser request returned HTML, not an image. It returned the image without login only with the user agent facebookexternalhit/1.1. Do not sign in.
+      Download command: curl -fL -A 'facebookexternalhit/1.1' -o photo 'https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=476178629560813'
+      Served format: JPEG. The file may be AVIF despite not having an obvious extension; detect the actual format.
+  Photo 983797782132226: caption and alt text: "Mechanic working under an open hood"
+      Native size: 1078x1440
+      Photo page: https://www.facebook.com/photo/?fbid=983797782132226
+      Download URL: https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=983797782132226
+      Local reference copy (not accessible to cloud agents): /workspace/operations/orchestration/dallas-demos/photo-candidates/gbg-auto-repair/983797782132226.jpg
+      Access: CRAWLER-ONLY. A normal browser request returned HTML, not an image. It returned the image without login only with the user agent facebookexternalhit/1.1. Do not sign in.
+      Download command: curl -fL -A 'facebookexternalhit/1.1' -o photo 'https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=983797782132226'
+      Served format: JPEG. The file may be AVIF despite not having an obvious extension; detect the actual format.
+  Photo 927164151128923: caption and alt text: "Mechanic working on an engine"
+      Native size: 1146x2048
+      Photo page: https://www.facebook.com/photo/?fbid=927164151128923
+      Download URL: https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=927164151128923
+      Local reference copy (not accessible to cloud agents): /workspace/operations/orchestration/dallas-demos/photo-candidates/gbg-auto-repair/927164151128923.jpg
+      Access: CRAWLER-ONLY. A normal browser request returned HTML, not an image. It returned the image without login only with the user agent facebookexternalhit/1.1. Do not sign in.
+      Download command: curl -fL -A 'facebookexternalhit/1.1' -o photo 'https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=927164151128923'
+      Served format: JPEG. The file may be AVIF despite not having an obvious extension; detect the actual format.
+If a listed photo cannot be downloaded, stop and report it rather than substituting another photo or leaving an incomplete row.
+
+SOURCE RECORD
+Create CONTENT_SOURCES.md in the root of the repository (or update it if it already exists, keeping its existing entries). Copy the entries below into it. These are build notes, not visible page text.
+--- BEGIN CONTENT_SOURCES.md ---
+# Content sources: GBG Auto Repair & Inspection
+
+- Existing page facts, including name, address, phone and rating: existing live site https://gbg-auto-repair.apps.grok.bot.
+- Services: VEHICLE inspections: $25: https://www.facebook.com/gbgautorepair (Facebook post).
+- Services: TRAILER and MOTORCYCLE inspections: $7: https://www.facebook.com/gbgautorepair (Facebook post).
+- Review: Dezra, Google review, Oct 2026: "Had a great experience here.": Google Places API (New), place id ChIJ-dkWwLiYToYRy4YeoSKWa7U, https://maps.google.com/?cid=13072707418849183435&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA, fetched Jan 1, 2027; review https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xaWlpVaEVVbDlZVVU5Zk4yTmFSRGxIU1hseVExRRAB!2m1!1s0x864e98b8c016d9f9:0xb56b9622a11e86cb; published 2026-10-03T22:37:11.369159008Z
+- Review: Amparo, Google review, Jul 2026: "I needed an oil change for my scooter and was impressed by how helpful and welcoming the entire team was.": Google Places API (New), place id ChIJ-dkWwLiYToYRy4YeoSKWa7U, https://maps.google.com/?cid=13072707418849183435&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA, fetched Jan 1, 2027; review https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT205UVkyaDVXRFpzUnpBNWFrNUlMV3hxY2tGV05YYxAB!2m1!1s0x864e98b8c016d9f9:0xb56b9622a11e86cb; published 2026-07-26T12:49:22.291476909Z
+- Visit email: gbgautorepair@gmail.com: ARTEX Data leads.csv, owner_email; contact source https://www.facebook.com/gbgautorepair
+- Visit Facebook: https://www.facebook.com/gbgautorepair: Business Facebook page
+- Gallery photo "Open engine bay": https://www.facebook.com/photo/?fbid=476178602894149; download https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=476178602894149
+- Gallery photo "Engine compartment": https://www.facebook.com/photo/?fbid=476178629560813; download https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=476178629560813
+- Gallery photo "Mechanic working under an open hood": https://www.facebook.com/photo/?fbid=983797782132226; download https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=983797782132226
+- Gallery photo "Mechanic working on an engine": https://www.facebook.com/photo/?fbid=927164151128923; download https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=927164151128923
+- Gallery photo retained /hero.jpg: Existing live site https://gbg-auto-repair.apps.grok.bot/hero.jpg
+- Gallery photo retained /hero-front.jpg: Existing live site https://gbg-auto-repair.apps.grok.bot/hero-front.jpg
+--- END CONTENT_SOURCES.md ---
+
+REFERENCE: METADATA TO PRESERVE
+- <meta property="og:type" content="website">
+- <meta property="og:url" content="https://gbg-auto-repair.apps.grok.bot/">
+- <meta property="og:title" content="GBG Auto Repair & Inspection | Dallas">
+- <meta property="og:description" content="GBG Auto Repair & Inspection is an auto repair shop at 110 N Peak St, Dallas, TX 75226. Call (214) 370-0375. Rated 4.6 from 376 Google reviews.">
+- <meta property="og:image" content="https://gbg-auto-repair.apps.grok.bot/og.jpg">
+- <meta property="og:image:width" content="1200">
+- <meta property="og:image:height" content="630">
+- <meta name="twitter:card" content="summary_large_image">
+- <meta name="twitter:title" content="GBG Auto Repair & Inspection | Dallas">
+- <meta name="twitter:description" content="GBG Auto Repair & Inspection is an auto repair shop at 110 N Peak St, Dallas, TX 75226. Call (214) 370-0375. Rated 4.6 from 376 Google reviews.">
+- <meta name="twitter:image" content="https://gbg-auto-repair.apps.grok.bot/og.jpg">
+- <meta name="description" content="GBG Auto Repair & Inspection is an auto repair shop at 110 N Peak St, Dallas, TX 75226. Call (214) 370-0375. Rated 4.6 from 376 Google reviews.">
+- <title>GBG Auto Repair & Inspection | Dallas</title>
+
+RULES AND CHECKS
+- No em dashes or en dashes anywhere in the page text.
+- No invented copy. Use only the text given here and existing text. Review quotes must be verbatim, with reviewer first name, "Google review" and date.
+- Use only the business's own photos. Never use Google Maps or Google Places photos.
+- Every link and button must have a tap target of at least 44px by 44px.
+- Gallery: 3 across above 420px, 1 column at 420px and under. The only exception is a 2-photo gallery, which is a deliberate 2-up above 420px. Remove conflicting responsive rules that create other column counts. Never leave an orphan tile in the last row.
+- No horizontal scrolling. Allow long email addresses to wrap within their link.
+- Check 1440x900 and 390x844: the business name, Call button and rating line "4.6 from 376 Google reviews" must be on the first screen without scrolling.

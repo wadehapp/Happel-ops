@@ -1,0 +1,18 @@
+flowchart TB
+  A["<b>Trigger: website plan after Marketing review</b><br/>Ask the owning bot, usually Builder, for its plan"]:::trigger
+  B["<b>Check the plan against the standard</b><br/>Abuela's Taqueria is the approved bar"]:::step
+  C["<b>Inspect the live result after the build</b><br/>Take its own 1440px and 390px screenshots<br/>Read the page source and link-preview tags"]:::step
+  D2["<b>Verify layout, facts, and images</b><br/>Facts match the lead record, images are real and sharp<br/>No dashes, no Google Places photos,<br/>each link-preview tag exactly once"]:::step
+  E["<b>PASS</b><br/>Hand to Executive Assistant for the final check"]:::hand
+  F["<b>FAIL: block the demo</b><br/>Send Builder a numbered defect list<br/>and the required fixes"]:::fail
+  A --> B
+  B -->|Plan reviewed; Builder builds| C
+  C --> D2
+  D2 -->|Every check proven| E
+  D2 -->|Any defect| F
+
+  classDef trigger fill:#0A101C,stroke:#0A101C,color:#FFFFFF,font-weight:400
+  classDef step fill:#F3F6FC,stroke:#1B4FBF,color:#0A101C,stroke-width:1.5px
+  classDef hand fill:#E8F5EE,stroke:#247A4D,color:#0A101C,stroke-width:1.5px
+  classDef wade fill:#FFF4DC,stroke:#A86B00,color:#0A101C,stroke-width:1.5px
+  classDef fail fill:#FDEEEC,stroke:#B5473A,color:#0A101C,stroke-width:1.5px

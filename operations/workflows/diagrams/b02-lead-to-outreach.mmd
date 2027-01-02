@@ -1,0 +1,17 @@
+flowchart TB
+  A["<b>Build the lead list</b><br/>Google Places"]:::trigger
+  B["<b>Save leads to leads.csv</b>"]:::step
+  C["<b>Builder builds the demo</b><br/>Follow the website build flow"]:::step
+  D2["<b>Sales & Outreach writes the first-touch draft</b><br/>Required postal address:<br/>3140 Dyer St #4236, Dallas TX 75275<br/>Required opt-out line"]:::step
+  E["<b>Wade approves and sends</b><br/>After Quality Control and the Executive Assistant<br/>clear the demo and Sales removes the hold"]:::wade
+  F["<b>Gmail sorter Worker sorts replies</b>"]:::step
+  G["<b>Import replies into Command Center inbox</b><br/>Track prospect replies"]:::hand
+  A --> B --> C --> D2 --> E
+  E -->|Prospect replies| F
+  F --> G
+
+  classDef trigger fill:#0A101C,stroke:#0A101C,color:#FFFFFF,font-weight:400
+  classDef step fill:#F3F6FC,stroke:#1B4FBF,color:#0A101C,stroke-width:1.5px
+  classDef hand fill:#E8F5EE,stroke:#247A4D,color:#0A101C,stroke-width:1.5px
+  classDef wade fill:#FFF4DC,stroke:#A86B00,color:#0A101C,stroke-width:1.5px
+  classDef fail fill:#FDEEEC,stroke:#B5473A,color:#0A101C,stroke-width:1.5px

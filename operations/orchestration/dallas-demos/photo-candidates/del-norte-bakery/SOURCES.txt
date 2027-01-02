@@ -1,0 +1,33 @@
+0	1811285801000039	[1440, 1316]	Del Norte Bakery	2026-12-11	https://www.facebook.com/photo/?fbid=1811285801000039	https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1811285801000039
+1	1799698295492123	[1440, 1440]	Del Norte Bakery	2026-12-02	https://www.facebook.com/photo/?fbid=1799698295492123	https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1799698295492123
+2	1790962759699010	[1440, 1201]	Del Norte Bakery	2026-11-25	https://www.facebook.com/photo/?fbid=1790962759699010	https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1790962759699010
+3	1772414148220538	[1440, 1128]	Del Norte Bakery	2026-11-11	https://www.facebook.com/photo/?fbid=1772414148220538	https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1772414148220538
+4	1772396324888987	[1440, 1073]	Del Norte Bakery	2026-11-11	https://www.facebook.com/photo/?fbid=1772396324888987	https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1772396324888987
+5	1772396321555654	[1440, 1074]	Del Norte Bakery	2026-11-11	https://www.facebook.com/photo/?fbid=1772396321555654	https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1772396321555654
+6	1768237218638231	[1440, 1920]	Del Norte Bakery	2026-11-08	https://www.facebook.com/photo/?fbid=1768237218638231	https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1768237218638231
+7	1768191055309514	[1440, 1440]	Del Norte Bakery	2026-11-08	https://www.facebook.com/photo/?fbid=1768191055309514	https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1768191055309514
+8	1760710112724275	[1440, 1440]	Del Norte Bakery	2026-11-02	https://www.facebook.com/photo/?fbid=1760710112724275	https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1760710112724275
+9	1746449247483695	[1440, 1440]	Del Norte Bakery	2026-10-21	https://www.facebook.com/photo/?fbid=1746449247483695	https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1746449247483695
+10	1746449240817029	[1440, 1440]	Del Norte Bakery	2026-10-21	https://www.facebook.com/photo/?fbid=1746449240817029	https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1746449240817029
+11	1746449234150363	[1440, 1440]	Del Norte Bakery	2026-10-21	https://www.facebook.com/photo/?fbid=1746449234150363	https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1746449234150363
+12	1723870449741575	[1440, 1889]	Del Norte Bakery	2026-10-01	https://www.facebook.com/photo/?fbid=1723870449741575	https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1723870449741575
+13	1723807406414546	[1440, 1440]	Del Norte Bakery	2026-10-01	https://www.facebook.com/photo/?fbid=1723807406414546	https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1723807406414546
+14	1668617338600220	[1440, 1440]	Del Norte Bakery	2026-08-08	https://www.facebook.com/photo/?fbid=1668617338600220	https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1668617338600220
+15	1668612531934034	[1440, 1440]	Del Norte Bakery	2026-08-08	https://www.facebook.com/photo/?fbid=1668612531934034	https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1668612531934034
+16	1668611281934159	[1440, 1919]	Del Norte Bakery	2026-08-08	https://www.facebook.com/photo/?fbid=1668611281934159	https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1668611281934159
+17	1668610215267599	[1440, 1440]	Del Norte Bakery	2026-08-08	https://www.facebook.com/photo/?fbid=1668610215267599	https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1668610215267599
+18	1650732287055392	[1440, 1440]	Del Norte Bakery	2026-07-21	https://www.facebook.com/photo/?fbid=1650732287055392	https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1650732287055392
+19	1650732263722061	[1440, 1440]	Del Norte Bakery	2026-07-21	https://www.facebook.com/photo/?fbid=1650732263722061	https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1650732263722061
+20	1650732257055395	[1440, 1440]	Del Norte Bakery	2026-07-21	https://www.facebook.com/photo/?fbid=1650732257055395	https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1650732257055395
+21	1650732267055394	[1440, 1440]	Del Norte Bakery	2026-07-21	https://www.facebook.com/photo/?fbid=1650732267055394	https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1650732267055394
+22	1650732270388727	[1440, 1440]	Del Norte Bakery	2026-07-21	https://www.facebook.com/photo/?fbid=1650732270388727	https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1650732270388727
+23	1627382832723671	[1440, 1433]	Del Norte Bakery	2026-06-27	https://www.facebook.com/photo/?fbid=1627382832723671	https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1627382832723671
+24	1593478972780724	[1440, 1590]	Del Norte Bakery	2026-05-23	https://www.facebook.com/photo/?fbid=1593478972780724	https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1593478972780724
+25	1593478969447391	[1440, 1590]	Del Norte Bakery	2026-05-23	https://www.facebook.com/photo/?fbid=1593478969447391	https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1593478969447391
+26	1593479006114054	[1440, 1590]	Del Norte Bakery	2026-05-23	https://www.facebook.com/photo/?fbid=1593479006114054	https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1593479006114054
+27	1558985369563418	[1440, 1440]	Del Norte Bakery	2026-04-16	https://www.facebook.com/photo/?fbid=1558985369563418	https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1558985369563418
+28	1544049414390347	[1440, 1440]	Del Norte Bakery	2026-03-30	https://www.facebook.com/photo/?fbid=1544049414390347	https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1544049414390347
+29	1544049417723680	[1440, 1440]	Del Norte Bakery	2026-03-30	https://www.facebook.com/photo/?fbid=1544049417723680	https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1544049417723680
+30	107463351382301	None			https://www.facebook.com/photo/?fbid=107463351382301	https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=107463351382301
+31	455222369939729	[849, 836]			https://www.facebook.com/photo/?fbid=455222369939729	https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=455222369939729
+32	100063559093337	[849, 836]			https://www.facebook.com/photo/?fbid=100063559093337	https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=100063559093337

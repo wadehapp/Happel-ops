@@ -1,0 +1,19 @@
+IMAGE PERFORMANCE PASS (Wade approved, Jan 1 2027). Goal: phones load fast with zero visible quality loss. Change ONLY how images are served; no design, copy, fact, or layout changes.
+
+1. Every content image (hero + gallery + any CSS background photo): generate AVIF and/or WebP plus a JPEG fallback at responsive widths (e.g. 480, 800, 1200, 1600, never wider than the source file's native width). Serve with <picture>/<source type> and srcset + sizes (or next/image with correct sizes) so a 390px phone at 2x DPR gets a ~800px file and 1440 gets a desktop-sized one. Quality ~75-82 for WebP/AVIF; hero no lower than needed to look identical to the current version.
+2. Hero stays sharp: no visible quality loss at 1440x900 or 390x844, and never upscaled past its source width (keep any existing max-width caps).
+3. Hero image: loading="eager", fetchpriority="high", explicit width/height. Everything below the first screen: loading="lazy", decoding="async", explicit width/height (no layout shift).
+4. og:image and twitter:image: unchanged URL target picture, still 1200x630, still absolute, still returns 200. Each og: and twitter: tag exactly once.
+5. Keep the view beacon, descriptions, all facts, all links exactly as they are. No em or en dashes. No Google or AI images.
+
+DONE CHECKS (measure after build, report numbers): at 390x844 (DPR 2) the total bytes of images loaded on first load without scrolling is UNDER 300 KB; hero at 1440 and 390 looks identical to before (compare screenshots); build passes; no horizontal overflow at 1440x900 and 390x844; republish; logged-out GET 200. Reply briefly with the 390 first-screen image KB before and after, and any failed check.
+
+PERFORMANCE PASS (same republish, Wade: "run all the recomended things for the websites"):
+6. Caching: hashed static assets (JS, CSS, fonts, images) served with long immutable cache (Next.js /_next/static already does this; make sure all images and fonts go through hashed paths or next/image so they get it too). HTML keeps a short cache. Do not fight the platform's own headers.
+7. Minified CSS and JS (production build). Fonts: self-host via next/font (or local files) with font-display: swap, preload only the fonts used above the fold. No render-blocking third-party scripts or stylesheets (no Google Fonts <link>, no external CSS).
+8. Every <img> has width and height (or fill with a sized parent). Cumulative Layout Shift under 0.1.
+9. A custom 404 page (app/not-found) in the site's own style with the business name and a link home. Keep HTTPS (platform handles HSTS).
+10. View beacon: load it async/deferred, never render-blocking; wrap the send in try/catch and use navigator.sendBeacon or fetch with keepalive; any failure must be silent (no console errors, no UI effect). Keep the same endpoint, payload and slug.
+11. Accessibility: color contrast AA, alt text on every image, one h1, labelled links/buttons, tap targets at least 44px, html lang set.
+
+EXTRA DONE CHECKS: run mobile Lighthouse on the local production build (npx lighthouse --preset=perf is not enough; run default mobile categories) and report Performance, Accessibility, Best Practices, SEO. Targets: Performance 90+, Accessibility 90+, Best Practices 95+, SEO 95+. Note: the live host adds x-robots-tag: noindex (platform setting for demos); if SEO misses only because of that, report it as such and do not try to remove it. CLS under 0.1. /some-missing-path returns the custom 404.

@@ -1,30 +1,36 @@
 {
-  "exported_at_utc": "2027-01-02T00:11:37Z",
+  "exported_at_utc": "2027-01-02T00:41:56Z",
   "base_url": "https://artex-command-center.apps.grok.bot",
   "files": {
     "leads.json": {
       "endpoint": "/api/bot/leads",
       "rows": 62,
-      "bytes": 107544,
-      "sha256": "e6f0bbae3a6e2356f01ff115d0e4866168726cb22e8fe6ca29b2be0f00dc83e8"
+      "bytes": 107599,
+      "sha256": "dcb91bc0683b230b281dfcc797157a8f3e1d6c0036584199a985d79868342fe1"
     },
     "outreach_events.json": {
       "endpoint": "/api/v1/outreach-events",
-      "rows": 5,
-      "bytes": 1351,
-      "sha256": "a4aec55016b42f8b29eb460d6434bf1ab4de5a25568dadc0bcefd80bb9b3d360"
+      "rows": 6,
+      "bytes": 1607,
+      "sha256": "0dff1cae124a4c234e95ee0bde714b2add003eaaf66caf365c89e97b6eb58941"
     },
     "leads_export.csv": {
       "endpoint": "/api/v1/export-csv",
-      "rows": 32,
-      "bytes": 29026,
-      "sha256": "af79fbcf941f553f041e7acfd965fb2ff65c0291b5fa8a62d70f6e993518a054"
+      "rows": 62,
+      "bytes": 45234,
+      "sha256": "f1572f7d0c66d2943a0664cd493f0f1d4ac669e698048d9a7ee5f90e44a34802"
     },
     "finance_sync.json": {
       "endpoint": "/api/bot/finance-sync",
       "rows": 1,
       "bytes": 3274,
-      "sha256": "c3258e3f59d0b2b5731755b794f67e11953cef7ab961c7f2c85cbd271c995082"
+      "sha256": "cdd80d68fae7e94c12f18a4f11ae4b6ee0173722a8e17a7d831feb9985bdf108"
+    },
+    "backup_export.json": {
+      "endpoint": "/api/bot/backup-export",
+      "rows": 33,
+      "bytes": 4091,
+      "sha256": "926ade1a4193e0920531a9a09aa83a7277ebf467eaec7de868ed78f37660f9c4"
     }
   }
 }

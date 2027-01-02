@@ -1,0 +1,17 @@
+flowchart TB
+  A["<b>Researching</b><br/>Lead info, demo buttons, and outreach"]:::trigger
+  B["<b>Contacted</b><br/>Reply tag shown<br/>Add-call-to-calendar button once a call time is set"]:::step
+  C["<b>Deal in progress</b><br/>Call booked and added to Apple Calendar"]:::step
+  D2["<b>Full Website build</b><br/>Legal and agreement tools"]:::step
+  E["<b>Deal closed</b><br/>Deposit via Stripe, agreement signed"]:::hand
+  N["<b>Raw pipeline stage</b><br/>Kept in legacy_stage<br/>while the CRM shows these five stages"]:::step
+  A -->|Demo built and outreach sent| B
+  B -->|Call booked| C
+  C --> D2 --> E
+  E ~~~ N
+
+  classDef trigger fill:#0A101C,stroke:#0A101C,color:#FFFFFF,font-weight:400
+  classDef step fill:#F3F6FC,stroke:#1B4FBF,color:#0A101C,stroke-width:1.5px
+  classDef hand fill:#E8F5EE,stroke:#247A4D,color:#0A101C,stroke-width:1.5px
+  classDef wade fill:#FFF4DC,stroke:#A86B00,color:#0A101C,stroke-width:1.5px
+  classDef fail fill:#FDEEEC,stroke:#B5473A,color:#0A101C,stroke-width:1.5px

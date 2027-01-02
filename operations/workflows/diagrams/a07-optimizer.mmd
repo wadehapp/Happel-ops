@@ -1,0 +1,13 @@
+flowchart TB
+  A["<b>Trigger: on demand</b><br/>At most once weekly if Wade asks"]:::trigger
+  B["<b>Measure first</b><br/>Check usage grouped by bot, routine, and day<br/>Never invent usage numbers or savings"]:::step
+  C["<b>Audit the team setup</b><br/>Frequent routines, duplicate checks,<br/>bloated profiles and skills, extra bot messages,<br/>and newer features or connectors"]:::step
+  D2["<b>Rank the top three changes at most</b><br/>State what changes, why, and the exact tradeoff"]:::step
+  E["<b>Hand recommendations to Wade</b><br/>Change nothing without Wade's explicit yes"]:::wade
+  A --> B --> C --> D2 --> E
+
+  classDef trigger fill:#0A101C,stroke:#0A101C,color:#FFFFFF,font-weight:400
+  classDef step fill:#F3F6FC,stroke:#1B4FBF,color:#0A101C,stroke-width:1.5px
+  classDef hand fill:#E8F5EE,stroke:#247A4D,color:#0A101C,stroke-width:1.5px
+  classDef wade fill:#FFF4DC,stroke:#A86B00,color:#0A101C,stroke-width:1.5px
+  classDef fail fill:#FDEEEC,stroke:#B5473A,color:#0A101C,stroke-width:1.5px

@@ -1,0 +1,710 @@
+{
+ "slug": "miguel-barber",
+ "query": "Miguel Barber 1011 S Pearl Expy Dallas TX 75201",
+ "search_status": 200,
+ "search": {
+  "places": [
+   {
+    "id": "ChIJJSAE-ZiZToYRFU2qVsyYOBA",
+    "formattedAddress": "1011 S Pearl Expy St. 150, Dallas, TX 75201, USA",
+    "displayName": {
+     "text": "Miguel Barber Dallas, Farmers Market",
+     "languageCode": "en"
+    }
+   }
+  ]
+ },
+ "search_fetched_at": "2027-01-01T17:17:27-07:00",
+ "details_status": 200,
+ "details": {
+  "id": "ChIJLWPo9O2ZToYRgXLW4X5RiYk",
+  "nationalPhoneNumber": "(469) 274-3587",
+  "formattedAddress": "1011 S Pearl Expy Ste 150, Dallas, TX 75201, USA",
+  "rating": 5,
+  "googleMapsUri": "https://maps.google.com/?cid=9910542060402143873&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+  "websiteUri": "https://app.squareup.com/appointments/book/pblfbzteh6qjob/L6BHDSXR2JMRJ/start",
+  "regularOpeningHours": {
+   "openNow": true,
+   "periods": [
+    {
+     "open": {
+      "day": 0,
+      "hour": 5,
+      "minute": 30
+     },
+     "close": {
+      "day": 0,
+      "hour": 15,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 1,
+      "hour": 9,
+      "minute": 0
+     },
+     "close": {
+      "day": 1,
+      "hour": 20,
+      "minute": 30
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 7,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 20,
+      "minute": 30
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 7,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 20,
+      "minute": 30
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 7,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 20,
+      "minute": 30
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 7,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 20,
+      "minute": 30
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 5,
+      "minute": 30
+     },
+     "close": {
+      "day": 6,
+      "hour": 18,
+      "minute": 0
+     }
+    }
+   ],
+   "weekdayDescriptions": [
+    "Monday: 9:00 AM – 8:30 PM",
+    "Tuesday: 7:00 AM – 8:30 PM",
+    "Wednesday: 7:00 AM – 8:30 PM",
+    "Thursday: 7:00 AM – 8:30 PM",
+    "Friday: 7:00 AM – 8:30 PM",
+    "Saturday: 5:30 AM – 6:00 PM",
+    "Sunday: 5:30 AM – 3:00 PM"
+   ],
+   "nextCloseTime": "2027-01-02T02:30:00Z"
+  },
+  "businessStatus": "OPERATIONAL",
+  "userRatingCount": 272,
+  "displayName": {
+   "text": "Miguel Barber, Downtown Dallas, Texas",
+   "languageCode": "en"
+  },
+  "reviews": [
+   {
+    "name": "places/ChIJLWPo9O2ZToYRgXLW4X5RiYk/reviews/Ci9DQUlRQUNvZENodHljRjlvT2kxd00xOTVaV3BITUUxeFMweFZkMjl2VVU5WlMyYxAB",
+    "relativePublishTimeDescription": "3 months ago",
+    "rating": 5,
+    "text": {
+     "text": "Had an amazing experience with Miguel! He gave me the perfect cut—easily the best one I’ve had in a very long time. Extremely professional, friendly, and great attention to detail. Highly recommend!",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "Had an amazing experience with Miguel! He gave me the perfect cut—easily the best one I’ve had in a very long time. Extremely professional, friendly, and great attention to detail. Highly recommend!",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "Kiran Kumar",
+     "uri": "https://www.google.com/maps/contrib/109935220983842397639/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjXw-5j7sKAFOIO9C4GYd8uGLo3gHSaS0EcqZPM9CnbdNlF2jF4xGw=s128-c0x00000000-cc-rp-mo"
+    },
+    "publishTime": "2026-09-04T16:52:02.076906599Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT2kxd00xOTVaV3BITUUxeFMweFZkMjl2VVU5WlMyYxAB&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2kxd00xOTVaV3BITUUxeFMweFZkMjl2VVU5WlMyYxAB!2m1!1s0x864e99edf4e8632d:0x8989517ee1d67281"
+   },
+   {
+    "name": "places/ChIJLWPo9O2ZToYRgXLW4X5RiYk/reviews/Ci9DQUlRQUNvZENodHljRjlvT25CTlNEYzBaekZZVkhremFYRXlZMmhoVjJOWGVGRRAB",
+    "relativePublishTimeDescription": "5 months ago",
+    "rating": 5,
+    "text": {
+     "text": "Miguel is awesome! Strong attention to detail, and actually knows what he is doing with the clippers. Ive been in Dallas for years and haven't come across a barber like him!\nStrongly recommend",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "Miguel is awesome! Strong attention to detail, and actually knows what he is doing with the clippers. Ive been in Dallas for years and haven't come across a barber like him!\nStrongly recommend",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "Anthony Santiago",
+     "uri": "https://www.google.com/maps/contrib/118040907990560395362/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a/ACg8ocJv1Id-OK2PZhrWnDWNoO23ummjdpnlKLUyJhXK8IESP7cEaQ=s128-c0x00000000-cc-rp-mo-ba2"
+    },
+    "publishTime": "2026-07-26T00:39:59.727041264Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT25CTlNEYzBaekZZVkhremFYRXlZMmhoVjJOWGVGRRAB&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25CTlNEYzBaekZZVkhremFYRXlZMmhoVjJOWGVGRRAB!2m1!1s0x864e99edf4e8632d:0x8989517ee1d67281"
+   },
+   {
+    "name": "places/ChIJLWPo9O2ZToYRgXLW4X5RiYk/reviews/Ci9DQUlRQUNvZENodHljRjlvT21GRlpGYzVOM28zU2prd1ZUaGtOMDFYY204dGIwRRAB",
+    "relativePublishTimeDescription": "3 months ago",
+    "rating": 5,
+    "text": {
+     "text": "My nephew had an amazing experience with Miguel! He was thorough when talking to my nephew about his haircut 10/10!",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "My nephew had an amazing experience with Miguel! He was thorough when talking to my nephew about his haircut 10/10!",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "Jen Gtz",
+     "uri": "https://www.google.com/maps/contrib/111158734210124360206/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjWv9TZNT6ob6GXoUlhjEqbx4mbLhNNWLCJgj8ksZ2WkCOUNLE8N=s128-c0x00000000-cc-rp-mo"
+    },
+    "publishTime": "2026-09-19T03:59:42.587443997Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT21GRlpGYzVOM28zU2prd1ZUaGtOMDFYY204dGIwRRAB&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21GRlpGYzVOM28zU2prd1ZUaGtOMDFYY204dGIwRRAB!2m1!1s0x864e99edf4e8632d:0x8989517ee1d67281"
+   },
+   {
+    "name": "places/ChIJLWPo9O2ZToYRgXLW4X5RiYk/reviews/Ci9DQUlRQUNvZENodHljRjlvT2kxc1NsRmxRVXRTWTBGaVJsVkVSakJuTkcwMk1tYxAB",
+    "relativePublishTimeDescription": "7 months ago",
+    "rating": 5,
+    "text": {
+     "text": "Miguel gave me a 5 star haircut. I needed a cut before a wedding, and he was able to squeeze me in on a Sunday. He took his time to carefully make sure the cut met my expectation. I will 100% go back to Miguel and would recommend that anyone in the Dallas area checks him out. He’s a pro and a great guy!",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "Miguel gave me a 5 star haircut. I needed a cut before a wedding, and he was able to squeeze me in on a Sunday. He took his time to carefully make sure the cut met my expectation. I will 100% go back to Miguel and would recommend that anyone in the Dallas area checks him out. He’s a pro and a great guy!",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "Ethan Reddington",
+     "uri": "https://www.google.com/maps/contrib/107070728611196840088/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjVhoR15X6I1WzN-kGZiPB2JUBa6y1-zvMTousi2hpy6cc1-l7ai=s128-c0x00000000-cc-rp-mo-ba2"
+    },
+    "publishTime": "2026-05-20T22:59:16.250132544Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT2kxc1NsRmxRVXRTWTBGaVJsVkVSakJuTkcwMk1tYxAB&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2kxc1NsRmxRVXRTWTBGaVJsVkVSakJuTkcwMk1tYxAB!2m1!1s0x864e99edf4e8632d:0x8989517ee1d67281"
+   },
+   {
+    "name": "places/ChIJLWPo9O2ZToYRgXLW4X5RiYk/reviews/Ci9DQUlRQUNvZENodHljRjlvT2taUGF6SmpXR3hFT1ZsME4wbzJhRGt4VDIxNGFFRRAB",
+    "relativePublishTimeDescription": "7 months ago",
+    "rating": 5,
+    "text": {
+     "text": "This place was a great find in Dallas. The barber shop was clean. Miguel was very professional. My wife says that the haircut and beard trim are the best she has ever seen. We are in town for graduation so lots of pics. I will certainly not let the team down now! I will certainly be back here and can highly recommend Miguel.",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "This place was a great find in Dallas. The barber shop was clean. Miguel was very professional. My wife says that the haircut and beard trim are the best she has ever seen. We are in town for graduation so lots of pics. I will certainly not let the team down now! I will certainly be back here and can highly recommend Miguel.",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "martin carey",
+     "uri": "https://www.google.com/maps/contrib/116004421725820696959/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjVxqb8_qqG-L5q95OaK0v21BC0sn2gRjIihGLjT_CMPoCrQWOZh=s128-c0x00000000-cc-rp-mo"
+    },
+    "publishTime": "2026-05-12T18:45:28.145383870Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT2taUGF6SmpXR3hFT1ZsME4wbzJhRGt4VDIxNGFFRRAB&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2taUGF6SmpXR3hFT1ZsME4wbzJhRGt4VDIxNGFFRRAB!2m1!1s0x864e99edf4e8632d:0x8989517ee1d67281"
+   }
+  ],
+  "paymentOptions": {
+   "acceptsCreditCards": true,
+   "acceptsDebitCards": true,
+   "acceptsCashOnly": false,
+   "acceptsNfc": true
+  },
+  "parkingOptions": {
+   "freeParkingLot": false,
+   "paidParkingLot": true,
+   "freeStreetParking": false,
+   "paidStreetParking": true,
+   "freeGarageParking": false
+  },
+  "accessibilityOptions": {
+   "wheelchairAccessibleParking": true,
+   "wheelchairAccessibleEntrance": true
+  }
+ },
+ "details_fetched_at": "2027-01-01T17:25:15-07:00",
+ "note": "First search matched a different listing (cid 1168852106697395477, 25 ratings). Re-searched and matched the lead cid 9910542060402143873.",
+ "first_wrong_match": {
+  "search": {
+   "places": [
+    {
+     "id": "ChIJJSAE-ZiZToYRFU2qVsyYOBA",
+     "formattedAddress": "1011 S Pearl Expy St. 150, Dallas, TX 75201, USA",
+     "displayName": {
+      "text": "Miguel Barber Dallas, Farmers Market",
+      "languageCode": "en"
+     }
+    }
+   ]
+  },
+  "details": {
+   "id": "ChIJJSAE-ZiZToYRFU2qVsyYOBA",
+   "nationalPhoneNumber": "(469) 274-3587",
+   "formattedAddress": "1011 S Pearl Expy St. 150, Dallas, TX 75201, USA",
+   "rating": 5,
+   "googleMapsUri": "https://maps.google.com/?cid=1168852106697395477&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+   "websiteUri": "https://app.squareup.com/appointments/book/pblfbzteh6qjob/L6BHDSXR2JMRJ/start",
+   "regularOpeningHours": {
+    "openNow": true,
+    "periods": [
+     {
+      "open": {
+       "day": 0,
+       "hour": 5,
+       "minute": 30
+      },
+      "close": {
+       "day": 0,
+       "hour": 15,
+       "minute": 0
+      }
+     },
+     {
+      "open": {
+       "day": 1,
+       "hour": 13,
+       "minute": 0
+      },
+      "close": {
+       "day": 1,
+       "hour": 20,
+       "minute": 30
+      }
+     },
+     {
+      "open": {
+       "day": 2,
+       "hour": 7,
+       "minute": 0
+      },
+      "close": {
+       "day": 2,
+       "hour": 20,
+       "minute": 30
+      }
+     },
+     {
+      "open": {
+       "day": 3,
+       "hour": 7,
+       "minute": 0
+      },
+      "close": {
+       "day": 3,
+       "hour": 20,
+       "minute": 30
+      }
+     },
+     {
+      "open": {
+       "day": 4,
+       "hour": 7,
+       "minute": 0
+      },
+      "close": {
+       "day": 4,
+       "hour": 20,
+       "minute": 30
+      }
+     },
+     {
+      "open": {
+       "day": 5,
+       "hour": 7,
+       "minute": 0
+      },
+      "close": {
+       "day": 5,
+       "hour": 20,
+       "minute": 30
+      }
+     },
+     {
+      "open": {
+       "day": 6,
+       "hour": 5,
+       "minute": 30
+      },
+      "close": {
+       "day": 6,
+       "hour": 16,
+       "minute": 0
+      }
+     }
+    ],
+    "weekdayDescriptions": [
+     "Monday: 1:00 – 8:30 PM",
+     "Tuesday: 7:00 AM – 8:30 PM",
+     "Wednesday: 7:00 AM – 8:30 PM",
+     "Thursday: 7:00 AM – 8:30 PM",
+     "Friday: 7:00 AM – 8:30 PM",
+     "Saturday: 5:30 AM – 4:00 PM",
+     "Sunday: 5:30 AM – 3:00 PM"
+    ],
+    "nextCloseTime": "2027-01-02T02:30:00Z"
+   },
+   "businessStatus": "OPERATIONAL",
+   "userRatingCount": 25,
+   "displayName": {
+    "text": "Miguel Barber Dallas, Farmers Market",
+    "languageCode": "en"
+   },
+   "primaryTypeDisplayName": {
+    "text": "Barber shop",
+    "languageCode": "en-US"
+   },
+   "currentOpeningHours": {
+    "openNow": true,
+    "periods": [
+     {
+      "open": {
+       "day": 0,
+       "hour": 5,
+       "minute": 30,
+       "date": {
+        "year": 2027,
+        "month": 1,
+        "day": 3
+       }
+      },
+      "close": {
+       "day": 0,
+       "hour": 15,
+       "minute": 0,
+       "date": {
+        "year": 2027,
+        "month": 1,
+        "day": 3
+       }
+      }
+     },
+     {
+      "open": {
+       "day": 1,
+       "hour": 13,
+       "minute": 0,
+       "date": {
+        "year": 2027,
+        "month": 1,
+        "day": 4
+       }
+      },
+      "close": {
+       "day": 1,
+       "hour": 20,
+       "minute": 30,
+       "date": {
+        "year": 2027,
+        "month": 1,
+        "day": 4
+       }
+      }
+     },
+     {
+      "open": {
+       "day": 2,
+       "hour": 7,
+       "minute": 0,
+       "date": {
+        "year": 2027,
+        "month": 1,
+        "day": 5
+       }
+      },
+      "close": {
+       "day": 2,
+       "hour": 20,
+       "minute": 30,
+       "date": {
+        "year": 2027,
+        "month": 1,
+        "day": 5
+       }
+      }
+     },
+     {
+      "open": {
+       "day": 3,
+       "hour": 7,
+       "minute": 0,
+       "date": {
+        "year": 2027,
+        "month": 1,
+        "day": 6
+       }
+      },
+      "close": {
+       "day": 3,
+       "hour": 20,
+       "minute": 30,
+       "date": {
+        "year": 2027,
+        "month": 1,
+        "day": 6
+       }
+      }
+     },
+     {
+      "open": {
+       "day": 4,
+       "hour": 7,
+       "minute": 0,
+       "date": {
+        "year": 2027,
+        "month": 1,
+        "day": 7
+       }
+      },
+      "close": {
+       "day": 4,
+       "hour": 20,
+       "minute": 30,
+       "date": {
+        "year": 2027,
+        "month": 1,
+        "day": 7
+       }
+      }
+     },
+     {
+      "open": {
+       "day": 5,
+       "hour": 7,
+       "minute": 0,
+       "date": {
+        "year": 2027,
+        "month": 1,
+        "day": 1
+       }
+      },
+      "close": {
+       "day": 5,
+       "hour": 20,
+       "minute": 30,
+       "date": {
+        "year": 2027,
+        "month": 1,
+        "day": 1
+       }
+      }
+     },
+     {
+      "open": {
+       "day": 6,
+       "hour": 5,
+       "minute": 30,
+       "date": {
+        "year": 2027,
+        "month": 1,
+        "day": 2
+       }
+      },
+      "close": {
+       "day": 6,
+       "hour": 16,
+       "minute": 0,
+       "date": {
+        "year": 2027,
+        "month": 1,
+        "day": 2
+       }
+      }
+     }
+    ],
+    "weekdayDescriptions": [
+     "Monday: 1:00 – 8:30 PM",
+     "Tuesday: 7:00 AM – 8:30 PM",
+     "Wednesday: 7:00 AM – 8:30 PM",
+     "Thursday: 7:00 AM – 8:30 PM",
+     "Friday: 7:00 AM – 8:30 PM",
+     "Saturday: 5:30 AM – 4:00 PM",
+     "Sunday: 5:30 AM – 3:00 PM"
+    ],
+    "nextCloseTime": "2027-01-02T02:30:00Z"
+   },
+   "reviews": [
+    {
+     "name": "places/ChIJJSAE-ZiZToYRFU2qVsyYOBA/reviews/Ci9DQUlRQUNvZENodHljRjlvT2tWQ1ltdG9VVTlIUmpSMUxVOHpaVzlsUmpreE5tYxAB",
+     "relativePublishTimeDescription": "6 months ago",
+     "rating": 5,
+     "text": {
+      "text": "I’ve been going to Miguel for the past 3 years, and the experience has always been top-notch. He’s professional, consistent, and really takes his time to make sure every cut comes out exactly how I want it. The attention to detail and customer service are unmatched. The shop is always welcoming, and you can tell Miguel truly cares about his clients. Highly recommend him to anyone looking for a reliable barber who delivers quality work every time!",
+      "languageCode": "en"
+     },
+     "originalText": {
+      "text": "I’ve been going to Miguel for the past 3 years, and the experience has always been top-notch. He’s professional, consistent, and really takes his time to make sure every cut comes out exactly how I want it. The attention to detail and customer service are unmatched. The shop is always welcoming, and you can tell Miguel truly cares about his clients. Highly recommend him to anyone looking for a reliable barber who delivers quality work every time!",
+      "languageCode": "en"
+     },
+     "authorAttribution": {
+      "displayName": "BV",
+      "uri": "https://www.google.com/maps/contrib/101067057759777466312/reviews",
+      "photoUri": "https://lh3.googleusercontent.com/a/ACg8ocKmVtNYu7cutC7u1D6x2zAb4k1-hAAOkEa38i4kYEz3KMBjaw=s128-c0x00000000-cc-rp-mo"
+     },
+     "publishTime": "2026-06-12T01:49:23.724807006Z",
+     "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT2tWQ1ltdG9VVTlIUmpSMUxVOHpaVzlsUmpreE5tYxAB&d=17924085&t=1&wv=1",
+     "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tWQ1ltdG9VVTlIUmpSMUxVOHpaVzlsUmpreE5tYxAB!2m1!1s0x864e9998f9042025:0x103898cc56aa4d15"
+    },
+    {
+     "name": "places/ChIJJSAE-ZiZToYRFU2qVsyYOBA/reviews/Ci9DQUlRQUNvZENodHljRjlvT2pWRE9FbDBZamRHUVhWMVRYVnliSFIxTUZsNFZVRRAB",
+     "relativePublishTimeDescription": "7 months ago",
+     "rating": 5,
+     "text": {
+      "text": "I’ve gone to Miguel for 10 years dudes the best barber I’ve been to he doesn’t treat you just like a client but as a close friend his cuts are so crisp that when I’ve brought people to him everyone and people have noticed improvements his cuts are just pure perfection always got me feeling like a new man",
+      "languageCode": "en"
+     },
+     "originalText": {
+      "text": "I’ve gone to Miguel for 10 years dudes the best barber I’ve been to he doesn’t treat you just like a client but as a close friend his cuts are so crisp that when I’ve brought people to him everyone and people have noticed improvements his cuts are just pure perfection always got me feeling like a new man",
+      "languageCode": "en"
+     },
+     "authorAttribution": {
+      "displayName": "Jeremy",
+      "uri": "https://www.google.com/maps/contrib/108081169289433038153/reviews",
+      "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjUol9lhgnoGP7X_nEynMUS_m6DsJS1JxmsWGNk68HnQIK1qRtiW=s128-c0x00000000-cc-rp-mo-ba3"
+     },
+     "publishTime": "2026-05-12T18:47:08.800313122Z",
+     "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT2pWRE9FbDBZamRHUVhWMVRYVnliSFIxTUZsNFZVRRAB&d=17924085&t=1&wv=1",
+     "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pWRE9FbDBZamRHUVhWMVRYVnliSFIxTUZsNFZVRRAB!2m1!1s0x864e9998f9042025:0x103898cc56aa4d15"
+    },
+    {
+     "name": "places/ChIJJSAE-ZiZToYRFU2qVsyYOBA/reviews/Ci9DQUlRQUNvZENodHljRjlvT21GcWFrUm9kelI0VFVaWFRsazFSeTFGVFcwMlkwRRAB",
+     "relativePublishTimeDescription": "7 months ago",
+     "rating": 5,
+     "text": {
+      "text": "Big shoutout to Miguel. I’ve been going to him for a while now and he consistently delivers a fresh, clean cut every time. His weekends stay busy because he’s usually booked up, but if you plan ahead and lock in an appointment, it’s definitely worth it. You can tell he takes pride in his work and really puts in the time to make sure you leave looking right. The new location is easy to get to, and the shop itself is always clean and well maintained. Highly recommend checking him out.",
+      "languageCode": "en"
+     },
+     "originalText": {
+      "text": "Big shoutout to Miguel. I’ve been going to him for a while now and he consistently delivers a fresh, clean cut every time. His weekends stay busy because he’s usually booked up, but if you plan ahead and lock in an appointment, it’s definitely worth it. You can tell he takes pride in his work and really puts in the time to make sure you leave looking right. The new location is easy to get to, and the shop itself is always clean and well maintained. Highly recommend checking him out.",
+      "languageCode": "en"
+     },
+     "authorAttribution": {
+      "displayName": "Josh",
+      "uri": "https://www.google.com/maps/contrib/117300920771859062729/reviews",
+      "photoUri": "https://lh3.googleusercontent.com/a/ACg8ocJkDzHG_4YUQXCQ_B_zRwYc86spEL8C9WnXktMMYhULdk8L6A=s128-c0x00000000-cc-rp-mo"
+     },
+     "publishTime": "2026-05-16T14:10:40.406896368Z",
+     "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT21GcWFrUm9kelI0VFVaWFRsazFSeTFGVFcwMlkwRRAB&d=17924085&t=1&wv=1",
+     "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21GcWFrUm9kelI0VFVaWFRsazFSeTFGVFcwMlkwRRAB!2m1!1s0x864e9998f9042025:0x103898cc56aa4d15"
+    },
+    {
+     "name": "places/ChIJJSAE-ZiZToYRFU2qVsyYOBA/reviews/Ci9DQUlRQUNvZENodHljRjlvT21kU1FYTlplSGxTT1dKSVMzaHlVVE54ZFRKMmFXYxAB",
+     "relativePublishTimeDescription": "6 months ago",
+     "rating": 5,
+     "text": {
+      "text": "Detail! Detail! Detail! Miguel will get you right every time! Whatever the cut, he does not miss! Highly recommend!! Best barber ever!!",
+      "languageCode": "en"
+     },
+     "originalText": {
+      "text": "Detail! Detail! Detail! Miguel will get you right every time! Whatever the cut, he does not miss! Highly recommend!! Best barber ever!!",
+      "languageCode": "en"
+     },
+     "authorAttribution": {
+      "displayName": "Hector Ibarra",
+      "uri": "https://www.google.com/maps/contrib/114211311777070981508/reviews",
+      "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjVllounrDHYV_Bc_qKt67YRz8t_4udjTC1fM_2_R88WRuPFRNI=s128-c0x00000000-cc-rp-mo-ba2"
+     },
+     "publishTime": "2026-06-18T00:51:00.117339427Z",
+     "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT21kU1FYTlplSGxTT1dKSVMzaHlVVE54ZFRKMmFXYxAB&d=17924085&t=1&wv=1",
+     "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21kU1FYTlplSGxTT1dKSVMzaHlVVE54ZFRKMmFXYxAB!2m1!1s0x864e9998f9042025:0x103898cc56aa4d15"
+    },
+    {
+     "name": "places/ChIJJSAE-ZiZToYRFU2qVsyYOBA/reviews/Ci9DQUlRQUNvZENodHljRjlvT2psclVYQnBaa1Z6ZFhWdlZIRnFiRU0yUjJOWlIyYxAB",
+     "relativePublishTimeDescription": "7 months ago",
+     "rating": 5,
+     "text": {
+      "text": "Have been a customer for over 2 years and have not once been disappointed. Miguel is responsive, respectful, and does great work. Pays very close attention to detail and has a convenient location in downtown Dallas. Highly recommend.",
+      "languageCode": "en"
+     },
+     "originalText": {
+      "text": "Have been a customer for over 2 years and have not once been disappointed. Miguel is responsive, respectful, and does great work. Pays very close attention to detail and has a convenient location in downtown Dallas. Highly recommend.",
+      "languageCode": "en"
+     },
+     "authorAttribution": {
+      "displayName": "Garret Wild",
+      "uri": "https://www.google.com/maps/contrib/103706693765031393354/reviews",
+      "photoUri": "https://lh3.googleusercontent.com/a/ACg8ocIZSQpi_-Fqre4SfwfjxCfIRxT84xRyiS1l5lXOYdX8pnGwdA=s128-c0x00000000-cc-rp-mo"
+     },
+     "publishTime": "2026-05-12T23:02:12.702047660Z",
+     "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT2psclVYQnBaa1Z6ZFhWdlZIRnFiRU0yUjJOWlIyYxAB&d=17924085&t=1&wv=1",
+     "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2psclVYQnBaa1Z6ZFhWdlZIRnFiRU0yUjJOWlIyYxAB!2m1!1s0x864e9998f9042025:0x103898cc56aa4d15"
+    }
+   ],
+   "paymentOptions": {
+    "acceptsCreditCards": true,
+    "acceptsDebitCards": true,
+    "acceptsCashOnly": false,
+    "acceptsNfc": true
+   },
+   "parkingOptions": {
+    "freeParkingLot": true,
+    "freeGarageParking": true
+   },
+   "accessibilityOptions": {
+    "wheelchairAccessibleParking": true,
+    "wheelchairAccessibleEntrance": true,
+    "wheelchairAccessibleRestroom": true
+   }
+  }
+ },
+ "searches_retry": [
+  {
+   "query": "Miguel Barber, Downtown Dallas, Texas, 1011 S Pearl Expy Ste 150",
+   "status": 200,
+   "result": {
+    "places": [
+     {
+      "id": "ChIJLWPo9O2ZToYRgXLW4X5RiYk",
+      "formattedAddress": "1011 S Pearl Expy Ste 150, Dallas, TX 75201, USA",
+      "googleMapsUri": "https://maps.google.com/?cid=9910542060402143873&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "userRatingCount": 272,
+      "displayName": {
+       "text": "Miguel Barber, Downtown Dallas, Texas",
+       "languageCode": "en"
+      }
+     },
+     {
+      "id": "ChIJJSAE-ZiZToYRFU2qVsyYOBA",
+      "formattedAddress": "1011 S Pearl Expy St. 150, Dallas, TX 75201, USA",
+      "googleMapsUri": "https://maps.google.com/?cid=1168852106697395477&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "userRatingCount": 25,
+      "displayName": {
+       "text": "Miguel Barber Dallas, Farmers Market",
+       "languageCode": "en"
+      }
+     }
+    ]
+   }
+  }
+ ]
+}

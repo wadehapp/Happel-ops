@@ -1,0 +1,20 @@
+flowchart TB
+  A["<b>Trigger: every morning</b>"]:::trigger
+  E["<b>Trigger: Wade brings multi-bot work</b>"]:::trigger
+  B["<b>Morning brief and Slack audit</b><br/>Calendar, urgent inbox, cash-engine focus<br/>Flag milestones missing a Slack post"]:::step
+  G["<b>Hand to Wade</b><br/>Daily brief; cross-team blockers<br/>go to #ops-daily"]:::hand
+  F["<b>Route multi-bot work</b><br/>Forward Wade's exact words and done checks<br/>Never relay an approval"]:::step
+  H["<b>Hand to the bots involved</b><br/>They receive the coordinated work"]:::hand
+  I["<b>Trigger: Quality Control passes a website</b>"]:::trigger
+  J["<b>Final check, then hand to Sales</b><br/>Check desktop and mobile screenshots<br/>Sales removes the draft hold after clearance"]:::hand
+  A --> B --> G
+  E --> F --> H
+  I --> J
+  G ~~~ E
+  H ~~~ I
+
+  classDef trigger fill:#0A101C,stroke:#0A101C,color:#FFFFFF,font-weight:400
+  classDef step fill:#F3F6FC,stroke:#1B4FBF,color:#0A101C,stroke-width:1.5px
+  classDef hand fill:#E8F5EE,stroke:#247A4D,color:#0A101C,stroke-width:1.5px
+  classDef wade fill:#FFF4DC,stroke:#A86B00,color:#0A101C,stroke-width:1.5px
+  classDef fail fill:#FDEEEC,stroke:#B5473A,color:#0A101C,stroke-width:1.5px

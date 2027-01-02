@@ -1,0 +1,173 @@
+CONTENT BUILD BRIEF: Dallas Auto Body Repair
+Live site: https://dallas-auto-body-repair.apps.grok.bot
+
+Add the following sourced content to the existing page. Follow the order below exactly. Text inside double quotes marked as display text is exact; do not render the surrounding quotation marks unless the text itself is a quotation. If a fact or photo is unavailable, omit it and report the omission. Do not invent anything to fill space.
+
+PRESERVE
+- Keep all existing facts unless this brief explicitly replaces a repeated intro line. Keep the existing name, phone number, address, rating, review count, directions link, booking or ordering links, and footer.
+- Phone: (972) 243-4009. Rating line: "4.9 from 640 Google reviews".
+- Keep the existing analytics beacon and its behavior unchanged. Do not duplicate or remove it.
+- Keep every existing og: and twitter: meta tag exactly once, with its current value. Keep the existing title, meta description, canonical link and structured data unchanged.
+- Keep the existing color palette, typography and footer, except where this brief explicitly says otherwise.
+- Keep phone (972) 243-4009. Do not replace it with the different phone number on Facebook.
+
+PAGE, TOP TO BOTTOM
+
+1. Existing header and hero
+Keep the existing hero unchanged.
+Keep the existing name "Dallas Auto Body Repair", the existing Call button and the rating line "4.9 from 640 Google reviews". All three must be fully visible without scrolling at 1440x900 and at 390x844.
+
+2. Intro
+Keep the existing intro unchanged: "Dallas Auto Body Repair is an auto repair shop at 11055 Harry Hines Blvd A , Dallas, TX 75229 . The shop handles auto collision repairs, hail damage PDR, conventional hail damage repairs, and minor refinishing, and works with insurance or no insurance coverage."
+
+3. Section heading "Services"
+  - Display list item: "Auto collision repairs"
+  - Display list item: "hail damage PDR"
+  - Display list item: "Conventional Hail damage repairs"
+  - Display list item: "minor refinishing"
+  - Display text: "We work with insurance or no insurance coverage."
+  - Display text: "Tow services are also available."
+
+4. Gallery, heading "At the shop"
+Keep the existing section id "work" and navigation link.
+Final gallery: exactly 6 photos, in this order:
+  1. Photo 717405623719758: "Red Bronco with front damage"
+  2. Photo 4928948597184784: "White Lexus with rear collision damage"
+  3. Photo 5343392412407065: "Teal BMW with the hood open"
+  4. Photo 613767200750268: "White sedan on a flatbed tow truck"
+  5. Photo 742333364560317: "Car interior with white seats"
+  6. Photo 659954626131525: "White Dodge Charger at the open bay"
+These 6 replace the current 3 similar parked-car photos.
+Layout: 3 equal columns above 420px (2 full rows); 1 column at 420px and under.
+
+5. Section heading "Hours"
+  Display as a table with columns "Day" and "Hours":
+  | Monday | 8:00 AM to 6:00 PM |
+  | Tuesday | 8:00 AM to 6:00 PM |
+  | Wednesday | 8:00 AM to 6:00 PM |
+  | Thursday | 8:00 AM to 6:00 PM |
+  | Friday | 8:00 AM to 6:00 PM |
+  | Saturday | 8:00 AM to 1:30 PM |
+  | Sunday | Closed |
+  Display below the table: "Hours from Google"
+
+6. Section heading "Reviews"
+  - Quote: "This body shop did excellent work on my Lexus SUV car door that was damaged."
+    Attribution: "Ron, Google review, Oct 2026"
+  - Quote: "Fast response, good pricing for good craftsmanship."
+    Attribution: "Adrian, Google review, Sep 2026"
+  - Quote: "Bryan and team did a great job repairing my car after an accident."
+    Attribution: "Christina, Google review, Jun 2025"
+
+7. Visit
+Keep all existing Visit content unchanged, including address, phone, directions, and any booking, ordering or delivery information.
+Keep the existing email link: <a href="mailto:songbry@gmail.com">songbry@gmail.com</a>. Do not duplicate it.
+Keep: <a href="https://www.facebook.com/DallasAutoBodyRepair">Facebook</a>
+
+8. Existing footer, unchanged
+
+DO NOT ADD
+- Do not use 659954636131524; it duplicates the white sedan in 659954626131525. Do not add prices.
+
+PHOTOS TO SELF-HOST
+The local paths below are references on another computer. Cloud agents must download each photo from its public Download URL. Save every photo in the site and serve it from the site itself. Do not hotlink. Check each downloaded image visually against its caption and against the photos already on the page.
+  Photo 717405623719758: caption and alt text: "Red Bronco with front damage"
+      Native size: 1440x1080
+      Photo page: https://www.facebook.com/photo/?fbid=717405623719758
+      Download URL: https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=717405623719758
+      Local reference copy (not accessible to cloud agents): /workspace/operations/orchestration/dallas-demos/photo-candidates/dallas-auto-body-repair/717405623719758.jpg
+      Access: CRAWLER-ONLY. A normal browser request returned HTML, not an image. It returned the image without login only with the user agent facebookexternalhit/1.1. Do not sign in.
+      Download command: curl -fL -A 'facebookexternalhit/1.1' -o photo 'https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=717405623719758'
+      Served format: AVIF. The file may be AVIF despite not having an obvious extension; detect the actual format.
+  Photo 4928948597184784: caption and alt text: "White Lexus with rear collision damage"
+      Native size: 1200x1200
+      Photo page: https://www.facebook.com/photo/?fbid=4928948597184784
+      Download URL: https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=4928948597184784
+      Local reference copy (not accessible to cloud agents): /workspace/operations/orchestration/dallas-demos/photo-candidates/dallas-auto-body-repair/4928948597184784.jpg
+      Access: CRAWLER-ONLY. A normal browser request returned HTML, not an image. It returned the image without login only with the user agent facebookexternalhit/1.1. Do not sign in.
+      Download command: curl -fL -A 'facebookexternalhit/1.1' -o photo 'https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=4928948597184784'
+      Served format: AVIF. The file may be AVIF despite not having an obvious extension; detect the actual format.
+  Photo 5343392412407065: caption and alt text: "Teal BMW with the hood open"
+      Native size: 960x960
+      Photo page: https://www.facebook.com/photo/?fbid=5343392412407065
+      Download URL: https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=5343392412407065
+      Local reference copy (not accessible to cloud agents): /workspace/operations/orchestration/dallas-demos/photo-candidates/dallas-auto-body-repair/5343392412407065.jpg
+      Access: CRAWLER-ONLY. A normal browser request returned HTML, not an image. It returned the image without login only with the user agent facebookexternalhit/1.1. Do not sign in.
+      Download command: curl -fL -A 'facebookexternalhit/1.1' -o photo 'https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=5343392412407065'
+      Served format: AVIF. The file may be AVIF despite not having an obvious extension; detect the actual format.
+  Photo 613767200750268: caption and alt text: "White sedan on a flatbed tow truck"
+      Native size: 1440x1794
+      Photo page: https://www.facebook.com/photo/?fbid=613767200750268
+      Download URL: https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=613767200750268
+      Local reference copy (not accessible to cloud agents): /workspace/operations/orchestration/dallas-demos/photo-candidates/dallas-auto-body-repair/613767200750268.jpg
+      Access: CRAWLER-ONLY. A normal browser request returned HTML, not an image. It returned the image without login only with the user agent facebookexternalhit/1.1. Do not sign in.
+      Download command: curl -fL -A 'facebookexternalhit/1.1' -o photo 'https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=613767200750268'
+      Served format: AVIF. The file may be AVIF despite not having an obvious extension; detect the actual format.
+  Photo 742333364560317: caption and alt text: "Car interior with white seats"
+      Native size: 1440x1086
+      Photo page: https://www.facebook.com/photo/?fbid=742333364560317
+      Download URL: https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=742333364560317
+      Local reference copy (not accessible to cloud agents): /workspace/operations/orchestration/dallas-demos/photo-candidates/dallas-auto-body-repair/742333364560317.jpg
+      Access: CRAWLER-ONLY. A normal browser request returned HTML, not an image. It returned the image without login only with the user agent facebookexternalhit/1.1. Do not sign in.
+      Download command: curl -fL -A 'facebookexternalhit/1.1' -o photo 'https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=742333364560317'
+      Served format: AVIF. The file may be AVIF despite not having an obvious extension; detect the actual format.
+  Photo 659954626131525: caption and alt text: "White Dodge Charger at the open bay"
+      Native size: 1440x1080
+      Photo page: https://www.facebook.com/photo/?fbid=659954626131525
+      Download URL: https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=659954626131525
+      Local reference copy (not accessible to cloud agents): /workspace/operations/orchestration/dallas-demos/photo-candidates/dallas-auto-body-repair/659954626131525.jpg
+      Access: CRAWLER-ONLY. A normal browser request returned HTML, not an image. It returned the image without login only with the user agent facebookexternalhit/1.1. Do not sign in.
+      Download command: curl -fL -A 'facebookexternalhit/1.1' -o photo 'https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=659954626131525'
+      Served format: AVIF. The file may be AVIF despite not having an obvious extension; detect the actual format.
+If a listed photo cannot be downloaded, stop and report it rather than substituting another photo or leaving an incomplete row.
+
+SOURCE RECORD
+Create CONTENT_SOURCES.md in the root of the repository (or update it if it already exists, keeping its existing entries). Copy the entries below into it. These are build notes, not visible page text.
+--- BEGIN CONTENT_SOURCES.md ---
+# Content sources: Dallas Auto Body Repair
+
+- Existing page facts, including name, address, phone and rating: existing live site https://dallas-auto-body-repair.apps.grok.bot.
+- Services: Auto collision repairs: https://www.facebook.com/DallasAutoBodyRepair (Facebook intro).
+- Services: hail damage PDR: https://www.facebook.com/DallasAutoBodyRepair (Facebook intro).
+- Services: Conventional Hail damage repairs: https://www.facebook.com/DallasAutoBodyRepair (Facebook intro).
+- Services: minor refinishing: https://www.facebook.com/DallasAutoBodyRepair (Facebook intro).
+- Services: We work with insurance or no insurance coverage.: https://www.facebook.com/DallasAutoBodyRepair (Facebook post)
+- Services: Tow services are also available.: https://www.facebook.com/DallasAutoBodyRepair (Facebook post)
+- Hours: Monday 8:00 AM to 6:00 PM; Tuesday 8:00 AM to 6:00 PM; Wednesday 8:00 AM to 6:00 PM; Thursday 8:00 AM to 6:00 PM; Friday 8:00 AM to 6:00 PM; Saturday 8:00 AM to 1:30 PM; Sunday Closed: Google Places API (New), place id ChIJPco8u3ydToYR9hRpQrSpiKM, https://maps.google.com/?cid=11783855016688293110&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA, fetched Jan 1, 2027, regularOpeningHours
+- Review: Ron, Google review, Oct 2026: "This body shop did excellent work on my Lexus SUV car door that was damaged.": Google Places API (New), place id ChIJPco8u3ydToYR9hRpQrSpiKM, https://maps.google.com/?cid=11783855016688293110&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA, fetched Jan 1, 2027; review https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xoemRraENVR2xKTjJJdE1FUXlSekZVYUd4dVNGRRAB!2m1!1s0x864e9d7cbb3cca3d:0xa388a9b4426914f6; published 2026-10-01T02:40:01.594729489Z
+- Review: Adrian, Google review, Sep 2026: "Fast response, good pricing for good craftsmanship.": Google Places API (New), place id ChIJPco8u3ydToYR9hRpQrSpiKM, https://maps.google.com/?cid=11783855016688293110&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA, fetched Jan 1, 2027; review https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2sxb2NVbERMVlpKUldweUxVMXpMVkJzT1c1SVZHYxAB!2m1!1s0x864e9d7cbb3cca3d:0xa388a9b4426914f6; published 2026-09-21T23:02:34.988726137Z
+- Review: Christina, Google review, Jun 2025: "Bryan and team did a great job repairing my car after an accident.": Google Places API (New), place id ChIJPco8u3ydToYR9hRpQrSpiKM, https://maps.google.com/?cid=11783855016688293110&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA, fetched Jan 1, 2027; review https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT210TGQyaHdjbWMyUVhacU0yRlNaVnBmTTBzMU5uYxAB!2m1!1s0x864e9d7cbb3cca3d:0xa388a9b4426914f6; published 2025-06-11T23:39:52.756916191Z
+- Visit email: songbry@gmail.com: ARTEX Data leads.csv, owner_email; contact source https://www.facebook.com/DallasAutoBodyRepair
+- Visit Facebook: https://www.facebook.com/DallasAutoBodyRepair: Business Facebook page
+- Gallery photo "Red Bronco with front damage": https://www.facebook.com/photo/?fbid=717405623719758; download https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=717405623719758
+- Gallery photo "White Lexus with rear collision damage": https://www.facebook.com/photo/?fbid=4928948597184784; download https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=4928948597184784
+- Gallery photo "Teal BMW with the hood open": https://www.facebook.com/photo/?fbid=5343392412407065; download https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=5343392412407065
+- Gallery photo "White sedan on a flatbed tow truck": https://www.facebook.com/photo/?fbid=613767200750268; download https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=613767200750268
+- Gallery photo "Car interior with white seats": https://www.facebook.com/photo/?fbid=742333364560317; download https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=742333364560317
+- Gallery photo "White Dodge Charger at the open bay": https://www.facebook.com/photo/?fbid=659954626131525; download https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=659954626131525
+--- END CONTENT_SOURCES.md ---
+
+REFERENCE: METADATA TO PRESERVE
+- <meta property="og:url" content="https://dallas-auto-body-repair.apps.grok.bot/">
+- <meta name="description" content="Dallas Auto Body Repair is an auto repair shop at 11055 Harry Hines Blvd A, Dallas, TX 75229. Call (972) 243-4009. Rated 4.9 from 640 Google reviews.">
+- <meta property="og:title" content="Dallas Auto Body Repair | Dallas">
+- <meta property="og:description" content="Dallas Auto Body Repair is an auto repair shop at 11055 Harry Hines Blvd A, Dallas, TX 75229. Call (972) 243-4009. Rated 4.9 from 640 Google reviews.">
+- <meta property="og:image" content="https://dallas-auto-body-repair.apps.grok.bot/og.jpg">
+- <meta property="og:image:width" content="1200">
+- <meta property="og:image:height" content="630">
+- <meta property="og:image:alt" content="Dallas Auto Body Repair shop on Harry Hines Boulevard">
+- <meta property="og:type" content="website">
+- <meta name="twitter:card" content="summary_large_image">
+- <meta name="twitter:title" content="Dallas Auto Body Repair | Dallas">
+- <meta name="twitter:description" content="Dallas Auto Body Repair is an auto repair shop at 11055 Harry Hines Blvd A, Dallas, TX 75229. Call (972) 243-4009. Rated 4.9 from 640 Google reviews.">
+- <meta name="twitter:image" content="https://dallas-auto-body-repair.apps.grok.bot/og.jpg">
+- <title>Dallas Auto Body Repair | Dallas</title>
+
+RULES AND CHECKS
+- No em dashes or en dashes anywhere in the page text.
+- No invented copy. Use only the text given here and existing text. Review quotes must be verbatim, with reviewer first name, "Google review" and date.
+- Use only the business's own photos. Never use Google Maps or Google Places photos.
+- Every link and button must have a tap target of at least 44px by 44px.
+- Gallery: 3 across above 420px, 1 column at 420px and under. The only exception is a 2-photo gallery, which is a deliberate 2-up above 420px. Remove conflicting responsive rules that create other column counts. Never leave an orphan tile in the last row.
+- No horizontal scrolling. Allow long email addresses to wrap within their link.
+- Check 1440x900 and 390x844: the business name, Call button and rating line "4.9 from 640 Google reviews" must be on the first screen without scrolling.

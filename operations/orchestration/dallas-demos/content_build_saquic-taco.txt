@@ -1,0 +1,150 @@
+CONTENT BUILD BRIEF: Saquic Taco
+Live site: https://saquic-taco.apps.grok.bot
+
+Add the following sourced content to the existing page. Follow the order below exactly. Text inside double quotes marked as display text is exact; do not render the surrounding quotation marks unless the text itself is a quotation. If a fact or photo is unavailable, omit it and report the omission. Do not invent anything to fill space.
+
+PRESERVE
+- Keep all existing facts unless this brief explicitly replaces a repeated intro line. Keep the existing name, phone number, address, rating, review count, directions link, booking or ordering links, and footer.
+- Phone: (469) 994-4962. Rating line: "4.3 from 321 Google reviews".
+- Keep the existing analytics beacon and its behavior unchanged. Do not duplicate or remove it.
+- Keep every existing og: and twitter: meta tag exactly once, with its current value. Keep the existing title, meta description, canonical link and structured data unchanged.
+- Keep the existing color palette, typography and footer, except where this brief explicitly says otherwise.
+- Keep the review count at 321, as currently displayed.
+
+PAGE, TOP TO BOTTOM
+
+1. Existing header and hero
+Keep the existing hero unchanged.
+Keep the existing name "Saquic Taco", the existing Call button and the rating line "4.3 from 321 Google reviews". All three must be fully visible without scrolling at 1440x900 and at 390x844.
+
+2. Intro
+Keep the existing intro unchanged: "Saquic Taco is a restaurant at 4817 Ross Ave, Dallas, TX 75204. Call (469) 994-4962 ."
+
+3. Section heading "Menu"
+  - Display list item: "street taco: $2.99 to $3.99"
+  - Display list item: "Street quesadilla: $11.95 to $13.95"
+  - Display list item: "Pepperoni: $12.99 to $22.99"
+  - Display list item: "Sausage & Mushroom Pizza: $13.99 to $23.99"
+  - Display list item: "Supreme Pizza: $14.99 to $24.99"
+  - Display list item: "spaghetti: $11.95"
+  - Display list item: "Italian Sausage Marinara: $14.95"
+  - Display list item: "Side French Fries: $3.95"
+
+4. Section heading "About"
+  - Display as a quotation: "At Saquic Taco we offer meals of excellent quality The key to our success is simple: providing quality consistent food that taste great every single time."
+
+5. Section heading "Hours"
+  Display as a table with columns "Day" and "Hours":
+  | Monday | 11:00 AM to 4:00 AM |
+  | Tuesday | 11:00 AM to 4:00 AM |
+  | Wednesday | 11:00 AM to 4:00 AM |
+  | Thursday | 11:00 AM to 4:00 AM |
+  | Friday | 11:00 AM to 4:00 AM |
+  | Saturday | 11:00 AM to 4:00 AM |
+  | Sunday | 11:00 AM to 4:00 AM |
+  Display below the table: "Hours from Google"
+
+6. Gallery, heading "From the kitchen"
+Keep the existing section id "plates" and navigation link.
+Final gallery: exactly 6 photos, in this order:
+  1. Keep existing /images/pizza-box.jpg (alt: "A pizza in an open cardboard box from Saquic Taco"). Use its current filename if it has changed.
+  2. Keep existing /images/pizza-sausage.jpg (alt: "A sausage and mushroom pizza from Saquic Taco"). Use its current filename if it has changed.
+  3. Keep existing /images/interior.jpg (alt: "The counter and dining room inside Saquic Taco"). Use its current filename if it has changed.
+  4. Photo 500058675995739: "Pepperoni pizza slice"
+  5. Photo 339013372100271: "Pepperoni and vegetable pizza"
+  6. Photo 317607710907504: "Tacos"
+Layout: 3 equal columns above 420px (2 full rows); 1 column at 420px and under.
+
+7. Section heading "Reviews"
+  - Quote: "The tacos were packed with flavor, especially the carne asada which had a nice char and tasted fresh."
+    Attribution: "James, Google review, Jun 2026"
+
+8. Visit
+Keep all existing Visit content unchanged, including address, phone, directions, and any booking, ordering or delivery information.
+Add: <a href="mailto:saquictaco@gmail.com">saquictaco@gmail.com</a>
+Keep: <a href="https://www.facebook.com/p/Saquic-Taco-100079748317594/">Facebook</a>
+
+9. Existing footer, unchanged
+
+DO NOT ADD
+- Do not use 531459639522309, a Halloween promotional graphic.
+
+PHOTOS TO SELF-HOST
+The local paths below are references on another computer. Cloud agents must download each photo from its public Download URL. Save every photo in the site and serve it from the site itself. Do not hotlink. Check each downloaded image visually against its caption and against the photos already on the page.
+  Photo 500058675995739: caption and alt text: "Pepperoni pizza slice"
+      Native size: 736x920
+      Photo page: https://www.facebook.com/photo/?fbid=500058675995739
+      Download URL: https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=500058675995739
+      Local reference copy (not accessible to cloud agents): /workspace/operations/orchestration/dallas-demos/photo-candidates/saquic-taco/500058675995739.jpg
+      Access: CRAWLER-ONLY. A normal browser request returned HTML, not an image. It returned the image without login only with the user agent facebookexternalhit/1.1. Do not sign in.
+      Download command: curl -fL -A 'facebookexternalhit/1.1' -o photo 'https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=500058675995739'
+      Served format: AVIF. The file may be AVIF despite not having an obvious extension; detect the actual format.
+  Photo 339013372100271: caption and alt text: "Pepperoni and vegetable pizza"
+      Native size: 736x920
+      Photo page: https://www.facebook.com/photo/?fbid=339013372100271
+      Download URL: https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=339013372100271
+      Local reference copy (not accessible to cloud agents): /workspace/operations/orchestration/dallas-demos/photo-candidates/saquic-taco/339013372100271.jpg
+      Access: CRAWLER-ONLY. A normal browser request returned HTML, not an image. It returned the image without login only with the user agent facebookexternalhit/1.1. Do not sign in.
+      Download command: curl -fL -A 'facebookexternalhit/1.1' -o photo 'https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=339013372100271'
+      Served format: AVIF. The file may be AVIF despite not having an obvious extension; detect the actual format.
+  Photo 317607710907504: caption and alt text: "Tacos"
+      Native size: 736x919
+      Photo page: https://www.facebook.com/photo/?fbid=317607710907504
+      Download URL: https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=317607710907504
+      Local reference copy (not accessible to cloud agents): /workspace/operations/orchestration/dallas-demos/photo-candidates/saquic-taco/317607710907504.jpg
+      Access: CRAWLER-ONLY. A normal browser request returned HTML, not an image. It returned the image without login only with the user agent facebookexternalhit/1.1. Do not sign in.
+      Download command: curl -fL -A 'facebookexternalhit/1.1' -o photo 'https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=317607710907504'
+      Served format: AVIF. The file may be AVIF despite not having an obvious extension; detect the actual format.
+If a listed photo cannot be downloaded, stop and report it rather than substituting another photo or leaving an incomplete row.
+
+SOURCE RECORD
+Create CONTENT_SOURCES.md in the root of the repository (or update it if it already exists, keeping its existing entries). Copy the entries below into it. These are build notes, not visible page text.
+--- BEGIN CONTENT_SOURCES.md ---
+# Content sources: Saquic Taco
+
+- Existing page facts, including name, address, phone and rating: existing live site https://saquic-taco.apps.grok.bot.
+- Menu: street taco: $2.99 to $3.99: https://saquic-taco.square.site/?location=L76XDMXRJ7MQG (Square ordering page).
+- Menu: Street quesadilla: $11.95 to $13.95: https://saquic-taco.square.site/?location=L76XDMXRJ7MQG (Square ordering page).
+- Menu: Pepperoni: $12.99 to $22.99: https://saquic-taco.square.site/?location=L76XDMXRJ7MQG (Square ordering page).
+- Menu: Sausage & Mushroom Pizza: $13.99 to $23.99: https://saquic-taco.square.site/?location=L76XDMXRJ7MQG (Square ordering page).
+- Menu: Supreme Pizza: $14.99 to $24.99: https://saquic-taco.square.site/?location=L76XDMXRJ7MQG (Square ordering page).
+- Menu: spaghetti: $11.95: https://saquic-taco.square.site/?location=L76XDMXRJ7MQG (Square ordering page).
+- Menu: Italian Sausage Marinara: $14.95: https://saquic-taco.square.site/?location=L76XDMXRJ7MQG (Square ordering page).
+- Menu: Side French Fries: $3.95: https://saquic-taco.square.site/?location=L76XDMXRJ7MQG (Square ordering page).
+- About: At Saquic Taco we offer meals of excellent quality The key to our success is simple: providing quality consistent food that taste great every single time.: https://www.facebook.com/p/Saquic-Taco-100079748317594/ (Facebook intro)
+- Hours: Monday 11:00 AM to 4:00 AM; Tuesday 11:00 AM to 4:00 AM; Wednesday 11:00 AM to 4:00 AM; Thursday 11:00 AM to 4:00 AM; Friday 11:00 AM to 4:00 AM; Saturday 11:00 AM to 4:00 AM; Sunday 11:00 AM to 4:00 AM: Google Places API (New), place id ChIJ2xjlCACfToYRQqXJmE_J9cY, https://maps.google.com/?cid=14336586332506793282&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA, fetched Jan 1, 2027, regularOpeningHours
+- Review: James, Google review, Jun 2026: "The tacos were packed with flavor, especially the carne asada which had a nice char and tasted fresh.": Google Places API (New), place id ChIJ2xjlCACfToYRQqXJmE_J9cY, https://maps.google.com/?cid=14336586332506793282&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA, fetched Jan 1, 2027; review https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21neVQwOXRSbEF6UVhwV2FrWjJaa2R4VkRsRU5FRRAB!2m1!1s0x864e9f0008e518db:0xc6f5c94f98c9a542; published 2026-06-05T14:55:20.760702616Z
+- Visit email: saquictaco@gmail.com: ARTEX Data leads.csv, owner_email; contact source https://www.facebook.com/p/Saquic-Taco-100079748317594/
+- Visit Facebook: https://www.facebook.com/p/Saquic-Taco-100079748317594/: Business Facebook page
+- Gallery photo "Pepperoni pizza slice": https://www.facebook.com/photo/?fbid=500058675995739; download https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=500058675995739
+- Gallery photo "Pepperoni and vegetable pizza": https://www.facebook.com/photo/?fbid=339013372100271; download https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=339013372100271
+- Gallery photo "Tacos": https://www.facebook.com/photo/?fbid=317607710907504; download https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=317607710907504
+- Gallery photo retained /images/pizza-box.jpg: Existing live site https://saquic-taco.apps.grok.bot/images/pizza-box.jpg
+- Gallery photo retained /images/pizza-sausage.jpg: Existing live site https://saquic-taco.apps.grok.bot/images/pizza-sausage.jpg
+- Gallery photo retained /images/interior.jpg: Existing live site https://saquic-taco.apps.grok.bot/images/interior.jpg
+--- END CONTENT_SOURCES.md ---
+
+REFERENCE: METADATA TO PRESERVE
+- <meta name="description" content="Saquic Taco is a restaurant at 4817 Ross Ave, Dallas, TX 75204. Call (469) 994-4962. Rated 4.3 from 321 Google reviews.">
+- <meta property="og:title" content="Saquic Taco | Dallas">
+- <meta property="og:type" content="website">
+- <meta property="og:url" content="https://saquic-taco.apps.grok.bot/">
+- <meta property="og:description" content="Saquic Taco is a restaurant at 4817 Ross Ave, Dallas, TX 75204. Call (469) 994-4962. Rated 4.3 from 321 Google reviews.">
+- <meta property="og:image" content="https://saquic-taco.apps.grok.bot/og.jpg">
+- <meta property="og:image:type" content="image/jpeg">
+- <meta property="og:image:width" content="1200">
+- <meta property="og:image:height" content="630">
+- <meta name="twitter:card" content="summary_large_image">
+- <meta name="twitter:title" content="Saquic Taco | Dallas">
+- <meta name="twitter:description" content="Saquic Taco is a restaurant at 4817 Ross Ave, Dallas, TX 75204. Call (469) 994-4962. Rated 4.3 from 321 Google reviews.">
+- <meta name="twitter:image" content="https://saquic-taco.apps.grok.bot/og.jpg">
+- <title>Saquic Taco | Dallas</title>
+
+RULES AND CHECKS
+- No em dashes or en dashes anywhere in the page text.
+- No invented copy. Use only the text given here and existing text. Review quotes must be verbatim, with reviewer first name, "Google review" and date.
+- Use only the business's own photos. Never use Google Maps or Google Places photos.
+- Every link and button must have a tap target of at least 44px by 44px.
+- Gallery: 3 across above 420px, 1 column at 420px and under. The only exception is a 2-photo gallery, which is a deliberate 2-up above 420px. Remove conflicting responsive rules that create other column counts. Never leave an orphan tile in the last row.
+- No horizontal scrolling. Allow long email addresses to wrap within their link.
+- Check 1440x900 and 390x844: the business name, Call button and rating line "4.3 from 321 Google reviews" must be on the first screen without scrolling.

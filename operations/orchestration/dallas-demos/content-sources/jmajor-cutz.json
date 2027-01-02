@@ -1,0 +1,213 @@
+{
+ "slug": "jmajor-cutz",
+ "query": "JMajor Cutz & Mobile Barber 4100 Commerce St Dallas TX 75226",
+ "search_status": 200,
+ "search": {
+  "places": [
+   {
+    "id": "ChIJQ--kVnaZToYRKYAngiwIv9w",
+    "formattedAddress": "4100 Commerce St Unit 4, Dallas, TX 75226, USA",
+    "displayName": {
+     "text": "JMajor Cutz & Mobile Barber",
+     "languageCode": "en"
+    }
+   }
+  ]
+ },
+ "search_fetched_at": "2027-01-01T17:17:28-07:00",
+ "details_status": 200,
+ "details": {
+  "id": "ChIJQ--kVnaZToYRKYAngiwIv9w",
+  "nationalPhoneNumber": "(214) 756-0299",
+  "formattedAddress": "4100 Commerce St Unit 4, Dallas, TX 75226, USA",
+  "rating": 4.9,
+  "googleMapsUri": "https://maps.google.com/?cid=15906441396151091241&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+  "websiteUri": "https://squareup.com/appointments/book/tso4dokgq41rm5/L9BPFGEK3DPY5/services?fbclid=PAAabLOxftxUCBVrwpUgoEEWx-7ajxRjEtR6LA0343hxoPFd0y6vtixesnzZc_aem_AV0OZafV4k-DYYlF7Tp5M6GP60gwISdhjd3N4FxtQp8H9jBrvZZGTdLdPgW7WnENqeo",
+  "regularOpeningHours": {
+   "openNow": true,
+   "periods": [
+    {
+     "open": {
+      "day": 0,
+      "hour": 0,
+      "minute": 0
+     }
+    }
+   ],
+   "weekdayDescriptions": [
+    "Monday: Open 24 hours",
+    "Tuesday: Open 24 hours",
+    "Wednesday: Open 24 hours",
+    "Thursday: Open 24 hours",
+    "Friday: Open 24 hours",
+    "Saturday: Open 24 hours",
+    "Sunday: Open 24 hours"
+   ]
+  },
+  "businessStatus": "OPERATIONAL",
+  "userRatingCount": 580,
+  "displayName": {
+   "text": "JMajor Cutz & Mobile Barber",
+   "languageCode": "en"
+  },
+  "primaryTypeDisplayName": {
+   "text": "Barber shop",
+   "languageCode": "en-US"
+  },
+  "currentOpeningHours": {
+   "openNow": true,
+   "periods": [
+    {
+     "open": {
+      "day": 5,
+      "hour": 0,
+      "minute": 0,
+      "truncated": true,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 1
+      }
+     },
+     "close": {
+      "day": 4,
+      "hour": 23,
+      "minute": 59,
+      "truncated": true,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 7
+      }
+     }
+    }
+   ],
+   "weekdayDescriptions": [
+    "Monday: Open 24 hours",
+    "Tuesday: Open 24 hours",
+    "Wednesday: Open 24 hours",
+    "Thursday: Open 24 hours",
+    "Friday: Open 24 hours",
+    "Saturday: Open 24 hours",
+    "Sunday: Open 24 hours"
+   ]
+  },
+  "reviews": [
+   {
+    "name": "places/ChIJQ--kVnaZToYRKYAngiwIv9w/reviews/Ci9DQUlRQUNvZENodHljRjlvT21kcVVFMXViMVZqVnpSbVIwVXhZbEJoV0ZwblNGRRAB",
+    "relativePublishTimeDescription": "a month ago",
+    "rating": 2,
+    "text": {
+     "text": "Genuinely the worst barber ever. Unfortunately, this was a very disappointing experience. The barber was extremely unprofessional, and the overall environment was unpleasant. There were significant concerns with personal hygiene, as he smelled strongly of marijuana and body odor. His presentation and conduct did not reflect the level of professionalism I would expect from someone providing a paid service.\n\nThe quality of the customer experience was just as disappointing as the lack of professionalism. I also noticed a disconnect between the glowing reviews and the actual experience I had, which makes me question how accurately those reviews reflect the service customers can expect.\n\nCustomers are paying for a professional service and deserve a clean, comfortable environment, basic hygiene, and respect. Unfortunately, I did not receive that here. I would not recommend this establishment based on my experience.",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "Genuinely the worst barber ever. Unfortunately, this was a very disappointing experience. The barber was extremely unprofessional, and the overall environment was unpleasant. There were significant concerns with personal hygiene, as he smelled strongly of marijuana and body odor. His presentation and conduct did not reflect the level of professionalism I would expect from someone providing a paid service.\n\nThe quality of the customer experience was just as disappointing as the lack of professionalism. I also noticed a disconnect between the glowing reviews and the actual experience I had, which makes me question how accurately those reviews reflect the service customers can expect.\n\nCustomers are paying for a professional service and deserve a clean, comfortable environment, basic hygiene, and respect. Unfortunately, I did not receive that here. I would not recommend this establishment based on my experience.",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "Mark Mendoza",
+     "uri": "https://www.google.com/maps/contrib/111533839445796025625/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjVg31Pt83UHaxoqipqD62QqqaXdjoxp6lCU0tdhnhnOYg_qebs=s128-c0x00000000-cc-rp-mo"
+    },
+    "publishTime": "2026-11-16T18:54:35.152984644Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT21kcVVFMXViMVZqVnpSbVIwVXhZbEJoV0ZwblNGRRAB&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21kcVVFMXViMVZqVnpSbVIwVXhZbEJoV0ZwblNGRRAB!2m1!1s0x864e997656a4ef43:0xdcbf082c82278029"
+   },
+   {
+    "name": "places/ChIJQ--kVnaZToYRKYAngiwIv9w/reviews/Ci9DQUlRQUNvZENodHljRjlvT25KNFVITXhkMnN4V1daNWFGQnNWWEYzVWpGalNYYxAB",
+    "relativePublishTimeDescription": "a month ago",
+    "rating": 2,
+    "text": {
+     "text": "Absolutely unacceptable experience. He was TWO HOURS late, smelled strongly of alcohol, and delivered an uneven, poorly executed haircut. His tools also appeared to be unclean, which raises serious concerns about sanitation and customer safety. This level of unprofessionalism is unacceptable in a licensed profession. I genuinely question whether this barber is maintaining the standards required to hold a license. Customers deserve better. I would not recommend this barber to anyone.",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "Absolutely unacceptable experience. He was TWO HOURS late, smelled strongly of alcohol, and delivered an uneven, poorly executed haircut. His tools also appeared to be unclean, which raises serious concerns about sanitation and customer safety. This level of unprofessionalism is unacceptable in a licensed profession. I genuinely question whether this barber is maintaining the standards required to hold a license. Customers deserve better. I would not recommend this barber to anyone.",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "Logan C",
+     "uri": "https://www.google.com/maps/contrib/114573088415640059765/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a/ACg8ocKIZX1v7-fLZ7-HxP5V9mo1zxDFxhYjS_FhQdB41ROmQb1Ucw=s128-c0x00000000-cc-rp-mo"
+    },
+    "publishTime": "2026-11-16T18:59:36.101962181Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT25KNFVITXhkMnN4V1daNWFGQnNWWEYzVWpGalNYYxAB&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25KNFVITXhkMnN4V1daNWFGQnNWWEYzVWpGalNYYxAB!2m1!1s0x864e997656a4ef43:0xdcbf082c82278029"
+   },
+   {
+    "name": "places/ChIJQ--kVnaZToYRKYAngiwIv9w/reviews/Ci9DQUlRQUNvZENodHljRjlvT2tobE1uQlBWVXBrZFVwV1FWZDJRVk5UY0V0V2JYYxAB",
+    "relativePublishTimeDescription": "6 months ago",
+    "rating": 5,
+    "text": {
+     "text": "Had a great experience with Miguel. He was professional, friendly, and paid attention to every detail. The haircut came out exactly how I wanted, and he took the time to make sure everything looked perfect. Highly recommend Miguel if you’re looking for a skilled barber who takes pride in his work. I’ll definitely be back!",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "Had a great experience with Miguel. He was professional, friendly, and paid attention to every detail. The haircut came out exactly how I wanted, and he took the time to make sure everything looked perfect. Highly recommend Miguel if you’re looking for a skilled barber who takes pride in his work. I’ll definitely be back!",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "Matthew Malbouf",
+     "uri": "https://www.google.com/maps/contrib/112149708758819332513/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjXNIp3TJzxdPHzfkThw89y7EtS8KlFnQ4eSI_l4U1NQ4O_3qs8=s128-c0x00000000-cc-rp-mo"
+    },
+    "publishTime": "2026-06-12T17:26:43.426909679Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT2tobE1uQlBWVXBrZFVwV1FWZDJRVk5UY0V0V2JYYxAB&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tobE1uQlBWVXBrZFVwV1FWZDJRVk5UY0V0V2JYYxAB!2m1!1s0x864e997656a4ef43:0xdcbf082c82278029"
+   },
+   {
+    "name": "places/ChIJQ--kVnaZToYRKYAngiwIv9w/reviews/Ci9DQUlRQUNvZENodHljRjlvT25RNWNrMXZRazVHVldOWE9YcFhWR0ZJZWtKcE0yYxAB",
+    "relativePublishTimeDescription": "3 months ago",
+    "rating": 1,
+    "text": {
+     "text": "Booked a last minute appointment that he agreed to. Gave me the address, never showed up and I drove 40 minutes. On top of waiting 20 minutes. Don’t waste your time with this him.",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "Booked a last minute appointment that he agreed to. Gave me the address, never showed up and I drove 40 minutes. On top of waiting 20 minutes. Don’t waste your time with this him.",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "Alexis Mack",
+     "uri": "https://www.google.com/maps/contrib/118261111485239274112/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a/ACg8ocLClP6HkLTJC09e-XIy2OtSxMO-mC3naeWlDE0b4NTZ_ZMzSA=s128-c0x00000000-cc-rp-mo"
+    },
+    "publishTime": "2026-09-16T03:56:10.578816268Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT25RNWNrMXZRazVHVldOWE9YcFhWR0ZJZWtKcE0yYxAB&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25RNWNrMXZRazVHVldOWE9YcFhWR0ZJZWtKcE0yYxAB!2m1!1s0x864e997656a4ef43:0xdcbf082c82278029"
+   },
+   {
+    "name": "places/ChIJQ--kVnaZToYRKYAngiwIv9w/reviews/Ci9DQUlRQUNvZENodHljRjlvT21JMGFrZzBRMUZ5Y0V0SExURldUbVZpV1RSbFkyYxAB",
+    "relativePublishTimeDescription": "a year ago",
+    "rating": 5,
+    "text": {
+     "text": "I had a great first experience, J major is a master at his craft, great conversation, positive energy I will definitely become a regular, I told Mr. J Major Ive been searching for a barber for my son and I and finally found a Gem, I recommend J major to anyone looking for a great barber that knows what their doing‼️",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "I had a great first experience, J major is a master at his craft, great conversation, positive energy I will definitely become a regular, I told Mr. J Major Ive been searching for a barber for my son and I and finally found a Gem, I recommend J major to anyone looking for a great barber that knows what their doing‼️",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "Benjamin Shannon",
+     "uri": "https://www.google.com/maps/contrib/110016750788988291489/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjV9pC3EdTiq1TlY5cPWOeD0lELvDmPYBdjh8XUVBFsx7Gdm7M61=s128-c0x00000000-cc-rp-mo-ba3"
+    },
+    "publishTime": "2025-10-29T18:25:48.919759368Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT21JMGFrZzBRMUZ5Y0V0SExURldUbVZpV1RSbFkyYxAB&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21JMGFrZzBRMUZ5Y0V0SExURldUbVZpV1RSbFkyYxAB!2m1!1s0x864e997656a4ef43:0xdcbf082c82278029"
+   }
+  ],
+  "paymentOptions": {
+   "acceptsCreditCards": true,
+   "acceptsDebitCards": true,
+   "acceptsCashOnly": false,
+   "acceptsNfc": true
+  },
+  "accessibilityOptions": {
+   "wheelchairAccessibleParking": true
+  }
+ },
+ "details_fetched_at": "2027-01-01T17:17:28-07:00"
+}

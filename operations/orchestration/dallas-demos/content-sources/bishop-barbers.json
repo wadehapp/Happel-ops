@@ -1,0 +1,421 @@
+{
+ "slug": "bishop-barbers",
+ "query": "Bishop Barbers 514 Jefferson Blvd Dallas TX 75208",
+ "search_status": 200,
+ "search": {
+  "places": [
+   {
+    "id": "ChIJ09c--o6ZToYRullaL-y-UnA",
+    "formattedAddress": "514 Jefferson Blvd, Dallas, TX 75208, USA",
+    "displayName": {
+     "text": "Bishop Barbers",
+     "languageCode": "en"
+    }
+   }
+  ]
+ },
+ "search_fetched_at": "2027-01-01T17:17:26-07:00",
+ "details_status": 200,
+ "details": {
+  "id": "ChIJ09c--o6ZToYRullaL-y-UnA",
+  "nationalPhoneNumber": "(469) 720-6711",
+  "formattedAddress": "514 Jefferson Blvd, Dallas, TX 75208, USA",
+  "rating": 4.4,
+  "googleMapsUri": "https://maps.google.com/?cid=8093741401954212282&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+  "regularOpeningHours": {
+   "openNow": true,
+   "periods": [
+    {
+     "open": {
+      "day": 0,
+      "hour": 12,
+      "minute": 0
+     },
+     "close": {
+      "day": 0,
+      "hour": 19,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 1,
+      "hour": 12,
+      "minute": 0
+     },
+     "close": {
+      "day": 1,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 8,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 8,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 8,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 8,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 8,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 21,
+      "minute": 0
+     }
+    }
+   ],
+   "weekdayDescriptions": [
+    "Monday: 12:00 – 8:00 PM",
+    "Tuesday: 8:00 AM – 9:00 PM",
+    "Wednesday: 8:00 AM – 9:00 PM",
+    "Thursday: 8:00 AM – 9:00 PM",
+    "Friday: 8:00 AM – 9:00 PM",
+    "Saturday: 8:00 AM – 9:00 PM",
+    "Sunday: 12:00 – 7:00 PM"
+   ],
+   "nextCloseTime": "2027-01-02T03:00:00Z"
+  },
+  "businessStatus": "OPERATIONAL",
+  "userRatingCount": 185,
+  "displayName": {
+   "text": "Bishop Barbers",
+   "languageCode": "en"
+  },
+  "primaryTypeDisplayName": {
+   "text": "Barber shop",
+   "languageCode": "en-US"
+  },
+  "currentOpeningHours": {
+   "openNow": true,
+   "periods": [
+    {
+     "open": {
+      "day": 0,
+      "hour": 12,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 3
+      }
+     },
+     "close": {
+      "day": 0,
+      "hour": 19,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 3
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 1,
+      "hour": 12,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 4
+      }
+     },
+     "close": {
+      "day": 1,
+      "hour": 20,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 4
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 8,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 5
+      }
+     },
+     "close": {
+      "day": 2,
+      "hour": 21,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 5
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 8,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 6
+      }
+     },
+     "close": {
+      "day": 3,
+      "hour": 21,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 6
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 8,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 7
+      }
+     },
+     "close": {
+      "day": 4,
+      "hour": 21,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 7
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 8,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 1
+      }
+     },
+     "close": {
+      "day": 5,
+      "hour": 21,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 1
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 8,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 2
+      }
+     },
+     "close": {
+      "day": 6,
+      "hour": 21,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 2
+      }
+     }
+    }
+   ],
+   "weekdayDescriptions": [
+    "Monday: 12:00 – 8:00 PM",
+    "Tuesday: 8:00 AM – 9:00 PM",
+    "Wednesday: 8:00 AM – 9:00 PM",
+    "Thursday: 8:00 AM – 9:00 PM",
+    "Friday: 8:00 AM – 9:00 PM",
+    "Saturday: 8:00 AM – 9:00 PM",
+    "Sunday: 12:00 – 7:00 PM"
+   ],
+   "nextCloseTime": "2027-01-02T03:00:00Z"
+  },
+  "reviews": [
+   {
+    "name": "places/ChIJ09c--o6ZToYRullaL-y-UnA/reviews/Ci9DQUlRQUNvZENodHljRjlvT2s5b1ptbEVhMU0wYVhkemFXbHNVM1ZVUldSaVVHYxAB",
+    "relativePublishTimeDescription": "3 months ago",
+    "rating": 1,
+    "text": {
+     "text": "Called beforehand to see if they take credit cards, they said yes. I got there they no and eveyone just looks around stupid to see who took the call. The fade was trash, look like he trained in a garbage with his nephews. The place looks ,acts unprofessional. Needs to be scraped and start over",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "Called beforehand to see if they take credit cards, they said yes. I got there they no and eveyone just looks around stupid to see who took the call. The fade was trash, look like he trained in a garbage with his nephews. The place looks ,acts unprofessional. Needs to be scraped and start over",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "Victor Torres",
+     "uri": "https://www.google.com/maps/contrib/103398242105592235205/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjXS5bxoYXshBJYbhM5PxHMFM6WYrmHQZDZp1NHaBA4A77lLVEYSaw=s128-c0x00000000-cc-rp-mo-ba3"
+    },
+    "publishTime": "2026-09-15T22:05:37.879610530Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT2s5b1ptbEVhMU0wYVhkemFXbHNVM1ZVUldSaVVHYxAB&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2s5b1ptbEVhMU0wYVhkemFXbHNVM1ZVUldSaVVHYxAB!2m1!1s0x864e998efa3ed7d3:0x7052beec2f5a59ba"
+   },
+   {
+    "name": "places/ChIJ09c--o6ZToYRullaL-y-UnA/reviews/ChZDSUhNMG9nS0VJQ0FnSUNzc3BicEdnEAE",
+    "relativePublishTimeDescription": "6 years ago",
+    "rating": 5,
+    "text": {
+     "text": "We wanted to find the best barbershop in Oakliff. Here we go. It is a nice little barbershop in the heart of Oakliff at Jefferson. The staff is friendly and qualified. They make a nice cut so fast. The good work is included in the good price. Thank you for the awesome experience. God bless you 😇",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "We wanted to find the best barbershop in Oakliff. Here we go. It is a nice little barbershop in the heart of Oakliff at Jefferson. The staff is friendly and qualified. They make a nice cut so fast. The good work is included in the good price. Thank you for the awesome experience. God bless you 😇",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "lux. us (Claudius)",
+     "uri": "https://www.google.com/maps/contrib/118134117004848345039/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjUswh9OvzCxmJMzNDaSECgdXeJndIIA3VzJGtGVf6xvilX4JKs=s128-c0x00000000-cc-rp-mo-ba6"
+    },
+    "publishTime": "2020-01-27T21:10:53.428603Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=ChZDSUhNMG9nS0VJQ0FnSUNzc3BicEdnEAE&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSUNzc3BicEdnEAE!2m1!1s0x864e998efa3ed7d3:0x7052beec2f5a59ba"
+   },
+   {
+    "name": "places/ChIJ09c--o6ZToYRullaL-y-UnA/reviews/Ci9DQUlRQUNvZENodHljRjlvT2kxUlZVaFJObWh4ZERJeVdtdGFkV3hGY2tOSFdHYxAB",
+    "relativePublishTimeDescription": "10 months ago",
+    "rating": 5,
+    "text": {
+     "text": "My Boy Freedy Is The Coldest Fades Me Up, I Can Call Him At 10 P.M. And Will Still Find Time To Give Me A Cut! Doesn't Charge 100 Dollars Like All The Other Barbers Because Its Late. Does My Eye Brows, Waxes My Nose Hairs, And Fades Me Up For A Great Price. Tell Him San-Chess Sent You! Does All Styles Even For You YN's He Gots You!",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "My Boy Freedy Is The Coldest Fades Me Up, I Can Call Him At 10 P.M. And Will Still Find Time To Give Me A Cut! Doesn't Charge 100 Dollars Like All The Other Barbers Because Its Late. Does My Eye Brows, Waxes My Nose Hairs, And Fades Me Up For A Great Price. Tell Him San-Chess Sent You! Does All Styles Even For You YN's He Gots You!",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "San Chess",
+     "uri": "https://www.google.com/maps/contrib/107311874250464588078/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a/ACg8ocKX_EJn2sjp_curPniOST2xWltMuwm2jq1yEVVl2N8m3hpa7A=s128-c0x00000000-cc-rp-mo"
+    },
+    "publishTime": "2026-03-04T17:19:16.180809880Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT2kxUlZVaFJObWh4ZERJeVdtdGFkV3hGY2tOSFdHYxAB&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2kxUlZVaFJObWh4ZERJeVdtdGFkV3hGY2tOSFdHYxAB!2m1!1s0x864e998efa3ed7d3:0x7052beec2f5a59ba"
+   },
+   {
+    "name": "places/ChIJ09c--o6ZToYRullaL-y-UnA/reviews/ChZDSUhNMG9nS0VJQ0FnSUNkOUxlU2VBEAE",
+    "relativePublishTimeDescription": "2 years ago",
+    "rating": 5,
+    "text": {
+     "text": "Love the environment and the service . They  have Fair prices  😀 . Nowadays u have to book ahead and expected to pay 70/100$ service  . Which is cool but as a working mom I can't always keep an appointment 🥴 so this location fits right in with my schedule .",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "Love the environment and the service . They  have Fair prices  😀 . Nowadays u have to book ahead and expected to pay 70/100$ service  . Which is cool but as a working mom I can't always keep an appointment 🥴 so this location fits right in with my schedule .",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "Lulu",
+     "uri": "https://www.google.com/maps/contrib/111419835371549978643/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjW-QQ88M1lHILwIGllr-KBDd3Z9S83ZAUqfjPdCT2p4eYt8h-fhNw=s128-c0x00000000-cc-rp-mo-ba6"
+    },
+    "publishTime": "2024-02-14T05:18:18.607923Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=ChZDSUhNMG9nS0VJQ0FnSUNkOUxlU2VBEAE&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSUNkOUxlU2VBEAE!2m1!1s0x864e998efa3ed7d3:0x7052beec2f5a59ba"
+   },
+   {
+    "name": "places/ChIJ09c--o6ZToYRullaL-y-UnA/reviews/ChdDSUhNMG9nS0VJQ0FnSUNJcHU3dXVnRRAB",
+    "relativePublishTimeDescription": "8 years ago",
+    "rating": 5,
+    "text": {
+     "text": "This spot is right at the heart and soul of Oak Cliff right in the middle of Jefferson .. the parking in front of this location is terrible just park in the back parking lot.. they got a handful of Barbers that know how to do their job and there's a few that barely pass for being Barbers.. look for Jack he's in the middle of the shop  he's the greatest Barber ever in my opinion he's the young guy with a big beard you can't miss him .",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "This spot is right at the heart and soul of Oak Cliff right in the middle of Jefferson .. the parking in front of this location is terrible just park in the back parking lot.. they got a handful of Barbers that know how to do their job and there's a few that barely pass for being Barbers.. look for Jack he's in the middle of the shop  he's the greatest Barber ever in my opinion he's the young guy with a big beard you can't miss him .",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "Manny G.",
+     "uri": "https://www.google.com/maps/contrib/115825233905923493580/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjVEKdFPeS8BTJzd5QArptzKSOocdJubRtjIYfbxQpi8fV6MEkVS=s128-c0x00000000-cc-rp-mo-ba5"
+    },
+    "publishTime": "2018-11-11T22:52:10.681435293Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=ChdDSUhNMG9nS0VJQ0FnSUNJcHU3dXVnRRAB&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUNJcHU3dXVnRRAB!2m1!1s0x864e998efa3ed7d3:0x7052beec2f5a59ba"
+   }
+  ],
+  "paymentOptions": {
+   "acceptsDebitCards": true,
+   "acceptsCashOnly": false
+  },
+  "accessibilityOptions": {
+   "wheelchairAccessibleParking": true,
+   "wheelchairAccessibleEntrance": true,
+   "wheelchairAccessibleRestroom": true
+  }
+ },
+ "details_fetched_at": "2027-01-01T17:17:26-07:00"
+}

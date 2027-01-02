@@ -1,0 +1,415 @@
+{
+ "slug": "del-norte-bakery",
+ "query": "Del Norte Bakery 5507 Lindsley Ave Dallas TX 75223",
+ "search_status": 200,
+ "search": {
+  "places": [
+   {
+    "id": "ChIJu7V3JlKZToYRF7NY9krfFQ0",
+    "formattedAddress": "5507 Lindsley Ave, Dallas, TX 75223, USA",
+    "displayName": {
+     "text": "Del Norte Bakery",
+     "languageCode": "en"
+    }
+   }
+  ]
+ },
+ "search_fetched_at": "2027-01-01T17:17:32-07:00",
+ "details_status": 200,
+ "details": {
+  "id": "ChIJu7V3JlKZToYRF7NY9krfFQ0",
+  "nationalPhoneNumber": "(214) 821-0061",
+  "formattedAddress": "5507 Lindsley Ave, Dallas, TX 75223, USA",
+  "rating": 4.5,
+  "googleMapsUri": "https://maps.google.com/?cid=942905210057569047&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+  "regularOpeningHours": {
+   "openNow": true,
+   "periods": [
+    {
+     "open": {
+      "day": 0,
+      "hour": 7,
+      "minute": 0
+     },
+     "close": {
+      "day": 0,
+      "hour": 13,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 1,
+      "hour": 7,
+      "minute": 0
+     },
+     "close": {
+      "day": 1,
+      "hour": 18,
+      "minute": 30
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 7,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 13,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 7,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 18,
+      "minute": 30
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 7,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 18,
+      "minute": 30
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 7,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 18,
+      "minute": 30
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 7,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 18,
+      "minute": 30
+     }
+    }
+   ],
+   "weekdayDescriptions": [
+    "Monday: 7:00 AM – 6:30 PM",
+    "Tuesday: 7:00 AM – 1:00 PM",
+    "Wednesday: 7:00 AM – 6:30 PM",
+    "Thursday: 7:00 AM – 6:30 PM",
+    "Friday: 7:00 AM – 6:30 PM",
+    "Saturday: 7:00 AM – 6:30 PM",
+    "Sunday: 7:00 AM – 1:00 PM"
+   ],
+   "nextCloseTime": "2027-01-02T00:30:00Z"
+  },
+  "businessStatus": "OPERATIONAL",
+  "userRatingCount": 295,
+  "displayName": {
+   "text": "Del Norte Bakery",
+   "languageCode": "en"
+  },
+  "primaryTypeDisplayName": {
+   "text": "Bakery",
+   "languageCode": "en-US"
+  },
+  "takeout": true,
+  "delivery": false,
+  "curbsidePickup": false,
+  "currentOpeningHours": {
+   "openNow": false,
+   "periods": [
+    {
+     "open": {
+      "day": 0,
+      "hour": 7,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 3
+      }
+     },
+     "close": {
+      "day": 0,
+      "hour": 13,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 3
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 1,
+      "hour": 7,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 4
+      }
+     },
+     "close": {
+      "day": 1,
+      "hour": 18,
+      "minute": 30,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 4
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 7,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 5
+      }
+     },
+     "close": {
+      "day": 2,
+      "hour": 13,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 5
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 7,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 6
+      }
+     },
+     "close": {
+      "day": 3,
+      "hour": 18,
+      "minute": 30,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 6
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 7,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 7
+      }
+     },
+     "close": {
+      "day": 4,
+      "hour": 18,
+      "minute": 30,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 7
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 7,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 2
+      }
+     },
+     "close": {
+      "day": 6,
+      "hour": 18,
+      "minute": 30,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 2
+      }
+     }
+    }
+   ],
+   "weekdayDescriptions": [
+    "Monday: 7:00 AM – 6:30 PM",
+    "Tuesday: 7:00 AM – 1:00 PM",
+    "Wednesday: 7:00 AM – 6:30 PM",
+    "Thursday: 7:00 AM – 6:30 PM",
+    "Friday: Closed",
+    "Saturday: 7:00 AM – 6:30 PM",
+    "Sunday: 7:00 AM – 1:00 PM"
+   ],
+   "specialDays": [
+    {
+     "date": {
+      "year": 2027,
+      "month": 1,
+      "day": 1
+     }
+    }
+   ],
+   "nextOpenTime": "2027-01-02T13:00:00Z"
+  },
+  "reviews": [
+   {
+    "name": "places/ChIJu7V3JlKZToYRF7NY9krfFQ0/reviews/Ci9DQUlRQUNvZENodHljRjlvT2tGYVkySTRWMmhZUzFKblpFSkdNRjlvV1dGVVRXYxAB",
+    "relativePublishTimeDescription": "2 months ago",
+    "rating": 5,
+    "text": {
+     "text": "⭐⭐⭐⭐⭐\n\nWe had an absolutely wonderful experience with Del Norte Bakery! Lucy made an extraordinary cake for my parents’ 60th wedding anniversary celebration, and it was not only beautiful but absolutely delicious! She did such an amazing job, and we couldn’t have been happier with how special she made this occasion.\n\nWhen I went to pick up the cake, I also purchased some delicious pan de dulce and barbacoa, which were fantastic as well! Everything was fresh, flavorful, and made with so much care.\n\nThank you, Lucy, and the entire Del Norte Bakery team, for helping make my parents’ milestone anniversary even more special. We will definitely be back and highly recommend this bakery to everyone! 😃🎂🍰🧁🥮🍥",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "⭐⭐⭐⭐⭐\n\nWe had an absolutely wonderful experience with Del Norte Bakery! Lucy made an extraordinary cake for my parents’ 60th wedding anniversary celebration, and it was not only beautiful but absolutely delicious! She did such an amazing job, and we couldn’t have been happier with how special she made this occasion.\n\nWhen I went to pick up the cake, I also purchased some delicious pan de dulce and barbacoa, which were fantastic as well! Everything was fresh, flavorful, and made with so much care.\n\nThank you, Lucy, and the entire Del Norte Bakery team, for helping make my parents’ milestone anniversary even more special. We will definitely be back and highly recommend this bakery to everyone! 😃🎂🍰🧁🥮🍥",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "jessica bowman",
+     "uri": "https://www.google.com/maps/contrib/105732917645317939055/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjU99OBDKeYKesDvNHbT580YbwHb4pU8DDTXiJXtMIrDCeJlL2M=s128-c0x00000000-cc-rp-mo-ba4"
+    },
+    "publishTime": "2026-10-26T02:09:23.374757221Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT2tGYVkySTRWMmhZUzFKblpFSkdNRjlvV1dGVVRXYxAB&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tGYVkySTRWMmhZUzFKblpFSkdNRjlvV1dGVVRXYxAB!2m1!1s0x864e99522677b5bb:0xd15df4af658b317"
+   },
+   {
+    "name": "places/ChIJu7V3JlKZToYRF7NY9krfFQ0/reviews/Ci9DQUlRQUNvZENodHljRjlvT2tjek56QlFaMmhwWWtaM2MwUkphRmh6VEZWMlZsRRAB",
+    "relativePublishTimeDescription": "2 months ago",
+    "rating": 5,
+    "text": {
+     "text": "This place is pretty good, I can't lie. It's not like the other panaderias that have a lot of sugar on the conchas. This is probably the closest thing to authentic Mexican bread I've had in Dallas!",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "This place is pretty good, I can't lie. It's not like the other panaderias that have a lot of sugar on the conchas. This is probably the closest thing to authentic Mexican bread I've had in Dallas!",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "Definitely NOT Nate",
+     "uri": "https://www.google.com/maps/contrib/100796328869481191299/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a/ACg8ocKP-1iq9t5Cgl_eiYzKxE3pM-sVWcRc4DKOqEDov6nHIeDk=s128-c0x00000000-cc-rp-mo-ba4"
+    },
+    "publishTime": "2026-10-13T23:07:32.801321546Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT2tjek56QlFaMmhwWWtaM2MwUkphRmh6VEZWMlZsRRAB&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tjek56QlFaMmhwWWtaM2MwUkphRmh6VEZWMlZsRRAB!2m1!1s0x864e99522677b5bb:0xd15df4af658b317"
+   },
+   {
+    "name": "places/ChIJu7V3JlKZToYRF7NY9krfFQ0/reviews/Ci9DQUlRQUNvZENodHljRjlvT20xdmIxaEpUbU5oZEhOMmNXNURZV2xOYVhSU1RtYxAB",
+    "relativePublishTimeDescription": "2 weeks ago",
+    "rating": 1,
+    "text": {
+     "text": "I purchased pan dulce yesterday and it was the worse I have ever had. Everything I purchased tatse burnt. I cannot believe it, I have always gone there for pan dulce. I drove all the way from Plano and was so disappointed.",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "I purchased pan dulce yesterday and it was the worse I have ever had. Everything I purchased tatse burnt. I cannot believe it, I have always gone there for pan dulce. I drove all the way from Plano and was so disappointed.",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "Debra Ochoa",
+     "uri": "https://www.google.com/maps/contrib/111663112861484102877/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a/ACg8ocLP0mVIVk1DoihGav5_j4tmCP5K5zev6aRP_su0-1PNEp2Dug=s128-c0x00000000-cc-rp-mo"
+    },
+    "publishTime": "2026-12-13T02:34:16.456902153Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT20xdmIxaEpUbU5oZEhOMmNXNURZV2xOYVhSU1RtYxAB&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT20xdmIxaEpUbU5oZEhOMmNXNURZV2xOYVhSU1RtYxAB!2m1!1s0x864e99522677b5bb:0xd15df4af658b317"
+   },
+   {
+    "name": "places/ChIJu7V3JlKZToYRF7NY9krfFQ0/reviews/ChdDSUhNMG9nS0VJQ0FnSURaaG95LXZnRRAB",
+    "relativePublishTimeDescription": "3 years ago",
+    "rating": 5,
+    "text": {
+     "text": "Drl Norte bakery has tamales from Thursday/  Sunday . One of my favorite places to come get tamales  ,sweet bread 🍞😀 . They have great costumer service . Let's not forget their cakes 🎂 . Come check them out I recommend them .",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "Drl Norte bakery has tamales from Thursday/  Sunday . One of my favorite places to come get tamales  ,sweet bread 🍞😀 . They have great costumer service . Let's not forget their cakes 🎂 . Come check them out I recommend them .",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "Lulu",
+     "uri": "https://www.google.com/maps/contrib/111419835371549978643/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjW-QQ88M1lHILwIGllr-KBDd3Z9S83ZAUqfjPdCT2p4eYt8h-fhNw=s128-c0x00000000-cc-rp-mo-ba6"
+    },
+    "publishTime": "2023-09-29T15:12:26.586820Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=ChdDSUhNMG9nS0VJQ0FnSURaaG95LXZnRRAB&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSURaaG95LXZnRRAB!2m1!1s0x864e99522677b5bb:0xd15df4af658b317"
+   },
+   {
+    "name": "places/ChIJu7V3JlKZToYRF7NY9krfFQ0/reviews/ChdDSUhNMG9nS0VJQ0FnSURPNlBXS293RRAB",
+    "relativePublishTimeDescription": "4 years ago",
+    "rating": 5,
+    "text": {
+     "text": "Del Norte Bakery is absolutely fantastic.  We first tasted a bakery well known for wedding cakes and were completely underwhelmed.  Then I found Del Norte, contacted them, and even picking up samples was so very easy.  The cakes were so tasty we looked no further.  Lucy bakes the most amazing cakes, she is super communicative, and we could not have been happier.  This is a family-owned bakery for 30+ years.  She and her sisters love what they do, and it shows.  Thank you Lucy and team!",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "Del Norte Bakery is absolutely fantastic.  We first tasted a bakery well known for wedding cakes and were completely underwhelmed.  Then I found Del Norte, contacted them, and even picking up samples was so very easy.  The cakes were so tasty we looked no further.  Lucy bakes the most amazing cakes, she is super communicative, and we could not have been happier.  This is a family-owned bakery for 30+ years.  She and her sisters love what they do, and it shows.  Thank you Lucy and team!",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "Leslie Davis",
+     "uri": "https://www.google.com/maps/contrib/117594047387181687660/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a/ACg8ocJYAqx0u8lsyrl3Z6Ovxn1z8o4q5lP_COSOVmvw62tgkTep=s128-c0x00000000-cc-rp-mo-ba2"
+    },
+    "publishTime": "2022-06-26T17:24:07.659203Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=ChdDSUhNMG9nS0VJQ0FnSURPNlBXS293RRAB&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSURPNlBXS293RRAB!2m1!1s0x864e99522677b5bb:0xd15df4af658b317"
+   }
+  ],
+  "paymentOptions": {
+   "acceptsCreditCards": true,
+   "acceptsDebitCards": true,
+   "acceptsCashOnly": false,
+   "acceptsNfc": true
+  },
+  "parkingOptions": {
+   "freeParkingLot": true
+  },
+  "accessibilityOptions": {
+   "wheelchairAccessibleParking": true,
+   "wheelchairAccessibleEntrance": true
+  }
+ },
+ "details_fetched_at": "2027-01-01T17:17:32-07:00"
+}

@@ -1,0 +1,17 @@
+flowchart TB
+  A["<b>Client pays a Stripe deposit</b><br/>Exactly one charge, even on a double tap"]:::trigger
+  B["<b>Webhook receives the payment</b><br/>Systems Manager owns the webhook infrastructure"]:::step
+  C["<b>Accountant records and reconciles it</b><br/>Live revenue and expense ledgers<br/>in /workspace/operations/finance/"]:::step
+  D2["<b>Deposit is unearned</b><br/>Keep the 50% deposit separate<br/>from earned SDE"]:::step
+  E["<b>Delivery</b><br/>Deposit becomes earned SDE"]:::step
+  F["<b>Apply first profit</b><br/>First $75.76 of profit repays startup costs"]:::step
+  G["<b>Command Center finance</b><br/>Accountant keeps finance data<br/>and funds graphs accurate"]:::hand
+  A --> B --> C
+  C --> D2 --> E --> F
+  C --> G
+
+  classDef trigger fill:#0A101C,stroke:#0A101C,color:#FFFFFF,font-weight:400
+  classDef step fill:#F3F6FC,stroke:#1B4FBF,color:#0A101C,stroke-width:1.5px
+  classDef hand fill:#E8F5EE,stroke:#247A4D,color:#0A101C,stroke-width:1.5px
+  classDef wade fill:#FFF4DC,stroke:#A86B00,color:#0A101C,stroke-width:1.5px
+  classDef fail fill:#FDEEEC,stroke:#B5473A,color:#0A101C,stroke-width:1.5px

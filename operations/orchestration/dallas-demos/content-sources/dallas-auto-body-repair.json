@@ -1,0 +1,376 @@
+{
+ "slug": "dallas-auto-body-repair",
+ "query": "Dallas Auto Body Repair 11055 Harry Hines Blvd Dallas TX 75229",
+ "search_status": 200,
+ "search": {
+  "places": [
+   {
+    "id": "ChIJPco8u3ydToYR9hRpQrSpiKM",
+    "formattedAddress": "11055 Harry Hines Blvd A, Dallas, TX 75229, USA",
+    "displayName": {
+     "text": "Dallas Auto Body Repair",
+     "languageCode": "en"
+    }
+   }
+  ]
+ },
+ "search_fetched_at": "2027-01-01T17:17:27-07:00",
+ "details_status": 200,
+ "details": {
+  "id": "ChIJPco8u3ydToYR9hRpQrSpiKM",
+  "nationalPhoneNumber": "(972) 243-4009",
+  "formattedAddress": "11055 Harry Hines Blvd A, Dallas, TX 75229, USA",
+  "rating": 4.9,
+  "googleMapsUri": "https://maps.google.com/?cid=11783855016688293110&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+  "regularOpeningHours": {
+   "openNow": false,
+   "periods": [
+    {
+     "open": {
+      "day": 1,
+      "hour": 8,
+      "minute": 0
+     },
+     "close": {
+      "day": 1,
+      "hour": 18,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 8,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 18,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 8,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 18,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 8,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 18,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 8,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 18,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 8,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 13,
+      "minute": 30
+     }
+    }
+   ],
+   "weekdayDescriptions": [
+    "Monday: 8:00 AM – 6:00 PM",
+    "Tuesday: 8:00 AM – 6:00 PM",
+    "Wednesday: 8:00 AM – 6:00 PM",
+    "Thursday: 8:00 AM – 6:00 PM",
+    "Friday: 8:00 AM – 6:00 PM",
+    "Saturday: 8:00 AM – 1:30 PM",
+    "Sunday: Closed"
+   ],
+   "nextOpenTime": "2027-01-02T14:00:00Z"
+  },
+  "businessStatus": "OPERATIONAL",
+  "userRatingCount": 640,
+  "displayName": {
+   "text": "Dallas Auto Body Repair",
+   "languageCode": "en"
+  },
+  "primaryTypeDisplayName": {
+   "text": "Car repair and maintenance service",
+   "languageCode": "en-US"
+  },
+  "currentOpeningHours": {
+   "openNow": false,
+   "periods": [
+    {
+     "open": {
+      "day": 1,
+      "hour": 8,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 4
+      }
+     },
+     "close": {
+      "day": 1,
+      "hour": 18,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 4
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 8,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 5
+      }
+     },
+     "close": {
+      "day": 2,
+      "hour": 18,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 5
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 8,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 6
+      }
+     },
+     "close": {
+      "day": 3,
+      "hour": 18,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 6
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 8,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 7
+      }
+     },
+     "close": {
+      "day": 4,
+      "hour": 18,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 7
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 8,
+      "minute": 0,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 2
+      }
+     },
+     "close": {
+      "day": 6,
+      "hour": 13,
+      "minute": 30,
+      "date": {
+       "year": 2027,
+       "month": 1,
+       "day": 2
+      }
+     }
+    }
+   ],
+   "weekdayDescriptions": [
+    "Monday: 8:00 AM – 6:00 PM",
+    "Tuesday: 8:00 AM – 6:00 PM",
+    "Wednesday: 8:00 AM – 6:00 PM",
+    "Thursday: 8:00 AM – 6:00 PM",
+    "Friday: Closed",
+    "Saturday: 8:00 AM – 1:30 PM",
+    "Sunday: Closed"
+   ],
+   "specialDays": [
+    {
+     "date": {
+      "year": 2027,
+      "month": 1,
+      "day": 1
+     }
+    }
+   ],
+   "nextOpenTime": "2027-01-02T14:00:00Z"
+  },
+  "reviews": [
+   {
+    "name": "places/ChIJPco8u3ydToYR9hRpQrSpiKM/reviews/Ci9DQUlRQUNvZENodHljRjlvT2xoemRraENVR2xKTjJJdE1FUXlSekZVYUd4dVNGRRAB",
+    "relativePublishTimeDescription": "3 months ago",
+    "rating": 5,
+    "text": {
+     "text": "This body shop did excellent work on my Lexus SUV car door that was damaged. There was a huge scratch, and they made it look good as new. My car is a few years old with a silver metallic paint job and they matched it perfectly. Highly recommend!  Bryan is great!",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "This body shop did excellent work on my Lexus SUV car door that was damaged. There was a huge scratch, and they made it look good as new. My car is a few years old with a silver metallic paint job and they matched it perfectly. Highly recommend!  Bryan is great!",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "Ron Nguyen",
+     "uri": "https://www.google.com/maps/contrib/102120809987203659699/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjUQ-43pJYY36EVLITHhOdWJ0f2EJ-aquHLz-teMQ3jHHrhmBkxa=s128-c0x00000000-cc-rp-mo"
+    },
+    "publishTime": "2026-10-01T02:40:01.594729489Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT2xoemRraENVR2xKTjJJdE1FUXlSekZVYUd4dVNGRRAB&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xoemRraENVR2xKTjJJdE1FUXlSekZVYUd4dVNGRRAB!2m1!1s0x864e9d7cbb3cca3d:0xa388a9b4426914f6"
+   },
+   {
+    "name": "places/ChIJPco8u3ydToYR9hRpQrSpiKM/reviews/Ci9DQUlRQUNvZENodHljRjlvT2sxb2NVbERMVlpKUldweUxVMXpMVkJzT1c1SVZHYxAB",
+    "relativePublishTimeDescription": "3 months ago",
+    "rating": 5,
+    "text": {
+     "text": "Fast response, good pricing for good craftsmanship.\n\nCheap doesn’t always mean better!\nTrust me I’ve dealt with it\n\nThey saw the damage and took care of me! Got a good price",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "Fast response, good pricing for good craftsmanship.\n\nCheap doesn’t always mean better!\nTrust me I’ve dealt with it\n\nThey saw the damage and took care of me! Got a good price",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "Adrian Dominguez",
+     "uri": "https://www.google.com/maps/contrib/100321765422202693944/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a/ACg8ocLSnt3pzBWF7zSi0FjP3IWyOcxKEJEtS7e8-_isuctkYdMvZw=s128-c0x00000000-cc-rp-mo-ba3"
+    },
+    "publishTime": "2026-09-21T23:02:34.988726137Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT2sxb2NVbERMVlpKUldweUxVMXpMVkJzT1c1SVZHYxAB&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2sxb2NVbERMVlpKUldweUxVMXpMVkJzT1c1SVZHYxAB!2m1!1s0x864e9d7cbb3cca3d:0xa388a9b4426914f6"
+   },
+   {
+    "name": "places/ChIJPco8u3ydToYR9hRpQrSpiKM/reviews/Ci9DQUlRQUNvZENodHljRjlvT21wQ05uQlVVM0ZMTTJsa1NuSnBZMU5SVTB0bmRWRRAB",
+    "relativePublishTimeDescription": "10 months ago",
+    "rating": 5,
+    "text": {
+     "text": "I had an amazing experience with Bryan at Dallas Auto Body Repair! From start to finish, his willingness to help truly stood out. He took the time to answer all my questions, kept me updated throughout the entire process, and made sure I felt comfortable every step of the way.\n\nWhat really impressed me was the free loaner car — that made a stressful situation so much easier to manage. It’s rare to find a shop that goes above and beyond like that.\n\nThe customer service was absolutely top-tier. Bryan is professional, honest, and genuinely cares about his customers. If you’re looking for reliable, high-quality auto body work with outstanding service, I highly recommend Bryan at Dallas Auto Body Repair!",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "I had an amazing experience with Bryan at Dallas Auto Body Repair! From start to finish, his willingness to help truly stood out. He took the time to answer all my questions, kept me updated throughout the entire process, and made sure I felt comfortable every step of the way.\n\nWhat really impressed me was the free loaner car — that made a stressful situation so much easier to manage. It’s rare to find a shop that goes above and beyond like that.\n\nThe customer service was absolutely top-tier. Bryan is professional, honest, and genuinely cares about his customers. If you’re looking for reliable, high-quality auto body work with outstanding service, I highly recommend Bryan at Dallas Auto Body Repair!",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "Amen Williams",
+     "uri": "https://www.google.com/maps/contrib/112971017949652826577/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a/ACg8ocIPl3ZADExUhoT3vOOwRfwGib4Nr6VIB25pFRLgyTU4xRkd2_8=s128-c0x00000000-cc-rp-mo"
+    },
+    "publishTime": "2026-02-13T20:53:31.370831375Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT21wQ05uQlVVM0ZMTTJsa1NuSnBZMU5SVTB0bmRWRRAB&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21wQ05uQlVVM0ZMTTJsa1NuSnBZMU5SVTB0bmRWRRAB!2m1!1s0x864e9d7cbb3cca3d:0xa388a9b4426914f6"
+   },
+   {
+    "name": "places/ChIJPco8u3ydToYR9hRpQrSpiKM/reviews/Ci9DQUlRQUNvZENodHljRjlvT210TGQyaHdjbWMyUVhacU0yRlNaVnBmTTBzMU5uYxAB",
+    "relativePublishTimeDescription": "a year ago",
+    "rating": 5,
+    "text": {
+     "text": "Bryan and team did a great job repairing my car after an accident.\n\nBryan provided an estimate very quickly and physically walked through all of the repairs needed. Insurance was giving me the runaround, so until that was figured out; Bryan made sure that he was giving me the best out-of-pocket price with new and used parts. The work was done within 2 weeks and looks like new. I’ve been very happy with the service and would definitely recommend to family and friends.",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "Bryan and team did a great job repairing my car after an accident.\n\nBryan provided an estimate very quickly and physically walked through all of the repairs needed. Insurance was giving me the runaround, so until that was figured out; Bryan made sure that he was giving me the best out-of-pocket price with new and used parts. The work was done within 2 weeks and looks like new. I’ve been very happy with the service and would definitely recommend to family and friends.",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "Christina Thomas",
+     "uri": "https://www.google.com/maps/contrib/111381638576849386253/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjU52P1NDzy3AEIGYhBAEhMze7zPxGkjTHZ9J1o4Tq8tmlJxSbTnbw=s128-c0x00000000-cc-rp-mo-ba3"
+    },
+    "publishTime": "2025-06-11T23:39:52.756916191Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT210TGQyaHdjbWMyUVhacU0yRlNaVnBmTTBzMU5uYxAB&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT210TGQyaHdjbWMyUVhacU0yRlNaVnBmTTBzMU5uYxAB!2m1!1s0x864e9d7cbb3cca3d:0xa388a9b4426914f6"
+   },
+   {
+    "name": "places/ChIJPco8u3ydToYR9hRpQrSpiKM/reviews/Ci9DQUlRQUNvZENodHljRjlvT2tGZlltUlpRMFJ2WWpKbGRGSjFSbTV6TW1GcmFFRRAB",
+    "relativePublishTimeDescription": "a year ago",
+    "rating": 5,
+    "text": {
+     "text": "We had damage to an Audi Q5 - dents and deep scratches in several spots - and we went to Bryan based on his great reviews. He was very knowledgeable, the transformation he carried out was fantastic, and he stands behind his work. The photos tell the story - here are the impressive before & after images.",
+     "languageCode": "en"
+    },
+    "originalText": {
+     "text": "We had damage to an Audi Q5 - dents and deep scratches in several spots - and we went to Bryan based on his great reviews. He was very knowledgeable, the transformation he carried out was fantastic, and he stands behind his work. The photos tell the story - here are the impressive before & after images.",
+     "languageCode": "en"
+    },
+    "authorAttribution": {
+     "displayName": "DFW Family",
+     "uri": "https://www.google.com/maps/contrib/100474008475643842064/reviews",
+     "photoUri": "https://lh3.googleusercontent.com/a/ACg8ocI-iUiPn1ajqO6ra-uT_ehCrGZ4-F4ae6YlFC9Q5UsmEqYx7w=s128-c0x00000000-cc-rp-mo-ba2"
+    },
+    "publishTime": "2025-10-25T18:45:30.742592279Z",
+    "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT2tGZlltUlpRMFJ2WWpKbGRGSjFSbTV6TW1GcmFFRRAB&d=17924085&t=1&wv=1",
+    "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tGZlltUlpRMFJ2WWpKbGRGSjFSbTV6TW1GcmFFRRAB!2m1!1s0x864e9d7cbb3cca3d:0xa388a9b4426914f6"
+   }
+  ],
+  "paymentOptions": {
+   "acceptsCreditCards": true,
+   "acceptsDebitCards": true,
+   "acceptsCashOnly": false,
+   "acceptsNfc": true
+  },
+  "accessibilityOptions": {
+   "wheelchairAccessibleParking": true,
+   "wheelchairAccessibleEntrance": true,
+   "wheelchairAccessibleRestroom": true
+  }
+ },
+ "details_fetched_at": "2027-01-01T17:17:27-07:00"
+}
