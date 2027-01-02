@@ -1,12 +1,12 @@
 {
-  "exported_at_utc": "2027-01-02T00:10:43Z",
+  "exported_at_utc": "2027-01-02T00:11:37Z",
   "base_url": "https://artex-command-center.apps.grok.bot",
   "files": {
     "leads.json": {
       "endpoint": "/api/bot/leads",
       "rows": 62,
       "bytes": 107544,
-      "sha256": "5bb9615626ac704c00f87feb1fef3a1f9fb717b9527c8de19faba21d0ac5b6e6"
+      "sha256": "e6f0bbae3a6e2356f01ff115d0e4866168726cb22e8fe6ca29b2be0f00dc83e8"
     },
     "outreach_events.json": {
       "endpoint": "/api/v1/outreach-events",

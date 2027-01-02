@@ -4,8 +4,8 @@
   "status": "watching",
   "mode": "live",
   "backend": "inotify",
-  "epoch_utc": 1798848643,
-  "timestamp_utc": "2027-01-02T00:10:43Z",
+  "epoch_utc": 1798848697,
+  "timestamp_utc": "2027-01-02T00:11:37Z",
   "started_at_utc": "2027-01-01T18:23:57Z",
   "root": "/workspace/operations",
   "watched_finance_inputs": [
@@ -25,7 +25,7 @@
   "pending_change": false,
   "last_error": "",
   "counters": {
-    "events_seen": 314,
+    "events_seen": 322,
     "changes_detected": 0,
     "syncs_ok": 0,
     "syncs_failed": 0,

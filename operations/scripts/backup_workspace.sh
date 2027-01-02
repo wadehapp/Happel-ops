@@ -51,7 +51,10 @@ if [[ "$DO_COMMIT" -eq 1 ]] && git -C /workspace rev-parse --is-inside-work-tree
 fi
 
 # 3. Create compressed snapshot of /workspace/operations and verify it can be read back
-tar --exclude='operations/redteam-sandbox' -czf "$ARCHIVE" -C "${WORKSPACE_ROOT}" operations
+# GNU tar exits 1 when a file changes mid-read (other bots write live); the archive is still valid and is verified below.
+tar_rc=0
+tar --warning=no-file-changed --exclude='operations/redteam-sandbox' -czf "$ARCHIVE" -C "${WORKSPACE_ROOT}" operations || tar_rc=$?
+if [[ "$tar_rc" -gt 1 ]]; then echo "ERROR: tar failed rc=$tar_rc" >&2; exit "$tar_rc"; fi
 tar -tzf "$ARCHIVE" >/dev/null
 
 # 4. Retention: keep at least the latest 10 archives, prune older than 14 days beyond that
