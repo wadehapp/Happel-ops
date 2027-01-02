@@ -1,0 +1,90 @@
+/* ARTEX Data — Midnight Cobalt drop-in tokens (Approved Dec 25, 2026) */
+/* Dark-first parent brand. Light mode uses Deep Cobalt CTAs. */
+
+:root {
+  color-scheme: dark;
+  --brand-surface-base: #0A101C;
+  --brand-surface-elevated: #152033;
+  --brand-ink-primary: #EEEFEF;
+  --brand-ink-muted: #A7B4C9;
+  --brand-border-default: #24344F;
+  --brand-accent-primary: #4285F4;
+  --brand-accent-on-primary: #0A101C;
+
+  --brand-font-display: "Plus Jakarta Sans", "Inter", sans-serif;
+  --brand-font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --brand-font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --brand-nav-height: 64px;
+  --brand-radius-control: 2px;
+  --brand-radius-card: 2px;
+  --brand-radius-badge: 9999px;
+  --brand-touch-min: 44px;
+  --brand-wordmark-tracking: 0.24em;
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+  --brand-surface-base: #F6F8FC;
+  --brand-surface-elevated: #FFFFFF;
+  --brand-ink-primary: #0A101F;
+  --brand-ink-muted: #4A5870;
+  --brand-border-default: #D5DDEA;
+  --brand-accent-primary: #1B4FBF;
+  --brand-accent-on-primary: #FFFFFF;
+}
+
+.brand-header {
+  height: var(--brand-nav-height);
+  background: var(--brand-surface-elevated);
+  color: var(--brand-ink-primary);
+  border-bottom: 1px solid var(--brand-border-default);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+}
+
+.brand-wordmark {
+  font-family: var(--brand-font-display);
+  font-weight: 500;
+  font-size: 13px;
+  letter-spacing: var(--brand-wordmark-tracking);
+  text-transform: uppercase;
+}
+
+.brand-btn-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--brand-touch-min);
+  padding: 0 18px;
+  border: 1px solid #627597;
+  border-radius: var(--brand-radius-control);
+  background: transparent;
+  color: var(--brand-ink-primary);
+  font-family: var(--brand-font-sans);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+.brand-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--brand-touch-min);
+  padding: 0 22px;
+  border: 1px solid var(--brand-accent-primary);
+  border-radius: var(--brand-radius-control);
+  background: var(--brand-accent-primary);
+  color: var(--brand-accent-on-primary);
+  font-family: var(--brand-font-sans);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  text-decoration: none;
+}

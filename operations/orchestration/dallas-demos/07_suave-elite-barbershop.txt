@@ -1,0 +1,80 @@
+Build and publish a one-page demo website for a real Dallas small business, as a sales preview from Happel Digital. Publish it on Grok Build as the app named exactly `suave-elite-barbershop` so it lives at https://suave-elite-barbershop.apps.grok.bot, and make sure the published app is PUBLIC (viewable logged out, no sign-in wall). Use TypeScript and Next.js (or plain static output) with server-rendered HTML.
+
+VERIFIED FACTS (the only business facts you may use):
+- Name: Suave Elite Barbershop (clean up casing/punctuation for display only)
+- Category: barbershop
+- Address: 4540 Ross Ave Ste 110, Dallas, TX 75204
+- Phone: (214) 200-3375 (use this phone everywhere, including a tel: link)
+- Google rating: 4.7 from 328 Google reviews
+- Google Maps link (for Get directions): https://maps.google.com/?cid=3233052127133528542&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+- Public pages you may read for real photos and details: https://www.facebook.com/suaveelitebarbershop, https://booksy.com/en-us/dl/show-business/954976
+
+HARD RULES (Stage 1 demo):
+- Do NOT invent prices, menus, services lists with prices, hours, staff names, founding years, awards, review quotes, testimonials, or online booking/ordering. If a fact is not listed above or clearly visible on the public pages above, leave it out. A short generic category description (for example "Barbershop on Greenville Ave") is fine.
+- Do NOT copy or hotlink Google Maps/Places photos (Google's terms forbid it). For imagery, first try real public photos from the business's own Facebook page or site listed above (download and self-host them; only images clearly of this business). If none are reachable without signing in, do not fake the business: use a strong typographic design with tasteful abstract or texture backgrounds and no photos that pretend to show this shop. Never sign in anywhere.
+- Primary action: Call. Secondary: Get directions. If the business already has a booking/ordering page listed above, you may add one plain "Book online" / "Order online" link to that exact URL.
+- Footer line: "Demo preview by Happel Digital" in small text.
+- Never use em dashes or en dashes anywhere in copy or metadata. Hyphens in compound words are fine.
+
+METADATA (server-rendered in the head):
+- <title> "Suave Elite Barbershop | Dallas" style, a meta description of one or two factual sentences (name, category, address, phone, rating), og:title, og:type = website, og:url = https://suave-elite-barbershop.apps.grok.bot/, og:description = exactly the meta description text, and og:image = an absolute URL to a real 1200x630 image served by this app (crop of the hero photo, or a designed typographic card if no photo).
+
+VIEW BEACON (invisible, required): on page load in the browser, if document.visibilityState is 'visible' (otherwise wait for the first visibilitychange to visible), send one beacon:
+navigator.sendBeacon('https://artex-command-center.apps.grok.bot/api/demo-views', new Blob([JSON.stringify({demo:'suave-elite-barbershop', test:false})], {type:'text/plain;charset=UTF-8'}))
+If the URL has ?viewtest=1, send test:true and skip the dedupe. Otherwise send at most once per browser session using sessionStorage. If sendBeacon is unavailable, fall back to fetch with keepalive and mode no-cors. Failures must be silent.
+
+DESIGN (Happel Digital design playbook, follow it):
+SCOPE: Happel Digital local-business demos and client websites ONLY. Do NOT treat as global baseline rules for internal tools, dashboards, or other ARTEX Data ventures.
+
+# Happel Digital Website Design Playbook (from GPT-6.3 Astra)
+
+**Scope:** Happel Digital local-business demos and client websites only. Applies to salons, nail bars, restaurants, taquerias, bakeries, donut shops, barbershops, bars, and home services. Does not apply to dashboards, internal tools, software products, or unrelated ventures.
+
+**Design objective:** Make every website feel commissioned for one specific business. The photography, typography, composition, and color should communicate the character of that business before the visitor reads a paragraph.
+
+Build an editorial experience with a clear commercial purpose. Do not build a generic conversion template and decorate it afterward.
+
+## What changed between the two Lush Nail Bar versions
+
+- **The photograph became the architecture.** The earlier version confines an excellent interior photograph to the right 54% of the viewport. The winning version lets the interior fill the entire width. The emerald wall, pendant lights, marble counter, and plants become part of the composition rather than an image beside a sales pitch.
+- **The business name became the dominant visual element.** The earlier version uses a relatively small, heavy serif heading. The winning version uses approximately 153px display typography at 1440px, with contrasting roman and italic letterforms. The name functions as a visual identity.
+- **The masthead became a designed component.** The earlier version has a small rectangular brand marker, compact business name, and phone button. The winning version introduces a distinctive stacked wordmark, centered navigation, generous horizontal spacing, and a restrained phone action.
+- **Information stopped competing for attention.** The earlier hero places a category label, headline, bordered review badge, street address, and two buttons together. The winning hero separates identity, action, and supporting evidence into distinct visual zones. The rating moves to the bottom edge, and the address moves to Visit.
+- **The mobile layout received its own composition.** At 390px, the winning version preserves the pendant lights, green wall, manicure counter, and chairs. The complete business name remains readable, the review information stacks cleanly, and only one Call button appears.
+- **The page establishes a visual rhythm immediately.** At both desktop and mobile sizes, the first viewport reveals the beginning of the next section. The warm neutral surface and deliberate whitespace signal that the visitor is entering a considered editorial sequence.
+
+The lesson is not that every business needs a centered photographic hero. The lesson is that **photography determines composition, typography establishes identity, and actions follow a deliberate hierarchy.**
+
+---
+
+## 0. Binary Render Gate & Anti-Generic Checks (On-Demand, Happel Digital Sites Only)
+
+Apply these concrete, testable checks on every Happel Digital demo or client site (loaded only for website builds, never as global bot rules):
+
+### A. 5-Point Binary Render Gate (Verify Rendered `1440px` Desktop & `390px` Mobile)
+1. **Zero horizontal overflow** at `1440px` or `390px`.
+2. **Zero text overlap or clipping** across hero, nav, and cards.
+3. **Primary CTA visible above the fold** at `1440 x 900`.
+4. **At most ONE filled primary button** on the first screen.
+5. **Strict token lock:** Every color, font size, and spacing value comes from the site's locked two-font and color token system (no ad hoc colors or drifting sizes).
+
+### B. 6 Concrete Anti-Generic Design Checks
+1. **Local-specific copy first:** Lead with verifiable facts only this business can say (exact street/neighborhood, founding year, signature item, real hours) instead of interchangeable filler phrases.
+2. **No nested-card clutter:** Avoid cards inside cards, pill-bordered uppercase eyebrow tags, left-colored accent borders on text boxes, heavy drop shadows, and gratuitous 3-stat counter strips.
+3. **One dominant focal point per screen:** Let the real photograph and clear business name carry the viewport instead of competing gradients and buttons.
+4. **Clean iconography:** Zero decorative emojis, never put icons on every button, and commit to at most one uniform icon weight.
+5. **Disciplined typography & punctuation:** No random faint uppercase monospace labels and zero em dashes or en dashes.
+6. **Real photos + Messenger preview card:** Use vetted real photos from the business's public Facebook Page or site first (AI imagery strictly as fallback), and set a real `1200x630` `og:image` from the shop's own hero photo plus static/SSR HTML text so Touch 1 Facebook Messenger link previews render sharp instead of a blank grey box.
+
+---
+
+
+Design for this specific business and its category. Restrained, warm, not oversaturated. Desktop 1440x900 and mobile 390x844 must both look deliberately composed.
+
+DONE CHECKS (all must be true before you report):
+1. Build passes and the app is published and PUBLIC at https://suave-elite-barbershop.apps.grok.bot (verify with a logged-out HTTP GET returning 200 with the business name in the HTML).
+2. Head contains og:type, og:url, og:description (equal to meta description), og:image (loads, 1200x630).
+3. Visiting https://suave-elite-barbershop.apps.grok.bot/?viewtest=1 in a real browser sends the beacon (expect HTTP 204).
+4. Screenshots at 1440x900 and 390x844: no horizontal overflow, no clipped or overlapping text, one filled primary button in the first screen.
+5. No invented facts, no Google photos, no em or en dashes.
+Reply briefly: the live URL, whether real photos were used (and from where) or typographic fallback, and any check that failed.

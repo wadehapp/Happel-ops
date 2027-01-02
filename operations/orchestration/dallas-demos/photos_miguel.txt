@@ -1,0 +1,9 @@
+Follow-up on the live Miguel Barber demo (https://miguel-barber.apps.grok.bot). Reviewer feedback: the text-only page is too thin to sell. Do this:
+
+1. Look for the shop's OWN real photos on its own public pages: its Square booking page (the "Book online" link already on the page), plus any Facebook, Instagram, Booksy, or own website for Miguel Barber at 1011 S Pearl Expy Ste 150, Dallas. NEVER use Google Maps/Places photos, stock, or AI-generated images.
+2. If you find real photos: download and self-host them in the project (optimized webp/jpg, under ~300KB each), put the best one as a full-width hero at the top with nothing laid over it (name and Call button below, like https://abuelas-taqueria.apps.grok.bot), and add a gallery of up to six real photos below the intro. Record each photo's source URL in a code comment or a PHOTO_SOURCES.md file in the repo.
+3. Fix the rating line: show "5.0 from 272 Google reviews" (one decimal always).
+4. Keep every business fact, the view beacon, og:url, og:type, and meta/og:description unchanged; each og/twitter tag exactly once. No em or en dashes.
+5. Checks: build passes; no horizontal overflow at 1440x900 and 390x844; hero not covered; one filled Call button in the first screen; republish; logged-out GET 200.
+
+Reply with: which sources you checked (URLs), which photos you used, or if none were usable, exactly where you looked and why each failed.

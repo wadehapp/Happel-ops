@@ -1,0 +1,9 @@
+Make one small update to this demo site (https://touch-nails-spa.apps.grok.bot). First confirm this agent's published app is touch-nails-spa; if it is not, stop and say so without changing anything.
+
+1. Add an invisible demo view beacon. On page load in the browser, if document.visibilityState is 'visible' (otherwise wait for the first visibilitychange to visible), send one beacon:
+navigator.sendBeacon('https://artex-command-center.apps.grok.bot/api/demo-views', new Blob([JSON.stringify({demo:'touch-nails-spa', test:false})], {type:'text/plain;charset=UTF-8'}))
+If the URL has ?viewtest=1, send test:true and skip the dedupe. Otherwise send at most once per browser session using sessionStorage. If sendBeacon is unavailable, fall back to fetch with keepalive and mode no-cors. Failures must be silent.
+
+2. In the server-rendered HTML head, add only whichever of these are missing: og:type = website, og:url = https://touch-nails-spa.apps.grok.bot/, og:description = exactly the page's existing meta description text. Do not change any existing tag.
+
+Change nothing else: no visuals, copy, titles, images, links, or metadata beyond step 2. Build must pass. Then submit the update. Reply briefly with what you added.

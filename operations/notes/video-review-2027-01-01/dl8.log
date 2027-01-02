@@ -1,0 +1,13 @@
+[Instagram] Setting up session
+[Instagram] Extracting URL: https://www.instagram.com/reel/DhWIUJnqkOf/
+[Instagram] DhWIUJnqkOf: Checking post accessibility
+[Instagram] DhWIUJnqkOf: Downloading webpage
+[info] DhWIUJnqkOf: Downloading 1 format(s): dash-1015572521310538v+dash-1015393494661774a
+[info] Writing video metadata as JSON to: v8.info.json
+[download] Destination: v8.fdash-1015572521310538v.mp4
+[download]   0.0% of    3.52MiB at  Unknown B/s ETA Unknown[download]   0.1% of    3.52MiB at  Unknown B/s ETA Unknown[download]   0.2% of    3.52MiB at    2.11MiB/s ETA 00:01  [download]   0.4% of    3.52MiB at    1.15MiB/s ETA 00:03[download]   0.9% of    3.52MiB at  506.92KiB/s ETA 00:07[download]   1.7% of    3.52MiB at  620.23KiB/s ETA 00:05[download]   3.5% of    3.52MiB at  845.31KiB/s ETA 00:04[download]   7.1% of    3.52MiB at    1.25MiB/s ETA 00:02[download]  14.2% of    3.52MiB at    2.02MiB/s ETA 00:01[download]  28.4% of    3.52MiB at    3.41MiB/s ETA 00:00[download]  56.8% of    3.52MiB at    5.89MiB/s ETA 00:00[download] 100.0% of    3.52MiB at    9.31MiB/s ETA 00:00[download] 100% of    3.52MiB in 00:00:00 at 5.89MiB/s   
+[download] Destination: v8.fdash-1015393494661774a.m4a
+[download]   0.2% of  589.41KiB at  Unknown B/s ETA Unknown[download]   0.5% of  589.41KiB at  Unknown B/s ETA Unknown[download]   1.2% of  589.41KiB at    2.30MiB/s ETA 00:00  [download]   2.5% of  589.41KiB at    1.18MiB/s ETA 00:00[download]   5.3% of  589.41KiB at  519.99KiB/s ETA 00:01[download]  10.7% of  589.41KiB at  640.84KiB/s ETA 00:00[download]  21.5% of  589.41KiB at  876.62KiB/s ETA 00:00[download]  43.3% of  589.41KiB at    1.30MiB/s ETA 00:00[download]  86.7% of  589.41KiB at    2.11MiB/s ETA 00:00[download] 100.0% of  589.41KiB at    2.35MiB/s ETA 00:00[download] 100% of  589.41KiB in 00:00:00 at 1.27MiB/s   
+[Merger] Merging formats into "v8.mp4"
+Deleting original file v8.fdash-1015393494661774a.m4a (pass -k to keep)
+Deleting original file v8.fdash-1015572521310538v.mp4 (pass -k to keep)

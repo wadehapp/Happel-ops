@@ -1,0 +1,33 @@
+taqueria-san-jose og:type,og:url,og:description beacon 204
+sandys-donuts og:type,og:url,og:description beacon 204
+touch-nails-spa og:type,og:url,og:description beacon 204
+rayos-taqueria og:type,og:url,og:description beacon 204
+nails-and-spa og:type,og:url,og:description beacon 204
+jv-nails-spa og:type,og:url,og:description beacon 204
+broadway-bar og:type,og:url,og:description beacon 204
+dvine-nails og:type,og:url,og:description beacon 204
+uniquecutz-barbershop og:type,og:url,og:description beacon 204
+taquero-mucho og:type,og:url,og:description beacon 204
+fabulous-nails og:type,og:url,og:description beacon 204
+dream-cut-barber-shop og:type,og:url,og:description beacon 204
+lush-nail-bar og:type,og:url,og:description beacon 204
+serenity-nails og:type,og:url,og:description beacon 204
+aguila-real og:type,og:url,og:description beacon 204
+los-portales og:type,og:url,og:description beacon 204
+taqueria-san-jose 2 4
+sandys-donuts 2 7
+touch-nails-spa 1 3
+rayos-taqueria 1 3
+nails-and-spa 2 4
+jv-nails-spa 4 7
+broadway-bar 1 3
+dvine-nails 3 4
+uniquecutz-barbershop 3 4
+taquero-mucho 4 4
+fabulous-nails 3 4
+dream-cut-barber-shop 1 3
+lush-nail-bar 1 3
+serenity-nails 3 4
+aguila-real 1 3
+forest-nails 1 0
+los-portales 5 6

@@ -1,0 +1,15 @@
+[vm.tiktok] Extracting URL: https://www.tiktok.com/t/ZPF7PMWR3/
+[vm.tiktok] ZPF7PMWR3: Downloading webpage
+[TikTok] Extracting URL: https://www.tiktok.com/@promptwarrior/video/7714822972200013095?_r=1&_t=ZP-9Cg7SzNR4Ix
+[TikTok] 7714822972200013095: Downloading webpage
+WARNING: [TikTok] The extractor is attempting impersonation, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies
+[info] Testing format bytevc1_1080p_161344-1
+[info] 7714822972200013095: Downloading 1 format(s): bytevc1_1080p_161344-1+audio
+[info] Writing video metadata as JSON to: v2.info.json
+[download] Destination: v2.fbytevc1_1080p_161344-1.mp4
+[download]   0.0% of    8.66MiB at  301.86KiB/s ETA 00:29[download]   0.0% of    8.66MiB at  786.43KiB/s ETA 00:11[download]   0.1% of    8.66MiB at    1.69MiB/s ETA 00:05[download]   0.2% of    8.66MiB at    3.45MiB/s ETA 00:02[download]   0.3% of    8.66MiB at    3.29MiB/s ETA 00:02[download]   0.7% of    8.66MiB at    1.91MiB/s ETA 00:04[download]   1.4% of    8.66MiB at    2.27MiB/s ETA 00:03[download]   2.9% of    8.66MiB at    3.02MiB/s ETA 00:02[download]   5.8% of    8.66MiB at    4.35MiB/s ETA 00:01[download]  11.5% of    8.66MiB at    6.76MiB/s ETA 00:01[download]  23.1% of    8.66MiB at   11.14MiB/s ETA 00:00[download]  46.2% of    8.66MiB at   18.77MiB/s ETA 00:00[download]  92.4% of    8.66MiB at   32.27MiB/s ETA 00:00[download] 100.0% of    8.66MiB at   34.71MiB/s ETA 00:00[download] 100% of    8.66MiB in 00:00:00 at 14.54MiB/s  
+[download] Destination: v2.faudio.mp3
+[download]   0.0% of    8.95MiB at  Unknown B/s ETA Unknown[download]   0.0% of    8.95MiB at  Unknown B/s ETA Unknown[download]   0.1% of    8.95MiB at    4.42MiB/s ETA 00:02  [download]   0.2% of    8.95MiB at    2.38MiB/s ETA 00:03[download]   0.3% of    8.95MiB at    1.61MiB/s ETA 00:05[download]   0.7% of    8.95MiB at  940.39KiB/s ETA 00:09[download]   1.4% of    8.95MiB at    1.12MiB/s ETA 00:07[download]   2.8% of    8.95MiB at    1.49MiB/s ETA 00:05[download]   5.6% of    8.95MiB at    2.14MiB/s ETA 00:03[download]  11.2% of    8.95MiB at    3.33MiB/s ETA 00:02[download]  22.3% of    8.95MiB at    5.44MiB/s ETA 00:01[download]  44.7% of    8.95MiB at    9.03MiB/s ETA 00:00[download]  89.4% of    8.95MiB at   15.85MiB/s ETA 00:00[download] 100.0% of    8.95MiB at   14.96MiB/s ETA 00:00[download] 100% of    8.95MiB in 00:00:01 at 6.91MiB/s   
+[Merger] Merging formats into "v2.mp4"
+Deleting original file v2.faudio.mp3 (pass -k to keep)
+Deleting original file v2.fbytevc1_1080p_161344-1.mp4 (pass -k to keep)

@@ -1,0 +1,1183 @@
+# Full video description and transcript
+
+## 1. Video overview
+
+- **Duration:** 00:35.05 (35.05 seconds)
+- **Resolution:** 1080 × 1920 pixels
+- **Aspect ratio:** 9:16, vertical portrait
+- **Frame rate:** 30 fps
+- **Language:** English
+- **Format:** Short-form informational video combining a talking-head presenter, animated infographics, simulated software settings, quoted material and synchronized captions.
+- **Subject:** Reducing what the presenter calls Grok bot's weekly usage by changing how bots handle screenshots, inter-bot communication, repeated errors, connected applications and coding tasks.
+
+### Who appears on screen
+
+One adult male presenter appears throughout most of the video. He has short, thick, wavy dark-brown hair, dark eyebrows, light facial stubble and a mustache. He wears a washed-black crew-neck shirt and speaks directly toward the camera against a softly lit gray/beige background.
+
+A black cylindrical microphone with a black foam windscreen is visible in the full-screen talking-head shots. He occasionally raises his hand, points and makes explanatory gestures.
+
+The presenter's name is not displayed or spoken. The person he refers to as “this guy” and “the guy who builds it” is not separately identified or clearly shown.
+
+### Visual design
+
+The video repeatedly uses:
+
+- A pale-blue, pixel-art sky with white clouds.
+- A large blue circular pixel-art shape near the top.
+- A small orange pixel-art animal.
+- Blue double-line corner frames around graphics.
+- White and light-gray information cards.
+- Black dashboards with red and green circular usage indicators.
+- Large serif captions, with important words highlighted in white against royal-blue rectangles.
+- Full-screen presenter shots with a thin rectangular frame.
+- Soft background music underneath the narration and brief transition sound effects.
+
+**Transcription note:** The timestamps below are approximate to the visible and audible transitions. I have preserved the wording, capitalization and punctuation of readable on-screen text. Repeated static text is identified rather than unnecessarily reproduced for every frame. Where text is obscured, blurred or too small to establish reliably, I have noted that.
+
+---
+
+# 2. Detailed chronological visual description and on-screen text
+
+## 00:00–00:00.90 — Opening hook and weekly usage dashboard
+
+The video opens with the presenter occupying the lower portion of the screen against a pale-blue graphic background. Above his head is an embedded video-style card showing a dark usage dashboard.
+
+A large heading reads:
+
+> One setting
+
+The word `setting` is white on a blue rectangle.
+
+A blue pixel-art circle and white pixelated clouds appear behind the heading. A small orange pixel-art animal appears near the top.
+
+The embedded dashboard contains a glowing red circular gauge showing 92% weekly usage. Four settings are arranged vertically on the right, with red switches in the on position.
+
+A white circular play icon with a black triangle initially overlays the dashboard. A playback progress bar with a white draggable circle appears along its bottom. A small mouse pointer is briefly visible near the upper-right corner of the presenter's background panel.
+
+### Dashboard text
+
+```text
+your bot · weekly usage
+same plan
+
+92%
+
+browser
+bot-to-bot chat
+screenshots
+coding in-bot
+
+runs out by Wednesday
+```
+
+### Embedded video timer
+
+```text
+0:00 / 0:10
+```
+
+### Text beneath the embedded video
+
+```text
+Weekly usage: 92% to 14%
+Post on X, Dec 9
+```
+
+### Dynamic presenter captions
+
+```text
+this guy
+```
+
+followed by:
+
+```text
+turned off
+```
+
+### Small decorative frame text
+
+The recurring graphic frames contain small numbers and triangular symbols, including:
+
+```text
+▸ 14a
+5219 ▸ 21
+14 ▸ 14a
+5219 ▸ 2026
+```
+
+Some of these are partially covered by the presenter or the graphic edges at different moments. Their meaning is not explained.
+
+---
+
+## 00:00.90–00:02.90 — One setting in Grok bot
+
+The presenter continues speaking directly into the camera.
+
+The embedded video's play icon disappears, and its progress indicator moves to the right.
+
+The dashboard remains at 92%, initially with all four switches enabled.
+
+Around 00:02.30, the `screenshots` row becomes highlighted with a muted yellow-brown background.
+
+### Dynamic captions, in sequence
+
+```text
+one setting
+```
+
+```text
+in Grok bot
+```
+
+```text
+and his weekly usage
+```
+
+The entire phrase `one setting` is highlighted blue.
+
+### Embedded timer progression
+
+```text
+0:01 / 0:10
+0:02 / 0:10
+```
+
+The main heading and lower card text remain visible.
+
+---
+
+## 00:02.90–00:05.70 — Screenshots turned off; usage falls from 92% to 14%
+
+The presenter explains the claimed reduction.
+
+The `screenshots` switch is emphasized by a circular yellow/orange click animation. It changes from red/on to dark gray/off, with its white knob moving to the left.
+
+The other depicted settings remain enabled.
+
+The circular usage gauge rapidly decreases. Its color changes from red through orange/yellow and finally green. The gauge settles at 14%.
+
+The status beneath the gauge changes from:
+
+```text
+runs out by Wednesday
+```
+
+to:
+
+```text
+lasts all week
+```
+
+### Dynamic captions
+
+```text
+dropped from 92%
+```
+
+```text
+to just 14%
+```
+
+Both percentage values are highlighted in blue.
+
+### Embedded playback timer
+
+```text
+0:03 / 0:10
+0:04 / 0:10
+0:05 / 0:10
+```
+
+### Animated usage values
+
+The distinct percentage values visible during the rapid countdown are:
+
+```text
+92%
+89%
+85%
+82%
+79%
+76%
+73%
+70%
+67%
+64%
+62%
+59%
+57%
+54%
+52%
+50%
+48%
+46%
+44%
+42%
+40%
+39%
+37%
+36%
+34%
+33%
+31%
+30%
+29%
+28%
+27%
+26%
+25%
+24%
+23%
+22%
+21%
+20%
+19%
+18%
+17%
+16%
+15%
+14%
+```
+
+These intermediate numbers are animation frames, not separately explained results.
+
+Approximate reference points:
+
+| Time | Gauge reading |
+|---|---:|
+| 00:03.50 | 92% |
+| 00:04.00 | 50% |
+| 00:04.50 | 27% |
+| 00:05.00 | 17% |
+| 00:05.30 | 14% |
+
+The presenter remains visible below the dashboard throughout this sequence.
+
+---
+
+## 00:05.70–00:06.90 — The setting is identified as screenshots
+
+The upper graphic changes to a larger black dashboard without the embedded video's playback controls or its white title card.
+
+The red usage meter is shown at 92% again as the explanation resets to the original configuration.
+
+A red comparison appears at the top:
+
+```text
+92% → 14%
+```
+
+The dashboard reads:
+
+```text
+your bot · weekly usage
+same plan
+
+92%
+
+browser
+bot-to-bot chat
+screenshots
+coding in-bot
+
+runs out by Wednesday
+```
+
+All four switches are shown red/on in this explanatory view.
+
+The surrounding dashboard darkens, while the `screenshots` row is outlined in bright blue and highlighted.
+
+### Dynamic captions
+
+```text
+the setting was
+```
+
+```text
+screenshots
+```
+
+The word `screenshots` is highlighted in blue.
+
+---
+
+## 00:06.90–00:08.90 — Screenshots only when requested
+
+The darkened dashboard remains above the presenter.
+
+An enlarged callout appears across the top of the dashboard, connected by thin blue diagonal lines to the original screenshots setting.
+
+The enlarged callout shows:
+
+```text
+screenshots
+```
+
+A red switch with a white knob appears to the right, surrounded by a yellow/orange emphasis ring.
+
+A small white, slightly angled label appears near the upper-right portion of the dashboard:
+
+```text
+only when asked
+```
+
+### Dynamic captions
+
+```text
+now his bot
+```
+
+```text
+only ever takes it
+```
+
+```text
+when he asks
+```
+
+The word `asks` is highlighted blue.
+
+The presenter continues addressing the camera below the animated graphic.
+
+---
+
+## 00:08.90–00:11.30 — Full-screen presenter explains how long the limits last
+
+The video cuts to a much closer, full-screen view of the presenter.
+
+The animated dashboard and pixel-art background disappear.
+
+The presenter's face, shoulders and upper torso fill the frame. A black microphone stands directly in front of him. He gestures with one hand, initially bringing his fingers together and then lowering his hand.
+
+The background is softly illuminated gray with warmer light toward the lower left.
+
+A thin white rectangle frames most of the picture.
+
+### Small text at the top
+
+```text
+14 ▸ 14a
+```
+
+```text
+5219 ▸ 2026
+```
+
+### Dynamic captions across his chest
+
+```text
+so his limits
+```
+
+```text
+last all week
+```
+
+```text
+instead of running
+```
+
+```text
+out on Wednesday
+```
+
+The words `all week` are highlighted in blue.
+
+Small white markings are visible on the microphone, but they are too small and distorted to transcribe reliably. No microphone manufacturer or model can be established from the visible markings.
+
+---
+
+## 00:11.30–00:15.20 — Animated count of 572 complaints
+
+The pale-blue illustrated background returns.
+
+The presenter is again positioned in the lower portion of the screen.
+
+Above him is a large white card with a blue decorative border. A very large black serif number counts upward until it reaches 572.
+
+Beneath the number is an uppercase label:
+
+```text
+COMPLAINTS
+```
+
+The label is initially black and later changes to blue.
+
+### Animated counter values
+
+The visible counter progression is:
+
+```text
+138
+178
+216
+251
+284
+315
+343
+369
+393
+416
+436
+454
+471
+486
+499
+511
+522
+531
+539
+546
+552
+557
+561
+564
+567
+569
+570
+571
+572
+```
+
+The counter reaches 572 at approximately 00:12.23 and remains there.
+
+### Final card text
+
+```text
+572
+
+COMPLAINTS
+```
+
+### Dynamic captions
+
+```text
+and the Grok bot team
+```
+
+```text
+went through
+```
+
+```text
+572 complaints
+```
+
+```text
+about what eats
+```
+
+```text
+your usage
+```
+
+The number `572` in the dynamic caption is highlighted blue.
+
+The recurring small frame markings are also present:
+
+```text
+▸ 14a
+5219 ▸ 21
+14 ▸ 14a
+5219 ▸ 2026
+```
+
+Some portions are obscured by the presenter's hair and head.
+
+---
+
+## 00:15.20–00:17.20 — Presenter introduces the recommendations
+
+The video cuts back to the full-screen close-up of the presenter against the neutral studio background.
+
+The black microphone is visible in front of him. He raises his index finger as he introduces the recommendations, then makes a small outward hand movement.
+
+### Dynamic captions
+
+```text
+here they are
+```
+
+```text
+you can use them
+```
+
+```text
+to reduce yours
+```
+
+The word `reduce` is highlighted in blue.
+
+The thin white frame and small upper-corner markings remain visible.
+
+---
+
+## 00:17.20–00:20.90 — Five fixes infographic; stop bots chatting and confirming messages
+
+The presenter disappears from view.
+
+A large white portrait-oriented card appears in the center of the pale-blue pixel-art background. Inside it is a black vertically striped infographic.
+
+The infographic shows a green 14% usage gauge, a settings dashboard and a five-item checklist.
+
+The camera digitally zooms into the infographic. A translucent gray overlay dims most of it while leaving the first checklist item emphasized inside a black rectangle with a blue border.
+
+The background beneath the card fades to a stronger medium blue with a halftone-dot pattern.
+
+### Complete infographic text
+
+```text
+one setting.
+92% → 14%
+
+your bot · weekly usage
+same plan
+
+14%
+
+browser
+bot-to-bot chat
+screenshots
+coding in-bot
+
+lasts all week
+
+the 5 fixes from the team:
+
+✓ bots stop chatting + confirming
+✓ same error twice → stop, no loops
+✓ connectors before the browser
+✓ no screenshots unless asked
+✓ coding → Claude Code / Cursor
+
+full list in the article ↓
+```
+
+### Dashboard switch states shown
+
+| Setting | Depicted state |
+|---|---|
+| `browser` | Red/on |
+| `bot-to-bot chat` | Red/on |
+| `screenshots` | Gray/off |
+| `coding in-bot` | Red/on |
+
+Although the checklist recommends stopping inter-bot chatting and moving coding elsewhere, this particular dashboard illustration still depicts those two switches as enabled.
+
+### Highlighted checklist entry
+
+```text
+✓ bots stop chatting + confirming
+```
+
+### Dynamic captions beneath the infographic
+
+```text
+first, stop
+```
+
+```text
+your bots from
+```
+
+```text
+chatting
+```
+
+```text
+with each other
+```
+
+```text
+and confirming
+```
+
+```text
+every single message
+```
+
+The word `chatting` is highlighted blue.
+
+The small decorative numbering appears again around the card:
+
+```text
+▸ 14a
+5219 ▸ 21
+```
+
+---
+
+## 00:20.90–00:22.10 — Repeated-error warning: do not keep looping
+
+The presenter reappears in the lower half of the screen.
+
+Above him are two stacked white cards. The upper card is initially sharp and highlighted, while the lower card is blurred.
+
+The upper card contains a gray circular X icon and a small gray label.
+
+### Upper card text
+
+```text
+DON'T
+Keep looping
+Same error twice
+```
+
+A black horizontal line is animated across `Keep looping`, striking it out.
+
+A small angled white label appears between the two cards:
+
+```text
+instead
+```
+
+### Dynamic captions
+
+```text
+if it gets
+```
+
+```text
+the same error twice
+```
+
+```text
+it should stop
+```
+
+The words `twice` and `stop` are highlighted in blue as they appear.
+
+The lower card's wording is deliberately blurred at first and becomes readable in the next sequence.
+
+---
+
+## 00:22.10–00:23.90 — Stop and explain instead of looping
+
+The emphasis changes from the upper warning card to the lower recommendation card.
+
+The upper card fades to gray but remains visible with `Keep looping` crossed out.
+
+The lower card becomes sharp and receives the blue decorative outline. A blue circular check mark appears on its left.
+
+### Complete stacked-card text
+
+Upper card:
+
+```text
+DON'T
+Keep looping
+Same error twice
+```
+
+Middle label:
+
+```text
+instead
+```
+
+Lower card:
+
+```text
+DO
+Stop and explain
+```
+
+The word `explain` is briefly outlined with a thin blue rectangle.
+
+### Dynamic captions
+
+```text
+it should stop
+```
+
+```text
+and explain
+```
+
+```text
+instead of looping
+```
+
+The presenter continues speaking directly to the camera beneath the cards.
+
+---
+
+## 00:23.90–00:26.20 — Use connected apps before opening the browser
+
+The presenter disappears again.
+
+The five-fix infographic returns in its original smaller framed layout and then digitally enlarges.
+
+A gray overlay dims most of the dashboard and checklist. This time, the third checklist entry is highlighted.
+
+### Infographic text
+
+The same infographic is repeated:
+
+```text
+one setting.
+92% → 14%
+
+your bot · weekly usage
+same plan
+
+14%
+
+browser
+bot-to-bot chat
+screenshots
+coding in-bot
+
+lasts all week
+
+the 5 fixes from the team:
+
+✓ bots stop chatting + confirming
+✓ same error twice → stop, no loops
+✓ connectors before the browser
+✓ no screenshots unless asked
+✓ coding → Claude Code / Cursor
+
+full list in the article ↓
+```
+
+### Highlighted entry
+
+```text
+✓ connectors before the browser
+```
+
+### Dynamic captions
+
+```text
+use your
+```
+
+```text
+connected apps
+```
+
+```text
+before it ever
+```
+
+```text
+opens the browser
+```
+
+The phrase `connected apps` is highlighted in blue.
+
+No individual connected application, connector integration, browser brand or browser website is shown.
+
+---
+
+## 00:26.20–00:28.30 — Send coding work to Claude Code or Cursor
+
+The same enlarged infographic remains visible.
+
+The third checklist item continues to appear on a dark background. A blue outline then draws attention to the fifth item, which names two coding products.
+
+### Emphasized text
+
+```text
+✓ coding → Claude Code / Cursor
+```
+
+### Dynamic captions
+
+```text
+and send your coding
+```
+
+```text
+to Claude Code
+```
+
+```text
+or Cursor
+```
+
+`Claude Code` and `Cursor` receive blue highlighting.
+
+Neither Claude Code nor Cursor is shown running. No source code, terminal, editor interface or coding demonstration is displayed.
+
+---
+
+## 00:28.30–00:32.20 — Quotation about the builder and the Ultra plan
+
+The presenter returns to the bottom half of the frame.
+
+Above him is a white quotation card with a large blue opening quotation mark in its upper-left corner.
+
+A small orange pixel-art animal appears along the top border, standing in front of the blue circular background shape.
+
+The quote initially appears in pale gray. Portions progressively become black in synchronization with the narration. The last line turns blue and is outlined.
+
+### Complete quotation, preserving lowercase and line layout
+
+```text
+the guy who builds it is on
+the same ultra plan as
+everyone else. he
+never hits limits.
+```
+
+### Attribution and date printed beneath a horizontal divider
+
+```text
+From the post
+x.com, Dec 9, 2026
+```
+
+### Decorative numbering
+
+```text
+▸ 14a
+5219 ▸ 21
+```
+
+### Dynamic captions
+
+```text
+the best part is
+```
+
+```text
+the guy who
+```
+
+```text
+builds it
+```
+
+```text
+is on the
+```
+
+```text
+same plan as you
+```
+
+```text
+and he's never
+```
+
+```text
+hit his limit
+```
+
+The words `same plan` and `limit` receive blue highlights.
+
+The quotation card specifically says `ultra plan`, whereas the spoken narration says “same plan as you” without speaking the word “Ultra.”
+
+No person's name, X handle, post identifier or complete URL accompanies the quotation.
+
+---
+
+## 00:32.20–00:35.05 — Final call to action: link in bio
+
+The video cuts to the full-screen presenter for the final time.
+
+He raises an open hand toward the camera, then brings it down and points downward with his index finger, visually reinforcing the link-in-bio instruction.
+
+His expression becomes slightly more relaxed, with a small smile. He lowers his hand and looks directly at the camera as the video ends.
+
+The microphone, gray studio background, thin white rectangular frame and small upper-corner markings remain visible.
+
+### Large central call-to-action text
+
+```text
+link in
+bio
+```
+
+`link in` is in a casual, handwritten-style white font. `bio` is in white serif lettering on a blue rectangle.
+
+### Upper-corner text
+
+```text
+14 ▸ 14a
+5219 ▸ 2026
+```
+
+Unlike the earlier portions, the final spoken sentences are not individually reproduced as synchronized captions. The `link in bio` graphic remains in their place.
+
+No actual clickable URL, profile page, QR code or destination website is displayed before the video ends.
+
+---
+
+# 3. Complete verbatim spoken transcript with timestamps
+
+The following represents the audible narration, rather than simply copying the on-screen captions. Numbers are written as spoken. The product name is rendered as “Grok bot” because that is how it is written in the video's captions; the speech runs the two words together.
+
+| Timestamp | Spoken words |
+|---|---|
+| **00:00.00–00:01.90** | “This guy turned off one setting in Grok bot,” |
+| **00:01.90–00:05.35** | “and his weekly usage dropped from ninety-two percent to just fourteen percent.” |
+| **00:05.55–00:06.95** | “The setting was screenshots.” |
+| **00:06.95–00:08.85** | “Now his bot only ever takes it when he asks,” |
+| **00:08.85–00:11.28** | “so his limits last all week instead of running out on Wednesday.” |
+| **00:11.28–00:12.40** | “And the Grok bot team went through” |
+| **00:12.40–00:13.92** | “five hundred and seventy-two complaints” |
+| **00:13.92–00:15.10** | “about what eats your usage.” |
+| **00:15.10–00:15.70** | “Here they are.” |
+| **00:15.70–00:17.25** | “You can use them to reduce yours.” |
+| **00:17.25–00:19.08** | “First, stop your bots from chatting with each other” |
+| **00:19.08–00:20.90** | “and confirming every single message.” |
+| **00:20.90–00:21.92** | “If it gets the same error twice,” |
+| **00:21.92–00:23.90** | “it should stop and explain instead of looping.” |
+| **00:23.90–00:26.22** | “Use your connected apps before it ever opens the browser,” |
+| **00:26.22–00:28.32** | “and send your coding to Claude Code or Cursor.” |
+| **00:28.32–00:29.82** | “The best part is, the guy who builds it” |
+| **00:29.82–00:30.98** | “is on the same plan as you,” |
+| **00:30.98–00:32.18** | “and he's never hit his limit.” |
+| **00:32.18–00:33.28** | “You can try it yourself right now.” |
+| **00:33.28–00:34.82** | “Just hit the link in my bio.” |
+| **00:34.82–00:35.05** | [Brief ending with no further intelligible speech.] |
+
+## Continuous spoken transcript
+
+> This guy turned off one setting in Grok bot, and his weekly usage dropped from ninety-two percent to just fourteen percent. The setting was screenshots. Now his bot only ever takes it when he asks, so his limits last all week instead of running out on Wednesday.
+>
+> And the Grok bot team went through five hundred and seventy-two complaints about what eats your usage. Here they are. You can use them to reduce yours.
+>
+> First, stop your bots from chatting with each other and confirming every single message. If it gets the same error twice, it should stop and explain instead of looping. Use your connected apps before it ever opens the browser, and send your coding to Claude Code or Cursor.
+>
+> The best part is, the guy who builds it is on the same plan as you, and he's never hit his limit. You can try it yourself right now. Just hit the link in my bio.
+
+There is one audible male speaking voice. No second speaker or intelligible background conversation is heard.
+
+---
+
+# 4. Every named tool, product, feature, website and plan
+
+| Tool, product or feature | Timestamp | How it is presented |
+|---|---|---|
+| **Grok bot** | 00:01.50; 00:11.30 | The bot whose usage and settings are being discussed. Written as `Grok bot` in the captions. |
+| **Screenshots** | 00:00–00:08.90; 00:17.20–00:28.30 | A depicted toggle setting that the presenter recommends disabling except when explicitly requested. |
+| **Browser** | 00:00 onward; 00:23.90–00:26.20 | A depicted bot capability. The presenter recommends using connected applications before opening it. |
+| **Bot-to-bot chat** | 00:00 onward; 00:17.20–00:20.90 | A depicted communication setting. The presenter recommends stopping bots from chatting with each other and confirming every message. |
+| **Coding in-bot** | 00:00 onward | A dashboard setting representing coding performed inside the bot. |
+| **Connected apps** | 00:23.90–00:26.20 | Recommended as the first option before using the browser. No specific applications are named. |
+| **Connectors** | 00:17.20–00:28.30 | The infographic's term for using connected applications before browser access. |
+| **Claude Code** | 00:17.20–00:28.30; spoken around 00:27.20 | Recommended external coding tool. |
+| **Cursor** | 00:17.20–00:28.30; spoken around 00:27.90 | Alternative recommended coding tool. |
+| **X** | 00:00–00:05.70 | Referenced as the source of a post. |
+| **x.com** | 00:28.30–00:32.20 | Printed as the source of the quotation card. |
+| **ultra plan** | 00:28.30–00:32.20 | Subscription plan named in the on-screen quotation. |
+| **Article** | 00:17.20–00:28.30 | Referenced by the infographic's `full list in the article ↓` text. No title or URL is supplied. |
+| **Link in bio** | 00:32.20–00:35.05 | The final call to action. Destination is not visible. |
+
+### Products and interfaces not established
+
+The video does not show a clearly identifiable live Grok application window, Claude Code terminal, Cursor editor, X post interface or browser address bar. The interfaces shown are designed dashboard illustrations and editorial motion graphics.
+
+No particular connected app, browser brand, device model, operating system, microphone model or software version is reliably identified.
+
+---
+
+# 5. Every significant number, percentage, date and price
+
+| Number or value | Meaning in the video |
+|---|---|
+| **1** | One setting allegedly changed to achieve the usage reduction. |
+| **92%** | Claimed original weekly usage. |
+| **14%** | Claimed weekly usage after changing screenshot behavior. |
+| **572** | Number of complaints the presenter says the Grok bot team reviewed. |
+| **5** | Number of fixes listed in the infographic. |
+| **2 / twice** | Number of occurrences of the same error after which the bot should stop and explain. |
+| **Wednesday** | Day on which the user's limits allegedly ran out before the change. |
+| **All week** | Claimed duration of the user's limits after the change. |
+| **Dec 9** | Date beneath the opening embedded video. |
+| **Dec 9, 2026** | Full date displayed on the quotation attributed to x.com. |
+| **0:10** | Total duration indicated by the simulated embedded video player. |
+| **0:00–0:05** | Elapsed times visible within that embedded video player. |
+| **14** | Recurring small graphic/frame number. |
+| **14a** | Recurring small graphic/frame label. |
+| **5219** | Recurring small graphic/frame number. |
+| **21** | Recurring small graphic/frame number. |
+| **2026** | Recurring graphic/frame number and the year printed on the quoted post. |
+
+The intermediate animated counter and percentage values are transcribed in Sections 2 and 3 of the chronological description above.
+
+### Prices
+
+**No prices are spoken or displayed.**
+
+There are no:
+
+- Dollar amounts.
+- Monthly subscription prices.
+- Annual subscription prices.
+- Discounts.
+- Trial durations.
+- Token prices.
+- Per-message charges.
+- Exact numerical usage quotas.
+
+The `ultra plan` is mentioned visually, but its price is not given.
+
+---
+
+# 6. All five recommended steps
+
+The infographic explicitly describes these as:
+
+```text
+the 5 fixes from the team:
+```
+
+## Step 1 — Stop unnecessary bot-to-bot communication
+
+**Timestamp:** 00:17.20–00:20.90
+
+Exact infographic wording:
+
+```text
+bots stop chatting + confirming
+```
+
+Spoken instruction:
+
+> “First, stop your bots from chatting with each other and confirming every single message.”
+
+The recommendation is to prevent bots from repeatedly communicating with one another and acknowledging every message.
+
+## Step 2 — Stop after the same error occurs twice
+
+**Timestamp:** 00:20.90–00:23.90
+
+Exact infographic wording:
+
+```text
+same error twice → stop, no loops
+```
+
+Additional card wording:
+
+```text
+DON'T
+Keep looping
+Same error twice
+
+instead
+
+DO
+Stop and explain
+```
+
+Spoken instruction:
+
+> “If it gets the same error twice, it should stop and explain instead of looping.”
+
+## Step 3 — Use connectors before the browser
+
+**Timestamp:** 00:23.90–00:26.20
+
+Exact infographic wording:
+
+```text
+connectors before the browser
+```
+
+Spoken instruction:
+
+> “Use your connected apps before it ever opens the browser,”
+
+The presenter recommends prioritizing connected applications over browser access.
+
+## Step 4 — Do not take screenshots unless explicitly requested
+
+**Timestamp:** 00:00–00:08.90, repeated in the checklist from 00:17.20 onward.
+
+Exact infographic wording:
+
+```text
+no screenshots unless asked
+```
+
+Additional callout:
+
+```text
+only when asked
+```
+
+Spoken explanation:
+
+> “The setting was screenshots. Now his bot only ever takes it when he asks,”
+
+This is the central recommendation and the setting to which the claimed 92%-to-14% reduction is attributed.
+
+## Step 5 — Move coding tasks to Claude Code or Cursor
+
+**Timestamp:** 00:26.20–00:28.30
+
+Exact infographic wording:
+
+```text
+coding → Claude Code / Cursor
+```
+
+Spoken instruction:
+
+> “and send your coding to Claude Code or Cursor.”
+
+The presenter recommends using either of those tools for coding rather than performing the coding directly inside the bot.
+
+---
+
+# 7. Complete inventory of claims made
+
+These are claims made or implied by the video's narration and graphics. They are not independently verified by the footage.
+
+| # | Claim | Timestamp |
+|---|---|---|
+| 1 | An unnamed man turned off one setting in Grok bot. | 00:00–00:02 |
+| 2 | His weekly usage was originally 92%. | 00:02–00:04 |
+| 3 | His weekly usage dropped to 14%. | 00:04–00:05.35 |
+| 4 | The setting responsible for the change was screenshots. | 00:05.55–00:06.95 |
+| 5 | His bot now takes screenshots only when he explicitly asks. | 00:06.95–00:08.85 |
+| 6 | His usage limits now last all week. | 00:08.85–00:10 |
+| 7 | His usage limits previously ran out on Wednesday. | 00:10–00:11.28 |
+| 8 | The usage reduction occurred on the same plan, as indicated by the dashboard's `same plan` label. | 00:00–00:08.90 |
+| 9 | The Grok bot team went through 572 complaints. | 00:11.28–00:13.92 |
+| 10 | Those complaints concerned what consumes users' usage allowances. | 00:13.92–00:15.10 |
+| 11 | The recommendations can be used by viewers to reduce their own usage. | 00:15.10–00:17.25 |
+| 12 | Five fixes are presented as coming from the team. | 00:17.20–00:28.30 |
+| 13 | Bots chatting with one another and confirming every message are behaviors viewers should stop to reduce usage. | 00:17.25–00:20.90 |
+| 14 | A bot should stop and explain after encountering the same error twice rather than keep looping. | 00:20.90–00:23.90 |
+| 15 | Connected applications should be used before opening the browser. | 00:23.90–00:26.22 |
+| 16 | Coding should be sent to Claude Code or Cursor. | 00:26.22–00:28.32 |
+| 17 | A full list is available in an article. | 00:17.20–00:28.30 |
+| 18 | The person who builds the product is on the same plan as the viewer. | 00:28.32–00:30.98 |
+| 19 | The on-screen quotation says the builder uses the same Ultra plan as everyone else. | 00:28.30–00:32.20 |
+| 20 | The builder has never hit his usage limit. | 00:30.98–00:32.18 |
+| 21 | The viewer can try it immediately. | 00:32.18–00:33.28 |
+| 22 | A link is available in the presenter's bio. | 00:33.28–00:35.05 |
+| 23 | The opening information is attributed to an X post dated December 9. | 00:00–00:05.70 |
+| 24 | The closing quotation is attributed to x.com and dated December 9, 2026. | 00:28.30–00:32.20 |
+
+---
+
+# 8. Unclear, unverified or missing information
+
+The following cannot be established from the video alone:
+
+- **Presenter identity:** No name or social-media handle is displayed.
+- **Identity of the alleged user:** The man whose usage supposedly fell from 92% to 14% is not named.
+- **Identity of the builder:** The person described as building the product is not named.
+- **Official product naming:** The captions say `Grok bot`. No official product page, branding screen or software version is shown to establish a more specific name.
+- **Original X post:** The video supplies a platform and date but no username, post ID or full URL.
+- **Original article:** The article is referenced, but its title, publisher and address are not shown.
+- **Bio link:** The actual link and its destination are absent.
+- **Usage measurement:** The video does not explain whether usage is measured in tokens, messages, compute time, credits or some other quota.
+- **Proof of the 92%-to-14% result:** The reduction is represented by an animated gauge, not a verifiable account history or usage report.
+- **Complaint evidence:** No complaint dataset, research report, methodology or individual complaints are shown.
+- **Actual configuration procedure:** The video does not demonstrate menu navigation, a settings path, configuration files, prompts or exact instructions for implementing the five recommendations.
+- **Screenshot setting behavior:** The video depicts a toggle being disabled and separately claims screenshots remain available on request, but it does not demonstrate how that behavior is configured.
+- **Microphone lettering:** The small markings on the microphone are insufficiently legible to identify its brand or model.
+- **Decorative numbers:** The purpose of `14`, `14a`, `5219`, `21` and the recurring `2026` frame markings is not explained.
+- **Pricing:** No subscription costs or other monetary figures are provided.
+
+**In summary:** The video is a roughly 35-second promotional explainer presenting five purported methods of reducing Grok bot usage, centered on a claimed fall from 92% to 14% after restricting screenshots. It ends by directing viewers to a link in the presenter's bio, without displaying the actual link or independently substantiating the numerical claims.

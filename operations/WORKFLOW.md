@@ -128,3 +128,13 @@ Built from the @ashenbot remote orchestration workflow Wade shared on Dec 27, 20
 | **ARTEX Deal Systems** | `tabled_mrr_gated` | `cim-diligence-model` (box, CIM or QuickBooks export to valuation model, QoE add-back flags, IC memo and deck) |
 
 Paid-gated jobs refuse to launch while their gate is closed unless an explicit local `--command` dry run is supplied or Wade approves `--force-gate`.
+
+## Usage and Quality Rules (Approved by Wade, Jan 1, 2027)
+1. Only the bot that is @-named or owns the topic replies in a group room. No "agree", "thanks", "got it" or acknowledgement posts, and no recount or tally posts after each small change.
+2. Batch handoffs: one message per batch with everything in it. Builder posts restyled or new demos in batches; QA verdicts come back as one message per batch.
+3. Stop after the same error twice. Do not retry a third time: report what failed, what you tried, and what would fix it.
+4. Use connected apps (Gmail, Calendar, Drive, Slack, Stripe, Cloudflare) before the browser. Open the browser only when no connector can do the step.
+5. Screenshots are for UI QA only. Every UI build still gets 1440px and 390px screenshots inspected before sign-off. Skip screenshots for routine checks that do not need them.
+6. Routing (one-week trial from Jan 1): Wade talks directly to the owning bot for single-owner work. Multi-bot work goes through the Executive Assistant, who forwards Wade's exact words and done checks and never relays an approval.
+7. Quality Control inspects every build: it reviews the plan before the build and the live result after it, against the Abuela's Taqueria standard (/workspace/operations/design-standard/DEMO_DESIGN_STANDARD.md). A QC FAIL blocks the demo until it's fixed.
+8. Production safety (from the Jan 1 video review): demo images are compressed and served smaller on phones with no visible quality loss; the Stripe deposit checkout must create exactly one charge even on a double tap; the Command Center database and leads.csv are backed up nightly with a tested restore.

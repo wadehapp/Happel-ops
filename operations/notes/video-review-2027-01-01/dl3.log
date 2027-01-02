@@ -1,0 +1,9 @@
+[vm.tiktok] Extracting URL: https://www.tiktok.com/t/ZPF7PHjpx/
+[vm.tiktok] ZPF7PHjpx: Downloading webpage
+[TikTok] Extracting URL: https://www.tiktok.com/@robert.rosenfeld/video/7705939594046360846?_r=1&_t=ZP-9Cg7bxg76wp
+[TikTok] 7705939594046360846: Downloading webpage
+WARNING: [TikTok] The extractor is attempting impersonation, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies
+[info] 7705939594046360846: Downloading 1 format(s): bytevc1_1080p_555924-1
+[info] Writing video metadata as JSON to: v3.info.json
+[download] Destination: v3.mp4
+[download]   0.0% of    2.18MiB at  Unknown B/s ETA Unknown[download]   0.1% of    2.18MiB at  Unknown B/s ETA Unknown[download]   0.3% of    2.18MiB at    6.21MiB/s ETA 00:00  [download]   0.7% of    2.18MiB at    1.82MiB/s ETA 00:01[download]   1.4% of    2.18MiB at    1.04MiB/s ETA 00:02[download]   2.8% of    2.18MiB at    1.63MiB/s ETA 00:01[download]   5.7% of    2.18MiB at    2.08MiB/s ETA 00:00[download]  11.4% of    2.18MiB at    2.83MiB/s ETA 00:00[download]  22.9% of    2.18MiB at    4.13MiB/s ETA 00:00[download]  45.8% of    2.18MiB at    6.47MiB/s ETA 00:00[download]  91.6% of    2.18MiB at   10.63MiB/s ETA 00:00[download] 100.0% of    2.18MiB at   11.39MiB/s ETA 00:00[download] 100% of    2.18MiB in 00:00:00 at 4.84MiB/s   

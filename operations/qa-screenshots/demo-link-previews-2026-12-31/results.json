@@ -1,0 +1,93 @@
+[
+ {
+  "slug": "aguila-real",
+  "issues": [],
+  "type": "website"
+ },
+ {
+  "slug": "broadway-bar",
+  "issues": [],
+  "type": "website"
+ },
+ {
+  "slug": "dream-cut-barber-shop",
+  "issues": [],
+  "type": "website"
+ },
+ {
+  "slug": "dvine-nails",
+  "issues": [],
+  "type": "website"
+ },
+ {
+  "slug": "fabulous-nails",
+  "issues": [],
+  "type": "website"
+ },
+ {
+  "slug": "forest-nails",
+  "issues": [
+   "missing og:type",
+   "missing og:url",
+   "missing og:description"
+  ],
+  "type": null
+ },
+ {
+  "slug": "jv-nails-spa",
+  "issues": [],
+  "type": "website"
+ },
+ {
+  "slug": "los-portales",
+  "issues": [],
+  "type": "website"
+ },
+ {
+  "slug": "lush-nail-bar",
+  "issues": [],
+  "type": "website"
+ },
+ {
+  "slug": "nails-and-spa",
+  "issues": [],
+  "type": "website"
+ },
+ {
+  "slug": "rayos-taqueria",
+  "issues": [
+   "og:desc differs"
+  ],
+  "type": "website"
+ },
+ {
+  "slug": "sandys-donuts",
+  "issues": [],
+  "type": "website"
+ },
+ {
+  "slug": "serenity-nails",
+  "issues": [],
+  "type": "website"
+ },
+ {
+  "slug": "taqueria-san-jose",
+  "issues": [],
+  "type": "website"
+ },
+ {
+  "slug": "taquero-mucho",
+  "issues": [],
+  "type": "website"
+ },
+ {
+  "slug": "touch-nails-spa",
+  "issues": [],
+  "type": "website"
+ },
+ {
+  "slug": "uniquecutz-barbershop",
+  "issues": [],
+  "type": "website"
+ }
+]

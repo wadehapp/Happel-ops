@@ -1,0 +1,231 @@
+{
+  "researching": [
+    {
+      "lead": "gr-alger-heights-barber",
+      "name": "Alger Heights Barber & Styling",
+      "demoLinks": [],
+      "anyDemoHref": []
+    },
+    {
+      "lead": "gr-city-nail-bar",
+      "name": "City Nail Bar",
+      "demoLinks": [],
+      "anyDemoHref": []
+    },
+    {
+      "lead": "gr-dvine-nails-downtown",
+      "name": "D'Vine Nails & Spa - Downtown",
+      "demoLinks": [
+        "View demo -> https://dvine-nails.apps.grok.bot",
+        "Open Live Demo -> https://dvine-nails.apps.grok.bot"
+      ],
+      "anyDemoHref": [
+        "https://dvine-nails.apps.grok.bot",
+        "https://dvine-nails.apps.grok.bot"
+      ]
+    },
+    {
+      "lead": "dfw-el-trompo-loco",
+      "name": "El Trompo Loco",
+      "demoLinks": [],
+      "anyDemoHref": []
+    },
+    {
+      "lead": "dfw-forest-nails-spa",
+      "name": "Forest Nails & Spa",
+      "demoLinks": [
+        "View demo -> https://forest-nails.apps.grok.bot",
+        "Open Live Demo -> https://forest-nails.apps.grok.bot"
+      ],
+      "anyDemoHref": [
+        "https://forest-nails.apps.grok.bot",
+        "https://forest-nails.apps.grok.bot"
+      ]
+    },
+    {
+      "lead": "gr-gladys-grille",
+      "name": "Gladys' Grille",
+      "demoLinks": [],
+      "anyDemoHref": []
+    },
+    {
+      "lead": "dfw-ixta-tacos",
+      "name": "Ixta-Tacos",
+      "demoLinks": [],
+      "anyDemoHref": []
+    },
+    {
+      "lead": "gr-jh-automotive",
+      "name": "J & H Automotive",
+      "demoLinks": [],
+      "anyDemoHref": []
+    },
+    {
+      "lead": "gr-jv-nails-spa",
+      "name": "JV Nails & Spa",
+      "demoLinks": [
+        "View demo -> https://jv-nails-spa.apps.grok.bot",
+        "Open Live Demo -> https://jv-nails-spa.apps.grok.bot"
+      ],
+      "anyDemoHref": [
+        "https://jv-nails-spa.apps.grok.bot",
+        "https://jv-nails-spa.apps.grok.bot"
+      ]
+    },
+    {
+      "lead": "gr-lush-nail-bar",
+      "name": "Lush Nail Bar",
+      "demoLinks": [
+        "View demo -> https://lush-nail-bar.apps.grok.bot",
+        "Open Live Demo -> https://lush-nail-bar.apps.grok.bot"
+      ],
+      "anyDemoHref": [
+        "https://lush-nail-bar.apps.grok.bot",
+        "https://lush-nail-bar.apps.grok.bot"
+      ]
+    },
+    {
+      "lead": "gr-shanaasheel-barbershop",
+      "name": "Shanaasheel's Barbershop",
+      "demoLinks": [],
+      "anyDemoHref": []
+    },
+    {
+      "lead": "gr-southwest-auto-service",
+      "name": "Southwest Auto Service and Auto Wash",
+      "demoLinks": [],
+      "anyDemoHref": []
+    },
+    {
+      "lead": "gr-taco-boy",
+      "name": "Taco Boy",
+      "demoLinks": [],
+      "anyDemoHref": []
+    },
+    {
+      "lead": "dfw-taco-n-todo",
+      "name": "Taco-N-Todo",
+      "demoLinks": [],
+      "anyDemoHref": []
+    },
+    {
+      "lead": "gr-tacos-el-cunado-bridge",
+      "name": "Tacos El Cuñado Bridge St.",
+      "demoLinks": [],
+      "anyDemoHref": []
+    },
+    {
+      "lead": "dfw-tacos-lola",
+      "name": "Tacos Lola",
+      "demoLinks": [],
+      "anyDemoHref": []
+    },
+    {
+      "lead": "dfw-taqueria-pinocho",
+      "name": "Taquería Pinocho",
+      "demoLinks": [],
+      "anyDemoHref": []
+    },
+    {
+      "lead": "dfw-mixing-bowl-breakfast-tacos",
+      "name": "The Mixing Bowl Breakfast Tacos",
+      "demoLinks": [],
+      "anyDemoHref": []
+    },
+    {
+      "lead": "gr-touch-nails-spa",
+      "name": "Touch Nails & Spa",
+      "demoLinks": [
+        "View demo -> https://touch-nails-spa.apps.grok.bot",
+        "Open Live Demo -> https://touch-nails-spa.apps.grok.bot"
+      ],
+      "anyDemoHref": [
+        "https://touch-nails-spa.apps.grok.bot",
+        "https://touch-nails-spa.apps.grok.bot"
+      ]
+    },
+    {
+      "lead": "gr-vl-nail-spa",
+      "name": "V & L Nail Spa",
+      "demoLinks": [],
+      "anyDemoHref": []
+    }
+  ],
+  "contacted": [
+    {
+      "lead": "gr-broadway-bar-grill",
+      "name": "Broadway Bar & Grill",
+      "demoLinks": [],
+      "anyDemoHref": []
+    },
+    {
+      "lead": "gr-fabulous-nails",
+      "name": "Fabulous Nails",
+      "demoLinks": [],
+      "anyDemoHref": []
+    },
+    {
+      "lead": "gr-jennys-nails-spa",
+      "name": "Jenny's Nails & Spa",
+      "demoLinks": [],
+      "anyDemoHref": []
+    },
+    {
+      "lead": "dfw-los-portales-taqueria",
+      "name": "Los Portales Taqueria",
+      "demoLinks": [],
+      "anyDemoHref": []
+    },
+    {
+      "lead": "dfw-rayos-taqueria",
+      "name": "Rayo's Taqueria",
+      "demoLinks": [],
+      "anyDemoHref": []
+    },
+    {
+      "lead": "gr-sandys-donuts",
+      "name": "Sandy's Donuts",
+      "demoLinks": [],
+      "anyDemoHref": []
+    },
+    {
+      "lead": "gr-serenity-nails-spa",
+      "name": "Serenity Nails & Spa",
+      "demoLinks": [],
+      "anyDemoHref": []
+    },
+    {
+      "lead": "dfw-taqueria-el-aguila-real",
+      "name": "Taqueria El Aguila Real",
+      "demoLinks": [],
+      "anyDemoHref": []
+    },
+    {
+      "lead": "gr-taqueria-san-jose",
+      "name": "Taqueria San Jose",
+      "demoLinks": [],
+      "anyDemoHref": []
+    },
+    {
+      "lead": "gr-taquero-mucho",
+      "name": "Taquero Mucho",
+      "demoLinks": [],
+      "anyDemoHref": []
+    },
+    {
+      "lead": "dfw-dream-cut-barber-shop",
+      "name": "The Dream Cut Barber Shop",
+      "demoLinks": [],
+      "anyDemoHref": []
+    },
+    {
+      "lead": "gr-uniquecutz-barbershop",
+      "name": "UniqueCutz Barbershop",
+      "demoLinks": [],
+      "anyDemoHref": []
+    }
+  ],
+  "deal_in_progress": [],
+  "full_website_build": [],
+  "deal_closed": []
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" fill="none" role="img" aria-label="Happel Digital Favicon">
+  <rect width="32" height="32" rx="16" fill="#96281B"/>
+  <g transform="translate(4 4) scale(0.75)">
+    <rect x="5" y="5" width="7" height="22" fill="#FFFFFF"/>
+  <rect x="20" y="5" width="7" height="22" fill="#FFFFFF"/>
+  <rect x="12" y="13" width="8" height="6" fill="#FFFFFF"/>
+  </g>
+</svg>

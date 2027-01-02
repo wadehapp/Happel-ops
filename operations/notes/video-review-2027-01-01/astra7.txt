@@ -1,0 +1,1658 @@
+# Detailed video description and transcript
+
+## 1. Video overview
+
+- **Duration:** 1 minute, 10.209 seconds (70.209 seconds).
+- **Resolution:** 1080 × 1920 pixels.
+- **Aspect ratio:** 9:16, vertical.
+- **Frame rate:** 30 FPS.
+- **Language:** English.
+- **Format:** Animated, short-form educational video.
+- **Subject:** Sixteen prompts intended to make a “vibe-coded” application production-ready, covering performance, security, reliability, testing, monitoring, and deployment recovery.
+- **Narration:** One male-sounding English-speaking narrator. His identity is not provided.
+- **People on screen:** No live-action people or identifiable human presenters appear. A cartoon hand appears during the payment demonstration.
+- **Named software:** Claude, displayed as lowercase `claude` in an illustrated application window.
+- **Audio:** Voice-over accompanied by upbeat background music, electronic notification sounds, pops, swooshes, and transition effects.
+
+### Visual style
+
+The entire video consists of colorful, two-dimensional cartoon animation with thick dark outlines, large bold lettering, radial sunburst backgrounds, and animated instructional graphics.
+
+Recurring characters and objects include:
+
+- A small purple, square-bodied robot with a white-tipped antenna, rectangular eyes, block-shaped arms and legs, and changing facial expressions.
+- A similar turquoise/green robot with a yellow-tipped antenna.
+- A white rocket labeled `MY APP`, initially damaged and patched with tape, which becomes progressively repaired.
+- Small gray robots with red eyes representing automated login attempts.
+- Cartoon servers, browser windows, database cylinders, documents, phones, clocks, and other software-related illustrations.
+
+During the 16 recommendations, the screen generally contains:
+
+1. A segmented progress indicator across the top.
+2. A category heading on the upper left.
+3. A numbered progress counter on the upper right.
+4. A large white title card.
+5. An animated illustration demonstrating the problem and solution.
+6. A dark terminal-style panel with a purple border, containing a white typed prompt preceded by a yellow `>` and a green explanatory result preceded by a check mark.
+
+The terminal text is animated character by character, with a blinking cursor. The transcription below records the completed text rather than repeating every intermediate typing fragment.
+
+**Timestamp note:** Scene and speech boundaries are approximate to fractions of a second. Capitalization, wording, numbers, and visible punctuation are preserved wherever legible. Decorative lines representing document content are not actual readable words.
+
+---
+
+# 2. Complete chronological visual description and on-screen text
+
+## 00:00.00–00:02.47 — Opening: making an app production-ready
+
+The video opens on a coral-colored radial sunburst background with a reddish-brown ground.
+
+A damaged white cartoon rocket sits near the center. It has:
+
+- A gray nose cone.
+- A cracked circular window.
+- Gray fins.
+- Multiple strips of beige repair tape.
+- Small loose mechanical pieces floating beside it.
+- White and gray smoke coming from underneath it.
+
+A white rectangular title card appears above the rocket.
+
+The camera zooms toward the damaged rocket against a yellow background. The scene then changes to a purple background, and the rocket is transformed into a clean, intact, flying rocket with a coral nose cone, blue circular window, purple fins, and orange exhaust flame.
+
+### On-screen text
+
+```text
+MAKE YOUR
+VIBE-CODED APP
+```
+
+On the rocket:
+
+```text
+MY APP
+```
+
+The title changes to a yellow card reading:
+
+```text
+PRODUCTION
+READY
+```
+
+The repaired rocket retains:
+
+```text
+MY APP
+```
+
+---
+
+## 00:02.47–00:03.70 — Introduction to the 16 prompts
+
+A light-blue background and green floor appear. A dark illustrated software or terminal window slides into view beside the smiling purple robot.
+
+The window has a purple title bar, two small circular window controls, and the lowercase application name `claude`.
+
+A numbered list of prompts rapidly scrolls upward, alternating between orange and white text.
+
+### On-screen text
+
+Heading:
+
+```text
+16 PROMPTS
+```
+
+Window title:
+
+```text
+claude
+```
+
+Scrolling window contents, in sequence:
+
+```text
+> prompt 1
+> prompt 2
+> prompt 3
+> prompt 4
+> prompt 5
+> prompt 6
+> prompt 7
+> prompt 8
+> prompt 9
+> prompt 10
+> prompt 11
+> prompt 12
+> prompt 13
+> prompt 14
+> prompt 15
+> prompt 16
+```
+
+This is an animated representation, not footage of an actual Claude session containing the full prompts.
+
+---
+
+## 00:03.70–00:05.84 — The last prompt and the 2 a.m. emergency
+
+The scene changes to nighttime.
+
+The purple robot is asleep in a wooden bed underneath a purple blanket. A crescent moon and small stars are visible overhead. Animated sleep letters float above the robot.
+
+A large red phone appears over the bed. The robot wakes up with a worried expression.
+
+### On-screen text
+
+Initially:
+
+```text
+THE LAST ONE
+```
+
+Animated sleep letters:
+
+```text
+Z
+Z
+Z
+```
+
+The heading changes to:
+
+```text
+SAVES YOU AT 2 AM
+```
+
+Phone screen:
+
+```text
+2:00
+AM
+
+APP DOWN
+```
+
+---
+
+# CATEGORY 1 — MAKE IT FAST
+
+## 00:05.84–00:07.55 — Performance section introduction
+
+The background becomes a yellow and orange sunburst.
+
+The damaged rocket reappears, covered in beige repair tape and emitting smoke. The purple robot stands beside it wearing a yellow construction hard hat.
+
+The rocket begins to look repaired.
+
+### On-screen text
+
+```text
+FIRST, MAKE IT
+```
+
+Then:
+
+```text
+FAST
+```
+
+Rocket label:
+
+```text
+MY APP
+```
+
+---
+
+## 00:07.55–00:11.65 — Prompt 1: Add database indexes
+
+A pale-blue radial background appears.
+
+The purple robot stands beside an illustrated database table or application window titled `users`. It holds a magnifying glass, examining rows represented by horizontal lavender bars.
+
+A highlighted red row moves through the table, illustrating searching through rows.
+
+The illustration then changes. Four colored reference tabs marked A through D appear on the right. The C tab and the corresponding row turn green. The robot points directly at the selected row and smiles, illustrating indexed lookup.
+
+A terminal-style panel types out the recommendation.
+
+### All on-screen text
+
+```text
+MAKE IT FAST
+1 / 16
+```
+
+```text
+ADD INDEXES
+```
+
+Window title:
+
+```text
+users
+```
+
+Index labels:
+
+```text
+A
+B
+C
+D
+```
+
+Terminal:
+
+```text
+> add indexes for slow queries
+✓ jumps straight to the row
+```
+
+**Claim:** Adding indexes for the slowest database queries prevents the database from having to read every row and allows it to locate the relevant row directly.
+
+---
+
+## 00:11.65–00:14.70 — Prompt 2: Cache pages
+
+The background changes to coral and pink.
+
+The purple robot wears a yellow hard hat and stands beside a white webpage or document containing two purple horizontal lines.
+
+The document repeatedly appears to be rebuilt, and the robot looks unhappy or tired.
+
+The illustration then changes into a stack of completed webpages. The front page includes a small landscape image showing green mountains, blue sky, and a yellow sun.
+
+The robot smiles, and a green label appears across the finished page.
+
+### All on-screen text
+
+```text
+MAKE IT FAST
+2 / 16
+```
+
+```text
+CACHE PAGES
+```
+
+Initial label:
+
+```text
+built again...
+```
+
+Completed-page label:
+
+```text
+READY COPY
+```
+
+Terminal:
+
+```text
+> cache pages that rarely change
+✓ opens right away
+```
+
+**Claim:** Caching pages that rarely change allows them to open immediately instead of being rebuilt repeatedly.
+
+---
+
+## 00:14.70–00:17.05 — Prompt 3: Compress images
+
+A light-purple background appears.
+
+A large landscape picture showing mountains and a yellow sun is positioned beneath a cartoon compression press. A red label identifies the image as huge.
+
+The purple robot pushes or operates the press, reducing the image’s apparent size.
+
+A large illustrated smartphone appears beside the compressed picture. The smaller landscape image appears on its screen, followed by a turquoise check mark.
+
+### All on-screen text
+
+```text
+MAKE IT FAST
+3 / 16
+```
+
+```text
+COMPRESS IMAGES
+```
+
+Red label:
+
+```text
+HUGE
+```
+
+Terminal:
+
+```text
+> compress my images
+✓ phones don't wait
+```
+
+**Claim:** Compressing images reduces the time phone users spend waiting for images to load.
+
+---
+
+## 00:17.05–00:20.35 — Prompt 4: Load long lists page by page
+
+A turquoise radial background appears.
+
+A large, disorganized pile of white, lavender, and pale-yellow horizontal list items covers most of the purple robot, illustrating the problem of loading a long list at once.
+
+The pile is replaced by a neatly organized application window titled `orders`.
+
+The window contains five illustrated rows and three numbered pagination buttons. The highlighted button moves from page 1 to page 2 and then page 3.
+
+The robot appears happy beside the paginated interface.
+
+### All on-screen text
+
+```text
+MAKE IT FAST
+4 / 16
+```
+
+```text
+LOAD PAGE BY PAGE
+```
+
+Window title:
+
+```text
+orders
+```
+
+Pagination:
+
+```text
+1
+2
+3
+```
+
+Terminal:
+
+```text
+> load long lists page by page
+✓ not all at once
+```
+
+**Claim:** Long lists should be fetched or displayed in separate pages rather than loaded in their entirety at once.
+
+---
+
+# CATEGORY 2 — MAKE IT SAFE
+
+## 00:20.35–00:21.80 — Security section introduction
+
+The taped-up rocket returns against a green/turquoise sunburst background.
+
+There are fewer visible repair strips than in the earlier introduction. The rocket emits smoke, and white sparkles appear around it. The purple robot stands beside it wearing its yellow hard hat.
+
+### On-screen text
+
+```text
+NOW, MAKE IT
+```
+
+```text
+SAFE
+```
+
+Rocket:
+
+```text
+MY APP
+```
+
+---
+
+## 00:21.80–00:25.65 — Prompt 5: Hide API keys
+
+The scene changes to coral.
+
+The purple robot looks worried and points toward an illustrated browser window. A large gold key is plainly visible inside the browser.
+
+A red label identifies the key as visible to everyone.
+
+The scene changes to a blue smiling server with a gold key and a large yellow padlock. A turquoise robot with an angry expression stands beside it, apparently representing someone trying to obtain the key.
+
+A white sign announces that there is no key available there. The turquoise robot ends with crossed-out eyes.
+
+### All on-screen text
+
+```text
+MAKE IT SAFE
+5 / 16
+```
+
+```text
+HIDE YOUR API KEYS
+```
+
+Initial window:
+
+```text
+browser
+```
+
+Red label:
+
+```text
+visible to all
+```
+
+Second illustration:
+
+```text
+NO KEY HERE
+```
+
+Server:
+
+```text
+SERVER
+```
+
+Terminal:
+
+```text
+> move API keys to the server
+✓ nobody can copy them
+```
+
+**Claim:** Moving API keys to the server prevents people from copying them from the browser.
+
+No actual API key, credential, vendor, or API endpoint is displayed.
+
+---
+
+## 00:25.65–00:28.85 — Prompt 6: Check who owns every record
+
+A blue radial sunburst appears.
+
+The purple robot now wears large square glasses. Three file folders float above it:
+
+- A yellow folder.
+- A salmon-colored folder.
+- A purple folder.
+
+Each contains a different name or label.
+
+The illustration then shows a large locked yellow file folder. The turquoise robot appears tilted beside it with crossed-out eyes, illustrating denied access.
+
+### All on-screen text
+
+```text
+MAKE IT SAFE
+6 / 16
+```
+
+```text
+CHECK THE OWNER
+```
+
+Folder labels:
+
+```text
+ANA
+BEN
+TOK
+```
+
+Terminal:
+
+```text
+> check who owns every record
+✓ no opening other people’s data
+```
+
+**Claim:** Checking the ownership of every record prevents users from opening other users’ data.
+
+The third illustrated folder visibly reads `TOK`; its intended meaning is not explained.
+
+---
+
+## 00:28.85–00:31.80 — Prompt 7: Limit login attempts
+
+The background turns yellow.
+
+Four small gray robots with red eyes and red-tipped antennas approach a tall purple door with a yellow doorknob. The door represents the login interface.
+
+Three example password guesses appear above the robots.
+
+A striped red-and-black barrier then blocks the robots from reaching the door. A large red sign states that there have been too many attempts.
+
+### All on-screen text
+
+```text
+MAKE IT SAFE
+7 / 16
+```
+
+```text
+LIMIT LOGIN TRIES
+```
+
+Door:
+
+```text
+LOGIN
+```
+
+Example guesses:
+
+```text
+1234?
+qwerty?
+hello1?
+```
+
+Barrier sign:
+
+```text
+TOO MANY
+TRIES
+```
+
+Terminal:
+
+```text
+> limit login attempts
+✓ bots can't keep guessing
+```
+
+**Claim:** Limiting login attempts prevents automated bots from continually guessing login credentials.
+
+No numerical login limit or lockout duration is specified.
+
+---
+
+## 00:31.80–00:35.20 — Prompt 8: Check all input on the server
+
+The background changes to purple.
+
+The purple robot uses a magnifying glass to inspect three moving input labels beside a smiling blue server.
+
+The scene changes to an illustrated browser window disguised with large glasses and a brown mustache. A label underneath sarcastically identifies it as a real user.
+
+This illustrates the claim that information received from a browser cannot automatically be trusted.
+
+### All on-screen text
+
+```text
+MAKE IT SAFE
+8 / 16
+```
+
+```text
+CHECK ALL INPUT
+```
+
+Moving input labels:
+
+```text
+name
+age
+file
+```
+
+Server label:
+
+```text
+SERVER
+```
+
+Disguised window:
+
+```text
+browser
+```
+
+Label underneath:
+
+```text
+“totally real user”
+```
+
+Terminal:
+
+```text
+> check input on the server
+✓ the browser can be faked
+```
+
+**Claim:** Every input should be checked on the server because browser-side behavior or information can be faked.
+
+---
+
+# CATEGORY 3 — SURVIVE REAL USERS
+
+## 00:35.20–00:37.45 — Reliability section introduction
+
+The rocket returns against a coral sunburst background.
+
+It now has a coral nose cone, blue window, purple fins, and substantially less repair tape. White sparkles surround it. The purple robot remains beside it wearing a hard hat.
+
+### On-screen text
+
+```text
+NOW, MAKE IT
+```
+
+```text
+SURVIVE
+REAL USERS
+```
+
+Rocket:
+
+```text
+MY APP
+```
+
+---
+
+## 00:37.45–00:39.75 — Prompt 9: Charge once per order
+
+A yellow-orange radial background appears.
+
+A large illustrated smartphone shows a checkout screen with a total and a green payment button.
+
+A cartoon human finger presses the payment button.
+
+Two receipt-like documents appear beside the phone. The first is marked as paid, with a green check. The second is crossed out with a large red X, demonstrating that a second payment should not be processed.
+
+### All on-screen text
+
+```text
+SURVIVE REAL USERS
+9 / 16
+```
+
+```text
+CHARGE ONCE
+```
+
+Phone:
+
+```text
+Total
+```
+
+```text
+PAY
+```
+
+First receipt:
+
+```text
+charge 1
+paid ✓
+```
+
+Second receipt:
+
+```text
+charge 2
+```
+
+Terminal:
+
+```text
+> charge once per order
+✓ even if they tap twice
+```
+
+**Claim:** An order should be charged only once, even when a user presses the payment button twice.
+
+**Price information:** There is a `Total` label, but no monetary amount, currency, price, or payment-provider name is displayed.
+
+---
+
+## 00:39.75–00:42.35 — Prompt 10: Send emails in the background
+
+The background becomes light blue.
+
+The purple robot initially looks worried and waits beside a large white envelope and a clock with a moving red hand.
+
+A small white sign indicates that the user is waiting.
+
+The scene then changes to the smiling purple robot above a row of envelopes traveling along a conveyor-like line. A green check mark appears beside the robot.
+
+### All on-screen text
+
+```text
+SURVIVE REAL USERS
+10 / 16
+```
+
+```text
+EMAILS IN BACKGROUND
+```
+
+Initial label:
+
+```text
+waiting...
+```
+
+Terminal:
+
+```text
+> send emails in the background
+✓ nobody waits
+```
+
+**Claim:** Sending emails in the background avoids making users wait for email delivery operations.
+
+No email service or background-job product is identified.
+
+---
+
+## 00:42.35–00:46.50 — Prompt 11: Add timeouts to outside APIs
+
+A coral sunburst appears.
+
+The purple robot becomes encased in a translucent block resembling ice, illustrating a frozen application.
+
+Beside it is a large yellow snail with a green spiral shell, representing a slow external API. A large clock appears overhead with a rotating red hand.
+
+A red label announces that time is up. The robot subsequently becomes unfrozen and smiles.
+
+### All on-screen text
+
+```text
+SURVIVE REAL USERS
+11 / 16
+```
+
+```text
+ADD TIMEOUTS
+```
+
+Snail label:
+
+```text
+slow API
+```
+
+Red sign:
+
+```text
+TIME’S UP
+```
+
+Terminal:
+
+```text
+> add timeouts to outside APIs
+✓ one slow API can't freeze us
+```
+
+**Claim:** Every outside API should have a timeout so that one slow external service cannot freeze the application.
+
+No specific timeout length is given.
+
+---
+
+## 00:46.50–00:49.82 — Prompt 12: Retry failed calls and increase the wait
+
+The scene changes to a medium-blue sunburst background.
+
+The purple robot faces a red-orange server labeled `API`. The server has crossed-out eyes and a straight mouth, representing failure.
+
+A white paper airplane moves between the robot and the failed server, illustrating outgoing requests or retry attempts.
+
+Three bars of increasing height subsequently appear:
+
+- A short yellow bar.
+- A medium-height coral bar.
+- A tall green bar.
+
+They are numbered 1, 2, and 3, illustrating increasing waiting intervals.
+
+### All on-screen text
+
+```text
+SURVIVE REAL USERS
+12 / 16
+```
+
+```text
+RETRY, THEN WAIT
+```
+
+Server:
+
+```text
+API
+```
+
+Bar labels:
+
+```text
+1
+2
+3
+```
+
+Terminal:
+
+```text
+> retry failed calls
+✓ wait longer each time
+```
+
+**Claim:** Failed calls should be retried, with a progressively longer delay between attempts.
+
+The illustration displays three bars, but the narrator does not specify an exact retry count, formula, or duration.
+
+---
+
+# CATEGORY 4 — LET YOU SLEEP
+
+## 00:49.82–00:51.58 — Operations and recovery section introduction
+
+The background changes to a dark indigo sunburst.
+
+The rocket appears nearly or completely repaired beside the purple robot in its yellow construction hard hat. Smoke continues coming from beneath the rocket.
+
+### On-screen text
+
+```text
+NOW, MAKE IT
+```
+
+```text
+LET YOU
+SLEEP
+```
+
+Rocket:
+
+```text
+MY APP
+```
+
+---
+
+## 00:51.58–00:54.35 — Prompt 13: Back up the database nightly
+
+A dark nighttime radial background appears with stars and a crescent moon.
+
+A large smiling blue database cylinder sits on the left. Several smaller smiling database cylinders in turquoise, purple, and coral appear around it, representing backup copies.
+
+The scene changes to a large turquoise backup cylinder beside the blue original.
+
+A curved yellow arrow points from the copy back toward the original database, and a turquoise check mark appears, illustrating successful restoration.
+
+### All on-screen text
+
+```text
+LET YOU SLEEP
+13 / 16
+```
+
+```text
+BACK UP NIGHTLY
+```
+
+Original database:
+
+```text
+DATA
+```
+
+Backup database:
+
+```text
+COPY
+```
+
+Terminal:
+
+```text
+> back up the database nightly
+✓ and test the restore
+```
+
+**Claim:** The database should be backed up every night, and restoration from the backup should be tested.
+
+No backup platform, retention period, storage location, or restore-testing frequency is supplied.
+
+---
+
+## 00:54.35–00:56.27 — Prompt 14: Test sign-up and payment
+
+The background becomes turquoise.
+
+The purple robot wears square glasses and points toward two large white checklist items. Each initially has an empty lavender checkbox.
+
+The boxes change to turquoise circles containing white check marks, and the robot smiles.
+
+### All on-screen text
+
+```text
+LET YOU SLEEP
+14 / 16
+```
+
+```text
+TEST WHAT MATTERS
+```
+
+Checklist:
+
+```text
+SIGN-UP
+```
+
+```text
+PAYMENT
+```
+
+Terminal:
+
+```text
+> test sign-up and payment
+✓ before users find the bug
+```
+
+**Claim:** Automated or written tests should cover sign-up and payment so that bugs can be found before users encounter them.
+
+No testing framework or test implementation is shown.
+
+---
+
+## 00:56.27–00:57.61 — Prompt 15: Get an alert when errors jump
+
+The background is initially dark.
+
+The purple robot stands beside a large white chart labeled `errors`. A green line runs close to the bottom, showing relatively little activity.
+
+The line then turns red and rises sharply toward the upper-right corner. The background shifts toward dark red, the robot looks alarmed, and a large yellow bell appears above it.
+
+### All on-screen text
+
+```text
+LET YOU SLEEP
+15 / 16
+```
+
+```text
+GET AN ALERT
+```
+
+Chart:
+
+```text
+errors
+```
+
+Terminal:
+
+```text
+> alert me when errors jump
+✓ before users tell you
+```
+
+**Claim:** The application owner should receive an alert when errors increase sharply, before users report the problem.
+
+No alert threshold, monitoring service, error count, percentage, or notification channel is specified. The graph has no numerical axes.
+
+---
+
+## 00:57.61–01:01.10 — Prompt 16: Roll back to the last version
+
+A purple radial background appears.
+
+Three large application-version cards are arranged horizontally.
+
+- `v1` is green with a smiling face.
+- `v2` is green with a smiling face.
+- `v3` is red-orange, tilted, and has crossed-out eyes.
+
+The purple robot initially stands on the broken third version and looks worried.
+
+It then moves back to the second version, `v2`.
+
+The second version is highlighted with a yellow outline. The robot smiles, and a yellow label explicitly announces the return to version 2.
+
+The progress bar is filled through all 16 steps.
+
+### All on-screen text
+
+```text
+LET YOU SLEEP
+16 / 16
+```
+
+```text
+ROLL BACK
+```
+
+Version cards:
+
+```text
+v1
+v2
+v3
+```
+
+Yellow label:
+
+```text
+BACK TO v2
+```
+
+Terminal:
+
+```text
+> roll back to the last version
+✓ one command
+```
+
+**Claim:** A broken deployment should be reversible to the previous application version using one command.
+
+The illustrated example rolls back from version 3 to version 2.
+
+---
+
+# Closing demonstration and calls to action
+
+## 01:01.10–01:01.88 — The 2 a.m. incident
+
+The nighttime bedroom returns.
+
+The purple robot is awake in bed underneath its purple blanket. A red phone floats over the bed. A crescent moon and stars are visible behind it.
+
+### On-screen text
+
+Heading:
+
+```text
+2 AM
+```
+
+Phone:
+
+```text
+2:00
+AM
+
+...
+```
+
+---
+
+## 01:01.88–01:02.66 — Broken deployment
+
+The bedroom becomes tinted dark red, emphasizing the emergency.
+
+The phone now says that the application is down. The robot looks distressed.
+
+### On-screen text
+
+Red heading:
+
+```text
+BROKEN DEPLOY
+```
+
+Phone:
+
+```text
+2:00
+AM
+
+APP DOWN
+```
+
+---
+
+## 01:02.66–01:03.47 — One-line rollback demonstration
+
+A purple radial background replaces the bedroom.
+
+A large white title card appears over a stylized terminal window. The command `rollback` is typed in yellow, followed by a green confirmation message.
+
+### On-screen text
+
+Heading:
+
+```text
+ONE LINE
+```
+
+Window title:
+
+```text
+terminal
+```
+
+Terminal:
+
+```text
+> rollback
+✓ back on v2
+```
+
+**Important distinction:** `rollback` is presented as an illustrative one-word command. No particular deployment platform, command-line tool, configuration, or executable implementation is identified.
+
+---
+
+## 01:03.47–01:04.50 — Back to bed
+
+The nighttime bedroom returns to its original dark-blue color.
+
+The purple robot is sleeping peacefully again under the purple blanket. A crescent moon, stars, and ascending sleep letters are visible.
+
+### On-screen text
+
+```text
+BACK TO BED
+```
+
+Sleep letters:
+
+```text
+Z
+Z
+Z
+```
+
+---
+
+## 01:04.50–01:05.72 — All prompts are in the caption
+
+The scene changes to a pale-yellow sunburst.
+
+A large illustrated white document or list appears. It contains eight visible colored bullet points in four color groups, accompanied by purple horizontal lines representing text.
+
+A large red downward-pointing arrow appears at the lower right, directing viewers toward the video caption.
+
+### On-screen text
+
+```text
+ALL 16 ARE IN
+THE CAPTION
+```
+
+The document’s purple lines do not contain readable words.
+
+**Claim:** All 16 prompts are available in the video’s caption. The actual external caption is not included in the visible video, so its contents cannot be independently verified from this file.
+
+---
+
+## 01:05.72–01:07.14 — Which recommendation is missing?
+
+The background changes to purple.
+
+A 4-by-4 grid of rounded numbered boxes animates into view.
+
+The first row is yellow, the second turquoise, the third coral, and the fourth lavender. Individual numbers briefly become white as the animation cycles through possible selections.
+
+### On-screen text
+
+Heading:
+
+```text
+WHICH ONE IS YOUR
+APP MISSING?
+```
+
+Grid:
+
+```text
+1    2    3    4
+5    6    7    8
+9   10   11   12
+13  14   15   16
+```
+
+The number `7` and later `2` are visibly highlighted in white during the animation. The highlight is animated rather than indicating a definitive answer.
+
+---
+
+## 01:07.14–01:08.10 — Comment the number
+
+A yellow-orange radial background appears with a brown ground.
+
+The smiling purple robot stands on the lower left and gestures toward a large white speech bubble.
+
+The number in the bubble changes several times.
+
+### On-screen text
+
+Heading:
+
+```text
+COMMENT
+THE NUMBER
+```
+
+Speech bubble, in sequence:
+
+```text
+#5
+```
+
+```text
+#13
+```
+
+```text
+#16
+```
+
+---
+
+## 01:08.10–01:10.209 — Send the video to a friend
+
+The final scene shows a light-blue sky with white clouds.
+
+The fully repaired white rocket flies upward with a bright orange and yellow exhaust flame.
+
+The purple robot hangs onto the left side of the rocket, while the turquoise robot hangs onto its right side. Both appear happy.
+
+A white rectangular banner encourages viewers to share the video.
+
+### On-screen text
+
+```text
+SEND TO A FRIEND
+WHO VIBE CODES
+```
+
+Rocket:
+
+```text
+MY APP
+```
+
+The video ends with the flying rocket and the two robots.
+
+---
+
+# 3. Complete verbatim spoken transcript with timestamps
+
+There is one continuous narrator. The timestamps below are aligned to the spoken phrases rather than necessarily to the exact frame of each visual transition. Punctuation and sentence divisions are supplied for readability.
+
+| Timestamp | Verbatim speech |
+|---|---|
+| 00:00.00–00:02.48 | Make your vibe-coded app production-ready. |
+| 00:02.56–00:03.67 | Sixteen prompts. |
+| 00:03.76–00:05.78 | And the last one saves you at 2 a.m. |
+| 00:05.92–00:07.44 | First, make it fast. |
+| 00:07.60–00:11.53 | Add indexes for my slowest queries, so the database stops reading every row. |
+| 00:11.68–00:14.63 | Cache the pages that rarely change, so they open right away. |
+| 00:14.72–00:16.97 | Compress my images, so phones don't wait. |
+| 00:17.04–00:20.24 | Load long lists page by page, not all at once. |
+| 00:20.40–00:21.67 | Now, make it safe. |
+| 00:21.80–00:25.51 | Move my API keys to the server so nobody can copy them from the browser. |
+| 00:25.60–00:28.78 | Check who owns every record, so users can't open each other's data. |
+| 00:28.88–00:31.68 | Limit login attempts, so bots can't keep guessing. |
+| 00:31.84–00:35.10 | Check every input on the server because the browser can be faked. |
+| 00:35.20–00:37.35 | Now, make it survive real users. |
+| 00:37.44–00:39.68 | Charge once, even if they tap pay twice. |
+| 00:39.76–00:42.23 | Send emails in the background so nobody waits. |
+| 00:42.32–00:46.43 | Put a timeout on every outside API, so one slow service can't freeze you. |
+| 00:46.56–00:49.73 | Retry failed calls, and wait a bit longer each time. |
+| 00:49.84–00:51.51 | And now, make it let you sleep. |
+| 00:51.60–00:54.26 | Back up the database every night, and test the restore. |
+| 00:54.35–00:56.15 | Write tests for sign-up and payment. |
+| 00:56.24–00:57.57 | Alert me when errors jump. |
+| 00:57.68–01:01.03 | And sixteen, roll back to the last version with one command. |
+| 01:01.12–01:01.78 | 2 a.m. |
+| 01:01.84–01:02.59 | Broken deploy. |
+| 01:02.72–01:03.36 | One line. |
+| 01:03.48–01:04.23 | Back to bed. |
+| 01:04.32–01:05.67 | All sixteen are in the caption. |
+| 01:05.76–01:07.05 | Which one is your app missing? |
+| 01:07.20–01:08.03 | Comment the number, |
+| 01:08.08–01:10.10 | and send this to a friend who vibe codes. |
+
+No additional intelligible dialogue or other speakers are audible.
+
+---
+
+# 4. All 16 on-screen prompts and their exact accompanying results
+
+This section consolidates the terminal-style text separately from the spoken narration. The spoken instructions and displayed prompts are not always word-for-word identical.
+
+## Performance — Make it fast
+
+### 1. Add indexes
+
+```text
+> add indexes for slow queries
+✓ jumps straight to the row
+```
+
+### 2. Cache pages
+
+```text
+> cache pages that rarely change
+✓ opens right away
+```
+
+### 3. Compress images
+
+```text
+> compress my images
+✓ phones don't wait
+```
+
+### 4. Load page by page
+
+```text
+> load long lists page by page
+✓ not all at once
+```
+
+## Security — Make it safe
+
+### 5. Hide your API keys
+
+```text
+> move API keys to the server
+✓ nobody can copy them
+```
+
+### 6. Check the owner
+
+```text
+> check who owns every record
+✓ no opening other people’s data
+```
+
+### 7. Limit login tries
+
+```text
+> limit login attempts
+✓ bots can't keep guessing
+```
+
+### 8. Check all input
+
+```text
+> check input on the server
+✓ the browser can be faked
+```
+
+## Reliability — Survive real users
+
+### 9. Charge once
+
+```text
+> charge once per order
+✓ even if they tap twice
+```
+
+### 10. Emails in background
+
+```text
+> send emails in the background
+✓ nobody waits
+```
+
+### 11. Add timeouts
+
+```text
+> add timeouts to outside APIs
+✓ one slow API can't freeze us
+```
+
+### 12. Retry, then wait
+
+```text
+> retry failed calls
+✓ wait longer each time
+```
+
+## Operations and recovery — Let you sleep
+
+### 13. Back up nightly
+
+```text
+> back up the database nightly
+✓ and test the restore
+```
+
+### 14. Test what matters
+
+```text
+> test sign-up and payment
+✓ before users find the bug
+```
+
+### 15. Get an alert
+
+```text
+> alert me when errors jump
+✓ before users tell you
+```
+
+### 16. Roll back
+
+```text
+> roll back to the last version
+✓ one command
+```
+
+### Additional closing terminal demonstration
+
+```text
+> rollback
+✓ back on v2
+```
+
+---
+
+# 5. Every specific tool, product, technology, and software concept
+
+## Named products
+
+| Product | Timestamp | How it appears |
+|---|---|---|
+| Claude | 00:02.47–00:03.70 | An animated software window titled `claude`, containing numbered example prompts. |
+
+**Claude is the only clearly named software product visible in the video.** The narrator does not explicitly say the name Claude.
+
+No identifiable Claude model or subscription level is shown.
+
+## Generic tools and technologies
+
+| Tool, technology, or concept | Where it appears |
+|---|---|
+| Vibe-coded application | Opening and closing narration |
+| AI coding prompts | Introduction and all 16 recommendations |
+| Terminal or command-line interface | Prompt panels and closing rollback demonstration |
+| Database | Prompts 1, 6 and 13 |
+| Database queries | Prompt 1 |
+| Database indexes | Prompt 1 |
+| Database rows | Prompt 1 |
+| `users` table/window | Prompt 1 |
+| Page caching | Prompt 2 |
+| Cached copies of webpages | Prompt 2 |
+| Image compression | Prompt 3 |
+| Mobile phones | Prompt 3 and emergency scenes |
+| Pagination | Prompt 4 |
+| `orders` table/window | Prompt 4 |
+| API keys | Prompt 5 |
+| Servers | Prompts 5 and 8 |
+| Browsers | Prompts 5 and 8 |
+| Record ownership and authorization | Prompt 6 |
+| Login attempts | Prompt 7 |
+| Automated bots | Prompt 7 |
+| Login rate limiting | Prompt 7 |
+| Server-side input validation | Prompt 8 |
+| Name, age and file inputs | Prompt 8 |
+| Payment processing | Prompts 9 and 14 |
+| Duplicate-payment prevention | Prompt 9 |
+| Order processing | Prompt 9 |
+| Background email processing | Prompt 10 |
+| External or outside APIs | Prompts 11 and 12 |
+| API timeouts | Prompt 11 |
+| Failed-call retries | Prompt 12 |
+| Progressively increasing retry delays | Prompt 12 |
+| Database backups | Prompt 13 |
+| Backup restoration testing | Prompt 13 |
+| Sign-up testing | Prompt 14 |
+| Payment testing | Prompt 14 |
+| Error monitoring | Prompt 15 |
+| Error alerts | Prompt 15 |
+| Application deployment | Prompt 16 and closing demonstration |
+| Application versioning | Prompt 16 |
+| Deployment rollback | Prompt 16 |
+| `rollback` command | Closing terminal illustration |
+
+Some conventional technical terms in this table, such as pagination and rate limiting, describe the demonstrated mechanisms. They are not necessarily spoken verbatim in those words.
+
+## Websites, vendors, and platforms not identified
+
+The video does **not** display or specify:
+
+- A website URL or domain.
+- A real software dashboard.
+- A database vendor.
+- A hosting or cloud provider.
+- A payment processor.
+- An email provider.
+- A monitoring service.
+- A testing framework.
+- A backup service.
+- A programming language.
+- A source-code repository.
+- A deployment platform.
+- A specific mobile phone manufacturer.
+- A specific AI model.
+- A social-media account name or creator handle.
+
+The illustrated UI windows are generic cartoons rather than identifiable live software demonstrations.
+
+---
+
+# 6. Every specific number, price, time, and example value
+
+| Number or value | Meaning or context |
+|---|---|
+| `16` | Total number of prompts. |
+| `1` through `16` | Numbered prompt list in the illustrated Claude window. |
+| `1 / 16` through `16 / 16` | Progress counters on the recommendation slides. |
+| `2 AM` | Time at which the final recommendation supposedly helps during an emergency. |
+| `2:00 AM` | Time displayed on the illustrated emergency phone. |
+| `1`, `2`, `3` | Pagination buttons on the orders interface. |
+| `1234?` | Example login guess. |
+| `qwerty?` | Example login guess. |
+| `hello1?` | Example login guess containing the numeral 1. |
+| Once | Recommended number of charges per order. |
+| Twice | Example of a user tapping the payment button two times. |
+| `charge 1` | First payment, marked paid. |
+| `charge 2` | Second payment, crossed out. |
+| One slow service | Example of a single external service potentially freezing an application. |
+| `1`, `2`, `3` | Three increasingly tall retry-delay bars. |
+| Every night / nightly | Recommended database backup frequency. |
+| `v1` | First application version, illustrated as working. |
+| `v2` | Second application version, illustrated as working. |
+| `v3` | Third application version, illustrated as broken. |
+| `BACK TO v2` | Illustrated rollback destination. |
+| One command | Claimed number of commands required to roll back. |
+| `ONE LINE` | Claimed length of the rollback operation. |
+| `#5` | Example comment number. |
+| `#13` | Example comment number. |
+| `#16` | Example comment number. |
+| Four categories | The video divides the 16 recommendations into four sections. |
+| Four prompts per category | The visual organization of the recommendations. |
+| 4 × 4 | Layout of the final grid containing all 16 recommendations. |
+
+### Other example labels
+
+- Database/index references: `A`, `B`, `C`, `D`.
+- Folder labels: `ANA`, `BEN`, `TOK`.
+- Input examples: `name`, `age`, `file`.
+- Example database/application names: `users`, `orders`.
+- Example application label: `MY APP`.
+
+### Prices and financial figures
+
+**No prices or monetary amounts are stated or displayed.**
+
+Specifically, there are no:
+
+- Dollar amounts.
+- Subscription prices.
+- Product costs.
+- Transaction amounts.
+- Currency symbols.
+- Discounts.
+- Revenue claims.
+- Savings figures.
+
+The payment illustration contains the words `Total` and `PAY`, but no readable monetary total.
+
+---
+
+# 7. Complete list of recommendations and claims
+
+The following captures the instructional and promotional claims made by the video. These are the video's claims, not independently demonstrated performance or security guarantees.
+
+| No. | Recommended action | Claimed result or reason |
+|---:|---|---|
+| 1 | Add database indexes for slow queries. | The database stops reading every row and can jump directly to the relevant row. |
+| 2 | Cache pages that rarely change. | The pages open immediately. |
+| 3 | Compress images. | Mobile-phone users do not have to wait for images. |
+| 4 | Load long lists page by page. | The entire list is not loaded at once. |
+| 5 | Move API keys to the server. | People cannot copy the keys from the browser. |
+| 6 | Check who owns every record. | Users cannot open one another’s data. |
+| 7 | Limit login attempts. | Bots cannot keep guessing credentials. |
+| 8 | Validate every input on the server. | The browser can be faked and therefore cannot be trusted as the sole validation layer. |
+| 9 | Charge only once per order. | A user tapping Pay twice does not result in two charges. |
+| 10 | Send emails in the background. | Users do not have to wait for email processing. |
+| 11 | Put a timeout on every outside API. | One slow service cannot freeze the application. |
+| 12 | Retry failed calls and increase the delay each time. | Failed requests are retried with progressively longer waiting periods. |
+| 13 | Back up the database every night and test restoration. | The backup can be used to restore the database. |
+| 14 | Write tests for sign-up and payment. | Bugs can be detected before users find them. |
+| 15 | Generate alerts when errors jump. | The application owner can learn about problems before users report them. |
+| 16 | Make the application reversible to its last version using one command. | A broken deployment can be rolled back quickly, including during a 2 a.m. emergency. |
+
+### Additional overall claims
+
+- A vibe-coded application can be made production-ready using these 16 prompts.
+- The recommendations are intended to make the application fast.
+- The recommendations are intended to make the application safe.
+- The recommendations are intended to help the application survive real users.
+- The recommendations are intended to allow the application owner to sleep without being disrupted by avoidable incidents.
+- The final prompt is particularly valuable during a 2 a.m. outage.
+- A broken deployment can be reversed with one line, allowing the operator to go back to bed.
+- All 16 prompts are said to be in the video caption.
+
+### Calls to action
+
+The narrator explicitly asks viewers to:
+
+1. Identify which recommendation their app is missing.
+2. Comment the corresponding number.
+3. Send the video to a friend who vibe codes.
+
+---
+
+## 8. Unclear, unverified, or unspecified details
+
+- The narrator’s identity is not supplied.
+- The creator’s name, account, and website are not visible.
+- The real caption mentioned at the end is not part of the visible video file.
+- The animated Claude window does not show a specific model, actual conversation, implemented code, or verified output.
+- The terminal command `rollback` is illustrative; the video does not establish that it works as written on any particular platform.
+- The exact technical implementations behind the 16 prompts are not demonstrated.
+- There are no benchmark results, before-and-after measurements, actual testing results, live deployment results, or real transaction records.
+- No precise maximum login attempts, API timeout duration, retry intervals, monitoring threshold, backup-retention period, or production service-level target is given.
+- The video does not establish that completing these 16 recommendations alone guarantees production readiness, security, or reliability.
+- The displayed UI text is predominantly clear. Briefly animated typing fragments and blinking cursors have been consolidated into the completed text above rather than being treated as separate statements.

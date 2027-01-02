@@ -1,0 +1,31 @@
+{
+  "name": "artex-command-center",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ARTEX Data Command Center — private read-only portfolio, CRM, brand, and ops hub",
+  "scripts": {
+    "dev": "next dev --port 43123",
+    "build": "node scripts/write-sync-manifest.mjs && next build && node scripts/migrate.mjs",
+    "start": "next start --port 43123",
+    "lint": "next lint",
+    "test:stripe-ach": "node scripts/test-stripe-ach.mjs",
+    "test:stripe-os": "node scripts/test-stripe-os.mjs",
+    "test:stripe-os-wave2": "node scripts/test-stripe-os-wave2.mjs",
+    "sync": "./scripts/sync-from-ops.sh"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "^0.6.4",
+    "next": "^15.5.31",
+    "pdf-lib": "^1.17.1",
+    "pg": "^8.23.1",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.3",
+    "@types/pg": "^8.23.1",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "typescript": "^5.9.3"
+  }
+}

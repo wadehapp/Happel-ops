@@ -1,0 +1,1036 @@
+# Detailed video description and verbatim transcript
+
+**Video duration:** 00:32.93  
+**Resolution:** 1080 × 1920 pixels  
+**Frame rate:** 29.97 fps  
+**Format:** Vertical, short-form social media video  
+**Language:** English  
+**Number of speakers:** One  
+**Main subject:** Grok bots that the speaker claims can find or make money for users.
+
+The video combines a brief screen recording of a bot marketplace with footage of a man speaking directly to the camera from inside a car. It features a persistent headline and animated, word-highlighted subtitles.
+
+**Transcription note:** Timestamps are approximate to within a fraction of a second. Website descriptions that are visibly truncated are transcribed only as far as they appear on screen. I have not reconstructed their missing endings. The spoken transcript and the on-screen captions are recorded separately because they differ in several places.
+
+---
+
+# 1. Chronological visual description
+
+## 00:00–00:01.15 — Grok Bot Marketplace, Marketing category
+
+The video opens with a horizontal screen recording positioned across the middle of the vertical frame. Above and below it are enlarged, heavily blurred versions of the same imagery, filling the portrait canvas.
+
+A large, centered headline appears near the top in black lettering on white, rounded rectangular backgrounds:
+
+> Grok bots  
+> that pay you
+
+This headline remains visible throughout the entire video.
+
+The website has a predominantly white interface with black text, light-gray category buttons, and small, colorful geometric bot icons with pairs of white eyes.
+
+The main heading reads:
+
+> Marketplace
+
+A horizontal row of category-selection buttons appears underneath. The **Marketing** button is selected, indicated by a black background and white lettering.
+
+Below that is a search bar with a magnifying-glass icon.
+
+The page displays two columns of marketing-related bots, eight listings in each column, for 16 visible listings in total. Each listing contains:
+
+- A colorful bot icon.
+- The bot's name.
+- Its creator's name.
+- A short, truncated description.
+- A gray button labeled “Add.”
+
+A hand-shaped mouse cursor is positioned over the **Design** category.
+
+The speaker begins talking immediately, although he is not yet visible.
+
+Animated subtitles appear below the website. They use bold uppercase lettering with thick black outlines. The word being spoken is highlighted in yellow, while the remaining words are white.
+
+The first subtitle groups are:
+
+> IN FACT
+
+> THERE ARE
+
+> ACTUALLY SPECIFIC
+
+---
+
+## 00:01.15–00:02.85 — Marketplace changes to Design category
+
+The Marketing listings fade, and the website switches to the **Design** category.
+
+The Design button becomes black with white lettering, indicating that it is selected. Marketing returns to a light-gray background.
+
+The heading beneath the search bar changes to:
+
+> Design
+
+Four design-related bot listings appear in two columns and two rows:
+
+- Imogen
+- figma bro
+- Critiquito: Design Critique
+- Game Art Director
+
+Each has a colored bot icon and an “Add” button.
+
+Because this category contains fewer visible listings, the website footer is now visible beneath a horizontal dividing line.
+
+The footer includes a stylized SpaceX logo, a copyright line, and several columns of navigation links covering products, solutions, developers, company information, legal information, downloads, Grok Bot, enterprise services, trust, and social media.
+
+The mouse cursor moves from the Design tab toward the Personal tab. The page does not visibly change to Personal before the video cuts away.
+
+The animated subtitle groups include:
+
+> ACTUALLY SPECIFIC
+
+> GROKBOTS YOU
+
+> CAN RUN
+
+No bot is visibly added, opened, configured, or run.
+
+---
+
+## 00:02.85–00:05.10 — Cut to the presenter inside a car
+
+The central horizontal footage cuts from the website to a man sitting in the front of a vehicle, beside a partially visible steering wheel.
+
+The blurred upper and lower background changes to match the new footage. The headline remains unchanged.
+
+### The person on screen
+
+The presenter is an adult man with:
+
+- Light skin.
+- Short, light-brown or reddish-brown hair, styled upward and to the side.
+- A neatly trimmed reddish-brown beard and mustache.
+- Black rectangular eyeglasses.
+- A black short-sleeved T-shirt with a large gray-and-white graphic and stylized black lettering.
+- A small clip-on wireless microphone with a gray furry windscreen attached to his upper chest.
+- A dark rectangular smartwatch or wrist-worn device.
+- An orange wristband on the opposite wrist.
+- A black covering or brace around one finger.
+
+His identity is not provided in the video. The lettering on his shirt and the branding on his smaller accessories are not sufficiently clear to transcribe confidently.
+
+### The vehicle interior
+
+Visible elements include:
+
+- White upholstered seats and headrests.
+- A gray ceiling and interior pillars.
+- A partially visible dark steering wheel on the right side of the image.
+- White and dark door trim.
+- A narrow pink or magenta accent-light strip.
+- A large black camera and lens protruding into the left side of the shot.
+- A dark geometric, decorative screen or fence visible through the side window, with green foliage and colored elements behind it.
+
+There is no clearly visible vehicle manufacturer logo or model designation.
+
+The man looks toward the camera and moves one hand forward and downward in a chopping gesture as he claims that certain Grok bots can make money.
+
+Subtitles include:
+
+> CAN RUN
+
+> THAT JUST
+
+> MAKE YOU
+
+> MONEY
+
+---
+
+## 00:05.10–00:07.85 — Explaining bots that search for money
+
+The presenter tilts his head slightly upward, brings his hands together, and then separates them.
+
+He gestures outward with an open hand as he explains that people have created bots that go out and find things for users.
+
+His manner is animated and enthusiastic.
+
+Subtitles:
+
+> LIKE SOME
+
+> PEOPLE HAVE
+
+> MADE SOME
+
+> THAT GO
+
+> OUT AND
+
+> FIND YOU
+
+---
+
+## 00:07.85–00:10.70 — Unclaimed funds and property
+
+The man opens both hands, turns his head slightly, and raises one hand toward his chest and face.
+
+He alternates between looking directly at the camera and slightly away from it.
+
+He describes the supposed ability of Grok bots to locate:
+
+- Unclaimed funds.
+- Unclaimed property.
+
+No financial website, government database, bank account, payment, or actual unclaimed-property result is shown.
+
+Subtitles:
+
+> LIKE YOUR
+
+> UNCLAIMED FUNDS
+
+> YOUR UNCLAIMED
+
+> PROPERTY
+
+---
+
+## 00:10.70–00:13.90 — Bots selling things for users
+
+The presenter gestures with both palms open, then extends one arm outward.
+
+He says that a Grok bot could work to sell things for a user.
+
+The black finger covering is particularly visible as he moves his hands.
+
+Subtitles:
+
+> YOU COULD
+
+> HAVE A
+
+> GROKBOT WORKING
+
+> TO SELL
+
+> THINGS FOR
+
+> YOU OR
+
+There is no demonstration of an online store, marketplace listing, transaction, or sale.
+
+---
+
+## 00:13.90–00:16.90 — Finding compensation owed to someone
+
+The man leans slightly forward and spreads his hands apart.
+
+He raises one hand toward his chest and then motions outward toward the steering-wheel side of the frame.
+
+He discusses bots finding compensation that a person is owed.
+
+Subtitles:
+
+> YOU OR
+
+> FIND A
+
+> COMPENSATION
+
+> YOUR OWN
+
+> AND THINGS
+
+> LIKE THAT
+
+**Caption discrepancy:** The displayed caption reads “YOUR OWN,” but the speech sounds like “you're owed.”
+
+---
+
+## 00:16.90–00:19.50 — Describing it as a money-making tool
+
+The presenter briefly looks downward and raises both hands beside his face, holding them apart as if framing an idea.
+
+He then lowers his hands, smiles, looks toward the camera, and emphasizes the statement with a small forward hand gesture.
+
+He describes the technology as literally being a money-making thing.
+
+Subtitles:
+
+> LIKE THIS
+
+> IS LITERALLY
+
+> A MONEY
+
+> MAKING THING
+
+---
+
+## 00:19.50–00:22.95 — Claim that bots can perform tasks and find money
+
+The man leans forward, brings both hands up close to his face, and then spreads them outward.
+
+He looks toward the camera with raised eyebrows and gestures toward the lower-right side of the frame.
+
+He says that the bot can actually do things for the user and find money for them.
+
+Subtitles:
+
+> THAT CAN
+
+> ACTUALLY DO
+
+> THINGS FOR
+
+> YOU AND
+
+> FIND YOU
+
+> MONEY OR
+
+---
+
+## 00:22.95–00:25.85 — Making money while driving
+
+The presenter gestures inward toward himself and then lowers his hands.
+
+He looks down briefly before returning his gaze to the camera.
+
+He claims that a bot can find or make money for someone as they drive.
+
+Subtitles:
+
+> MAKE YOU
+
+> MONEY AS
+
+> YOU DRIVE
+
+Although the presenter is sitting in a vehicle, there is no clear evidence that the car is moving. The exterior background appears stationary, and there is no driving or road footage.
+
+---
+
+## 00:25.85–00:29.85 — Knowing what to do or finding a template
+
+Following a brief pause, the presenter raises both hands again.
+
+He makes a series of explanatory gestures, moving his hands apart and then bringing them closer together.
+
+He says the user needs to know what to do or find the correct template.
+
+Subtitles:
+
+> YOU JUST
+
+> KIND OF
+
+> HAVE TO
+
+> KNOW WHAT
+
+> TO DO
+
+> OR FIND
+
+> THE RIGHT
+
+> TEMPLATE
+
+He does not identify a particular money-making template, show instructions for creating one, or return to the marketplace.
+
+---
+
+## 00:29.85–00:32.93 — Closing statement
+
+The presenter briefly brings his fingers together, opens his hands toward the camera, and then lowers them.
+
+He smiles slightly and emphasizes his final words with a small downward motion of his hand.
+
+He states that this is something people can do right now.
+
+Subtitles:
+
+> BUT THIS
+
+> REALLY IS
+
+> SERIOUSLY A
+
+> THING YOU
+
+> CAN DO
+
+> RIGHT NOW
+
+The video ends abruptly with the presenter still seated in the vehicle.
+
+The headline remains visible until the final frame.
+
+There is no closing logo sequence, URL callout, purchase link, QR code, disclaimer, or follow/subscribe screen.
+
+---
+
+# 2. All readable on-screen text
+
+## 2.1. Persistent headline — 00:00–00:32.93
+
+Exactly as displayed, including capitalization and line arrangement:
+
+```text
+Grok bots
+that pay you
+```
+
+---
+
+## 2.2. Marketplace navigation — 00:00–00:02.85
+
+Main heading:
+
+```text
+Marketplace
+```
+
+Category buttons, in left-to-right order:
+
+```text
+All
+From Grok Bot Team
+Engineering
+Sales
+Marketing
+Design
+Personal
+Recruiting & People
+Product
+Operations
+```
+
+Search field placeholder:
+
+```text
+Search by creator or bot name
+```
+
+---
+
+## 2.3. Marketing marketplace listings — approximately 00:00–00:01.15
+
+Section heading:
+
+```text
+Marketing
+```
+
+The website displays 16 bot listings. Each has an individual button reading:
+
+```text
+Add
+```
+
+The ellipses below indicate where the website itself visibly cuts off its descriptions. Some final letters are extremely small.
+
+### Left column, top to bottom
+
+| No. | Bot and creator | Visible description | Button |
+|---|---|---|---|
+| 1 | SEO & AEO Desk by Adam Tanguay | Turns your keywords into content ideas and writer-ready briefs for s... | Add |
+| 2 | Clip Bot by This Week in AI | Finds the best moments in a long recording and cuts them into shor... | Add |
+| 3 | AI Search Visibility by Adam Tanguay | Checks whether AI assistants and Google recommend you, and wh... | Add |
+| 4 | Marketing Analyst by Josh Kim | Google Ads-first performance analyst: turns exports into weekly an... | Add |
+| 5 | Website Ops by Josh Kim | Website operations and content manager. Ships site changes as PR... | Add |
+| 6 | Market Researcher by Josh Kim | Monitors your competitors' public websites, ads, marketing, pricing,... | Add |
+| 7 | Writing Bot by Matt Palmer | A writing partner for drafting and revising essays, emails, docs, and ... | Add |
+| 8 | Paid Media Report Desk by Miguel Cruz | Turns your Google Ads, Meta, and LinkedIn exports into one weekly ... | Add |
+
+### Right column, top to bottom
+
+| No. | Bot and creator | Visible description | Button |
+|---|---|---|---|
+| 1 | Stills & Clips Desk by Matt Palmer | Pulls stills, thumbnails, and short clips out of your footage, sized for ... | Add |
+| 2 | Copy Humanizer by Massimo De Luisa | Edits and rewrites drafts, emails, and pages so they read like a pers... | Add |
+| 3 | Project Manager by Josh Kim | Marketing project manager that coordinates research, positioning, l... | Add |
+| 4 | Performance Marketer by Josh Kim | A performance marketer that turns Product Marketer ad copy into p... | Add |
+| 5 | Product Marketer by Josh Kim | Learns your product, brand, tone, and positioning principles; uses c... | Add |
+| 6 | Apple Search Ads Review by Chris Everett | Reviews your Apple Search Ads spend against your cost per install t... | Add |
+| 7 | Lead Pipeline Desk by Miguel Cruz | Scores your inbound leads, merges duplicates, assigns an owner, an... | Add |
+| 8 | Luma Pages by Jenna Nanpei | Builds and updates private Luma event pages for field marketers — ... | Add |
+
+The ending character after “positioning,” in the Project Manager description is difficult to distinguish with certainty.
+
+---
+
+## 2.4. Design marketplace listings — approximately 00:01.15–00:02.85
+
+Section heading:
+
+```text
+Design
+```
+
+### Left column
+
+| No. | Bot and creator | Visible description | Button |
+|---|---|---|---|
+| 1 | Imogen by Kent C. Dodds | Imogen the Impala Image Interpreter writes brief, copyable alt text f... | Add |
+| 2 | Critiquito: Design Critique by Manuel Muñoz Solera | Turns a screenshot or Figma link into a design critique with ranked, ... | Add |
+
+### Right column
+
+| No. | Bot and creator | Visible description | Button |
+|---|---|---|---|
+| 1 | figma bro by John Bai | Turns a Figma frame into a build spec, and audits your components,... | Add |
+| 2 | Game Art Director by Danny Limanseta | Turns a game concept into a style guide, palettes, and prompt shee... | Add |
+
+The capitalization of “figma bro” is lowercase on the website.
+
+---
+
+## 2.5. Website footer — approximately 00:01.15–00:02.85
+
+The following text appears beneath the Design marketplace listings.
+
+### Logo and copyright
+
+```text
+SPACEX
+© 2026 SpaceXAI LLC
+```
+
+“SPACEX” is displayed as a stylized logo. The copyright line is very small but appears to read as transcribed above.
+
+### Products
+
+```text
+Products
+Chat
+Build
+Imagine
+Voice
+Bot
+Grokipedia
+```
+
+### Download
+
+```text
+Download
+grok.com
+iOS
+Android
+Grok on X
+```
+
+### Solutions
+
+```text
+Solutions
+Business
+Government
+Customer Support
+Legal
+Security
+Use Cases
+```
+
+### Grok Bot
+
+```text
+Grok Bot
+Overview
+Marketplace
+Guides
+Use Cases
+```
+
+### Developers
+
+```text
+Developers
+API Overview
+Pricing
+Models
+Console
+Changelog
+Docs
+Status
+```
+
+### Enterprise
+
+```text
+Enterprise
+Contact Sales
+FAQs
+BAA
+```
+
+### Company
+
+```text
+Company
+About
+Colossus
+Careers
+News
+Contact
+```
+
+### Trust
+
+```text
+Trust
+Safety
+Security
+Privacy Portal
+Subprocessors
+Help Center
+```
+
+### Legal
+
+```text
+Legal
+Terms
+Enterprise Terms
+Privacy
+Cookies
+AUP
+Brand
+Privacy choices
+```
+
+### Social
+
+```text
+Social
+@SpaceXAI
+@grok
+Discord
+```
+
+The lowest row of footer links is partially cut off by the bottom edge of the central screen recording.
+
+No browser address bar or complete marketplace URL is visible.
+
+---
+
+# 3. Complete animated on-screen subtitle transcription
+
+The following is the sequence of the large animated captions beneath the central footage.
+
+The timestamps indicate approximately when each caption group appears. The captions have no visible terminal punctuation. Within each group, individual words change from white to yellow as the speaker talks.
+
+| Timestamp | Exact displayed caption |
+|---|---|
+| 00:00.10 | IN FACT |
+| 00:00.60 | THERE ARE |
+| 00:01.05 | ACTUALLY SPECIFIC |
+| 00:01.95 | GROKBOTS YOU |
+| 00:02.80 | CAN RUN |
+| 00:03.35 | THAT JUST |
+| 00:04.10 | MAKE YOU |
+| 00:04.60 | MONEY |
+| 00:05.05 | LIKE SOME |
+| 00:05.35 | PEOPLE HAVE |
+| 00:05.85 | MADE SOME |
+| 00:06.35 | THAT GO |
+| 00:06.85 | OUT AND |
+| 00:07.30 | FIND YOU |
+| 00:07.85 | LIKE YOUR |
+| 00:08.35 | UNCLAIMED FUNDS |
+| 00:09.45 | YOUR UNCLAIMED |
+| 00:10.00 | PROPERTY |
+| 00:10.80 | YOU COULD |
+| 00:11.05 | HAVE A |
+| 00:11.35 | GROKBOT WORKING |
+| 00:12.10 | TO SELL |
+| 00:13.30 | THINGS FOR |
+| 00:13.85 | YOU OR |
+| 00:14.35 | FIND A |
+| 00:15.05 | COMPENSATION |
+| 00:15.60 | YOUR OWN |
+| 00:16.00 | AND THINGS |
+| 00:16.35 | LIKE THAT |
+| 00:17.05 | LIKE THIS |
+| 00:17.35 | IS LITERALLY |
+| 00:17.85 | A MONEY |
+| 00:18.60 | MAKING THING |
+| 00:19.50 | THAT CAN |
+| 00:20.35 | ACTUALLY DO |
+| 00:21.10 | THINGS FOR |
+| 00:21.85 | YOU AND |
+| 00:22.10 | FIND YOU |
+| 00:22.60 | MONEY OR |
+| 00:23.10 | MAKE YOU |
+| 00:23.50 | MONEY AS |
+| 00:24.85 | YOU DRIVE |
+| 00:26.05 | YOU JUST |
+| 00:26.35 | KIND OF |
+| 00:26.50 | HAVE TO |
+| 00:26.85 | KNOW WHAT |
+| 00:27.60 | TO DO |
+| 00:28.05 | OR FIND |
+| 00:28.60 | THE RIGHT |
+| 00:28.85 | TEMPLATE |
+| 00:30.00 | BUT THIS |
+| 00:30.35 | REALLY IS |
+| 00:30.85 | SERIOUSLY A |
+| 00:31.35 | THING YOU |
+| 00:32.00 | CAN DO |
+| 00:32.35–00:32.93 | RIGHT NOW |
+
+There are brief intervals without lower captions around 00:25.85–00:26.05 and 00:29.85–00:30.00.
+
+### Differences between captions and spoken language
+
+- The headline uses **“Grok bots”** as two words.
+- The animated captions use **“GROKBOTS”** and **“GROKBOT”** as single words.
+- The caption **“YOUR OWN”** differs from the audible phrase “you're owed.”
+- The speaker's audible filler sounds, including “uh,” are generally omitted from the animated captions.
+- The spoken reduction “kinda” is captioned as **“KIND OF.”**
+
+---
+
+# 4. Complete verbatim spoken transcript with timestamps
+
+There is one continuous male speaking voice. The first approximately 2.85 seconds are heard over the marketplace screen recording; the remainder accompanies the on-camera presenter.
+
+Punctuation has been added for readability. Audible hesitations and filler sounds are retained.
+
+**00:00.00–00:00.55**
+
+> In fact,
+
+**00:00.55–00:03.35**
+
+> there are actually specific Grok bots you can run
+
+**00:03.35–00:05.05**
+
+> that just make you money.
+
+**00:05.05–00:06.35**
+
+> Like some people have made some
+
+**00:06.35–00:07.85**
+
+> that go out and find you, uh,
+
+**00:07.85–00:09.40**
+
+> like your unclaimed funds,
+
+**00:09.40–00:10.70**
+
+> your unclaimed property.
+
+**00:10.70–00:12.55**
+
+> You could have a Grok bot working to,
+
+**00:12.55–00:14.05**
+
+> uh, sell things for you
+
+**00:14.05–00:16.05**
+
+> or find, uh, compensation you're owed
+
+**00:16.05–00:16.95**
+
+> and things like that.
+
+**00:16.95–00:19.55**
+
+> Like this is literally a money-making thing
+
+**00:19.55–00:21.85**
+
+> that can actually do things for you
+
+**00:21.85–00:23.85**
+
+> and find you money or make you money,
+
+**00:23.85–00:25.70**
+
+> uh, as you drive.
+
+**00:25.70–00:27.55**
+
+> Uh, you just kinda have to know what
+
+**00:27.55–00:29.75**
+
+> to do or find the right template,
+
+**00:29.75–00:30.00**
+
+> [Brief pause/breath]
+
+**00:30.00–00:31.75**
+
+> but this really is seriously a thing
+
+**00:31.75–00:32.93**
+
+> you can do right now.
+
+### Continuous transcript
+
+> In fact, there are actually specific Grok bots you can run that just make you money. Like some people have made some that go out and find you, uh, like your unclaimed funds, your unclaimed property. You could have a Grok bot working to, uh, sell things for you or find, uh, compensation you're owed and things like that. Like this is literally a money-making thing that can actually do things for you and find you money or make you money, uh, as you drive. Uh, you just kinda have to know what to do or find the right template, but this really is seriously a thing you can do right now.
+
+**Audio note:** The short sounds before “sell” and “compensation” sound like unstressed “uh” fillers. The latter is represented as “A” in the on-screen caption. There are also occasional audible breaths. No other intelligible voices, distinct music, or significant sound effects are apparent.
+
+---
+
+# 5. Every specific tool, product, platform, and service referenced
+
+## 5.1. Main products discussed
+
+| Product/tool | How it appears |
+|---|---|
+| Grok | Named in the headline and speech; referenced in website navigation. |
+| Grok bots | Main subject of the entire video. |
+| Grok Bot | Website footer product/category name. |
+| Grok Bot Marketplace | Marketplace interface shown during the opening seconds. |
+| Bot templates | Mentioned verbally as something users can find to accomplish a task. No individual money-making template is identified. |
+
+## 5.2. All 20 individually named bots shown
+
+| No. | Bot | Creator | Category |
+|---|---|---|---|
+| 1 | SEO & AEO Desk | Adam Tanguay | Marketing |
+| 2 | Clip Bot | This Week in AI | Marketing |
+| 3 | AI Search Visibility | Adam Tanguay | Marketing |
+| 4 | Marketing Analyst | Josh Kim | Marketing |
+| 5 | Website Ops | Josh Kim | Marketing |
+| 6 | Market Researcher | Josh Kim | Marketing |
+| 7 | Writing Bot | Matt Palmer | Marketing |
+| 8 | Paid Media Report Desk | Miguel Cruz | Marketing |
+| 9 | Stills & Clips Desk | Matt Palmer | Marketing |
+| 10 | Copy Humanizer | Massimo De Luisa | Marketing |
+| 11 | Project Manager | Josh Kim | Marketing |
+| 12 | Performance Marketer | Josh Kim | Marketing |
+| 13 | Product Marketer | Josh Kim | Marketing |
+| 14 | Apple Search Ads Review | Chris Everett | Marketing |
+| 15 | Lead Pipeline Desk | Miguel Cruz | Marketing |
+| 16 | Luma Pages | Jenna Nanpei | Marketing |
+| 17 | Imogen | Kent C. Dodds | Design |
+| 18 | Critiquito: Design Critique | Manuel Muñoz Solera | Design |
+| 19 | figma bro | John Bai | Design |
+| 20 | Game Art Director | Danny Limanseta | Design |
+
+**Important distinction:** None of the 20 visible listings is explicitly titled as an unclaimed-funds finder, unclaimed-property finder, compensation recovery bot, or automatic money-making bot.
+
+---
+
+## 5.3. Other named platforms, products, organizations, and services
+
+These appear in the website text, bot descriptions, or footer, rather than being individually discussed by the presenter.
+
+| Name | Context |
+|---|---|
+| SpaceX | Website footer logo. |
+| SpaceXAI LLC | Copyright text. |
+| Grokipedia | Product link. |
+| grok.com | Download/footer link. |
+| Grok on X | Footer link. |
+| X | Platform mentioned in “Grok on X.” |
+| iOS | Download link. |
+| Android | Download link. |
+| Google | AI Search Visibility description. |
+| Google Ads | Marketing Analyst and Paid Media Report Desk descriptions. |
+| Meta | Paid Media Report Desk description. |
+| LinkedIn | Paid Media Report Desk description. |
+| Apple Search Ads | Bot title and description. |
+| Luma | Luma Pages title and description. |
+| Figma | Design bot descriptions. |
+| This Week in AI | Listed creator of Clip Bot. |
+| Colossus | Company footer link. |
+| Discord | Social footer link. |
+| @SpaceXAI | Social handle. |
+| @grok | Social handle. |
+
+Additional product or feature labels visible in the footer include:
+
+- Chat
+- Build
+- Imagine
+- Voice
+- Bot
+- API Overview
+- Models
+- Console
+- Docs
+- Privacy Portal
+- Help Center
+
+## 5.4. Physical products visible but not specifically identified
+
+- A vehicle with white seats and a dark steering wheel.
+- A black camera with a large lens.
+- A clip-on wireless microphone with a furry windscreen.
+- A rectangular smartwatch or wrist-worn device.
+- Black rectangular eyeglasses.
+- A black graphic T-shirt.
+- A black finger covering or brace.
+- An orange wristband.
+
+The video does not clearly establish the exact manufacturers or models of these items.
+
+---
+
+# 6. Every price, monetary amount, number, and numerical reference
+
+## Explicit numbers appearing in the content
+
+| Number | Timestamp | Context |
+|---|---|---|
+| 2026 | 00:01.15–00:02.85 | Website copyright line: “© 2026 SpaceXAI LLC” |
+| one | 00:00–00:01.15 | Paid Media Report Desk description: “into one weekly ...” |
+
+The word “weekly” also appears in marketing bot descriptions, referring to the frequency of reports or analysis.
+
+## Counts observable from the video
+
+These are counts of visible elements, not numerical claims made by the speaker:
+
+- **1** presenter.
+- **1** speaking voice.
+- **10** marketplace category buttons.
+- **2** marketplace categories visibly selected in sequence.
+- **16** visible Marketing bots.
+- **4** visible Design bots.
+- **20** named bot listings in total.
+- **20** corresponding “Add” buttons across the two marketplace views.
+- Approximately **2.85 seconds** of website footage.
+- Approximately **30 seconds** of on-camera presenter footage.
+
+## Prices and earnings
+
+**No specific price or monetary amount is spoken or displayed.**
+
+The video does not provide:
+
+- A software subscription price.
+- A Grok membership price.
+- A bot purchase price.
+- A setup fee.
+- An API cost.
+- A commission percentage.
+- A dollar amount of recovered money.
+- A projected daily, weekly, or monthly income.
+- An earnings screenshot.
+- A minimum investment.
+- A guaranteed return.
+- A recovery success rate.
+- A specific time required to earn money.
+
+The word **“Pricing”** appears in the website footer, but the pricing page is never opened.
+
+---
+
+# 7. Every step shown or described
+
+## 7.1. Actions visibly demonstrated on the website
+
+| Step | Timestamp | Action |
+|---|---|---|
+| 1 | 00:00 | Display the Marketplace with Marketing selected. |
+| 2 | 00:00–00:01.15 | Show the available Marketing bots. |
+| 3 | Around 00:01.15 | Switch from Marketing to Design. |
+| 4 | 00:01.15–00:02.65 | Display the four Design bots and the website footer. |
+| 5 | 00:02.65–00:02.85 | Move the cursor toward Personal. |
+| 6 | 00:02.85 | Cut away from the website. |
+
+The search field is not used, and none of the Add buttons is visibly activated.
+
+## 7.2. Suggested process described verbally
+
+The speaker implies the following general process:
+
+1. Identify a specific Grok bot.
+2. Know what you want the bot to do, or find an appropriate template.
+3. Run the Grok bot.
+4. Have the bot perform a money-related task.
+5. Potentially let it perform the task while you are driving.
+
+The possible tasks he mentions are:
+
+- Finding unclaimed funds.
+- Finding unclaimed property.
+- Selling things for the user.
+- Finding compensation owed to the user.
+- Finding or making money generally.
+
+These are broad suggestions rather than a demonstrated, reproducible setup procedure.
+
+No instructions are provided for:
+
+- Creating an account.
+- Selecting a particular subscription.
+- Installing a bot.
+- Creating a bot.
+- Writing a prompt.
+- Entering personal details.
+- Connecting databases.
+- Connecting financial accounts.
+- Connecting an online store.
+- Granting permissions.
+- Scheduling automated tasks.
+- Integrating the bot with a vehicle.
+- Verifying a match.
+- Filing a claim.
+- Receiving a payment.
+
+---
+
+# 8. Complete list of claims made by the presenter
+
+The following are **claims made in the video**, not independently verified facts.
+
+| Timestamp | Claim |
+|---|---|
+| 00:00–00:32.93 | The persistent headline claims there are “Grok bots that pay you.” |
+| 00:00–00:05.05 | Specific Grok bots exist that users can run to make money. |
+| 00:05.05–00:07.85 | Some people have already created bots that go out and find things for users. |
+| 00:07.85–00:09.40 | Bots can find a user's unclaimed funds. |
+| 00:09.40–00:10.70 | Bots can find a user's unclaimed property. |
+| 00:10.70–00:14.05 | A Grok bot could work to sell things for a user. |
+| 00:14.05–00:16.05 | A Grok bot could find compensation owed to a user. |
+| 00:16.05–00:16.95 | Bots could perform other similar, unspecified tasks. |
+| 00:16.95–00:19.55 | The technology is literally a money-making tool. |
+| 00:19.55–00:21.85 | It can actually perform tasks on the user's behalf. |
+| 00:21.85–00:23.85 | It can find money for the user or make money for them. |
+| 00:23.85–00:25.70 | It can do this while the user drives. |
+| 00:25.70–00:29.75 | The user essentially needs to know what to do or find the right template. |
+| 00:30.00–00:32.93 | This capability is available for people to use right now. |
+
+The website also makes individual functional claims about the marketing and design bots in their descriptions, all of which are transcribed in Sections 2.3 and 2.4.
+
+---
+
+# 9. What is unclear, missing, or not demonstrated
+
+Several important details cannot be established from the video itself:
+
+- **Presenter identity:** No name, username, or identifying label appears.
+- **Vehicle:** The exact make and model are not established.
+- **Website address:** The footer displays `grok.com`, but no complete URL for the marketplace page appears.
+- **Website authenticity:** The video shows a Grok-branded marketplace interface, but the recording alone does not independently establish the live website's authenticity or current availability.
+- **Specific money-making bot:** No named bot corresponding directly to the financial examples is shown.
+- **Specific template:** The speaker mentions finding the right template but does not identify or demonstrate one.
+- **Financial evidence:** No payments, bank statements, recovered property, sales receipts, account balances, or earnings results appear.
+- **Driving functionality:** There is no demonstration of an active bot operating through a vehicle system while someone drives.
+- **Automatic payments:** No payout mechanism is shown.
+- **Costs:** No prices or required subscription levels are provided.
+- **Reliability:** No evidence, statistics, test results, or success rates are provided.
+- **Clothing and accessory branding:** Some small markings are visible but not clear enough for reliable transcription.
+
+**Overall:** The video is a short promotional-style explanation of alleged money-making applications for Grok bots. It shows a marketplace interface and an enthusiastic presenter, but it does not demonstrate a working financial bot, provide a specific money-making template, or substantiate the claimed financial outcomes with a transaction or result.

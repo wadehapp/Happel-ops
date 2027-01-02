@@ -1,0 +1,9 @@
+[vm.tiktok] Extracting URL: https://www.tiktok.com/t/ZPF75dsB8/
+[vm.tiktok] ZPF75dsB8: Downloading webpage
+[TikTok] Extracting URL: https://www.tiktok.com/@nicksaraevdaily/video/7718395982798540071?_r=1&_t=ZP-9Cg8k7DqNjC
+[TikTok] 7718395982798540071: Downloading webpage
+WARNING: [TikTok] The extractor is attempting impersonation, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies
+[info] 7718395982798540071: Downloading 1 format(s): bytevc1_1080p_407239-1
+[info] Writing video metadata as JSON to: v4.info.json
+[download] Destination: v4.mp4
+[download]   0.1% of    1.70MiB at  564.28KiB/s ETA 00:03[download]   0.2% of    1.70MiB at    1.26MiB/s ETA 00:01[download]   0.4% of    1.70MiB at    2.60MiB/s ETA 00:00[download]   0.9% of    1.70MiB at    2.66MiB/s ETA 00:00[download]   1.8% of    1.70MiB at    2.14MiB/s ETA 00:00[download]   3.6% of    1.70MiB at    1.11MiB/s ETA 00:01[download]   7.3% of    1.70MiB at    1.75MiB/s ETA 00:00[download]  14.6% of    1.70MiB at    2.11MiB/s ETA 00:00[download]  29.3% of    1.70MiB at    3.07MiB/s ETA 00:00[download]  58.7% of    1.70MiB at    4.89MiB/s ETA 00:00[download] 100.0% of    1.70MiB at    7.10MiB/s ETA 00:00[download] 100% of    1.70MiB in 00:00:00 at 2.30MiB/s   

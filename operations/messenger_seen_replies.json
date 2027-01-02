@@ -1,9 +1,9 @@
 {
-  "last_checked_at": "2026-12-31T17:00:15-06:00",
+  "last_checked_at": "2027-01-01T22:57:31.664Z",
   "signed_in": true,
   "account": "Dan Buccan",
   "prospect_replies_seen": [],
-  "notes": "Check 2026-12-31T17:00:15-06:00. Signed in (account shown as Dan Buccan). Visible Messenger chat list still the same 13 rows as the prior check, all timestamped 2y, none matching the 32 Happel Digital prospects. Marketplace row still shows '2 new messages'; previously verified as old listing notices, not prospects. Message Requests 'You may know' says no message requests. Spam tab has one old group chat: Cameron · Xbox Series X, 2y, not a prospect. Banner: chat history is missing and asks for PIN to load messages not on this device. PIN was not entered. Encrypted chats that have not loaded on this device could not be checked. No messages sent. No new prospect replies.",
+  "notes": "Check 2027-01-01T22:57:31.664Z. Signed in (account shown as Dan Buccan). Visible Messenger chat list still the same 13 rows as the prior check, all timestamped 2y, none matching the 62 prospects in leads.csv. Marketplace still shows '2 new messages'; four old, unrelated listing chats (1–2 years ago) were visible. Unread tab empty. Message Requests 'You may know' says no message requests. Spam tab has one old group chat: Cameron · Xbox Series X, 2y, not a prospect. Banner: chat history is missing and asks for PIN to load messages not on this device. PIN was not entered. Encrypted chats that have not loaded on this device could not be checked. No messages sent. No new prospect replies.",
   "visible_inbox_names": [
     "Marketplace",
     "Facebook user",

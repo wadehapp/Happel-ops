@@ -1,0 +1,64 @@
+{
+  "desktop": {
+    "innerWidth": 1440,
+    "scrollWidth": 1440,
+    "height": 2700,
+    "els": {
+      ".mast": "0,0,1440,76 | 17px | rgb(42, 24, 18) | rgb(246, 239, 228) | 12px 56px",
+      ".hero": "0,76,1440,802 | 17px | rgb(42, 24, 18) | rgb(246, 239, 228) | 0px",
+      ".hero-photo": "0,76,1440,576 | 17px | rgb(42, 24, 18) | rgb(196, 26, 18) | 0px",
+      ".hero-panel": "88,652,1264,178 | 17px | rgb(42, 24, 18) | rgba(0, 0, 0, 0) | 16px 56px 12px",
+      ".hero-title": "144,703,935,59 | 34px | rgb(42, 24, 18) | rgba(0, 0, 0, 0) | 0px",
+      ".hero-place": "144,774,935,43 | 28px | rgb(92, 50, 28) | rgba(0, 0, 0, 0) | 0px",
+      ".btn-call": "1111,718,185,54 | 17px | rgb(255, 250, 244) | rgb(196, 26, 18) | 13.6px 22.4px",
+      ".hero .link-directions": "1111,784,91,26 | 15px | rgb(42, 24, 18) | rgba(0, 0, 0, 0) | 0px 0px 1.6px",
+      ".hero-rating": "88,830,1264,48 | 15px | rgb(109, 86, 72) | rgba(0, 0, 0, 0) | 12px 56px",
+      ".intro": "0,878,1440,285 | 17px | rgb(42, 24, 18) | rgb(239, 228, 210) | 48px 56px",
+      ".plates": "0,1163,1440,1101 | 17px | rgb(42, 24, 18) | rgb(246, 239, 228) | 72px 56px 104px",
+      ".plate": "144,1329,368,403 | 17px | rgb(42, 24, 18) | rgba(0, 0, 0, 0) | 0px",
+      ".visit": "0,2263,1440,360 | 17px | rgb(255, 250, 244) | rgb(196, 26, 18) | 72px 56px",
+      ".site-footer": "0,2624,1440,76 | 17px | rgb(42, 24, 18) | rgb(246, 239, 228) | 24px 56px 32px"
+    },
+    "images": [
+      "/photos/logo.jpg 720x720",
+      "/photos/cover.jpg 2000x800",
+      "/photos/tacos.jpg 900x900",
+      "/photos/taquitos.jpg 900x900",
+      "/photos/menudo.jpg 900x900",
+      "/photos/chilaquiles.jpg 720x900",
+      "/photos/gorditas.jpg 900x900",
+      "/photos/tamales.jpg 900x900"
+    ]
+  },
+  "mobile": {
+    "innerWidth": 390,
+    "scrollWidth": 390,
+    "height": 4047,
+    "els": {
+      ".mast": "0,0,390,68 | 17px | rgb(42, 24, 18) | rgb(246, 239, 228) | 12px 20px",
+      ".hero": "0,68,390,530 | 17px | rgb(42, 24, 18) | rgb(246, 239, 228) | 0px",
+      ".hero-photo": "0,68,390,156 | 17px | rgb(42, 24, 18) | rgb(196, 26, 18) | 0px",
+      ".hero-panel": "0,224,390,326 | 17px | rgb(42, 24, 18) | rgba(0, 0, 0, 0) | 24px 20px 12px",
+      ".hero-title": "20,283,350,84 | 34px | rgb(42, 24, 18) | rgba(0, 0, 0, 0) | 0px",
+      ".hero-place": "20,379,350,35 | 22.4px | rgb(92, 50, 28) | rgba(0, 0, 0, 0) | 0px",
+      ".btn-call": "20,438,350,54 | 17px | rgb(255, 250, 244) | rgb(196, 26, 18) | 13.6px 22.4px",
+      ".hero .link-directions": "20,504,91,26 | 15px | rgb(42, 24, 18) | rgba(0, 0, 0, 0) | 0px 0px 1.6px",
+      ".hero-rating": "0,550,390,48 | 15px | rgb(109, 86, 72) | rgba(0, 0, 0, 0) | 12px 20px",
+      ".intro": "0,598,390,285 | 17px | rgb(42, 24, 18) | rgb(239, 228, 210) | 48px 20px",
+      ".plates": "0,883,390,2649 | 17px | rgb(42, 24, 18) | rgb(246, 239, 228) | 72px 20px 104px",
+      ".plate": "20,1036,350,385 | 17px | rgb(42, 24, 18) | rgba(0, 0, 0, 0) | 0px",
+      ".visit": "0,3532,390,439 | 17px | rgb(255, 250, 244) | rgb(196, 26, 18) | 72px 20px",
+      ".site-footer": "0,3971,390,76 | 17px | rgb(42, 24, 18) | rgb(246, 239, 228) | 24px 20px 32px"
+    },
+    "images": [
+      "/photos/logo.jpg 720x720",
+      "/photos/cover.jpg 2000x800",
+      "/photos/tacos.jpg 900x900",
+      "/photos/taquitos.jpg 900x900",
+      "/photos/menudo.jpg 900x900",
+      "/photos/chilaquiles.jpg 720x900",
+      "/photos/gorditas.jpg 900x900",
+      "/photos/tamales.jpg 900x900"
+    ]
+  }
+}

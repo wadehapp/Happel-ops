@@ -32,11 +32,15 @@ def norm_time(v: str) -> str:
 
 
 def known_leads(log: Path) -> set[str] | None:
-    leads = log.parent / "leads.csv"
-    if not leads.exists():
+    """Lead ids from pipeline/leads.csv plus any market lists such as leads_dallas_*.csv."""
+    files = sorted(log.parent.glob("leads*.csv"))
+    if not files:
         return None
-    with leads.open(encoding="utf-8", newline="") as f:
-        return {r["lead_id"] for r in csv.DictReader(f)}
+    ids: set[str] = set()
+    for f in files:
+        with f.open(encoding="utf-8", newline="") as fh:
+            ids |= {(r.get("lead_id") or "").strip() for r in csv.DictReader(fh)} - {""}
+    return ids
 
 
 def append(log: Path, rec: dict, dry_run: bool = False) -> bool:

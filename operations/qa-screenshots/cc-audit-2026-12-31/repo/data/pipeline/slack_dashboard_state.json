@@ -1,0 +1,10 @@
+{
+  "channel_id": "C0D00RDE77G",
+  "channel_name": "#sales-pipeline",
+  "mode": "message",
+  "note": "Slack Canvas returned not_supported_free_team; using clean Markdown table message. Switch to --format canvas if workspace upgrades to Pro.",
+  "message_ts": "1798157751.014389",
+  "message_link": "https://artexdata.slack.com/archives/C0D00RDE77G/p1798157751014389",
+  "content_sha256": "bc79782acdb4a03dad76c6b552e85bdcd944af8c449233850c646c06c867f71b",
+  "updated_at": "2026-12-25T00:16:06Z"
+}

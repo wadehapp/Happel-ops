@@ -1,0 +1,238 @@
+[00:00:00] Oh, Grokbot just released a big new feature.
+[00:00:02] It says Grokbot now acts as soon as an event happens
+[00:00:06] and a prospect replies, an invoice gets paid,
+[00:00:09] a teammate slacks you and bot starts work right away
+[00:00:13] instead of checking your apps on a schedule.
+[00:00:14] So essentially what they built in is a webhook
+[00:00:18] that works cross all of the connected apps
+[00:00:20] and it makes Grokbot a lot more instant
+[00:00:23] and able to react to some events that are happening.
+[00:00:26] And this then also means
+[00:00:27] that grokbot can be a lot more token efficient
+[00:00:30] because it says for example
+[00:00:32] our HR intake routine went from 285 checks a day
+[00:00:35] to 12 runs when new emails arrived,
+[00:00:37] cutting token usage by 94%.
+[00:00:40] So if you imagine that you've have this set up
+[00:00:42] where it just checks the emails constantly,
+[00:00:44] then of course that uses a lot of usage.
+[00:00:47] Whereas now it can only react once something actually comes in,
+[00:00:50] and only then it takes up usage,
+[00:00:52] then of course you will save a lot of tokens.
+[00:00:54] Alright, so let's break this down.
+[00:00:55] How does this actually work?
+[00:00:56] So first of all you probably know what routines are.
+[00:00:59] So routines basically are these automations that you can set up.
+[00:01:03] Once you've hold your rock,
+[00:01:04] but you want to set one up,
+[00:01:05] it will show up here on the side bar.
+[00:01:07] And then this one here, which is just some demo routine that I set up.
+[00:01:10] It says something like it runs every Monday around 9 am.
+[00:01:14] And then here are the instructions.
+[00:01:15] So it will do something when it runs, right?
+[00:01:17] Just a classic automation.
+[00:01:19] That's what a routine is. Now,
+[00:01:20] I asked my Grokbot here, okay,
+[00:01:23] what is new now? When I set up a routine,
+[00:01:25] what kind of trigger options are there now?
+[00:01:27] And so it came back with this.
+[00:01:29] First of all, of course,
+[00:01:30] there are the schedule options,
+[00:01:32] which just basically means what you saw just now,
+[00:01:35] it's like every Monday at 9:00am or for every day at four PM.
+[00:01:39] So these are like the classic schedule options that a routine can have.
+[00:01:42] And then there are native listeners.
+[00:01:45] So this is actually nothing new.
+[00:01:47] Some people maybe didn't know about this,
+[00:01:48] but Rockbot has always had this for certain apps
+[00:01:51] like Slack. Like,
+[00:01:52] I think linear has always been there.
+[00:01:55] They had support for several of these apps,
+[00:01:57] where as soon as something happens in those apps,
+[00:02:00] then it triggers an event,
+[00:02:01] and then this routine can, like,
+[00:02:04] act on it. Okay,
+[00:02:04] so they've always had this,
+[00:02:06] but it was limited to several apps,
+[00:02:08] and I think they've increased the support now
+[00:02:11] to a couple of other apps,
+[00:02:12] including, I believe, Gmail.
+[00:02:14] So on top of these specific apps that they support,
+[00:02:17] they've also always had this option
+[00:02:19] that you can just assign a custom Webhook to.
+[00:02:22] But. So you can basically have your Grokbot routine create a webhook,
+[00:02:25] and then any app that you build can
+[00:02:27] Call this custom webhook to trigger something.
+[00:02:30] So that has always been there as well.
+[00:02:31] Now what is new? The actual new thing is this part.
+[00:02:35] It says event sources, smart polling watch,
+[00:02:38] any read only connected MCP tool or a public webpage for new items,
+[00:02:43] field changes, threshold crossings,
+[00:02:45] status transitions or stale items.
+[00:02:47] So what this essentially means is
+[00:02:49] any app that you can connect through your MCP,
+[00:02:52] like a notion, for example a linear,
+[00:02:55] a Slack,
+[00:02:56] or even other apps that are not directly connected through the MCP,
+[00:03:01] like your X account for example.
+[00:03:02] It can essentially look at something that you define
+[00:03:05] inside of that app
+[00:03:07] and just automatically detect if something there changes,
+[00:03:10] and this change will then trigger the event.
+[00:03:12] And it can do all of that on service side.
+[00:03:15] And this basically means for you that it will do that programmatically
+[00:03:19] in code, and that won't cost you any tokens.
+[00:03:22] So this means it can like listen to these events,
+[00:03:24] but it's actually not using up your usage,
+[00:03:27] which is the great part about this.
+[00:03:29] And then what they also added
+[00:03:30] is this ability to add event filters as well.
+[00:03:34] Which means you can define on what specific criteria of certain events
+[00:03:39] something happens. So for example with your Gmail,
+[00:03:42] like let's say you wanna say okay,
+[00:03:43] only if something comes in from this specific address
+[00:03:46] at this specific time. Alright,
+[00:03:48] so let's try out a couple of examples here.
+[00:03:50] So one example That I just set up here is
+[00:03:52] I used to have this routine called X to threads cross post.
+[00:03:57] So basically this routine,
+[00:03:59] what it does is I post something on X.
+[00:04:01] So I would do it natively through the X interface
+[00:04:05] and basically go here on post and post something.
+[00:04:07] And then I had this routine that essentially was like
+[00:04:10] running every two hours to check if I have posted something on X
+[00:04:14] and then if I have, then it will cross post it onto threads.
+[00:04:18] And this is like not a very efficient way to do it
+[00:04:21] and it was costing me tokens.
+[00:04:23] So now what I've done is
+[00:04:24] I've switched it over to this new smart polling method
+[00:04:27] and essentially what it does now
+[00:04:29] it says I just ran a Dry Run webpage watch on my X page here.
+[00:04:33] So it's looking at my profile and it's still doing a poll.
+[00:04:38] So the poll that it did before was like every two hours,
+[00:04:41] but it would always need to use the AI model to go and check
+[00:04:44] and use up my tokens when it's doing this poll every two hours.
+[00:04:47] But now it's doing a poll in the background service side,
+[00:04:50] looking at my profile here.
+[00:04:51] And whenever there's a new post,
+[00:04:53] then it will detect that. So as you can see from here,
+[00:04:56] this poll that it's doing now,
+[00:04:58] it's actually checking every 15 minutes,
+[00:04:59] so it's a much higher frequency.
+[00:05:01] But again, it's not costing me Any tokens.
+[00:05:03] So this is one use case here.
+[00:05:04] so I just did another test here with pretty much the same mechanism,
+[00:05:08] and now I tried to do it with a notion page.
+[00:05:11] So basically, notion is connected here through my connected apps. Right?
+[00:05:16] So it's connected through an MCP.
+[00:05:18] And I just said create a notion page,
+[00:05:20] like a demo to do page, and set up an event source routine to watch it.
+[00:05:24] So it then created this one here.
+[00:05:27] Notion demo to do list watcher again,
+[00:05:29] same thing. It basically watches that page,
+[00:05:31] and it says it watches new items added to the this page,
+[00:05:33] and it checks it every 10 minutes.
+[00:05:35] And then it gave me this message.
+[00:05:37] I tested it. I went over to this page
+[00:05:40] and just added a new item here as a simple test.
+[00:05:43] And, yeah,
+[00:05:43] around 10 minutes later, it then popped up with this message and said
+[00:05:47] a new item was added to this page.
+[00:05:49] And gave me the name of this new item that was added.
+[00:05:52] So this, like,
+[00:05:53] new event polling feature seems to work.
+[00:05:55] So if you remember this message from earlier,
+[00:05:58] what we essentially tested now is this event source of smart polling,
+[00:06:02] this new feature here. Now let's also test if this stuff works.
+[00:06:06] So these are basically the native listeners.
+[00:06:08] So these are the notifications that should pop up
+[00:06:11] if you take an action in one of these supported apps here.
+[00:06:15] And the first Thing I tried here is to set up a routine
+[00:06:19] which essentially
+[00:06:20] just looks for emails coming in from this email address,
+[00:06:23] and then it should just notify me once this email comes in. Right?
+[00:06:27] So basically just like a Gmail listener.
+[00:06:29] And what it's set up is this routine here
+[00:06:32] notify on emails from the prompt warrior.
+[00:06:34] And if you look at this routine,
+[00:06:35] it basically says,
+[00:06:36] notify on emails from the prompt warrior at Gmail dot com.
+[00:06:39] And then
+[00:06:40] it should run when a new email reaches a connected Gmail account
+[00:06:44] and only when. So this is the filter inside of that.
+[00:06:47] Only when the sender is this email address here.
+[00:06:50] And the instruction then is once that happens,
+[00:06:53] delivered a notification tomorrow.
+[00:06:55] It's in this Rockbot chat.
+[00:06:56] So I tried that, but that didn't seem to work.
+[00:06:59] So I asked, which email inbox are you listening to?
+[00:07:01] And it basically confirmed to me that it's listening to the right one.
+[00:07:04] And then I said,
+[00:07:05] let's try setting up a routine to test a native push on Slack,
+[00:07:09] because slack is also one of the supported apps here.
+[00:07:11] I have Slack Connected,
+[00:07:12] and I just want to test sending something from Slack
+[00:07:14] and then you picking it up here.
+[00:07:16] So it's set up this slack push test routine here again,
+[00:07:20] runs on any message in random.
+[00:07:22] And then just the same instruction here
+[00:07:24] that it should essentially deliver the notification to mods
+[00:07:27] in this Rockbot chat. And again,
+[00:07:29] I went over into my Slack here,
+[00:07:31] did this test message cursor sending to Rockbot.
+[00:07:34] So it said, passing this along to the Rockbot,
+[00:07:38] and I waited for a while, and again,
+[00:07:39] it just did. Did not happen.
+[00:07:41] So this native push feature,
+[00:07:43] for some reason for me, it's not working yet.
+[00:07:45] Maybe it's just like, a rollout issue or something.
+[00:07:48] And then if you remember,
+[00:07:49] there's also just a custom webhook functionality,
+[00:07:52] which means
+[00:07:53] if you can just set up a custom webhook and just have any app call it,
+[00:07:56] and that should work, because I've done that before,
+[00:07:59] and we can verify if that's still working.
+[00:08:01] So I've done that through my bridge bot.
+[00:08:03] So essentially, this is just a bot that I set up
+[00:08:06] so that I can use my other agents to send stuff over to my grok bot.
+[00:08:11] And this bridge bot is acting as the bridge bridge there.
+[00:08:13] And essentially
+[00:08:14] what this bridge bot has is one inbound command webhook routine here.
+[00:08:19] And it just runs when a webhook fires,
+[00:08:22] and when the webhook fires,
+[00:08:23] then it. It basically reads the Webhook event payload.
+[00:08:28] So whatever is sent inside of the message
+[00:08:30] that was sent from a different agent
+[00:08:32] and takes all that and, like,
+[00:08:33] executes that command here.
+[00:08:34] And here you can see this is basically the custom webhook here.
+[00:08:38] So it creates, like,
+[00:08:39] a post URL and then gives you some keys,
+[00:08:42] and you take those keys and then I can
+[00:08:44] for Example go into my cursor or build as it is called now,
+[00:08:48] and I have this skill set up which is just called Rockbot.
+[00:08:52] And the skill basically just says,
+[00:08:54] I can submit one command to Morty's Rockbot.
+[00:08:56] So it's like going through that bridge and then let's test it.
+[00:08:59] Send a simple test command over to see if this still works.
+[00:09:04] So it should execute that skill.
+[00:09:05] Basically, go and just call that URL,
+[00:09:08] that webhook URL and send over this test command.
+[00:09:12] And okay, it says the command asked it to reply
+[00:09:14] bridge test received. So we can go over and see.
+[00:09:17] Okay, something is happening.
+[00:09:18] Yeah, bridge test received.
+[00:09:19] So this is definitely still working.
+[00:09:21] Custom webhooks is working.
+[00:09:23] The native listeners might be glitching right now and.
+[00:09:25] And weren't working for me,
+[00:09:26] but if they were working,
+[00:09:28] that's basically the mechanism that you would expect.
+[00:09:30] That you can set a filter on Gmail or on your Slack or something
+[00:09:34] and then soon as something comes in,
+[00:09:35] you should be getting a notification
+[00:09:37] just like you did here for the webhook.
+[00:09:39] And it would notify you immediately that something has happened.
+[00:09:41] Alright, and that's it for this video.
+[00:09:43] I hope it was helpful and I'll catch you in the next one.
+[00:09:45] Bye. Bye.

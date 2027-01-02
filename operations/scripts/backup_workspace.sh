@@ -39,6 +39,9 @@ fi
 mkdir -p "${WORKSPACE_ROOT}/operations/logs"
 flock -w 30 "${WORKSPACE_ROOT}/operations/logs/artex_finance.lock" python3 "${WORKSPACE_ROOT}/operations/finance/export_dashboard_json.py"
 
+# 1c. Export Command Center database tables (leads, outreach events, CRM CSV, finance) for offsite backup
+python3 "${WORKSPACE_ROOT}/operations/scripts/export_command_center.py"
+
 # 2. Optional local git commit of tracked operational files
 if [[ "$DO_COMMIT" -eq 1 ]] && git -C /workspace rev-parse --is-inside-work-tree >/dev/null 2>&1; then
   git -C "${WORKSPACE_ROOT}" add operations/ .gitignore

@@ -8,7 +8,7 @@ Drafts only. Nothing here has been sent. Wade reviews and sends each one.
 - Follow-up 2 (about day 5): Monday, Jan 4, 2027, around 10:00 AM local time. Day 5 falls on Saturday, Jan 2, so this waits until the first weekday after New Year's.
 - Send each one as a reply in the same thread as the Dec 28 email, so the original message sits underneath.
 - Before sending, check for any reply, bounce, or opt-out. Skip that lead if any of those happened.
-- Replace `[Business postal address]` with a real mailing address before sending. Commercial follow-up emails need one, and none is on file in these pipeline notes.
+- Replace `Wade Happel, 3140 Dyer St #4236, Dallas, TX 75275` with a real mailing address before sending. Commercial follow-up emails need one, and none is on file in these pipeline notes.
 - The Command Center adds Wade's signature. Most Dec 28 emails went out directly from Gmail, so when replying there, make sure Wade's signature is included.
 - Don't include pricing unless the business replies.
 - Log each send with `scripts/touch_log.py add`, using message version `followup_1` or `followup_2`, and update `last_contacted_at` in `leads.csv`.
@@ -30,7 +30,7 @@ Lead `gr-taqueria-san-jose` in Grand Rapids. Send to `616tsj@gmail.com`. Phone (
 >
 > Wade
 >
-> [Business postal address]
+> Wade Happel, 3140 Dyer St #4236, Dallas, TX 75275
 > Not interested? Reply "no thanks" and I won't contact you again.
 
 ### Follow-up 2, Jan 4
@@ -44,7 +44,7 @@ Lead `gr-taqueria-san-jose` in Grand Rapids. Send to `616tsj@gmail.com`. Phone (
 >
 > Wade
 >
-> [Business postal address]
+> Wade Happel, 3140 Dyer St #4236, Dallas, TX 75275
 > Not interested? Reply "no thanks" and I won't contact you again.
 
 ## 2. Sandy's Donuts
@@ -62,7 +62,7 @@ Lead `gr-sandys-donuts` in Grand Rapids. Send to `sandysdonutsgr@gmail.com`. Pho
 >
 > Wade
 >
-> [Business postal address]
+> Wade Happel, 3140 Dyer St #4236, Dallas, TX 75275
 > Not interested? Reply "no thanks" and I won't contact you again.
 
 ### Follow-up 2, Jan 4
@@ -76,7 +76,7 @@ Lead `gr-sandys-donuts` in Grand Rapids. Send to `sandysdonutsgr@gmail.com`. Pho
 >
 > Wade
 >
-> [Business postal address]
+> Wade Happel, 3140 Dyer St #4236, Dallas, TX 75275
 > Not interested? Reply "no thanks" and I won't contact you again.
 
 ## 3. Rayo's Taqueria
@@ -94,7 +94,7 @@ Lead `dfw-rayos-taqueria` in Dallas. Send to `rayostaqueria@gmail.com`. Phone (4
 >
 > Wade
 >
-> [Business postal address]
+> Wade Happel, 3140 Dyer St #4236, Dallas, TX 75275
 > Not interested? Reply "no thanks" and I won't contact you again.
 
 ### Follow-up 2, Jan 4
@@ -108,7 +108,7 @@ Lead `dfw-rayos-taqueria` in Dallas. Send to `rayostaqueria@gmail.com`. Phone (4
 >
 > Wade
 >
-> [Business postal address]
+> Wade Happel, 3140 Dyer St #4236, Dallas, TX 75275
 > Not interested? Reply "no thanks" and I won't contact you again.
 
 ## 4. Jenny's Nails & Spa
@@ -126,7 +126,7 @@ Lead `gr-jennys-nails-spa` in Grand Rapids. Send to `jennynailsalon28@gmail.com`
 >
 > Wade
 >
-> [Business postal address]
+> Wade Happel, 3140 Dyer St #4236, Dallas, TX 75275
 > Not interested? Reply "no thanks" and I won't contact you again.
 
 ### Follow-up 2, Jan 4
@@ -140,7 +140,7 @@ Lead `gr-jennys-nails-spa` in Grand Rapids. Send to `jennynailsalon28@gmail.com`
 >
 > Wade
 >
-> [Business postal address]
+> Wade Happel, 3140 Dyer St #4236, Dallas, TX 75275
 > Not interested? Reply "no thanks" and I won't contact you again.
 
 ## 5. Broadway Bar & Grill
@@ -158,7 +158,7 @@ Lead `gr-broadway-bar-grill` in Grand Rapids. Send to `schuitemathomas7@gmail.co
 >
 > Wade
 >
-> [Business postal address]
+> Wade Happel, 3140 Dyer St #4236, Dallas, TX 75275
 > Not interested? Reply "no thanks" and I won't contact you again.
 
 ### Follow-up 2, Jan 4
@@ -172,7 +172,7 @@ Lead `gr-broadway-bar-grill` in Grand Rapids. Send to `schuitemathomas7@gmail.co
 >
 > Wade
 >
-> [Business postal address]
+> Wade Happel, 3140 Dyer St #4236, Dallas, TX 75275
 > Not interested? Reply "no thanks" and I won't contact you again.
 
 ## 6. Southwest Auto Service and Auto Wash
@@ -191,7 +191,7 @@ This lead has no sample site yet, so neither draft includes a link.
 >
 > Wade
 >
-> [Business postal address]
+> Wade Happel, 3140 Dyer St #4236, Dallas, TX 75275
 > Not interested? Reply "no thanks" and I won't contact you again.
 
 ### Follow-up 2, Jan 4
@@ -204,7 +204,7 @@ This lead has no sample site yet, so neither draft includes a link.
 >
 > Wade
 >
-> [Business postal address]
+> Wade Happel, 3140 Dyer St #4236, Dallas, TX 75275
 > Not interested? Reply "no thanks" and I won't contact you again.
 
 ## 7. UniqueCutz Barbershop
@@ -222,7 +222,7 @@ Lead `gr-uniquecutz-barbershop` in Grand Rapids. Send to `carlosmartinez_616@yah
 >
 > Wade
 >
-> [Business postal address]
+> Wade Happel, 3140 Dyer St #4236, Dallas, TX 75275
 > Not interested? Reply "no thanks" and I won't contact you again.
 
 ### Follow-up 2, Jan 4
@@ -236,7 +236,7 @@ Lead `gr-uniquecutz-barbershop` in Grand Rapids. Send to `carlosmartinez_616@yah
 >
 > Wade
 >
-> [Business postal address]
+> Wade Happel, 3140 Dyer St #4236, Dallas, TX 75275
 > Not interested? Reply "no thanks" and I won't contact you again.
 
 ## 8. Taquero Mucho
@@ -254,7 +254,7 @@ Lead `gr-taquero-mucho` in Grand Rapids. Send to `taqueromuchogr@gmail.com`. Pho
 >
 > Wade
 >
-> [Business postal address]
+> Wade Happel, 3140 Dyer St #4236, Dallas, TX 75275
 > Not interested? Reply "no thanks" and I won't contact you again.
 
 ### Follow-up 2, Jan 4
@@ -268,7 +268,7 @@ Lead `gr-taquero-mucho` in Grand Rapids. Send to `taqueromuchogr@gmail.com`. Pho
 >
 > Wade
 >
-> [Business postal address]
+> Wade Happel, 3140 Dyer St #4236, Dallas, TX 75275
 > Not interested? Reply "no thanks" and I won't contact you again.
 
 ## 9. Fabulous Nails
@@ -286,7 +286,7 @@ Lead `gr-fabulous-nails` in Grand Rapids. Send to `fabnailsgr@gmail.com`. Phone 
 >
 > Wade
 >
-> [Business postal address]
+> Wade Happel, 3140 Dyer St #4236, Dallas, TX 75275
 > Not interested? Reply "no thanks" and I won't contact you again.
 
 ### Follow-up 2, Jan 4
@@ -300,7 +300,7 @@ Lead `gr-fabulous-nails` in Grand Rapids. Send to `fabnailsgr@gmail.com`. Phone 
 >
 > Wade
 >
-> [Business postal address]
+> Wade Happel, 3140 Dyer St #4236, Dallas, TX 75275
 > Not interested? Reply "no thanks" and I won't contact you again.
 
 ## 10. The Dream Cut Barber Shop
@@ -318,7 +318,7 @@ Lead `dfw-dream-cut-barber-shop` in Dallas. Send to `thedreamcut@gmail.com`. Pho
 >
 > Wade
 >
-> [Business postal address]
+> Wade Happel, 3140 Dyer St #4236, Dallas, TX 75275
 > Not interested? Reply "no thanks" and I won't contact you again.
 
 ### Follow-up 2, Jan 4
@@ -332,7 +332,7 @@ Lead `dfw-dream-cut-barber-shop` in Dallas. Send to `thedreamcut@gmail.com`. Pho
 >
 > Wade
 >
-> [Business postal address]
+> Wade Happel, 3140 Dyer St #4236, Dallas, TX 75275
 > Not interested? Reply "no thanks" and I won't contact you again.
 
 ## 11. Serenity Nails & Spa
@@ -350,7 +350,7 @@ Lead `gr-serenity-nails-spa` in Grand Rapids. Send to `serenitynailsnorthland@gm
 >
 > Wade
 >
-> [Business postal address]
+> Wade Happel, 3140 Dyer St #4236, Dallas, TX 75275
 > Not interested? Reply "no thanks" and I won't contact you again.
 
 ### Follow-up 2, Jan 4
@@ -364,7 +364,7 @@ Lead `gr-serenity-nails-spa` in Grand Rapids. Send to `serenitynailsnorthland@gm
 >
 > Wade
 >
-> [Business postal address]
+> Wade Happel, 3140 Dyer St #4236, Dallas, TX 75275
 > Not interested? Reply "no thanks" and I won't contact you again.
 
 ## 12. Taqueria El Aguila Real
@@ -382,7 +382,7 @@ Lead `dfw-taqueria-el-aguila-real` in Dallas. Send to `luzsandoval225@gmail.com`
 >
 > Wade
 >
-> [Business postal address]
+> Wade Happel, 3140 Dyer St #4236, Dallas, TX 75275
 > Not interested? Reply "no thanks" and I won't contact you again.
 
 ### Follow-up 2, Jan 4
@@ -396,7 +396,7 @@ Lead `dfw-taqueria-el-aguila-real` in Dallas. Send to `luzsandoval225@gmail.com`
 >
 > Wade
 >
-> [Business postal address]
+> Wade Happel, 3140 Dyer St #4236, Dallas, TX 75275
 > Not interested? Reply "no thanks" and I won't contact you again.
 
 ## 13. Los Portales Taqueria
@@ -414,7 +414,7 @@ Lead `dfw-los-portales-taqueria` in Dallas. Send to `losportalestx@gmail.com`. P
 >
 > Wade
 >
-> [Business postal address]
+> Wade Happel, 3140 Dyer St #4236, Dallas, TX 75275
 > Not interested? Reply "no thanks" and I won't contact you again.
 
 ### Follow-up 2, Jan 4
@@ -428,5 +428,5 @@ Lead `dfw-los-portales-taqueria` in Dallas. Send to `losportalestx@gmail.com`. P
 >
 > Wade
 >
-> [Business postal address]
+> Wade Happel, 3140 Dyer St #4236, Dallas, TX 75275
 > Not interested? Reply "no thanks" and I won't contact you again.

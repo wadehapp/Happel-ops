@@ -1,0 +1,9 @@
+Follow-up on the live Martinez Taqueria demo (https://martinez-taqueria.apps.grok.bot). Reviewer feedback: on desktop the sign photo is blown up until the letters go soft and it looks cheap. Do NOT just crop tighter. Do this:
+
+1. Look for the business's OWN real food or storefront photos on its public Facebook and Instagram (and any own website or ordering page) for Martinez Taqueria, 6666 Skillman St, Dallas. NEVER use Google Maps/Places photos, stock, or AI-generated images.
+2. If you find a sharp real food or storefront photo at least 1600px wide: self-host it (optimized, under ~300KB) and use it as the full-width hero with nothing over it, name and Call button below. Optionally add a gallery of up to six real photos below the intro. Record each source URL in PHOTO_SOURCES.md.
+3. If the sign is the only real photo: show it at its natural size (never upscaled beyond its intrinsic width), centered on a full-width band in their dark brown with a red accent, the same way https://suave-elite-barbershop.apps.grok.bot shows its logo band. Apply max-width equal to the image's intrinsic width so it never stretches, at 1440 and 390.
+4. Keep every business fact, the view beacon, og:url, og:type, meta/og:description unchanged; each og/twitter tag exactly once. No em or en dashes.
+5. Checks: build passes; no horizontal overflow at 1440x900 and 390x844; hero image is not rendered wider than its intrinsic width; one filled Call button in the first screen; republish; logged-out GET 200.
+
+Reply with the sources you checked (URLs), which option you used, and why.

@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-27T18:55:37Z",
+  "last_checked_utc": "2027-01-01T19:49:47Z",
   "baseline": true,
   "sources": [
     {
@@ -436,8 +436,45 @@
         {
           "url": "https://grok.com/guides/bot/video-editing-team-bots",
           "lastmod": "2026-12-11"
+        },
+        {
+          "url": "https://grok.com/guides/bot/ai-agent-creative-strategy",
+          "lastmod": "2026-12-29"
+        },
+        {
+          "url": "https://grok.com/guides/bot/ai-agent-deal-desk",
+          "lastmod": "2026-12-29"
+        },
+        {
+          "url": "https://grok.com/guides/bot/ai-agent-renewal-management",
+          "lastmod": "2026-12-29"
+        },
+        {
+          "url": "https://grok.com/guides/bot/ai-design-critique",
+          "lastmod": "2026-12-29"
+        },
+        {
+          "url": "https://grok.com/guides/bot/grok-bot-vs-grok-chat",
+          "lastmod": "2026-12-29"
+        },
+        {
+          "url": "https://grok.com/guides/bot/ai-agent-for-lean-marketing-teams",
+          "lastmod": "2026-12-29"
+        },
+        {
+          "url": "https://grok.com/guides/bot/ai-agent-marketing-operations-without-prompting",
+          "lastmod": "2026-12-29"
+        },
+        {
+          "url": "https://grok.com/guides/bot/ai-agent-for-ecommerce-marketing",
+          "lastmod": "2026-12-29"
+        },
+        {
+          "url": "https://grok.com/guides/bot/ai-agent-for-local-business-marketing",
+          "lastmod": "2026-12-29"
         }
-      ]
+      ],
+      "url_count_relevant": 76
     },
     {
       "url": "https://grok.com/guides/bot",
@@ -474,5 +511,25 @@
         }
       ]
     }
-  ]
+  ],
+  "ignored_non_guide_urls": [
+    "https://learn.grok.com/",
+    "https://learn.grok.com/support",
+    "https://learn.grok.com/pages/credentials"
+  ],
+  "last_run_notes": {
+    "date_utc": "2027-01-01T19:49:47Z",
+    "reviewed_no_skill": [
+      "https://grok.com/guides/bot/ai-agent-creative-strategy",
+      "https://grok.com/guides/bot/ai-agent-deal-desk",
+      "https://grok.com/guides/bot/ai-agent-renewal-management",
+      "https://grok.com/guides/bot/ai-design-critique",
+      "https://grok.com/guides/bot/grok-bot-vs-grok-chat",
+      "https://grok.com/guides/bot/ai-agent-for-lean-marketing-teams",
+      "https://grok.com/guides/bot/ai-agent-marketing-operations-without-prompting",
+      "https://grok.com/guides/bot/ai-agent-for-ecommerce-marketing",
+      "https://grok.com/guides/bot/ai-agent-for-local-business-marketing"
+    ],
+    "reason": "Dec 29 2026 marketing/sales use-case overview guides; no new operational patterns beyond existing skills. Pass 2: no overlapping or bloated new skills."
+  }
 }

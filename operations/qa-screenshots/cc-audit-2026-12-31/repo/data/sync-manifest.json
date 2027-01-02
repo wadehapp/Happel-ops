@@ -1,0 +1,357 @@
+{
+  "synced_at": "2027-01-01T02:35:17Z",
+  "source": "seed-unpack",
+  "file_count": 70,
+  "files": [
+    {
+      "path": "data/finance/expense_ledger.csv",
+      "sha256": "2838f09ec76c9a0bbd109614bae2d961ca536d4ca5a68fb4437ce39546635b8e",
+      "bytes": 137
+    },
+    {
+      "path": "data/finance/monthly_sde_rollup.csv",
+      "sha256": "136d319c588d899703a201333640f230646dda51e3cda2fab60fac9bbcffeecd",
+      "bytes": 241
+    },
+    {
+      "path": "data/finance/revenue_ledger.csv",
+      "sha256": "90b51746a62433af96c9e1534b624c72ef2e366eeaa6fad634912f5196882372",
+      "bytes": 188
+    },
+    {
+      "path": "data/pipeline/leads.csv",
+      "sha256": "a2fb7a899082e30d5ebb077e74e775d0fb8fdb80fe8ef6b1bf6db8f4f761b690",
+      "bytes": 22182
+    },
+    {
+      "path": "data/pipeline/SCHEMA.md",
+      "sha256": "3921e064eeba857e332d1ca0d4ef2307d05e4173ff3a32b83d88e84730b4a048",
+      "bytes": 5371
+    },
+    {
+      "path": "data/pipeline/slack_dashboard_state.json",
+      "sha256": "58c7bbc5d8c9d99a056a5d95b3b6187f9e0b603ae685dffcc4e2c2ccd8c0a796",
+      "bytes": 497
+    },
+    {
+      "path": "data/qa-screenshots/wave2/broadway-desktop-fold.png",
+      "sha256": "45ee59822b2ce65ff0cc00751a57c362357e8e76e450e2dba42d437d78d08792",
+      "bytes": 1036630
+    },
+    {
+      "path": "data/qa-screenshots/wave2/broadway-desktop-full.png",
+      "sha256": "84696682b891026ac6cc45d9e3b9822663b1c4f59771e0cfbda653e2ebb00131",
+      "bytes": 1850259
+    },
+    {
+      "path": "data/qa-screenshots/wave2/broadway-mobile-fold.png",
+      "sha256": "585692f6b6434143521bdb663fb3470bc38cfd81a217221388c40477631b37c3",
+      "bytes": 255125
+    },
+    {
+      "path": "data/qa-screenshots/wave2/jennys-desktop-fold.png",
+      "sha256": "1d368f41ac7daf227a28a3c836980fa7b1d1a8f2a26334c5a5284ce4e4bd78b9",
+      "bytes": 1141477
+    },
+    {
+      "path": "data/qa-screenshots/wave2/jennys-desktop-full.png",
+      "sha256": "787866c6280c2b3db6dda63eda8345c466858b2d1e6f829b5256b46e57dc0ab7",
+      "bytes": 2293781
+    },
+    {
+      "path": "data/qa-screenshots/wave2/jennys-mobile-fold.png",
+      "sha256": "f2a50cd6aa82fcba1c2d2dd29460abf29bf8ca0c4fe4ed75698997bbc3680f3d",
+      "bytes": 319529
+    },
+    {
+      "path": "data/qa-screenshots/wave2/jv-desktop-fold.png",
+      "sha256": "7179dff65f005f02d8feaf1e3555808c52ccbc6cbc58548351090e460ca93b00",
+      "bytes": 1038819
+    },
+    {
+      "path": "data/qa-screenshots/wave2/jv-desktop-full.png",
+      "sha256": "643888cf51241f15c136dc4f08d8d80e388e159cc4ae83b9d25e45bdca0f3968",
+      "bytes": 2103320
+    },
+    {
+      "path": "data/qa-screenshots/wave2/jv-mobile-fold.png",
+      "sha256": "cefe16d67cd579b62853a0b543cb8377073a7425d53dd52129de1b87246df08e",
+      "bytes": 253393
+    },
+    {
+      "path": "data/sprint1-outreach-drafts.md",
+      "sha256": "56d4a159ab9b0969b59936ecacb2e2320ee2c3301d5410f3a797539e75ea7e08",
+      "bytes": 10306
+    },
+    {
+      "path": "public/brand-kits/amazon_fba_private_label/logos/emblem-color.svg",
+      "sha256": "110630420cf2aef7dc6c28a5ff6e744504d54efd58c578d1f088f15176a161c4",
+      "bytes": 321
+    },
+    {
+      "path": "public/brand-kits/artex_deal_systems/logos/emblem-color.svg",
+      "sha256": "23be1b1351f07e8280da965e6f6fa5de5ad4b34163c767def77729f2809af2f2",
+      "bytes": 306
+    },
+    {
+      "path": "public/brand-kits/artex-data/BRAND-USAGE.md",
+      "sha256": "80fe0714f93a0dc9192dff294f010340049bfcfd1acefb2d0350dc0b22cbb7df",
+      "bytes": 3045
+    },
+    {
+      "path": "public/brand-kits/artex-data/logos/apple-touch-icon-180.png",
+      "sha256": "7b7649e8af003198513b57d6a41cabb44809512ddebdeb393303f72b4fa6c374",
+      "bytes": 19630
+    },
+    {
+      "path": "public/brand-kits/artex-data/logos/emblem-badge.svg",
+      "sha256": "090a690c5767a476392983a15f7f6896389311518321ee131d1122e3d9ff8524",
+      "bytes": 1582
+    },
+    {
+      "path": "public/brand-kits/artex-data/logos/emblem-color.svg",
+      "sha256": "d19948f171e582da80e8c6156662d6bd1df8353699bcfb7aedb1c48e860f3e59",
+      "bytes": 1568
+    },
+    {
+      "path": "public/brand-kits/artex-data/logos/emblem-mono.svg",
+      "sha256": "78b620e2208cd0436eeaf3db1881cd06a800791e1f3eff7f2ff68f973f2ea3fb",
+      "bytes": 453
+    },
+    {
+      "path": "public/brand-kits/artex-data/logos/emblem-white.svg",
+      "sha256": "1d9c2c4760310c8c7a7de5e9745ea10deb08b11e87af7a81b49fd0a648bc257f",
+      "bytes": 458
+    },
+    {
+      "path": "public/brand-kits/artex-data/logos/favicon-32.png",
+      "sha256": "8ea3b60a66b86cc69b5ead8e51e112a0b5da7bb2b3d12f2f65c8195d5c54000d",
+      "bytes": 1646
+    },
+    {
+      "path": "public/brand-kits/artex-data/logos/favicon.svg",
+      "sha256": "aa80b32f72e26e66ad0160c8cc0e94f1d960ecf8854c23d1cb432a5af3370266",
+      "bytes": 2035
+    },
+    {
+      "path": "public/brand-kits/artex-data/logos/lockup-horizontal.svg",
+      "sha256": "e4b6b80bcbc69ef39a940fd1557c886595d7b7646e47b6d7d83d369f1a3feb8b",
+      "bytes": 3880
+    },
+    {
+      "path": "public/brand-kits/artex-data/logos/preview-sheet.png",
+      "sha256": "d7e35cce248ffcbc26c5880e8fe480bfd10a00038f13fbf9ba7c22b5a55b449f",
+      "bytes": 66340
+    },
+    {
+      "path": "public/brand-kits/artex-data/tokens.css",
+      "sha256": "e45dec0bcf87877a56ff3fafb1f9d6dd94df96371e5c8dfafa062d5607aab285",
+      "bytes": 2527
+    },
+    {
+      "path": "public/brand-kits/artex-data/tokens.json",
+      "sha256": "e138508491e92701948b1977b9936edfc285ad430314f74fc9c64c03b956aa9b",
+      "bytes": 4379
+    },
+    {
+      "path": "public/brand-kits/deadstock/BRAND-USAGE.md",
+      "sha256": "5039aa2adbd5d0cae4ec86cd73e70451c862101294eef3ebd2b9fb060edc48c6",
+      "bytes": 3426
+    },
+    {
+      "path": "public/brand-kits/deadstock/logos/apple-touch-icon-180.png",
+      "sha256": "8d6bc0a9e12b6b9b342aa98ca18d1ba2be0087b3931081c2086ec3f319670c07",
+      "bytes": 855
+    },
+    {
+      "path": "public/brand-kits/deadstock/logos/emblem-badge.svg",
+      "sha256": "a82e7633372a0335cf589b3fd82f8d7c18ecb90e977681fe06c3e414639cedf1",
+      "bytes": 412
+    },
+    {
+      "path": "public/brand-kits/deadstock/logos/emblem-color.svg",
+      "sha256": "b1cf1e4785d22d84807f88b4cf0355699a14e211f0376284e1388a5800e67711",
+      "bytes": 309
+    },
+    {
+      "path": "public/brand-kits/deadstock/logos/emblem-mono.svg",
+      "sha256": "7580f5cf8ec78f4ecc4f451dbb98f8460783a54e61b19343f7f02e6cf7d9c05d",
+      "bytes": 314
+    },
+    {
+      "path": "public/brand-kits/deadstock/logos/emblem-white.svg",
+      "sha256": "1180cc66cf483244ae799beae75feb6e4bf24c279537b4fbfcfb3cfa48e7b653",
+      "bytes": 312
+    },
+    {
+      "path": "public/brand-kits/deadstock/logos/favicon-32.png",
+      "sha256": "57e37272d198570d88e684a2ac6c0b4173c0e029ff759ef7d446f09218af181c",
+      "bytes": 1042
+    },
+    {
+      "path": "public/brand-kits/deadstock/logos/favicon.svg",
+      "sha256": "4614db7eb42d26c0168146ead91ca8a2379d22768b1139b30aa0a7b31c028e4b",
+      "bytes": 422
+    },
+    {
+      "path": "public/brand-kits/deadstock/logos/lockup-endorsed.svg",
+      "sha256": "3ad1afb2775af36177b25d9828df83be74d2968d6616692d06765bbe9a368d23",
+      "bytes": 789
+    },
+    {
+      "path": "public/brand-kits/deadstock/logos/lockup-horizontal.svg",
+      "sha256": "20690cb6d423026d5959df962e5ea8093e4b5307c37bf12beaecd31d46a874fa",
+      "bytes": 613
+    },
+    {
+      "path": "public/brand-kits/deadstock/logos/preview-sheet.png",
+      "sha256": "ad464c5176725ca3dc129d1ab13268f087d744eb15e2136243ad3aabc926a33d",
+      "bytes": 66024
+    },
+    {
+      "path": "public/brand-kits/deadstock/tokens.css",
+      "sha256": "863fddfc1c57d5e6801321874124de2c8e8ed89dca80f9421bc0e5596c557fe4",
+      "bytes": 3114
+    },
+    {
+      "path": "public/brand-kits/deadstock/tokens.json",
+      "sha256": "76d4587cc612073cefd683991471ec0f9b8b84d87fc0b15a4cf085b8392dc5a3",
+      "bytes": 4810
+    },
+    {
+      "path": "public/brand-kits/happel-digital/BRAND-USAGE.md",
+      "sha256": "570448bdd177877156f9234631917eb72ae6bd0e20f3359ab52852b06a41d15f",
+      "bytes": 3427
+    },
+    {
+      "path": "public/brand-kits/happel-digital/logos/apple-touch-icon-180.png",
+      "sha256": "29ad1626dcabe3921127d3a609f9798cc290461ee7c4eaadbf316c58d19d3240",
+      "bytes": 706
+    },
+    {
+      "path": "public/brand-kits/happel-digital/logos/emblem-badge.svg",
+      "sha256": "73a0417c9b065a1fc6614c9b1da18bce011bb6d92bf8bb481ab3ab7779f6ce79",
+      "bytes": 483
+    },
+    {
+      "path": "public/brand-kits/happel-digital/logos/emblem-color.svg",
+      "sha256": "01de679d452ddc1a6768a352fd5181e41fdd10d35e87303daf3f7c6287396419",
+      "bytes": 380
+    },
+    {
+      "path": "public/brand-kits/happel-digital/logos/emblem-mono.svg",
+      "sha256": "65ad7183a1a80d88aee62d873d6c2f60baeaaecc725dd49f04ea27e929a44ace",
+      "bytes": 385
+    },
+    {
+      "path": "public/brand-kits/happel-digital/logos/emblem-white.svg",
+      "sha256": "b2f9ee1d2de02539c9a672d51851d9bcc5abc57d5bc6cffd7ed6cc37c153eee8",
+      "bytes": 383
+    },
+    {
+      "path": "public/brand-kits/happel-digital/logos/favicon-32.png",
+      "sha256": "2def7443c3bf7b596c11cdb172d84e85bd7e79e2b9e2963fed0c3edf3dbdb617",
+      "bytes": 929
+    },
+    {
+      "path": "public/brand-kits/happel-digital/logos/favicon.svg",
+      "sha256": "cca026ccac32246986d3041f2ef28a6b78077becc3f0889b1f1abdca2093f1eb",
+      "bytes": 478
+    },
+    {
+      "path": "public/brand-kits/happel-digital/logos/lockup-endorsed.svg",
+      "sha256": "5a085e979cfbc534cc06e2c698c7a4a5d13886692e3543ba39a371bab090faa8",
+      "bytes": 865
+    },
+    {
+      "path": "public/brand-kits/happel-digital/logos/lockup-horizontal.svg",
+      "sha256": "26623394dd27e12aab3f7584c80c7ac8add3254a068098fdfb76f7576d422157",
+      "bytes": 689
+    },
+    {
+      "path": "public/brand-kits/happel-digital/logos/preview-sheet.png",
+      "sha256": "a7b8c4e325b2ebd938b99b4562bc7b3825727ae6463025d584e83a1062cf928f",
+      "bytes": 62374
+    },
+    {
+      "path": "public/brand-kits/happel-digital/tokens.css",
+      "sha256": "bdfc5a455348138fe4ca6a773cc1ba19df74c1612e5a191127752c42adda863e",
+      "bytes": 3119
+    },
+    {
+      "path": "public/brand-kits/happel-digital/tokens.json",
+      "sha256": "2827c5f3122eb09b91fa7d3ae6e24301a0af747c58c3b5e2e3a326c069a260e9",
+      "bytes": 4813
+    },
+    {
+      "path": "public/brand-kits/parcelmark/BRAND-USAGE.md",
+      "sha256": "631131de87df0845bb76f28c1f338abed1520928c7db4ee0ea98d06745b72dad",
+      "bytes": 3448
+    },
+    {
+      "path": "public/brand-kits/parcelmark/logos/apple-touch-icon-180.png",
+      "sha256": "83be0787562abdd8a6f8e3b59ca64b794c330c5bec7d1a1ab05ec4cef559fca2",
+      "bytes": 707
+    },
+    {
+      "path": "public/brand-kits/parcelmark/logos/emblem-badge.svg",
+      "sha256": "460d26410da65fe47a43f2110a17e1c21fd76d86e540b02619e9cd2b6f86f072",
+      "bytes": 483
+    },
+    {
+      "path": "public/brand-kits/parcelmark/logos/emblem-color.svg",
+      "sha256": "bf8082d708cbb88e75c8199df24a07fd07e1e3de040f2f29caa47881d4c71222",
+      "bytes": 380
+    },
+    {
+      "path": "public/brand-kits/parcelmark/logos/emblem-mono.svg",
+      "sha256": "b18d9fb08c0655f37e6a8bf2a34e8e8551eda09a4b44b26200ac01778ce9ff56",
+      "bytes": 385
+    },
+    {
+      "path": "public/brand-kits/parcelmark/logos/emblem-white.svg",
+      "sha256": "6f51e50f814dc030e2e5a61187c0642e8b23bfed10bc9166655bcf3939dc20ab",
+      "bytes": 383
+    },
+    {
+      "path": "public/brand-kits/parcelmark/logos/favicon-32.png",
+      "sha256": "8bfa70f1f2ab299bc1e405ae64cefe7306ea79ec180ac9ade2b2d385cc1b0b20",
+      "bytes": 983
+    },
+    {
+      "path": "public/brand-kits/parcelmark/logos/favicon.svg",
+      "sha256": "b7708dad4b531dd88ed79d6885e34832e626e0f468ab6ee9a729cef00d82a1dc",
+      "bytes": 423
+    },
+    {
+      "path": "public/brand-kits/parcelmark/logos/lockup-endorsed.svg",
+      "sha256": "806fc48d0dc811363c6ef63f79c8e754f853ef4c7e92652501323a66e41e4c29",
+      "bytes": 861
+    },
+    {
+      "path": "public/brand-kits/parcelmark/logos/lockup-horizontal.svg",
+      "sha256": "24dd10f98d73093e77636f1c34d6fdb9278d3d63a92ff518bd77c488a75c3a86",
+      "bytes": 685
+    },
+    {
+      "path": "public/brand-kits/parcelmark/logos/preview-sheet.png",
+      "sha256": "0e5c52fdf815178b33cce083e3b587bb44f799e6321154eb2aa23131ff2252b7",
+      "bytes": 66933
+    },
+    {
+      "path": "public/brand-kits/parcelmark/tokens.css",
+      "sha256": "0dc05df42c25132914134183c813d5319520cf975abdde01061d187869750f53",
+      "bytes": 3123
+    },
+    {
+      "path": "public/brand-kits/parcelmark/tokens.json",
+      "sha256": "9547cf5727a693a3d9b8ecc871766ac003ae6b2bf1bb15653571f442cabcd9a2",
+      "bytes": 4835
+    },
+    {
+      "path": "public/brand-kits/README.md",
+      "sha256": "b0f1d4dac761b2b804feb90b8d1e80b1d3c55095d210ac18a61237d26fcf77de",
+      "bytes": 2852
+    }
+  ]
+}

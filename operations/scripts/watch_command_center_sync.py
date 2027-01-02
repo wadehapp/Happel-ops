@@ -645,8 +645,13 @@ class Watcher:
         return v
 
     def lead_mismatches(self, payload: dict, remote: dict) -> list[str]:
-        return [f for f in self.LEAD_VERIFY_FIELDS
-                if f in remote and self._norm_lead_val(f, payload.get(f)) != self._norm_lead_val(f, remote.get(f))]
+        # Command Center collapses stage to five CRM stages by design and keeps ours in legacy_stage.
+        out = []
+        for f in self.LEAD_VERIFY_FIELDS:
+            rf = "legacy_stage" if f == "stage" and "legacy_stage" in remote else f
+            if rf in remote and self._norm_lead_val(f, payload.get(f)) != self._norm_lead_val(f, remote.get(rf)):
+                out.append(f)
+        return out
 
     def _read_lead_rows(self) -> list[dict] | None:
         csv_path = self.root / "pipeline" / "leads.csv"

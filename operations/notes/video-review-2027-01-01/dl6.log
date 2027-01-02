@@ -1,0 +1,13 @@
+[Instagram] Setting up session
+[Instagram] Extracting URL: https://www.instagram.com/reel/DhlL1QNIvA9/
+[Instagram] DhlL1QNIvA9: Checking post accessibility
+[Instagram] DhlL1QNIvA9: Downloading webpage
+[info] DhlL1QNIvA9: Downloading 1 format(s): dash-1200891869005809v+dash-1200891312339198a
+[info] Writing video metadata as JSON to: v6.info.json
+[download] Destination: v6.fdash-1200891869005809v.mp4
+[download]   0.0% of    7.82MiB at  Unknown B/s ETA Unknown[download]   0.0% of    7.82MiB at  Unknown B/s ETA Unknown[download]   0.1% of    7.82MiB at    1.94MiB/s ETA 00:04  [download]   0.2% of    7.82MiB at    1.10MiB/s ETA 00:07[download]   0.4% of    7.82MiB at  499.02KiB/s ETA 00:15[download]   0.8% of    7.82MiB at  601.90KiB/s ETA 00:13[download]   1.6% of    7.82MiB at  825.46KiB/s ETA 00:09[download]   3.2% of    7.82MiB at    1.22MiB/s ETA 00:06[download]   6.4% of    7.82MiB at    1.99MiB/s ETA 00:03[download]  12.8% of    7.82MiB at    3.34MiB/s ETA 00:02[download]  25.6% of    7.82MiB at    5.75MiB/s ETA 00:01[download]  51.2% of    7.82MiB at   10.12MiB/s ETA 00:00[download] 100.0% of    7.82MiB at   17.64MiB/s ETA 00:00[download] 100% of    7.82MiB in 00:00:00 at 11.75MiB/s  
+[download] Destination: v6.fdash-1200891312339198a.m4a
+[download]   0.2% of  495.32KiB at  Unknown B/s ETA Unknown[download]   0.6% of  495.32KiB at  Unknown B/s ETA Unknown[download]   1.4% of  495.32KiB at    1.00MiB/s ETA 00:00  [download]   3.0% of  495.32KiB at    1.13MiB/s ETA 00:00[download]   6.3% of  495.32KiB at  486.67KiB/s ETA 00:00[download]  12.7% of  495.32KiB at  600.30KiB/s ETA 00:00[download]  25.6% of  495.32KiB at  811.24KiB/s ETA 00:00[download]  51.5% of  495.32KiB at    1.20MiB/s ETA 00:00[download] 100.0% of  495.32KiB at    1.91MiB/s ETA 00:00[download] 100% of  495.32KiB in 00:00:00 at 1005.94KiB/s
+[Merger] Merging formats into "v6.mp4"
+Deleting original file v6.fdash-1200891869005809v.mp4 (pass -k to keep)
+Deleting original file v6.fdash-1200891312339198a.m4a (pass -k to keep)

@@ -1,0 +1,13 @@
+[Instagram] Setting up session
+[Instagram] Extracting URL: https://www.instagram.com/reel/DhdafA-yVo-/
+[Instagram] DhdafA-yVo-: Checking post accessibility
+[Instagram] DhdafA-yVo-: Downloading webpage
+[info] DhdafA-yVo-: Downloading 1 format(s): dash-1022347073832095v+dash-1022312717168864a
+[info] Writing video metadata as JSON to: v7.info.json
+[download] Destination: v7.fdash-1022347073832095v.mp4
+[download]   0.0% of   10.09MiB at  Unknown B/s ETA Unknown[download]   0.0% of   10.09MiB at  Unknown B/s ETA Unknown[download]   0.1% of   10.09MiB at    2.02MiB/s ETA 00:04  [download]   0.1% of   10.09MiB at    1.02MiB/s ETA 00:09[download]   0.3% of   10.09MiB at  458.45KiB/s ETA 00:22[download]   0.6% of   10.09MiB at  553.33KiB/s ETA 00:18[download]   1.2% of   10.09MiB at  756.78KiB/s ETA 00:13[download]   2.5% of   10.09MiB at    1.12MiB/s ETA 00:08[download]   4.9% of   10.09MiB at    1.82MiB/s ETA 00:05[download]   9.9% of   10.09MiB at    3.06MiB/s ETA 00:02[download]  19.8% of   10.09MiB at    5.29MiB/s ETA 00:01[download]  39.6% of   10.09MiB at    9.27MiB/s ETA 00:00[download]  79.2% of   10.09MiB at   16.48MiB/s ETA 00:00[download] 100.0% of   10.09MiB at   20.12MiB/s ETA 00:00[download] 100% of   10.09MiB in 00:00:00 at 13.57MiB/s  
+[download] Destination: v7.fdash-1022312717168864a.m4a
+[download]   0.2% of  486.94KiB at  Unknown B/s ETA Unknown[download]   0.6% of  486.94KiB at  Unknown B/s ETA Unknown[download]   1.4% of  486.94KiB at    2.43MiB/s ETA 00:00  [download]   3.1% of  486.94KiB at    1.28MiB/s ETA 00:00[download]   6.4% of  486.94KiB at  563.52KiB/s ETA 00:00[download]  12.9% of  486.94KiB at  687.83KiB/s ETA 00:00[download]  26.1% of  486.94KiB at  942.36KiB/s ETA 00:00[download]  52.4% of  486.94KiB at    1.41MiB/s ETA 00:00[download] 100.0% of  486.94KiB at    2.19MiB/s ETA 00:00[download] 100% of  486.94KiB in 00:00:00 at 1.15MiB/s   
+[Merger] Merging formats into "v7.mp4"
+Deleting original file v7.fdash-1022312717168864a.m4a (pass -k to keep)
+Deleting original file v7.fdash-1022347073832095v.mp4 (pass -k to keep)

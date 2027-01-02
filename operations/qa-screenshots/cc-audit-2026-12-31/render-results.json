@@ -1,0 +1,830 @@
+[
+  {
+    "view": "researching",
+    "viewport": "1440",
+    "cards": 20,
+    "stages": [
+      "researching"
+    ],
+    "demoLinks": [
+      {
+        "text": "View demo",
+        "href": "https://dvine-nails.apps.grok.bot/",
+        "lead": "gr-dvine-nails-downtown",
+        "visible": true
+      },
+      {
+        "text": "Open Live Demo",
+        "href": "https://dvine-nails.apps.grok.bot/",
+        "lead": "gr-dvine-nails-downtown",
+        "visible": true
+      },
+      {
+        "text": "View demo",
+        "href": "https://forest-nails.apps.grok.bot/",
+        "lead": "dfw-forest-nails-spa",
+        "visible": true
+      },
+      {
+        "text": "Open Live Demo",
+        "href": "https://forest-nails.apps.grok.bot/",
+        "lead": "dfw-forest-nails-spa",
+        "visible": true
+      },
+      {
+        "text": "View demo",
+        "href": "https://jv-nails-spa.apps.grok.bot/",
+        "lead": "gr-jv-nails-spa",
+        "visible": true
+      },
+      {
+        "text": "Open Live Demo",
+        "href": "https://jv-nails-spa.apps.grok.bot/",
+        "lead": "gr-jv-nails-spa",
+        "visible": true
+      },
+      {
+        "text": "View demo",
+        "href": "https://lush-nail-bar.apps.grok.bot/",
+        "lead": "gr-lush-nail-bar",
+        "visible": true
+      },
+      {
+        "text": "Open Live Demo",
+        "href": "https://lush-nail-bar.apps.grok.bot/",
+        "lead": "gr-lush-nail-bar",
+        "visible": true
+      },
+      {
+        "text": "View demo",
+        "href": "https://touch-nails-spa.apps.grok.bot/",
+        "lead": "gr-touch-nails-spa",
+        "visible": true
+      },
+      {
+        "text": "Open Live Demo",
+        "href": "https://touch-nails-spa.apps.grok.bot/",
+        "lead": "gr-touch-nails-spa",
+        "visible": true
+      }
+    ],
+    "stageMenu": [
+      {
+        "text": "#1 Researching",
+        "visible": true
+      },
+      {
+        "text": "#2 Contacted",
+        "visible": true
+      },
+      {
+        "text": "#3 Deal in progress",
+        "visible": true
+      },
+      {
+        "text": "#4 Full Website build",
+        "visible": true
+      },
+      {
+        "text": "#5 Deal closed",
+        "visible": true
+      },
+      {
+        "text": "#1 Researching",
+        "visible": false
+      },
+      {
+        "text": "#2 Contacted",
+        "visible": false
+      },
+      {
+        "text": "#3 Deal in progress",
+        "visible": false
+      },
+      {
+        "text": "#4 Full Website build",
+        "visible": false
+      },
+      {
+        "text": "#5 Deal closed",
+        "visible": false
+      }
+    ],
+    "nav": [
+      "Portfolio",
+      "CRM",
+      "#1 Researching",
+      "#2 Contacted",
+      "#3 Deal in progress",
+      "#4 Full Website build",
+      "#5 Deal closed",
+      "Ventures",
+      "Finances",
+      "ARTEX Data Site",
+      "Stripe Dashboard",
+      "Public Sign Page"
+    ],
+    "headings": [],
+    "bodyStart": "Portfolio CRM #1 Researching #2 Contacted #3 Deal in progress #4 Full Website build #5 Deal closed Ventures Finances LIVE PULSE Active Ventures 1 Pipeline Leads 32 Stripe Offline QUICK LINKS ARTEX Data Site Stripe Dashboard Public Sign Page WA Counts include all pipeline leads, the same set as Pipeline Leads. Total leads 32 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 High priority 11 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8",
+    "overflow": false
+  },
+  {
+    "view": "contacted",
+    "viewport": "1440",
+    "cards": 12,
+    "stages": [
+      "contacted"
+    ],
+    "demoLinks": [],
+    "stageMenu": [
+      {
+        "text": "#1 Researching",
+        "visible": true
+      },
+      {
+        "text": "#2 Contacted",
+        "visible": true
+      },
+      {
+        "text": "#3 Deal in progress",
+        "visible": true
+      },
+      {
+        "text": "#4 Full Website build",
+        "visible": true
+      },
+      {
+        "text": "#5 Deal closed",
+        "visible": true
+      },
+      {
+        "text": "#1 Researching",
+        "visible": false
+      },
+      {
+        "text": "#2 Contacted",
+        "visible": false
+      },
+      {
+        "text": "#3 Deal in progress",
+        "visible": false
+      },
+      {
+        "text": "#4 Full Website build",
+        "visible": false
+      },
+      {
+        "text": "#5 Deal closed",
+        "visible": false
+      }
+    ],
+    "nav": [
+      "Portfolio",
+      "CRM",
+      "#1 Researching",
+      "#2 Contacted",
+      "#3 Deal in progress",
+      "#4 Full Website build",
+      "#5 Deal closed",
+      "Ventures",
+      "Finances",
+      "ARTEX Data Site",
+      "Stripe Dashboard",
+      "Public Sign Page"
+    ],
+    "headings": [],
+    "bodyStart": "Portfolio CRM #1 Researching #2 Contacted #3 Deal in progress #4 Full Website build #5 Deal closed Ventures Finances LIVE PULSE Active Ventures 1 Pipeline Leads 32 Stripe Offline QUICK LINKS ARTEX Data Site Stripe Dashboard Public Sign Page WA Counts include all pipeline leads, the same set as Pipeline Leads. Total leads 32 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 High priority 11 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8",
+    "overflow": false
+  },
+  {
+    "view": "deal_in_progress",
+    "viewport": "1440",
+    "cards": 0,
+    "stages": [],
+    "demoLinks": [],
+    "stageMenu": [
+      {
+        "text": "#1 Researching",
+        "visible": true
+      },
+      {
+        "text": "#2 Contacted",
+        "visible": true
+      },
+      {
+        "text": "#3 Deal in progress",
+        "visible": true
+      },
+      {
+        "text": "#4 Full Website build",
+        "visible": true
+      },
+      {
+        "text": "#5 Deal closed",
+        "visible": true
+      },
+      {
+        "text": "#1 Researching",
+        "visible": false
+      },
+      {
+        "text": "#2 Contacted",
+        "visible": false
+      },
+      {
+        "text": "#3 Deal in progress",
+        "visible": false
+      },
+      {
+        "text": "#4 Full Website build",
+        "visible": false
+      },
+      {
+        "text": "#5 Deal closed",
+        "visible": false
+      }
+    ],
+    "nav": [
+      "Portfolio",
+      "CRM",
+      "#1 Researching",
+      "#2 Contacted",
+      "#3 Deal in progress",
+      "#4 Full Website build",
+      "#5 Deal closed",
+      "Ventures",
+      "Finances",
+      "ARTEX Data Site",
+      "Stripe Dashboard",
+      "Public Sign Page"
+    ],
+    "headings": [],
+    "bodyStart": "Portfolio CRM #1 Researching #2 Contacted #3 Deal in progress #4 Full Website build #5 Deal closed Ventures Finances LIVE PULSE Active Ventures 1 Pipeline Leads 32 Stripe Offline QUICK LINKS ARTEX Data Site Stripe Dashboard Public Sign Page WA Counts include all pipeline leads, the same set as Pipeline Leads. Total leads 32 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 High priority 11 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8",
+    "overflow": false
+  },
+  {
+    "view": "full_website_build",
+    "viewport": "1440",
+    "cards": 0,
+    "stages": [],
+    "demoLinks": [],
+    "stageMenu": [
+      {
+        "text": "#1 Researching",
+        "visible": true
+      },
+      {
+        "text": "#2 Contacted",
+        "visible": true
+      },
+      {
+        "text": "#3 Deal in progress",
+        "visible": true
+      },
+      {
+        "text": "#4 Full Website build",
+        "visible": true
+      },
+      {
+        "text": "#5 Deal closed",
+        "visible": true
+      },
+      {
+        "text": "#1 Researching",
+        "visible": false
+      },
+      {
+        "text": "#2 Contacted",
+        "visible": false
+      },
+      {
+        "text": "#3 Deal in progress",
+        "visible": false
+      },
+      {
+        "text": "#4 Full Website build",
+        "visible": false
+      },
+      {
+        "text": "#5 Deal closed",
+        "visible": false
+      }
+    ],
+    "nav": [
+      "Portfolio",
+      "CRM",
+      "#1 Researching",
+      "#2 Contacted",
+      "#3 Deal in progress",
+      "#4 Full Website build",
+      "#5 Deal closed",
+      "Ventures",
+      "Finances",
+      "ARTEX Data Site",
+      "Stripe Dashboard",
+      "Public Sign Page"
+    ],
+    "headings": [],
+    "bodyStart": "Portfolio CRM #1 Researching #2 Contacted #3 Deal in progress #4 Full Website build #5 Deal closed Ventures Finances LIVE PULSE Active Ventures 1 Pipeline Leads 32 Stripe Offline QUICK LINKS ARTEX Data Site Stripe Dashboard Public Sign Page WA Counts include all pipeline leads, the same set as Pipeline Leads. Total leads 32 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 High priority 11 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8",
+    "overflow": false
+  },
+  {
+    "view": "deal_closed",
+    "viewport": "1440",
+    "cards": 0,
+    "stages": [],
+    "demoLinks": [],
+    "stageMenu": [
+      {
+        "text": "#1 Researching",
+        "visible": true
+      },
+      {
+        "text": "#2 Contacted",
+        "visible": true
+      },
+      {
+        "text": "#3 Deal in progress",
+        "visible": true
+      },
+      {
+        "text": "#4 Full Website build",
+        "visible": true
+      },
+      {
+        "text": "#5 Deal closed",
+        "visible": true
+      },
+      {
+        "text": "#1 Researching",
+        "visible": false
+      },
+      {
+        "text": "#2 Contacted",
+        "visible": false
+      },
+      {
+        "text": "#3 Deal in progress",
+        "visible": false
+      },
+      {
+        "text": "#4 Full Website build",
+        "visible": false
+      },
+      {
+        "text": "#5 Deal closed",
+        "visible": false
+      }
+    ],
+    "nav": [
+      "Portfolio",
+      "CRM",
+      "#1 Researching",
+      "#2 Contacted",
+      "#3 Deal in progress",
+      "#4 Full Website build",
+      "#5 Deal closed",
+      "Ventures",
+      "Finances",
+      "ARTEX Data Site",
+      "Stripe Dashboard",
+      "Public Sign Page"
+    ],
+    "headings": [],
+    "bodyStart": "Portfolio CRM #1 Researching #2 Contacted #3 Deal in progress #4 Full Website build #5 Deal closed Ventures Finances LIVE PULSE Active Ventures 1 Pipeline Leads 32 Stripe Offline QUICK LINKS ARTEX Data Site Stripe Dashboard Public Sign Page WA Counts include all pipeline leads, the same set as Pipeline Leads. Total leads 32 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 High priority 11 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8",
+    "overflow": false
+  },
+  {
+    "view": "researching expanded forest",
+    "viewport": "1440",
+    "text": "Forest Nails & Spa Dallas, TX · (972) 392-7262 $2,000 + $90/mo Sample site is live. Confirm desktop and mobile QA screenshots are saved, then Wade approves first email. View demo Open Live Demo Copy demo URL Start outreach Contact Owner not verified Phone (972) 392-7262 Email forestnailsspa@gmail.com Location Dallas, TX Demo Demo built Priority Medium priority Facebook / Instagram No social message draft Mark message as sent Email forestnailsspa@gmail.com Send in Gmail Mailto Text / Call Text Call Mark text or call as sent",
+    "links": [
+      "View demo -> https://forest-nails.apps.grok.bot",
+      "Open Live Demo -> https://forest-nails.apps.grok.bot",
+      "(972) 392-7262 -> tel:9723927262",
+      "forestnailsspa@gmail.com -> mailto:forestnailsspa@gmail.com",
+      "Send in Gmail -> https://mail.google.com/mail/?view=cm&fs=1&to=forestnailsspa%40gmail.com&su=Free%20sample%20website%20for%20Forest%20Nails%20%26%20Spa&body=",
+      "Mailto -> mailto:forestnailsspa@gmail.com?subject=Free%20sample%20website%20for%20Forest%20Nails%20%26%20Spa&body=",
+      "Text -> sms:9723927262?&body=",
+      "Call -> tel:9723927262"
+    ]
+  },
+  {
+    "view": "contacted sandys",
+    "viewport": "1440",
+    "expandButtons": 0,
+    "text": "Sandy's Donuts Waiting on a reply",
+    "controls": []
+  },
+  {
+    "view": "replies",
+    "viewport": "1440",
+    "text": "Portfolio CRM #1 Researching #2 Contacted #3 Deal in progress #4 Full Website build #5 Deal closed Ventures Finances LIVE PULSE Active Ventures 1 Pipeline Leads 32 Stripe Offline QUICK LINKS ARTEX Data Site Stripe Dashboard Public Sign Page WA Customer replies Refresh replies No matched replies yet. Unmatched No unmatched replies. Private Owner Console · ARTEX Data"
+  },
+  {
+    "view": "sidebar crm dropdown",
+    "before": 0,
+    "after": [
+      "#1 Researching",
+      "#2 Contacted",
+      "#3 Deal in progress",
+      "#4 Full Website build",
+      "#5 Deal closed"
+    ],
+    "url": "http://127.0.0.1:43199/"
+  },
+  {
+    "view": "researching",
+    "viewport": "390",
+    "cards": 20,
+    "stages": [
+      "researching"
+    ],
+    "demoLinks": [
+      {
+        "text": "View demo",
+        "href": "https://dvine-nails.apps.grok.bot/",
+        "lead": "gr-dvine-nails-downtown",
+        "visible": true
+      },
+      {
+        "text": "Open Live Demo",
+        "href": "https://dvine-nails.apps.grok.bot/",
+        "lead": "gr-dvine-nails-downtown",
+        "visible": true
+      },
+      {
+        "text": "View demo",
+        "href": "https://forest-nails.apps.grok.bot/",
+        "lead": "dfw-forest-nails-spa",
+        "visible": true
+      },
+      {
+        "text": "Open Live Demo",
+        "href": "https://forest-nails.apps.grok.bot/",
+        "lead": "dfw-forest-nails-spa",
+        "visible": true
+      },
+      {
+        "text": "View demo",
+        "href": "https://jv-nails-spa.apps.grok.bot/",
+        "lead": "gr-jv-nails-spa",
+        "visible": true
+      },
+      {
+        "text": "Open Live Demo",
+        "href": "https://jv-nails-spa.apps.grok.bot/",
+        "lead": "gr-jv-nails-spa",
+        "visible": true
+      },
+      {
+        "text": "View demo",
+        "href": "https://lush-nail-bar.apps.grok.bot/",
+        "lead": "gr-lush-nail-bar",
+        "visible": true
+      },
+      {
+        "text": "Open Live Demo",
+        "href": "https://lush-nail-bar.apps.grok.bot/",
+        "lead": "gr-lush-nail-bar",
+        "visible": true
+      },
+      {
+        "text": "View demo",
+        "href": "https://touch-nails-spa.apps.grok.bot/",
+        "lead": "gr-touch-nails-spa",
+        "visible": true
+      },
+      {
+        "text": "Open Live Demo",
+        "href": "https://touch-nails-spa.apps.grok.bot/",
+        "lead": "gr-touch-nails-spa",
+        "visible": true
+      }
+    ],
+    "stageMenu": [
+      {
+        "text": "#1 Researching",
+        "visible": false
+      },
+      {
+        "text": "#2 Contacted",
+        "visible": false
+      },
+      {
+        "text": "#3 Deal in progress",
+        "visible": false
+      },
+      {
+        "text": "#4 Full Website build",
+        "visible": false
+      },
+      {
+        "text": "#5 Deal closed",
+        "visible": false
+      },
+      {
+        "text": "#1 Researching",
+        "visible": true
+      },
+      {
+        "text": "#2 Contacted",
+        "visible": true
+      },
+      {
+        "text": "#3 Deal in progress",
+        "visible": true
+      },
+      {
+        "text": "#4 Full Website build",
+        "visible": true
+      },
+      {
+        "text": "#5 Deal closed",
+        "visible": true
+      }
+    ],
+    "nav": [
+      "Portfolio",
+      "CRM",
+      "Ventures",
+      "Finances"
+    ],
+    "headings": [],
+    "bodyStart": "WA Portfolio CRM Ventures Finances #1 Researching #2 Contacted #3 Deal in progress #4 Full Website build #5 Deal closed Counts include all pipeline leads, the same set as Pipeline Leads. Total leads 32 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 High priority 11 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 Drafts ready 3 0 1 2 3 4 5 6 7 8 9 0 1 2 ",
+    "overflow": false
+  },
+  {
+    "view": "contacted",
+    "viewport": "390",
+    "cards": 12,
+    "stages": [
+      "contacted"
+    ],
+    "demoLinks": [],
+    "stageMenu": [
+      {
+        "text": "#1 Researching",
+        "visible": false
+      },
+      {
+        "text": "#2 Contacted",
+        "visible": false
+      },
+      {
+        "text": "#3 Deal in progress",
+        "visible": false
+      },
+      {
+        "text": "#4 Full Website build",
+        "visible": false
+      },
+      {
+        "text": "#5 Deal closed",
+        "visible": false
+      },
+      {
+        "text": "#1 Researching",
+        "visible": true
+      },
+      {
+        "text": "#2 Contacted",
+        "visible": true
+      },
+      {
+        "text": "#3 Deal in progress",
+        "visible": true
+      },
+      {
+        "text": "#4 Full Website build",
+        "visible": true
+      },
+      {
+        "text": "#5 Deal closed",
+        "visible": true
+      }
+    ],
+    "nav": [
+      "Portfolio",
+      "CRM",
+      "Ventures",
+      "Finances"
+    ],
+    "headings": [],
+    "bodyStart": "WA Portfolio CRM Ventures Finances #1 Researching #2 Contacted #3 Deal in progress #4 Full Website build #5 Deal closed Counts include all pipeline leads, the same set as Pipeline Leads. Total leads 32 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 High priority 11 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 Drafts ready 3 0 1 2 3 4 5 6 7 8 9 0 1 2 ",
+    "overflow": false
+  },
+  {
+    "view": "deal_in_progress",
+    "viewport": "390",
+    "cards": 0,
+    "stages": [],
+    "demoLinks": [],
+    "stageMenu": [
+      {
+        "text": "#1 Researching",
+        "visible": false
+      },
+      {
+        "text": "#2 Contacted",
+        "visible": false
+      },
+      {
+        "text": "#3 Deal in progress",
+        "visible": false
+      },
+      {
+        "text": "#4 Full Website build",
+        "visible": false
+      },
+      {
+        "text": "#5 Deal closed",
+        "visible": false
+      },
+      {
+        "text": "#1 Researching",
+        "visible": true
+      },
+      {
+        "text": "#2 Contacted",
+        "visible": true
+      },
+      {
+        "text": "#3 Deal in progress",
+        "visible": true
+      },
+      {
+        "text": "#4 Full Website build",
+        "visible": true
+      },
+      {
+        "text": "#5 Deal closed",
+        "visible": true
+      }
+    ],
+    "nav": [
+      "Portfolio",
+      "CRM",
+      "Ventures",
+      "Finances"
+    ],
+    "headings": [],
+    "bodyStart": "WA Portfolio CRM Ventures Finances #1 Researching #2 Contacted #3 Deal in progress #4 Full Website build #5 Deal closed Counts include all pipeline leads, the same set as Pipeline Leads. Total leads 32 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 High priority 11 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 Drafts ready 3 0 1 2 3 4 5 6 7 8 9 0 1 2 ",
+    "overflow": false
+  },
+  {
+    "view": "full_website_build",
+    "viewport": "390",
+    "cards": 0,
+    "stages": [],
+    "demoLinks": [],
+    "stageMenu": [
+      {
+        "text": "#1 Researching",
+        "visible": false
+      },
+      {
+        "text": "#2 Contacted",
+        "visible": false
+      },
+      {
+        "text": "#3 Deal in progress",
+        "visible": false
+      },
+      {
+        "text": "#4 Full Website build",
+        "visible": false
+      },
+      {
+        "text": "#5 Deal closed",
+        "visible": false
+      },
+      {
+        "text": "#1 Researching",
+        "visible": true
+      },
+      {
+        "text": "#2 Contacted",
+        "visible": true
+      },
+      {
+        "text": "#3 Deal in progress",
+        "visible": true
+      },
+      {
+        "text": "#4 Full Website build",
+        "visible": true
+      },
+      {
+        "text": "#5 Deal closed",
+        "visible": true
+      }
+    ],
+    "nav": [
+      "Portfolio",
+      "CRM",
+      "Ventures",
+      "Finances"
+    ],
+    "headings": [],
+    "bodyStart": "WA Portfolio CRM Ventures Finances #1 Researching #2 Contacted #3 Deal in progress #4 Full Website build #5 Deal closed Counts include all pipeline leads, the same set as Pipeline Leads. Total leads 32 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 High priority 11 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 Drafts ready 3 0 1 2 3 4 5 6 7 8 9 0 1 2 ",
+    "overflow": false
+  },
+  {
+    "view": "deal_closed",
+    "viewport": "390",
+    "cards": 0,
+    "stages": [],
+    "demoLinks": [],
+    "stageMenu": [
+      {
+        "text": "#1 Researching",
+        "visible": false
+      },
+      {
+        "text": "#2 Contacted",
+        "visible": false
+      },
+      {
+        "text": "#3 Deal in progress",
+        "visible": false
+      },
+      {
+        "text": "#4 Full Website build",
+        "visible": false
+      },
+      {
+        "text": "#5 Deal closed",
+        "visible": false
+      },
+      {
+        "text": "#1 Researching",
+        "visible": true
+      },
+      {
+        "text": "#2 Contacted",
+        "visible": true
+      },
+      {
+        "text": "#3 Deal in progress",
+        "visible": true
+      },
+      {
+        "text": "#4 Full Website build",
+        "visible": true
+      },
+      {
+        "text": "#5 Deal closed",
+        "visible": true
+      }
+    ],
+    "nav": [
+      "Portfolio",
+      "CRM",
+      "Ventures",
+      "Finances"
+    ],
+    "headings": [],
+    "bodyStart": "WA Portfolio CRM Ventures Finances #1 Researching #2 Contacted #3 Deal in progress #4 Full Website build #5 Deal closed Counts include all pipeline leads, the same set as Pipeline Leads. Total leads 32 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 High priority 11 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 Drafts ready 3 0 1 2 3 4 5 6 7 8 9 0 1 2 ",
+    "overflow": false
+  },
+  {
+    "view": "researching expanded forest",
+    "viewport": "390",
+    "text": "Forest Nails & Spa Dallas, TX · (972) 392-7262 $2,000 + $90/mo Sample site is live. Confirm desktop and mobile QA screenshots are saved, then Wade approves first email. View demo Open Live Demo Copy demo URL Start outreach Contact Owner not verified Phone (972) 392-7262 Email forestnailsspa@gmail.com Location Dallas, TX Demo Demo built Priority Medium priority Facebook / Instagram No social message draft Mark message as sent Email forestnailsspa@gmail.com Send in Gmail Mailto Text / Call Text Call Mark text or call as sent",
+    "links": [
+      "View demo -> https://forest-nails.apps.grok.bot",
+      "Open Live Demo -> https://forest-nails.apps.grok.bot",
+      "(972) 392-7262 -> tel:9723927262",
+      "forestnailsspa@gmail.com -> mailto:forestnailsspa@gmail.com",
+      "Send in Gmail -> https://mail.google.com/mail/?view=cm&fs=1&to=forestnailsspa%40gmail.com&su=Free%20sample%20website%20for%20Forest%20Nails%20%26%20Spa&body=",
+      "Mailto -> mailto:forestnailsspa@gmail.com?subject=Free%20sample%20website%20for%20Forest%20Nails%20%26%20Spa&body=",
+      "Text -> sms:9723927262?&body=",
+      "Call -> tel:9723927262"
+    ]
+  },
+  {
+    "view": "contacted sandys",
+    "viewport": "390",
+    "expandButtons": 0,
+    "text": "Sandy's Donuts Waiting on a reply",
+    "controls": []
+  },
+  {
+    "view": "replies",
+    "viewport": "390",
+    "text": "WA Portfolio CRM Ventures Finances #1 Researching #2 Contacted #3 Deal in progress #4 Full Website build #5 Deal closed Customer replies Refresh replies No matched replies yet. Unmatched No unmatched replies. Private Owner Console · ARTEX Data"
+  },
+  {
+    "view": "mobile crm stages",
+    "before": 0,
+    "after": [
+      "#1 Researching",
+      "#2 Contacted",
+      "#3 Deal in progress",
+      "#4 Full Website build",
+      "#5 Deal closed"
+    ],
+    "url": "http://127.0.0.1:43199/crm"
+  }
+]

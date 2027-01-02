@@ -1,0 +1,374 @@
+[
+  {
+    "slug": "taqueria-san-jose",
+    "viewport": "1440",
+    "result": "no button",
+    "leadPresence": {
+      "stage": "contacted",
+      "lead": "gr-taqueria-san-jose",
+      "demoLinks": []
+    }
+  },
+  {
+    "slug": "sandys-donuts",
+    "viewport": "1440",
+    "result": "no button",
+    "leadPresence": {
+      "stage": "contacted",
+      "lead": "gr-sandys-donuts",
+      "demoLinks": []
+    }
+  },
+  {
+    "slug": "touch-nails-spa",
+    "viewport": "1440",
+    "stage": "researching",
+    "lead": "gr-touch-nails-spa",
+    "href": "https://touch-nails-spa.apps.grok.bot",
+    "openedNewTab": true,
+    "finalUrl": "https://touch-nails-spa.apps.grok.bot/",
+    "title": "Touch Nails & Spa · Grand Rapids, MI",
+    "h1": "Touch Nails\n& Spa",
+    "result": "opens demo"
+  },
+  {
+    "slug": "rayos-taqueria",
+    "viewport": "1440",
+    "result": "no button",
+    "leadPresence": {
+      "stage": "contacted",
+      "lead": "dfw-rayos-taqueria",
+      "demoLinks": []
+    }
+  },
+  {
+    "slug": "nails-and-spa",
+    "viewport": "1440",
+    "result": "no button",
+    "leadPresence": {
+      "stage": "contacted",
+      "lead": "gr-jennys-nails-spa",
+      "demoLinks": []
+    }
+  },
+  {
+    "slug": "jv-nails-spa",
+    "viewport": "1440",
+    "stage": "researching",
+    "lead": "gr-jv-nails-spa",
+    "href": "https://jv-nails-spa.apps.grok.bot",
+    "openedNewTab": true,
+    "finalUrl": "https://jv-nails-spa.apps.grok.bot/",
+    "title": "JV Nails & Spa | Grand Rapids, MI",
+    "h1": "JV Nails & Spa",
+    "result": "opens demo"
+  },
+  {
+    "slug": "broadway-bar",
+    "viewport": "1440",
+    "result": "no button",
+    "leadPresence": {
+      "stage": "contacted",
+      "lead": "gr-broadway-bar-grill",
+      "demoLinks": []
+    }
+  },
+  {
+    "slug": "dvine-nails",
+    "viewport": "1440",
+    "stage": "researching",
+    "lead": "gr-dvine-nails-downtown",
+    "href": "https://dvine-nails.apps.grok.bot",
+    "openedNewTab": true,
+    "finalUrl": "https://dvine-nails.apps.grok.bot/",
+    "title": "D'Vine Nails & Spa - Downtown | Grand Rapids",
+    "h1": "D'Vine Nails & Spa",
+    "result": "opens demo"
+  },
+  {
+    "slug": "uniquecutz-barbershop",
+    "viewport": "1440",
+    "result": "no button",
+    "leadPresence": {
+      "stage": "contacted",
+      "lead": "gr-uniquecutz-barbershop",
+      "demoLinks": []
+    }
+  },
+  {
+    "slug": "taquero-mucho",
+    "viewport": "1440",
+    "result": "no button",
+    "leadPresence": {
+      "stage": "contacted",
+      "lead": "gr-taquero-mucho",
+      "demoLinks": []
+    }
+  },
+  {
+    "slug": "fabulous-nails",
+    "viewport": "1440",
+    "result": "no button",
+    "leadPresence": {
+      "stage": "contacted",
+      "lead": "gr-fabulous-nails",
+      "demoLinks": []
+    }
+  },
+  {
+    "slug": "dream-cut-barber-shop",
+    "viewport": "1440",
+    "result": "no button",
+    "leadPresence": {
+      "stage": "contacted",
+      "lead": "dfw-dream-cut-barber-shop",
+      "demoLinks": []
+    }
+  },
+  {
+    "slug": "lush-nail-bar",
+    "viewport": "1440",
+    "stage": "researching",
+    "lead": "gr-lush-nail-bar",
+    "href": "https://lush-nail-bar.apps.grok.bot",
+    "openedNewTab": true,
+    "finalUrl": "https://lush-nail-bar.apps.grok.bot/",
+    "title": "Lush Nail Bar | Grand Rapids, MI",
+    "h1": "Lush Nail Bar",
+    "result": "opens demo"
+  },
+  {
+    "slug": "serenity-nails",
+    "viewport": "1440",
+    "result": "no button",
+    "leadPresence": {
+      "stage": "contacted",
+      "lead": "gr-serenity-nails-spa",
+      "demoLinks": []
+    }
+  },
+  {
+    "slug": "aguila-real",
+    "viewport": "1440",
+    "result": "no button",
+    "leadPresence": {
+      "stage": "contacted",
+      "lead": "dfw-taqueria-el-aguila-real",
+      "demoLinks": []
+    }
+  },
+  {
+    "slug": "forest-nails",
+    "viewport": "1440",
+    "stage": "researching",
+    "lead": "dfw-forest-nails-spa",
+    "href": "https://forest-nails.apps.grok.bot",
+    "openedNewTab": true,
+    "finalUrl": "https://forest-nails.apps.grok.bot/",
+    "title": "Forest Nails & Spa | Nail Salon and Spa in Dallas, TX",
+    "h1": "Forest Nails & Spa",
+    "result": "opens demo"
+  },
+  {
+    "slug": "los-portales",
+    "viewport": "1440",
+    "result": "no button",
+    "leadPresence": {
+      "stage": "contacted",
+      "lead": "dfw-los-portales-taqueria",
+      "demoLinks": []
+    }
+  },
+  {
+    "slug": "loop-plumbing",
+    "viewport": "1440",
+    "result": "no button",
+    "leadPresence": null
+  },
+  {
+    "slug": "taqueria-san-jose",
+    "viewport": "390",
+    "result": "no button",
+    "leadPresence": {
+      "stage": "contacted",
+      "lead": "gr-taqueria-san-jose",
+      "demoLinks": []
+    }
+  },
+  {
+    "slug": "sandys-donuts",
+    "viewport": "390",
+    "result": "no button",
+    "leadPresence": {
+      "stage": "contacted",
+      "lead": "gr-sandys-donuts",
+      "demoLinks": []
+    }
+  },
+  {
+    "slug": "touch-nails-spa",
+    "viewport": "390",
+    "stage": "researching",
+    "lead": "gr-touch-nails-spa",
+    "href": "https://touch-nails-spa.apps.grok.bot",
+    "openedNewTab": true,
+    "finalUrl": "https://touch-nails-spa.apps.grok.bot/",
+    "title": "Touch Nails & Spa · Grand Rapids, MI",
+    "h1": "Touch Nails\n& Spa",
+    "result": "opens demo"
+  },
+  {
+    "slug": "rayos-taqueria",
+    "viewport": "390",
+    "result": "no button",
+    "leadPresence": {
+      "stage": "contacted",
+      "lead": "dfw-rayos-taqueria",
+      "demoLinks": []
+    }
+  },
+  {
+    "slug": "nails-and-spa",
+    "viewport": "390",
+    "result": "no button",
+    "leadPresence": {
+      "stage": "contacted",
+      "lead": "gr-jennys-nails-spa",
+      "demoLinks": []
+    }
+  },
+  {
+    "slug": "jv-nails-spa",
+    "viewport": "390",
+    "stage": "researching",
+    "lead": "gr-jv-nails-spa",
+    "href": "https://jv-nails-spa.apps.grok.bot",
+    "openedNewTab": true,
+    "finalUrl": "https://jv-nails-spa.apps.grok.bot/",
+    "title": "JV Nails & Spa | Grand Rapids, MI",
+    "h1": "JV Nails & Spa",
+    "result": "opens demo"
+  },
+  {
+    "slug": "broadway-bar",
+    "viewport": "390",
+    "result": "no button",
+    "leadPresence": {
+      "stage": "contacted",
+      "lead": "gr-broadway-bar-grill",
+      "demoLinks": []
+    }
+  },
+  {
+    "slug": "dvine-nails",
+    "viewport": "390",
+    "stage": "researching",
+    "lead": "gr-dvine-nails-downtown",
+    "href": "https://dvine-nails.apps.grok.bot",
+    "openedNewTab": true,
+    "finalUrl": "https://dvine-nails.apps.grok.bot/",
+    "title": "D'Vine Nails & Spa - Downtown | Grand Rapids",
+    "h1": "D'Vine Nails\n& Spa",
+    "result": "opens demo"
+  },
+  {
+    "slug": "uniquecutz-barbershop",
+    "viewport": "390",
+    "result": "no button",
+    "leadPresence": {
+      "stage": "contacted",
+      "lead": "gr-uniquecutz-barbershop",
+      "demoLinks": []
+    }
+  },
+  {
+    "slug": "taquero-mucho",
+    "viewport": "390",
+    "result": "no button",
+    "leadPresence": {
+      "stage": "contacted",
+      "lead": "gr-taquero-mucho",
+      "demoLinks": []
+    }
+  },
+  {
+    "slug": "fabulous-nails",
+    "viewport": "390",
+    "result": "no button",
+    "leadPresence": {
+      "stage": "contacted",
+      "lead": "gr-fabulous-nails",
+      "demoLinks": []
+    }
+  },
+  {
+    "slug": "dream-cut-barber-shop",
+    "viewport": "390",
+    "result": "no button",
+    "leadPresence": {
+      "stage": "contacted",
+      "lead": "dfw-dream-cut-barber-shop",
+      "demoLinks": []
+    }
+  },
+  {
+    "slug": "lush-nail-bar",
+    "viewport": "390",
+    "stage": "researching",
+    "lead": "gr-lush-nail-bar",
+    "href": "https://lush-nail-bar.apps.grok.bot",
+    "openedNewTab": true,
+    "finalUrl": "https://lush-nail-bar.apps.grok.bot/",
+    "title": "Lush Nail Bar | Grand Rapids, MI",
+    "h1": "Lush Nail Bar",
+    "result": "opens demo"
+  },
+  {
+    "slug": "serenity-nails",
+    "viewport": "390",
+    "result": "no button",
+    "leadPresence": {
+      "stage": "contacted",
+      "lead": "gr-serenity-nails-spa",
+      "demoLinks": []
+    }
+  },
+  {
+    "slug": "aguila-real",
+    "viewport": "390",
+    "result": "no button",
+    "leadPresence": {
+      "stage": "contacted",
+      "lead": "dfw-taqueria-el-aguila-real",
+      "demoLinks": []
+    }
+  },
+  {
+    "slug": "forest-nails",
+    "viewport": "390",
+    "stage": "researching",
+    "lead": "dfw-forest-nails-spa",
+    "href": "https://forest-nails.apps.grok.bot",
+    "openedNewTab": true,
+    "finalUrl": "https://forest-nails.apps.grok.bot/",
+    "title": "Forest Nails & Spa | Nail Salon and Spa in Dallas, TX",
+    "h1": "Forest Nails & Spa",
+    "result": "opens demo"
+  },
+  {
+    "slug": "los-portales",
+    "viewport": "390",
+    "result": "no button",
+    "leadPresence": {
+      "stage": "contacted",
+      "lead": "dfw-los-portales-taqueria",
+      "demoLinks": []
+    }
+  },
+  {
+    "slug": "loop-plumbing",
+    "viewport": "390",
+    "result": "no button",
+    "leadPresence": null
+  }
+]

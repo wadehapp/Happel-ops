@@ -69,3 +69,64 @@ ERROR: watch_command_center_sync already running (pid 1126427); not starting a d
 2026-12-31T21:46:22Z [INFO] freshness ok trigger=heartbeat path=timestamp_refresh synced_at_utc=2026-12-31T21:46:21Z
 2026-12-31T22:42:27Z [INFO] freshness ok trigger=heartbeat path=timestamp_refresh synced_at_utc=2026-12-31T22:42:27Z
 2027-01-01T00:40:00Z [INFO] freshness ok trigger=heartbeat path=timestamp_refresh synced_at_utc=2027-01-01T00:40:00Z
+2027-01-01T01:25:02Z [INFO] freshness ok trigger=heartbeat path=timestamp_refresh synced_at_utc=2027-01-01T01:25:02Z
+2027-01-01T02:19:47Z [INFO] freshness ok trigger=heartbeat path=timestamp_refresh synced_at_utc=2027-01-01T02:19:46Z
+2027-01-01T03:04:54Z [INFO] freshness ok trigger=heartbeat path=timestamp_refresh synced_at_utc=2027-01-01T03:04:53Z
+2027-01-01T03:47:05Z [WARN] leads_sync flag readback_mismatch lead=dfw-milk-cream fields=stage
+2027-01-01T03:47:05Z [WARN] leads_sync flag readback_mismatch lead=dfw-dallas-auto-body-repair fields=stage
+2027-01-01T03:47:05Z [WARN] leads_sync flag readback_mismatch lead=dfw-jmajor-cutz-and-mobile-barber fields=stage
+2027-01-01T03:47:05Z [WARN] leads_sync flag readback_mismatch lead=dfw-blade-21-barbershop-salon fields=stage
+2027-01-01T03:47:05Z [WARN] leads_sync flag readback_mismatch lead=dfw-taqueria-pedrito fields=stage
+2027-01-01T03:47:05Z [WARN] leads_sync flag readback_mismatch lead=dfw-gbg-auto-repair-and-inspection fields=stage
+2027-01-01T03:47:05Z [WARN] leads_sync flag readback_mismatch lead=dfw-suave-elite-barbershop fields=stage
+2027-01-01T03:47:05Z [WARN] leads_sync flag readback_mismatch lead=dfw-saquic-taco fields=stage
+2027-01-01T03:47:05Z [WARN] leads_sync flag readback_mismatch lead=dfw-del-norte-bakery fields=stage
+2027-01-01T03:47:05Z [WARN] leads_sync flag readback_mismatch lead=dfw-la-roca-bakery-panaderia-y-pasteleria fields=stage
+2027-01-01T03:47:05Z [WARN] leads_sync flag readback_mismatch lead=dfw-miguel-barber-downtown-dallas-texas fields=stage
+2027-01-01T03:47:05Z [WARN] leads_sync flag readback_mismatch lead=dfw-atlas-plumbing-and-heating-co fields=stage
+2027-01-01T03:47:05Z [WARN] leads_sync flag readback_mismatch lead=dfw-bishop-barbers fields=stage
+2027-01-01T03:47:05Z [WARN] leads_sync flag readback_mismatch lead=dfw-abuela-s-taqueria-dallas-beckley fields=stage
+2027-01-01T03:47:05Z [WARN] leads_sync flag readback_mismatch lead=dfw-martinez-taqueria fields=stage
+2027-01-01T03:47:05Z [WARN] leads_sync flag readback_mismatch lead=dfw-taqueria-vazquez-3 fields=stage
+2027-01-01T03:47:05Z [WARN] leads_sync flag readback_mismatch lead=dfw-moreish-donuts fields=stage
+2027-01-01T03:47:05Z [WARN] leads_sync flag readback_mismatch lead=dfw-restaurant-el-colibri fields=stage
+2027-01-01T03:47:05Z [WARN] leads_sync flag readback_mismatch lead=dfw-castillo-s-muffler-and-radiator fields=stage
+2027-01-01T03:47:05Z [WARN] leads_sync flag readback_mismatch lead=dfw-oak-cliff-barbers fields=stage
+2027-01-01T03:47:05Z [WARN] leads_sync flag readback_mismatch lead=dfw-sis-maria-nails-salon fields=stage
+2027-01-01T03:47:05Z [WARN] leads_sync flag readback_mismatch lead=dfw-the-citys-barbershop-company fields=stage
+2027-01-01T03:47:05Z [WARN] leads_sync flag readback_mismatch lead=dfw-deez-cutz-and-stylez fields=stage
+2027-01-01T03:47:05Z [WARN] leads_sync flag readback_mismatch lead=dfw-yummy-donuts fields=stage
+2027-01-01T03:47:05Z [WARN] leads_sync flag readback_mismatch lead=dfw-legendary-j-barbershop fields=stage
+2027-01-01T03:47:05Z [WARN] leads_sync flag readback_mismatch lead=dfw-chantilli-bakery fields=stage
+2027-01-01T03:47:05Z [WARN] leads_sync flag readback_mismatch lead=dfw-top-rank-barber-shop fields=stage
+2027-01-01T03:47:05Z [WARN] leads_sync flag readback_mismatch lead=dfw-e-and-m-3-barber-shop fields=stage
+2027-01-01T03:47:05Z [WARN] leads_sync flag readback_mismatch lead=dfw-saul-ramirez-heating-and-a-c fields=stage
+2027-01-01T03:47:05Z [WARN] leads_sync flag readback_mismatch lead=dfw-rodriguez-tire-and-auto-service fields=stage
+2027-01-01T03:47:05Z [WARN] leads_sync trigger=file_change: pushed=30 verified=0 readback_mismatch=30 skipped_stale=32 flagged_skipped_edits=0 failed=0
+2027-01-01T04:54:51Z [INFO] freshness ok trigger=heartbeat path=timestamp_refresh synced_at_utc=2027-01-01T04:54:49Z
+2027-01-01T08:01:29Z [INFO] freshness ok trigger=heartbeat path=timestamp_refresh synced_at_utc=2027-01-01T08:01:28Z
+2027-01-01T10:59:46Z [INFO] freshness ok trigger=heartbeat path=timestamp_refresh synced_at_utc=2027-01-01T10:59:45Z
+2027-01-01T11:56:23Z [INFO] freshness ok trigger=heartbeat path=timestamp_refresh synced_at_utc=2027-01-01T11:56:22Z
+2027-01-01T13:29:54Z [INFO] freshness ok trigger=heartbeat path=timestamp_refresh synced_at_utc=2027-01-01T13:29:53Z
+2027-01-01T14:32:12Z [INFO] freshness ok trigger=heartbeat path=timestamp_refresh synced_at_utc=2027-01-01T14:32:11Z
+2027-01-01T16:55:23Z [INFO] freshness ok trigger=heartbeat path=timestamp_refresh synced_at_utc=2027-01-01T16:55:23Z
+2027-01-01T18:21:58Z [INFO] freshness ok trigger=heartbeat path=timestamp_refresh synced_at_utc=2027-01-01T18:21:57Z
+2027-01-01T18:23:01Z [WARN] leads_sync flag readback_mismatch lead=dfw-abuela-s-taqueria-dallas-beckley fields=stage
+2027-01-01T18:23:01Z [WARN] leads_sync trigger=file_change: pushed=1 verified=0 readback_mismatch=1 skipped_stale=61 flagged_skipped_edits=0 failed=0
+2027-01-01T18:23:56Z [INFO] stop pid=1679099 counters={"changes_detected": 0, "events_seen": 186, "freshness_failed": 0, "freshness_ok": 41, "freshness_would_run": 0, "invalid_waits": 0, "leads_changes_observed": 15, "leads_readback_mismatch": 31, "leads_skipped_edits_flagged": 0, "leads_synced_failed": 31, "leads_synced_ok": 32, "leads_synced_skipped_stale": 413, "remote_check_failed": 0, "skipped_dry_run_tag": 0, "syncs_failed": 0, "syncs_ok": 0, "syncs_skipped_unchanged": 0, "would_sync": 0}
+2027-01-01T18:23:57Z [INFO] start pid=1891881 mode=live backend=inotify root=/workspace/operations debounce=3.0s
+2027-01-01T18:23:58Z [INFO] startup: Command Center synced_at_utc age 2.0m <= 45m; no refresh
+2027-01-01T19:16:32Z [INFO] freshness ok trigger=heartbeat path=timestamp_refresh synced_at_utc=2027-01-01T19:16:31Z
+2027-01-01T20:01:37Z [INFO] freshness ok trigger=heartbeat path=timestamp_refresh synced_at_utc=2027-01-01T20:01:36Z
+2027-01-01T22:56:40Z [INFO] freshness ok trigger=heartbeat path=timestamp_refresh synced_at_utc=2027-01-01T22:56:39Z
+2027-01-01T23:35:25Z [INFO] leads_sync trigger=file_change: pushed=7 verified=7 readback_mismatch=0 skipped_stale=55 flagged_skipped_edits=0 failed=0
+2027-01-01T23:35:52Z [INFO] leads_sync trigger=file_change: pushed=2 verified=2 readback_mismatch=0 skipped_stale=60 flagged_skipped_edits=0 failed=0
+2027-01-01T23:37:28Z [INFO] leads_sync trigger=file_change: pushed=14 verified=14 readback_mismatch=0 skipped_stale=48 flagged_skipped_edits=0 failed=0
+2027-01-01T23:41:45Z [INFO] freshness ok trigger=heartbeat path=timestamp_refresh synced_at_utc=2027-01-01T23:41:44Z
+2027-01-01T23:42:02Z [INFO] leads_sync trigger=file_change: pushed=1 verified=1 readback_mismatch=0 skipped_stale=61 flagged_skipped_edits=0 failed=0
+2027-01-01T23:43:16Z [INFO] leads_sync trigger=file_change: pushed=1 verified=1 readback_mismatch=0 skipped_stale=61 flagged_skipped_edits=0 failed=0
+2027-01-01T23:43:59Z [INFO] leads_sync trigger=file_change: pushed=1 verified=1 readback_mismatch=0 skipped_stale=61 flagged_skipped_edits=0 failed=0
+2027-01-01T23:44:49Z [INFO] leads_sync trigger=file_change: pushed=2 verified=2 readback_mismatch=0 skipped_stale=60 flagged_skipped_edits=0 failed=0
+2027-01-01T23:45:06Z [INFO] leads_sync trigger=file_change: pushed=1 verified=1 readback_mismatch=0 skipped_stale=61 flagged_skipped_edits=0 failed=0
+2027-01-01T23:47:00Z [INFO] leads_sync trigger=file_change: pushed=1 verified=1 readback_mismatch=0 skipped_stale=61 flagged_skipped_edits=0 failed=0
+2027-01-01T23:48:12Z [INFO] leads_sync trigger=file_change: pushed=2 verified=2 readback_mismatch=0 skipped_stale=60 flagged_skipped_edits=0 failed=0

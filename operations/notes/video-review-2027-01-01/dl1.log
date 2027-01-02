@@ -1,0 +1,13 @@
+[Instagram] Setting up session
+[Instagram] Extracting URL: https://www.instagram.com/reel/DhbPlXOKQZe/
+[Instagram] DhbPlXOKQZe: Checking post accessibility
+[Instagram] DhbPlXOKQZe: Downloading webpage
+[info] DhbPlXOKQZe: Downloading 1 format(s): dash-1536911664984428v+dash-1536911468317781a
+[info] Writing video metadata as JSON to: v1.info.json
+[download] Destination: v1.fdash-1536911664984428v.mp4
+[download]   0.0% of    7.18MiB at  Unknown B/s ETA Unknown[download]   0.0% of    7.18MiB at  Unknown B/s ETA Unknown[download]   0.1% of    7.18MiB at    1.10MiB/s ETA 00:06  [download]   0.2% of    7.18MiB at    1.10MiB/s ETA 00:06[download]   0.4% of    7.18MiB at  489.49KiB/s ETA 00:14[download]   0.9% of    7.18MiB at  603.55KiB/s ETA 00:12[download]   1.7% of    7.18MiB at  814.74KiB/s ETA 00:08[download]   3.5% of    7.18MiB at    1.21MiB/s ETA 00:05[download]   7.0% of    7.18MiB at    1.96MiB/s ETA 00:03[download]  13.9% of    7.18MiB at    3.28MiB/s ETA 00:01[download]  27.9% of    7.18MiB at    5.66MiB/s ETA 00:00[download]  55.7% of    7.18MiB at    9.92MiB/s ETA 00:00[download] 100.0% of    7.18MiB at   16.14MiB/s ETA 00:00[download] 100% of    7.18MiB in 00:00:00 at 10.67MiB/s  
+[download] Destination: v1.fdash-1536911468317781a.m4a
+[download]   0.3% of  377.45KiB at  Unknown B/s ETA Unknown[download]   0.8% of  377.45KiB at  Unknown B/s ETA Unknown[download]   1.9% of  377.45KiB at    2.07MiB/s ETA 00:00  [download]   4.0% of  377.45KiB at    1.12MiB/s ETA 00:00[download]   8.2% of  377.45KiB at  505.29KiB/s ETA 00:00[download]  16.7% of  377.45KiB at  618.24KiB/s ETA 00:00[download]  33.6% of  377.45KiB at  846.69KiB/s ETA 00:00[download]  67.6% of  377.45KiB at    1.26MiB/s ETA 00:00[download] 100.0% of  377.45KiB at    1.64MiB/s ETA 00:00[download] 100% of  377.45KiB in 00:00:00 at 865.05KiB/s 
+[Merger] Merging formats into "v1.mp4"
+Deleting original file v1.fdash-1536911468317781a.m4a (pass -k to keep)
+Deleting original file v1.fdash-1536911664984428v.mp4 (pass -k to keep)

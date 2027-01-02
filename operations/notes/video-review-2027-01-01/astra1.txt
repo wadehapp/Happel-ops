@@ -1,0 +1,1632 @@
+# Detailed video description and transcription
+
+## 1. Video overview
+
+- **Duration:** 00:53.228
+- **Resolution:** 1080 × 1920 pixels
+- **Aspect ratio:** 9:16, vertical
+- **Frame rate:** 23.976 fps
+- **Language:** English
+- **Format:** Short-form educational video combining a talking-head presentation, programming-related footage, animated diagrams, software interfaces, documentation screenshots, and synchronized captions.
+- **Main subject:** Five ways to scale an application built using AI-assisted coding, referred to as “vibe coding.”
+- **Account displayed:** `@swerikcodes`
+- **People visible:** One principal male presenter. The opening footage also shows a man working at a computer who appears to be the same person. No other live-action people are clearly visible.
+- **Prices mentioned or displayed:** None.
+
+**Transcription accuracy note:** The main captions, narration, diagrams, and readable interface text are transcribed below. Some computer-screen content, miniature document text, background screenshots, and diagram labels are too blurred, small, obscured, or cropped to transcribe reliably. These are identified rather than guessed. Timestamps are approximate to the relevant visual or spoken transition.
+
+---
+
+# 2. Complete chronological visual description and on-screen text
+
+## 00:00.000–00:02.400 — Opening programming montage
+
+### 00:00.000–00:00.400
+
+The video begins with a tight, warmly lit side-profile close-up of a young adult man with dark brown, medium-length hair, looking toward the right side of the screen.
+
+He appears to be concentrating on a computer. The surrounding room is dark, with part of a blue-lit computer monitor and multicolored code visible behind him.
+
+Centered white text appears inside a translucent dark rounded rectangle.
+
+**On-screen caption:**
+> You could
+
+### 00:00.400–00:00.850
+
+Cut to a close-up of hands typing on a black keyboard illuminated by purple lighting.
+
+A bracelet and a ring are visible. Above the keyboard is a monitor displaying a dark-themed programming or code-editing interface.
+
+The monitor contains small status messages, code, and interface controls, but these are out of focus. The exact software and text cannot be established reliably.
+
+**On-screen caption:**
+> vibe code
+
+### 00:00.850–00:01.180
+
+A wider side view shows the man wearing a white short-sleeved T-shirt and a silver metal wristwatch. He is seated in front of a monitor displaying multicolored code.
+
+His hand is near his mouth as he looks at the screen.
+
+**On-screen caption:**
+> an entire
+
+### 00:01.180–00:01.700
+
+A close-up of a computer monitor shows a browser window with numerous tabs and a vertically oriented, blue mobile application preview.
+
+A hand moves across the display.
+
+The browser appears to be using responsive-device emulation or a similar mobile preview interface.
+
+**Readable browser/interface text and fragments:**
+
+- `prompt-shop-` — beginning of the URL; intervening characters are unclear.
+- `-projects.vercel.app` — visible URL ending.
+- `Dimensions`
+- `iPhone 12 Pro`
+- `390`
+- `844`
+- `DPR`
+- `No throttling`
+- `'Save-Data': default`
+
+Some browser bookmarks or tab labels are partially readable, including:
+
+- `Manchester Unite...`
+- `Resume - Online L...`
+- `NestCode.io`
+- `My projects | AI-...`
+- `Enhance Speech f...`
+
+The complete URL, remaining tab names, and text within the blue application are not sufficiently clear to transcribe exactly.
+
+**On-screen caption:**
+> application
+
+### 00:01.700–00:02.400
+
+Rear view of the man seated in a dark chair at a desk.
+
+He is facing a large, bright monitor with a predominantly white webpage or application. The room is dark, and illuminated building windows are visible in the background.
+
+A purple-lit keyboard is visible near the bottom.
+
+**On-screen caption:**
+> in 30 minutes,
+
+The monitor's webpage text is overexposed and unreadable.
+
+---
+
+## 00:02.400–00:04.700 — Illustration of an application failing under user load
+
+The video switches to a light, graph-paper-style background.
+
+An animated white rectangular graphic occupies the upper half, and the presenter appears in a rectangular talking-head window at the bottom. Thin blue selection borders and resize handles surround the graphic and presenter window.
+
+The presenter is now facing the camera.
+
+He has dark, middle-parted hair and wears:
+
+- An off-white long-sleeved buttoned Henley shirt.
+- A small black and gray clip-on microphone.
+- A silver wristwatch.
+- A ring.
+
+Behind him are a cream-colored sofa or cushioned seat, vertical wood paneling, framed artwork, a vase with dried stems, and a rectangular cyan-blue illuminated wall feature.
+
+### 00:02.400–00:03.420
+
+Hundreds of small blue person-shaped icons arrange themselves in a dense oval or circular formation around a larger blue person icon.
+
+**Graphic text:**
+> 1,000 users
+
+A black mouse pointer appears near the graphic.
+
+**Successive captions:**
+
+> but the instant
+
+> you get
+
+> a thousand users,
+
+### 00:03.420–00:04.700
+
+The central person icon turns red, and the animated count begins displaying failures.
+
+Many of the small blue figures turn red.
+
+The rapidly changing failure count includes the following readable values, in order:
+
+```text
+36 failed
+88 failed
+153 failed
+217 failed
+276 failed
+330 failed
+381 failed
+438 failed
+485 failed
+542 failed
+598 failed
+655 failed
+700 failed
+```
+
+The denominator appears underneath:
+
+> of 1,000
+
+The final graphic reads:
+
+> 700 failed  
+> of 1,000
+
+The presenter raises and opens his hands while speaking.
+
+**Successive captions:**
+
+> everything will
+
+> go to shit.
+
+**Claim illustrated:** Of 1,000 users, 700 experience failure. This is presented as an illustrative animation, not as a documented real-world benchmark.
+
+---
+
+## 00:04.700–00:06.850 — The stated problem with AI coding
+
+The presenter expands to fill the screen.
+
+He sits behind a desk, gesturing with both hands. A green cutting mat with white grid markings is visible at the bottom.
+
+The background contains several framed abstract or decorative prints surrounded by cyan-blue lighting.
+
+**Successive on-screen captions:**
+
+> This is the
+
+> biggest problem
+
+> with AI coding
+
+> in 2027.
+
+The presenter brings his hands together near the end of the statement.
+
+**Claim:** Scaling is presented as the biggest problem with AI coding in 2027.
+
+---
+
+## 00:06.850–00:09.650 — Introduction to the five recommendations
+
+### 00:06.850–00:08.150
+
+The light graph-paper layout returns, with the presenter in a lower rectangular video window.
+
+A title appears above five overlapping, fan-shaped screenshot cards.
+
+An orange starburst-like AI logo appears to the left of the title, and a black OpenAI-style knot logo appears to the right.
+
+**Main title:**
+> 5 Ways to Scale  
+> a Vibe-Coded App
+
+The second line is white text inside a blue rounded rectangle.
+
+Five cards spread out underneath, each displaying a white number on a blue square:
+
+```text
+1
+2
+3
+4
+5
+```
+
+The card backgrounds contain blurred versions of the diagrams and interfaces introduced later. Their small text is not reliably legible here.
+
+A black mouse pointer moves across the cards.
+
+The presenter raises an open hand with five fingers extended.
+
+**Successive captions:**
+
+> So here are
+
+> five things
+
+> I would do
+
+### 00:08.150–00:09.650
+
+The presenter returns to full-screen view and gestures toward himself.
+
+**Successive captions:**
+
+> based off of
+
+> my experience
+
+> as a tech founder.
+
+He describes the recommendations as based on his own experience as a technology founder. No company name or supporting credentials are displayed.
+
+---
+
+# Recommendation 1: Caching
+
+## 00:09.650–00:10.850 — Introduction to caching
+
+A large yellow number appears above and to the left of the presenter.
+
+**On-screen number:**
+> #1
+
+To its right is a white rectangular card displaying a red stacked Redis logo, a horizontal arrow, and a small blue moving marker.
+
+**Card label:**
+> Caching
+
+The presenter is holding a dark-colored pen.
+
+**Successive captions:**
+
+> First is
+
+> caching.
+
+---
+
+## 00:10.850–00:15.600 — Redis caching demonstration
+
+The background changes to nearly black with subtle grid lines and dotted curves.
+
+The presenter remains in a window in the lower section, while a white animated technical diagram occupies the upper half.
+
+A red Redis logo appears above the diagram.
+
+**Heading:**
+> Redis
+
+### 00:10.850–00:12.600 — Cache miss
+
+Three circular symbols appear in a horizontal arrangement:
+
+1. A server icon.
+2. The red Redis logo.
+3. A database cylinder.
+
+**Diagram labels:**
+
+```text
+App
+Cache
+Database
+```
+
+The animation shows a request traveling from the application toward the cache. A red return arrow indicates the requested data is not there, and a curved arrow proceeds toward the database.
+
+**Status text:**
+> Cache miss
+
+**Request/query comparison:**
+> 1 request → 1 query
+
+**Successive captions:**
+
+> Use Redis
+
+> to cache
+
+> expensive queries
+
+### 00:12.600–00:13.150 — Data is cached
+
+An animated marker travels back from the database, and a green marker moves toward Redis.
+
+A green checkmark appears at the Redis logo.
+
+**Status text changes to:**
+> Cached
+
+The other diagram labels remain:
+
+```text
+App
+Cache
+Database
+1 request → 1 query
+```
+
+**Caption:**
+> instead of
+
+### 00:13.150–00:15.600 — Cache hits
+
+The database becomes gray or faded, while green arrows and animated markers travel between the application and Redis.
+
+**Status text:**
+> Cache hit
+
+The displayed request counts increase without increasing the query count.
+
+**Successive diagram text:**
+
+```text
+2 requests → 1 query
+3 requests → 1 query
+4 requests → 1 query
+```
+
+**Successive captions:**
+
+> recalculating
+
+> them every
+
+> single time
+
+> someone needs it.
+
+“single time” is highlighted against a bright blue background.
+
+**Recommendation:** Use Redis to cache expensive queries rather than recomputing them every time they are needed.
+
+---
+
+# Recommendation 2: Asynchronous/background jobs
+
+## 00:15.600–00:16.650 — Introduction to asynchronous jobs
+
+The presenter returns to full-screen view.
+
+A large yellow number appears above him.
+
+> #2
+
+A white diagram card to the right shows a server, a queue containing chat, envelope, and document icons, and arrows leading to separate destinations.
+
+**Card label:**
+> Background jobs
+
+The presenter briefly looks down toward his desk while holding the pen.
+
+**Successive captions:**
+
+> Next is
+
+> asynchronous
+
+---
+
+## 00:16.650–00:18.350 — Job queue and workers
+
+The dark split-screen graphic layout returns.
+
+The upper diagram displays a black server icon on the left and a queue of rectangular job slots on the right.
+
+**Initial diagram text:**
+
+```text
+App
+Job queue
+Workers
+```
+
+Three worker icons are positioned underneath the queue.
+
+Chat, email, and document symbols move through the queue and down toward the workers.
+
+The worker icons then become task-specific illustrations.
+
+**Task labels:**
+
+```text
+AI reply
+Email
+PDF
+```
+
+**Successive captions:**
+
+> jobs.
+
+> Heavy tasks
+
+> like generating
+
+---
+
+## 00:18.350–00:19.650 — AI response example
+
+The upper diagram changes to a simplified messaging conversation.
+
+A user silhouette is shown alongside a black chat bubble.
+
+**User message:**
+> HTTP 429?
+
+A blue geometric AI-like icon appears next to a white, blue-outlined response bubble.
+
+The response initially displays three animated dots, then text is typed.
+
+**Partial text during typing:**
+> Too Many
+
+**Completed response:**
+> Too Many Requests
+
+**Caption:**
+> AI responses,
+
+The caption is highlighted in blue.
+
+The specific AI service represented by the blue icon is not identified by name.
+
+---
+
+## 00:19.650–00:20.850 — Email example
+
+A white envelope is shown moving from a tray on the left to a tray on the right, following a curved path.
+
+**Labels:**
+
+> Outbox
+
+> Inbox
+
+The envelope arrives in the inbox, where a green checkmark appears.
+
+**Caption:**
+> sending emails,
+
+---
+
+## 00:20.850–00:21.900 — Document parsing example
+
+A stack of PDF pages appears.
+
+The front page is a miniature two-column academic paper. A horizontal blue line scans across the document.
+
+A red badge appears at the lower left.
+
+**Badge text:**
+> PDF
+
+The title on the paper is selected, and a blue arrow points toward enlarged extracted information.
+
+**Extracted text:**
+
+> Title
+
+> Scaling  
+> Memcache  
+> at Facebook
+
+> 14 pages
+
+### Readable text within the miniature paper
+
+**Paper title:**
+> Scaling Memcache at Facebook
+
+**Author line, readable to the extent shown:**
+
+> Rajesh Nishtala, Hans Fugal, Steven Grimm, Marc Kwiatkowski, Herman Lee, Harry C. Li,  
+> Ryan McElroy, Mike Paleczny, Daniel Peek, Paul Saab, David Stafford, Tony Tung,  
+> Venkateshwaran Venkataramani
+
+**Affiliation:**
+> Facebook Inc.
+
+**Visible headings:**
+
+> Abstract:
+
+> 1 Introduction
+
+> 2 Overview
+
+A visible opening fragment of the abstract reads:
+
+> Memcached is a well known, simple, in-memory caching solution.
+
+The remainder of the paper contains very small, densely packed text that is not consistently clear enough for an exact, complete transcription. Some of the lower portion is also covered by the red PDF badge.
+
+**Successive captions:**
+
+> or parsing
+
+> documents
+
+---
+
+## 00:21.900–00:24.100 — Background-processing workflow
+
+The diagram expands onto a white background, and the presenter temporarily disappears.
+
+The diagram shows the application server, a three-slot job queue, and the three task types below.
+
+**Initial labels:**
+
+```text
+Job queue
+AI reply
+Email
+PDF
+```
+
+The diagram expands to include a user icon to the right of the server.
+
+Arrows show a request going from the user to the application, followed by a response traveling back to the user.
+
+The application is separately connected to the background job queue.
+
+**Complete diagram text:**
+
+```text
+Request
+App
+User
+Response
+Job queue
+AI reply
+Email
+PDF
+```
+
+Blue progress arcs animate around the three background tasks.
+
+The user icon receives a green circular indicator and checkmark while the background jobs continue.
+
+**Successive captions:**
+
+> should all
+
+> be done
+
+> behind the scenes
+
+> in the background.
+
+The last phrase is highlighted in blue.
+
+**Recommendation:** Tasks such as AI response generation, email sending, and document parsing should run asynchronously in the background.
+
+---
+
+# Recommendation 3: Database optimization
+
+## 00:24.100–00:25.150 — Introduction to database indexes
+
+The presenter returns full-screen.
+
+**Yellow number:**
+> #3
+
+A white graphic displays the blue PostgreSQL elephant logo over a database-index diagram.
+
+**Card label:**
+> Database indexes
+
+The presenter looks down and then back toward the camera.
+
+**Successive captions:**
+
+> Third is
+
+> database
+
+---
+
+## 00:25.150–00:25.900 — Supabase documentation
+
+The presenter moves into the bottom window. Above him is a screenshot of the Supabase documentation on a pale background.
+
+A black pointer moves under or across the heading, which receives a yellow highlight.
+
+### Readable webpage text
+
+**Header:**
+> supabase DOCS
+
+**Button:**
+> Ask AI
+
+**Navigation:**
+> Create an index
+
+**Breadcrumb:**
+> Database > Tables, data and functions >
+
+**Date:**
+> Updated Sep 9, 2026
+
+**Main heading:**
+> Managing Indexes in Postgres
+
+**First paragraph:**
+> An index makes your Postgres queries faster. The index is like a "table of contents" for your data - a reference list which allows queries to locate a row in a given table without needing to scan the entire table (which in large tables can take a long time).
+
+**Second paragraph, visible portion:**
+> Indexes can be structured in a few different ways. The type of index chosen depends on the values you are indexing. By far the most common index type
+
+The rest is cropped by the bottom edge of the screenshot.
+
+**Caption:**
+> optimization.
+
+---
+
+## 00:25.900–00:27.150 — B-tree index illustration
+
+The documentation screenshot is replaced with a diagram containing a B-tree index on the left and a table on the right.
+
+The first heading is highlighted in yellow.
+
+**Headings:**
+> B-TREE INDEX ON AGE
+
+> PERSONS TABLE
+
+The index consists of connected boxes with pairs of numbers.
+
+### B-tree values displayed
+
+```text
+3
+17
+```
+
+Connected intermediate boxes:
+
+```text
+3
+10
+```
+
+```text
+17
+32
+```
+
+Connected terminal boxes:
+
+```text
+3
+4
+```
+
+```text
+10
+16
+```
+
+```text
+17
+21
+```
+
+```text
+32
+60
+```
+
+### Persons table
+
+| ID | Age | Height | ... |
+|---|---:|---|---|
+| 1001 | 16 | ... | ... |
+| 1002 | 3 | ... | ... |
+| 1003 | 4 | ... | ... |
+| 1004 | 17 | ... | ... |
+| 1005 | 32 | ... | ... |
+| 1006 | 10 | ... | ... |
+| 1007 | 21 | ... | ... |
+| 1008 | 60 | ... | ... |
+
+A green path highlights the index values `17`, `32`, and `32`, leading to the green-highlighted table row:
+
+> 1005 | 32 | ... | ...
+
+A black cursor follows the diagram, and a green selection outline appears around the row.
+
+**Successive captions:**
+
+> Add proper
+
+> indexes
+
+---
+
+## 00:27.150–00:30.850 — Database block-access comparison
+
+The presenter disappears as the animation occupies the full screen.
+
+At the top is a PostgreSQL elephant icon and a database query condition.
+
+**On-screen SQL text:**
+> WHERE id = 42
+
+Below it is a large number.
+
+> 4,425
+
+> blocks accessed
+
+An isometric gray grid represents a large collection of database blocks.
+
+A turquoise line scans across the grid from one edge to the other.
+
+### Approximately 00:29.150
+
+The graphic changes to show only four elevated teal cubes.
+
+**Updated comparison:**
+> 4,425 → 4
+
+> blocks accessed
+
+The original `4,425` becomes gray, while the `4` is emphasized in teal.
+
+**Successive captions throughout the animation:**
+
+> and stop
+
+> fetching
+
+> your entire
+
+> database
+
+> every time
+
+> you need
+
+> a small
+
+> part of it.
+
+**Claim illustrated:** An indexed lookup for `WHERE id = 42` can reduce the illustrated number of blocks accessed from 4,425 to 4. The video does not provide the underlying database size, benchmark methodology, or execution plan.
+
+---
+
+# Recommendation 4: Load testing
+
+## 00:30.850–00:32.900 — Introduction to load testing
+
+The presenter returns to full-screen view.
+
+**Yellow number:**
+> #4
+
+A small white-and-green Locust interface screenshot appears above him.
+
+**Card label:**
+> Load testing
+
+The visible miniature interface includes:
+
+```text
+LOCUST
+Start new load test
+Number of users (peak concurrency) *
+1000
+Ramp up (users started/second) *
+100
+```
+
+The presenter looks down and writes or gestures with the pen over a notebook.
+
+**Successive captions:**
+
+> Fourth is
+
+> something that's
+
+> incredibly
+
+> overlooked,
+
+> and that's
+
+---
+
+## 00:32.900–00:35.100 — Locust load-test setup
+
+The dark split-screen layout returns.
+
+A larger Locust interface is shown above the presenter.
+
+It has a green top navigation bar, a yellow-green Locust logo, and a hamburger menu icon.
+
+### Initial interface text
+
+```text
+LOCUST
+
+Start new load test
+
+Number of users (peak concurrency) *
+1
+
+Ramp up (users started/second) *
+1
+
+Host
+http://localhost
+```
+
+### Approximately 00:33.300–00:34.000
+
+A black pointer selects the number-of-users field.
+
+The initial value changes:
+
+```text
+1
+```
+
+to:
+
+```text
+1000
+```
+
+### Approximately 00:34.000–00:34.550
+
+The pointer selects the ramp-up field.
+
+The value changes:
+
+```text
+1
+```
+
+to:
+
+```text
+100
+```
+
+### Approximately 00:34.550–00:35.100
+
+The screenshot scrolls downward, displaying:
+
+```text
+Ramp up (users started/second) *
+100
+
+Host
+http://localhost
+
+Advanced options
+
+START
+```
+
+The cursor moves over the green `START` button, and a click-style circular animation appears.
+
+**Successive captions:**
+
+> load testing.
+
+> Simulate
+
+> having
+
+> thousands
+
+> of users
+
+**Demonstrated configuration:**
+
+- Peak concurrency: 1,000 users.
+- Ramp-up rate: 100 users started per second.
+- Host: `http://localhost`.
+
+---
+
+## 00:35.100–00:38.400 — Animated load-test results
+
+The presenter disappears.
+
+A full-screen animation shows the green Locust logo and name above an isometric stack of small blocks.
+
+**Heading:**
+> LOCUST
+
+The request counter rises rapidly, while green blocks form the base and red blocks accumulate above them.
+
+### Animated counter values
+
+The following changing values are visible in the request counter:
+
+```text
+26
+51
+76
+100
+125
+151
+176
+200
+224
+249
+275
+300
+325
+351
+376
+400
+425
+450
+476
+500
+524
+550
+575
+600
+624
+650
+675
+700
+724
+749
+775
+800
+824
+849
+875
+900
+923
+949
+974
+1,000
+```
+
+Each number is accompanied by:
+
+> requests
+
+### Approximately 00:37.000–00:38.400
+
+The final result is shown as:
+
+> 1,000 → 700
+
+With labels underneath:
+
+> requests
+
+> failed
+
+The full comparison is therefore:
+
+> 1,000 requests → 700 failed
+
+The red upper portion of the stack separates into multiple floating groups above the remaining green base.
+
+**Successive captions:**
+
+> use your app
+
+> before you
+
+> actually
+
+> have them
+
+> and it just
+
+> breaks it.
+
+**Illustrated result:** 700 of 1,000 requests fail, equivalent to 70%. The 70% figure is derived from the displayed numbers; it is not separately spoken or printed.
+
+The animation is illustrative. It does not show an actual Locust results dashboard or prove that a specific application produced these results.
+
+---
+
+# Recommendation 5: Horizontal scaling
+
+## 00:38.400–00:40.200 — Introduction to horizontal scaling
+
+The presenter returns to full-screen view.
+
+A large yellow number appears above him.
+
+> #5
+
+A white card displays the blue Kubernetes logo and a network-style diagram of hexagons, application symbols, and small turquoise container-like cubes.
+
+**Card label:**
+> Horizontal scaling
+
+Other readable diagram text includes:
+
+> Deployment
+
+> Service A
+
+Additional small numbers and labels are present but are not clear enough to establish exactly.
+
+The presenter raises the pen while speaking.
+
+**Successive captions:**
+
+> And finally,
+
+> there's
+
+> horizontal
+
+> scaling.
+
+---
+
+## 00:40.200–00:41.650 — Technical audience qualification
+
+The card disappears, leaving the presenter centered at the desk.
+
+An open notebook is visible at the bottom, next to the green cutting mat.
+
+He gestures with his right hand.
+
+**Successive captions:**
+
+> This is for
+
+> the technical
+
+> people out there.
+
+---
+
+## 00:41.650–00:43.150 — Increasing backend instances
+
+The dark split-screen layout returns.
+
+**Heading:**
+> Horizontal scaling
+
+A white rectangular diagram contains an illustration of a rack-style server.
+
+**Initial number:**
+> 1
+
+The server illustration duplicates and spreads out into four separate server stacks.
+
+**Final comparison:**
+> 1 → 4
+
+The `4` is colored teal.
+
+**Successive captions:**
+
+> Run multiple
+
+> backend
+
+> instances
+
+---
+
+## 00:43.150–00:44.650 — AWS ECS and Kubernetes documentation
+
+The upper diagram is replaced with two stacked screenshots.
+
+### Upper screenshot: AWS
+
+The familiar lowercase Amazon Web Services logo appears on the left.
+
+**Logo text:**
+> aws
+
+**Breadcrumb:**
+> Products > Compute > Amazon Elastic Container Service
+
+**Main heading:**
+> Amazon Elastic Container Service
+
+**Description:**
+> Easily build, manage, and run containerized applications at any scale
+
+A yellow highlight is drawn across the heading as the cursor moves over it.
+
+### Lower screenshot: Kubernetes
+
+The blue Kubernetes logo appears on the left.
+
+**Breadcrumb text:**
+> Kubernetes Documentation / Tutorials / Learn Kubernetes Basics  
+> / Scale Your App / Running Multiple Instances of Your App
+
+**Main heading:**
+> Running Multiple Instances of  
+> Your App
+
+**Subheading:**
+> Objectives
+
+The heading is highlighted in yellow.
+
+**Successive captions:**
+
+> on AWS ECS
+
+> or Kubernetes.
+
+---
+
+## 00:44.650–00:46.200 — Load balancer diagram
+
+The upper panel changes to a load-balancing diagram.
+
+**Heading:**
+> Load balancer
+
+At the top of the white diagram:
+
+> 1,000 requests
+
+A series of small dots travels toward a central black circular load-balancer symbol.
+
+Four arrows extend from it to four backend server icons.
+
+**Backend labels:**
+
+```text
+api-1
+api-2
+api-3
+api-4
+```
+
+Blue markers travel along the distribution paths.
+
+**Successive captions:**
+
+> And put this
+
+> all behind
+
+> a load balancer
+
+---
+
+## 00:46.200–00:49.150 — Even distribution across four servers
+
+The four server icons transform into growing green isometric stacks.
+
+The animated counters under the four stacks increase toward 250 each.
+
+The following intermediate counter combinations are visible, in left-to-right order:
+
+| api-1 | api-2 | api-3 | api-4 |
+|---:|---:|---:|---:|
+| 11 | 10 | 10 | 10 |
+| 21 | 21 | 20 | 20 |
+| 30 | 30 | 30 | 30 |
+| 41 | 40 | 40 | 40 |
+| 50 | 50 | 50 | 50 |
+| 60 | 60 | 60 | 59 |
+| 70 | 70 | 70 | 70 |
+| 80 | 80 | 80 | 80 |
+| 90 | 90 | 90 | 90 |
+| 100 | 100 | 100 | 100 |
+| 110 | 110 | 110 | 110 |
+| 120 | 120 | 120 | 120 |
+| 130 | 130 | 130 | 129 |
+| 140 | 140 | 140 | 140 |
+| 150 | 150 | 150 | 150 |
+| 160 | 160 | 160 | 159 |
+| 170 | 170 | 170 | 170 |
+| 180 | 180 | 179 | 179 |
+| 190 | 190 | 190 | 189 |
+| 200 | 200 | 200 | 200 |
+| 210 | 210 | 210 | 209 |
+| 220 | 220 | 220 | 220 |
+| 230 | 230 | 229 | 229 |
+| 240 | 240 | 240 | 239 |
+| 250 | 250 | 250 | 250 |
+
+### Approximately 00:47.500 onward
+
+The final heading inside the illustrated result changes to green.
+
+> 1,000 requests · 0 failed
+
+The final distribution reads:
+
+```text
+250    250    250    250
+```
+
+A green selection outline surrounds the four numbers.
+
+**Successive captions:**
+
+> so your traffic
+
+> gets distributed
+
+> instead of
+
+> overloading
+
+> one server.
+
+The last phrase is highlighted in blue.
+
+**Illustrated claim:** A load balancer distributing 1,000 requests evenly across four backend instances results in 250 requests per instance, with zero failures in this example.
+
+---
+
+## 00:49.150–00:51.850 — Closing statement
+
+The presenter returns to full-screen view.
+
+He continues gesturing with a pen while looking directly into the camera.
+
+**Successive captions:**
+
+> Shipping
+
+> that app
+
+> is one thing.
+
+> Scaling is
+
+> a whole
+
+> other job.
+
+---
+
+## 00:51.850–00:53.228 — Social-media follow prompt
+
+The presenter raises his hand and points upward toward a social-media overlay.
+
+The overlay contains a horizontal white bar with three platform logos and numerical counts.
+
+### Social-media overlay
+
+| Platform logo | Displayed text |
+|---|---|
+| YouTube | `136.7K` |
+| Instagram | `277.5K` |
+| TikTok | `95.8K` |
+
+Below the bar is the account handle:
+
+> @swerikcodes
+
+A blue button initially reads:
+
+> Follow
+
+A black mouse pointer moves onto it. The button changes to a light-colored button reading:
+
+> Following
+
+**Successive captions:**
+
+> So save
+
+> this video
+
+> and follow
+
+> for more.
+
+The video ends with the presenter still visible, pointing toward the overlay.
+
+---
+
+# 3. Complete verbatim spoken transcript with timestamps
+
+There is one continuous English-speaking male voice. The following transcript preserves the wording, including the profanity and the speaker's grammatical phrasing. Punctuation is added for readability.
+
+| Timestamp | Spoken words |
+|---|---|
+| **00:00.000–00:02.400** | “You could vibe code an entire application in thirty minutes,” |
+| **00:02.400–00:03.700** | “but the instant you get a thousand users,” |
+| **00:03.700–00:04.700** | “everything will go to shit.” |
+| **00:04.700–00:06.850** | “This is the biggest problem with AI coding in twenty twenty-seven.” |
+| **00:06.850–00:08.150** | “So here are five things I would do” |
+| **00:08.150–00:09.650** | “based off of my experience as a tech founder.” |
+| **00:09.650–00:10.850** | “First is caching.” |
+| **00:10.850–00:12.650** | “Use Redis to cache expensive queries” |
+| **00:12.650–00:14.100** | “instead of recalculating them every” |
+| **00:14.100–00:15.600** | “single time someone needs it.” |
+| **00:15.600–00:17.350** | “Next is asynchronous jobs.” |
+| **00:17.350–00:19.650** | “Heavy tasks like generating AI responses,” |
+| **00:19.650–00:20.850** | “sending emails,” |
+| **00:20.850–00:21.900** | “or parsing documents” |
+| **00:21.900–00:24.100** | “should all be done behind the scenes in the background.” |
+| **00:24.100–00:25.900** | “Third is database optimization.” |
+| **00:25.900–00:27.150** | “Add proper indexes” |
+| **00:27.150–00:29.150** | “and stop fetching your entire database” |
+| **00:29.150–00:30.850** | “every time you need a small part of it.” |
+| **00:30.850–00:32.650** | “Fourth is something that's incredibly overlooked,” |
+| **00:32.650–00:33.650** | “and that's load testing.” |
+| **00:33.650–00:35.950** | “Simulate having thousands of users use your app” |
+| **00:35.950–00:38.400** | “before you actually have them and it just breaks it.” |
+| **00:38.400–00:40.200** | “And finally, there's horizontal scaling.” |
+| **00:40.200–00:41.650** | “This is for the technical people out there.” |
+| **00:41.650–00:43.150** | “Run multiple backend instances” |
+| **00:43.150–00:44.650** | “on AWS ECS or Kubernetes,” |
+| **00:44.650–00:46.250** | “and put this all behind a load balancer” |
+| **00:46.250–00:47.700** | “so your traffic gets distributed” |
+| **00:47.700–00:49.150** | “instead of overloading one server.” |
+| **00:49.150–00:50.550** | “Shipping that app is one thing.” |
+| **00:50.550–00:51.850** | “Scaling is a whole other job.” |
+| **00:51.850–00:53.228** | “So save this video and follow for more.” |
+
+## Continuous spoken transcript
+
+> You could vibe code an entire application in thirty minutes, but the instant you get a thousand users, everything will go to shit. This is the biggest problem with AI coding in twenty twenty-seven.
+>
+> So here are five things I would do based off of my experience as a tech founder.
+>
+> First is caching. Use Redis to cache expensive queries instead of recalculating them every single time someone needs it.
+>
+> Next is asynchronous jobs. Heavy tasks like generating AI responses, sending emails, or parsing documents should all be done behind the scenes in the background.
+>
+> Third is database optimization. Add proper indexes and stop fetching your entire database every time you need a small part of it.
+>
+> Fourth is something that's incredibly overlooked, and that's load testing. Simulate having thousands of users use your app before you actually have them and it just breaks it.
+>
+> And finally, there's horizontal scaling. This is for the technical people out there. Run multiple backend instances on AWS ECS or Kubernetes, and put this all behind a load balancer so your traffic gets distributed instead of overloading one server.
+>
+> Shipping that app is one thing. Scaling is a whole other job. So save this video and follow for more.
+
+---
+
+# 4. Every identifiable tool, product, platform, and technology
+
+The following distinguishes products explicitly mentioned in the narration from those only displayed visually.
+
+| Tool, product, or technology | Timestamp | How it appears | Purpose or context |
+|---|---|---|---|
+| Vibe coding | 00:00–00:02 | Spoken and captioned | Building an application using AI-assisted development. |
+| AI coding | 00:05–00:06 | Spoken and captioned | The development approach discussed. |
+| Unidentified code editor | 00:00–00:01 | Visible | Dark-themed programming interface. Exact product unclear. |
+| Browser developer/device emulation tools | 00:01 | Visible | Mobile application preview. |
+| iPhone 12 Pro | 00:01 | Visible text | Emulated device profile. |
+| Vercel | 00:01 | URL suffix visible | Application preview hosted on a `vercel.app` domain. |
+| OpenAI-style logo | 00:07–00:08 | Logo only | Appears alongside the main title. No specific OpenAI service is named. |
+| Orange starburst AI logo | 00:07–00:08 | Logo only | Resembles the Claude logo, but no product name is printed. |
+| Redis | 00:09–00:15 | Spoken, captioned, and displayed | Cache expensive queries. |
+| Caching | 00:09–00:15 | Spoken and illustrated | Avoid repeated database work. |
+| Asynchronous jobs | 00:15–00:24 | Spoken and illustrated | Move heavy tasks into background processing. |
+| Job queue | 00:16–00:24 | Diagram | Stores work awaiting processing. |
+| Workers | 00:16–00:18 | Diagram | Process queued jobs. |
+| AI response generation | 00:18–00:19 | Spoken and illustrated | Example background task. |
+| HTTP 429 | 00:18–00:19 | Graphic | Example question about an HTTP status code. |
+| Email | 00:19–00:20 | Spoken and illustrated | Example background task. |
+| PDF | 00:20–00:22 | Graphic | Example document format for parsing. |
+| Memcache | 00:21 | Paper title | Appears in the document-parsing example. |
+| Memcached | 00:21 | Miniature paper text | Caching system discussed in the sample paper. |
+| Facebook | 00:21 | Paper title and affiliation | Source of the sample academic paper. |
+| PostgreSQL/Postgres | 00:24–00:30 | Logo and documentation | Database indexing and optimization. |
+| Supabase Docs | 00:25 | Website screenshot | Documentation about managing indexes in Postgres. |
+| Ask AI | 00:25 | Website button | Feature visible in the Supabase documentation. |
+| B-tree index | 00:26–00:27 | Diagram | Example database index structure. |
+| SQL | 00:27–00:30 | Query condition shown | `WHERE id = 42`. |
+| Locust | 00:31–00:38 | Interface and graphics | Simulating application traffic and load testing. |
+| localhost | 00:33–00:35 | Host field | Local test target. |
+| Horizontal scaling | 00:38–00:49 | Spoken and illustrated | Running multiple backend instances. |
+| Kubernetes | 00:38–00:44 | Spoken, logo, and documentation | Running multiple application instances. |
+| AWS | 00:43–00:44 | Spoken and displayed | Cloud infrastructure provider. |
+| AWS ECS | 00:43–00:44 | Spoken and captioned | Running multiple backend instances. |
+| Amazon Elastic Container Service | 00:43–00:44 | Website screenshot | Expanded name of AWS ECS. |
+| Load balancer | 00:44–00:49 | Spoken and diagrammed | Distributing traffic among backend servers. |
+| YouTube | 00:52–00:53 | Logo | Social-media account statistics. |
+| Instagram | 00:52–00:53 | Logo | Social-media account statistics. |
+| TikTok | 00:52–00:53 | Logo | Social-media account statistics. |
+
+No particular background-job library, email provider, AI model, programming language, container image, database hosting plan, or load-balancer product is explicitly recommended by name.
+
+---
+
+# 5. Every substantive number, setting, date, and numerical claim
+
+The rapidly changing illustration counters and database table entries are transcribed in Section 2. The following collects the principal numerical information and settings.
+
+| Number or value | Timestamp | Meaning |
+|---|---|---|
+| `iPhone 12 Pro` | 00:01 | Mobile device preview. |
+| `390 × 844` | 00:01 | Dimensions visible in the browser device-preview toolbar. |
+| `30 minutes` | 00:01–00:02 | Claimed time to vibe-code an entire application. |
+| `1,000 users` | 00:02–00:04 | Example application user load. |
+| `700 failed` | 00:04 | Illustrated initial failures. |
+| `of 1,000` | 00:04 | Denominator in the failure illustration. |
+| `2027` | 00:06 | Year referenced by the presenter. |
+| `5` | 00:07 | Number of recommendations. |
+| `#1` | 00:09 | Caching. |
+| `1 request → 1 query` | 00:11–00:13 | Cache-miss example. |
+| `2 requests → 1 query` | 00:13 | Cache-hit example. |
+| `3 requests → 1 query` | 00:14 | Cache-hit example. |
+| `4 requests → 1 query` | 00:15 | Final caching example. |
+| `#2` | 00:15 | Background jobs. |
+| `3` workers/tasks | 00:17–00:24 | Three worker illustrations: AI, email, and PDF. |
+| `429` | 00:19 | HTTP status code in the chatbot example. |
+| `14 pages` | 00:21 | Length shown for the sample academic paper. |
+| `#3` | 00:24 | Database optimization. |
+| `Sep 9, 2026` | 00:25 | Supabase documentation update date displayed. |
+| `1001–1008` | 00:26 | Example database record IDs. |
+| `3, 4, 10, 16, 17, 21, 32, 60` | 00:26 | Example ages used in the index. |
+| `1005` | 00:26 | Highlighted person ID. |
+| `32` | 00:26 | Highlighted person's age. |
+| `42` | 00:27–00:30 | ID in the SQL condition. |
+| `4,425` | 00:27–00:30 | Initial illustrated number of database blocks accessed. |
+| `4` | 00:29–00:30 | Illustrated number of blocks accessed after optimization. |
+| `#4` | 00:31 | Load testing. |
+| `1` | 00:33 | Initial Locust peak concurrency. |
+| `1` | 00:33 | Initial Locust ramp-up rate. |
+| `1000` | 00:34 | Configured peak user concurrency. |
+| `100` | 00:34 | Configured users started per second. |
+| `http://localhost` | 00:33–00:35 | Locust host setting. |
+| `1,000 requests` | 00:37–00:38 | Illustrated load-test volume. |
+| `700 failed` | 00:37–00:38 | Illustrated failed requests. |
+| `#5` | 00:38 | Horizontal scaling. |
+| `1 → 4` | 00:42–00:43 | Increasing backend instance count. |
+| `api-1` | 00:45–00:46 | First backend instance. |
+| `api-2` | 00:45–00:46 | Second backend instance. |
+| `api-3` | 00:45–00:46 | Third backend instance. |
+| `api-4` | 00:45–00:46 | Fourth backend instance. |
+| `1,000 requests` | 00:45–00:49 | Load-balancer input. |
+| `250` per server | 00:47–00:49 | Final illustrated request distribution. |
+| `0 failed` | 00:48–00:49 | Illustrated final failure count. |
+| `136.7K` | 00:52–00:53 | Number next to YouTube logo. |
+| `277.5K` | 00:52–00:53 | Number next to Instagram logo. |
+| `95.8K` | 00:52–00:53 | Number next to TikTok logo. |
+
+### Derived numerical comparisons
+
+These are mathematical implications of the displayed values, not additional claims that the presenter explicitly says:
+
+- **700 out of 1,000 failures:** 70% failure rate.
+- **Remaining 300 out of 1,000:** 30% success rate.
+- **Four requests but one database query:** Three fewer queries than one query per request.
+- **4,425 blocks reduced to 4:** 4,421 fewer blocks accessed.
+- **One backend increased to four:** Four times as many instances.
+- **1,000 requests divided among four servers:** 250 requests per server.
+- **Zero out of 1,000 failures:** 0% illustrated failure rate.
+
+---
+
+# 6. Every recommended step and claim made
+
+## Opening claims
+
+1. An entire application can be vibe-coded in 30 minutes.
+2. An application built this way may encounter serious problems when it reaches 1,000 users.
+3. The speaker describes this as the biggest problem with AI coding in 2027.
+4. He states that his recommendations are based on his experience as a tech founder.
+5. He presents five measures for scaling a vibe-coded application.
+
+## Step 1 — Caching
+
+1. Use Redis.
+2. Cache expensive queries.
+3. Avoid recalculating the same information whenever someone requests it.
+4. When there is a cache miss, retrieve the required information from the database.
+5. Store the retrieved information in the cache.
+6. Serve subsequent requests from the cache where possible.
+7. The animation illustrates four requests requiring only one database query.
+
+## Step 2 — Asynchronous jobs
+
+1. Identify expensive or heavy tasks.
+2. Move them out of the immediate application response process.
+3. Place jobs into a background job queue.
+4. Have workers process the queued jobs.
+5. Examples include:
+   - Generating AI responses.
+   - Sending emails.
+   - Parsing documents.
+6. The illustration shows the application returning a response to a user while background processing continues.
+
+## Step 3 — Database optimization
+
+1. Add appropriate database indexes.
+2. Avoid fetching the entire database when only a small subset is required.
+3. Use an index to locate relevant records.
+4. The displayed example uses a B-tree index on an age column.
+5. The documentation compares a database index to a table of contents.
+6. The documentation states that an index can help queries locate a row without scanning an entire table.
+7. The example query is `WHERE id = 42`.
+8. The animation compares 4,425 blocks accessed with 4 blocks accessed.
+
+## Step 4 — Load testing
+
+1. Conduct load testing before receiving significant real-world traffic.
+2. Simulate thousands of users.
+3. Locate situations where increased traffic causes the application to break.
+4. The specific illustrated tool is Locust.
+5. Set peak concurrency to `1000`.
+6. Set ramp-up to `100` users started per second.
+7. Set the host to `http://localhost`.
+8. Click `START`.
+9. The animation illustrates 700 failed requests out of 1,000.
+10. The presenter characterizes load testing as incredibly overlooked.
+
+## Step 5 — Horizontal scaling
+
+1. Run multiple backend application instances.
+2. The suggested alternatives are:
+   - AWS ECS.
+   - Kubernetes.
+3. Place the instances behind a load balancer.
+4. Distribute incoming traffic among the instances.
+5. Avoid overloading one server.
+6. The animation increases the backend count from one to four.
+7. The load balancer distributes 1,000 requests across four backends.
+8. Each backend receives 250 requests.
+9. The final illustration shows zero failed requests.
+
+## Closing claims and call to action
+
+1. Shipping an application and scaling it are different jobs.
+2. Viewers should save the video.
+3. Viewers should follow the account for more content.
+
+---
+
+# 7. Prices, offers, links, and promotional information
+
+## Prices
+
+**No prices are mentioned or displayed anywhere in the video.**
+
+There are no visible:
+
+- Subscription prices.
+- Monthly hosting costs.
+- AWS pricing estimates.
+- Redis pricing plans.
+- Database pricing plans.
+- Discount codes.
+- Free-trial offers.
+- Paid courses or consulting packages.
+- Purchase links.
+
+## URLs and account information
+
+| Item | Displayed information |
+|---|---|
+| Application preview | A partially readable `vercel.app` URL beginning with `prompt-shop-`. The complete address is unclear. |
+| Load-testing target | `http://localhost` |
+| Social handle | `@swerikcodes` |
+| Initial social button | `Follow` |
+| Final social button | `Following` |
+
+The AWS, Kubernetes, and Supabase documentation screenshots do not display complete, reliably readable website URLs.
+
+---
+
+# 8. Unclear or unverified information
+
+The following limitations are important when interpreting the video:
+
+- **Presenter's identity:** The video displays `@swerikcodes`, but does not clearly state his legal name.
+- **Founder experience:** The presenter describes himself as a tech founder, but does not identify his company or provide supporting evidence.
+- **Opening code editor:** It is visible, but its exact product name cannot be confirmed.
+- **Opening application:** Its functionality, complete URL, source code, and internal screen content are not legible enough to establish.
+- **AI tools:** AI-related logos appear, but the speaker does not name a specific AI coding assistant or model.
+- **PDF paper:** Its title, authors, affiliation, and some headings are visible. Its entire miniature body text cannot be transcribed reliably.
+- **Failure figures:** The figures of 700 failures and zero failures are presented through designed animations, not substantiated by an identifiable benchmark report.
+- **Database comparison:** The reduction from 4,425 to 4 blocks is displayed without a complete database configuration or query execution plan.
+- **Social statistics:** The platform numbers appear next to platform logos, but are not explicitly labeled as followers, subscribers, or another measurement.
+- **Performance guarantees:** The video does not establish that implementing these five measures will necessarily eliminate all failures or that every vibe-coded application will fail at 1,000 users.
+
+The overall message is that rapidly building an application with AI tools does not automatically prepare it to handle increased database activity, computational workloads, or concurrent traffic.

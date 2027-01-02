@@ -1,0 +1,1582 @@
+# Full video description and verbatim transcript
+
+## 1. Video overview
+
+| Property | Details |
+|---|---|
+| **Duration** | 1 minute, 5.877 seconds |
+| **Resolution** | 1080 × 1920 pixels |
+| **Aspect ratio** | 9:16, vertical |
+| **Frame rate** | 30 frames per second |
+| **Language** | English |
+| **Format** | Animated educational/business explainer |
+| **Narration** | One female-sounding English-speaking narrator with an American-sounding accent |
+| **Topic** | Asset protection, LLCs, holding companies, personal liability, and separating business and personal finances |
+| **People shown** | No live-action people. All characters are simplified, faceless animated figures. |
+| **Named individual** | Ryan, the illustrative subject of the narration |
+| **Watermark** | `Q.` — a dark gray capital Q followed by a red dot, positioned near the lower center throughout the video |
+| **Music** | Continuous rhythmic background music underneath the narration |
+| **Websites or software shown** | None |
+| **Products or services advertised** | No specific commercial product, service, or provider is identified |
+
+The video uses a black background with a faint repeating dotted grid, glowing white illustrations, gray secondary figures, green highlights representing favorable outcomes or protected assets, and red highlights representing danger, exposure, or mistakes.
+
+The narrator explains a hypothetical wealthy business owner named Ryan who allegedly controls substantial assets without holding them directly in his personal name.
+
+**Transcription notes:** Scene timestamps are approximate to the nearest fraction of a second. On-screen capitalization, punctuation, and wording are preserved below. Line breaks within headings are represented by `<br>` in tables. The rapidly changing dollar counters are transcribed separately in Section 4. The legal and financial statements are reported as claims made by the video, not independently verified conclusions.
+
+---
+
+# 2. Complete chronological visual description and on-screen text
+
+## 00:00.000–00:02.567 — Ryan makes more money than everyone he knows
+
+The video opens on five simplified human figures standing in a row against the black dotted background.
+
+- Four surrounding figures are gray.
+- The central figure is bright white and surrounded by a greenish glow.
+- The surrounding people stand on relatively small stacks of rectangular, money-like platforms.
+- Green rectangular platforms rapidly accumulate beneath the central figure, raising him significantly above the others.
+- A large white dollar counter rapidly increases above him.
+- When the counter reaches its final amount, it turns green.
+- The central figure raises both arms triumphantly.
+
+**On-screen text:**
+
+```text
+EXAMPLE: MADE THIS YEAR
+$0
+```
+
+The amount rapidly increases to:
+
+```text
+EXAMPLE: MADE THIS YEAR
+$1,240,000
+```
+
+Persistent watermark:
+
+```text
+Q.
+```
+
+The full sequence of changing dollar amounts is listed in Section 4.
+
+---
+
+## 00:02.567–00:04.667 — Looking up Ryan's personal assets
+
+The scene changes to a gray figure on the left holding a magnifying glass.
+
+To the right is a large, vertically oriented, dark profile or financial-record card outlined in white.
+
+The card contains:
+
+- A generic head-and-shoulders profile icon.
+- The name Ryan.
+- A horizontal separator.
+- An office-building icon.
+- A delivery-truck icon.
+- A star enclosed in a circle, representing a brand.
+- Horizontal placeholder lines beside the three icons.
+
+The figure moves the magnifying glass around the card.
+
+Above the card, an animated monetary question mark cycles through different numbers of question marks before changing to a glowing red zero.
+
+**On-screen text:**
+
+```text
+IN HIS NAME
+$??
+```
+
+Changing monetary display:
+
+```text
+$???
+$?
+$??
+$???
+$?
+$??
+$???
+$?
+$0
+```
+
+Profile card:
+
+```text
+RYAN
+```
+
+The final amount is displayed in red:
+
+```text
+IN HIS NAME
+$0
+```
+
+The horizontal marks on the profile card appear to be graphical placeholders, not additional words.
+
+---
+
+## 00:04.667–00:08.167 — Nothing is personally registered in his name
+
+The profile card remains on screen.
+
+The magnifying-glass figure examines the individual asset categories.
+
+The building, truck, and brand icons are progressively crossed out with red horizontal lines. A glowing red zero appears beside each category.
+
+By approximately 00:07, all three rows display zero.
+
+**On-screen heading:**
+
+```text
+NOTHING IN
+HIS NAME
+```
+
+Profile card text and values:
+
+```text
+RYAN
+0
+0
+0
+```
+
+The three zeros correspond visually to:
+
+1. Building.
+2. Truck.
+3. Brand.
+
+The heading fades before the card disappears.
+
+---
+
+## 00:08.167–00:10.200 — The arrangement is intentional
+
+A white figure sits in an office chair at a desk or chess table under a cone-shaped spotlight.
+
+Two oversized king-shaped chess pieces stand on the tabletop:
+
+- A white king on the left.
+- A red king on the right.
+
+The figure extends an arm and moves the white chess piece toward the red one. The red king falls sideways toward the right edge of the table.
+
+**On-screen text, in green:**
+
+```text
+BY DESIGN
+```
+
+The image suggests that Ryan's apparent lack of personal ownership is a deliberate strategic decision.
+
+---
+
+## 00:10.200–00:12.900 — What rich people supposedly learn early
+
+A white figure stands upright, holding a long horizontal platform above its head with both hands.
+
+Three asset icons appear on the platform:
+
+1. A multistory office building.
+2. A delivery truck.
+3. A circular emblem containing a star.
+
+The icons arrive progressively, increasing the apparent burden on the figure.
+
+**On-screen text:**
+
+```text
+RICH PEOPLE
+LEARN EARLY
+```
+
+---
+
+## 00:12.900–00:14.267 — Ownership is presented as a burden
+
+The figure continues holding the platform and the three assets overhead.
+
+The arms bend slightly under the apparent weight. Small blue marks suggest strain or perspiration.
+
+The preceding heading is replaced.
+
+**On-screen text:**
+
+```text
+DON'T OWN IT
+```
+
+---
+
+## 00:14.267–00:15.900 — Control rather than direct ownership
+
+The image changes to a white figure positioned behind or above a raised horizontal structure.
+
+Green lines extend downward from the figure toward the three separate asset icons:
+
+- Building on the lower left.
+- Truck in the lower middle.
+- Star/brand emblem on the lower right.
+
+The visual resembles a puppeteer controlling objects with strings.
+
+**On-screen text, in green:**
+
+```text
+CONTROL IT
+```
+
+---
+
+## 00:15.900–00:18.733 — Putting everything in one name
+
+A gray figure stands on the right with its arms folded.
+
+Four tall rectangular blocks appear upright in a row to its left. They resemble oversized dominoes.
+
+The blocks are labeled vertically.
+
+**On-screen heading:**
+
+```text
+ALL IN
+ONE NAME
+```
+
+Block labels, from left to right:
+
+```text
+BUSINESS
+SAVINGS
+CAR
+HOME
+```
+
+The heading fades while the four blocks and the figure remain.
+
+---
+
+## 00:18.733–00:21.800 — A business lawsuit causes a domino effect
+
+A white document with a red border slides in from the left.
+
+The page contains a large red heading and several gray horizontal lines representing document text. The gray lines do not contain readable words.
+
+The document moves into the first domino, labeled `BUSINESS`.
+
+The domino turns red and begins falling toward the next one. The remaining blocks topple sequentially:
+
+1. Business.
+2. Savings.
+3. Car.
+4. Home.
+
+The gray person at the far right begins raising their arms as the blocks fall toward them.
+
+**On-screen heading, in red:**
+
+```text
+SUED
+```
+
+Text on the document:
+
+```text
+SUED
+```
+
+Domino labels:
+
+```text
+BUSINESS
+SAVINGS
+CAR
+HOME
+```
+
+---
+
+## 00:21.800–00:22.900 — Everything is at risk
+
+All four dominoes are now red and leaning toward the person.
+
+The person has both hands raised near their head, suggesting distress or alarm.
+
+The lawsuit document remains on the left.
+
+**On-screen text, in red:**
+
+```text
+EVERYTHING
+```
+
+Still-visible labels:
+
+```text
+SUED
+BUSINESS
+SAVINGS
+CAR
+HOME
+```
+
+Some of the final letters are partially obscured by the falling blocks and the figure.
+
+---
+
+## 00:22.900–00:25.300 — Ryan builds an LLC
+
+A bright white figure appears on the left.
+
+The figure raises one arm, and a glowing white rectangular outline is progressively drawn to its right.
+
+The rectangle closes to form a large box with a slightly illuminated interior.
+
+A small rounded label appears at the top center of the box.
+
+**On-screen heading:**
+
+```text
+BUILD A BOX
+```
+
+Box label:
+
+```text
+LLC
+```
+
+The box is used as a visual metaphor for a limited liability company.
+
+---
+
+## 00:25.300–00:26.900 — The business goes inside the LLC
+
+A small storefront illustration moves in from the right and settles inside the outlined LLC box.
+
+The storefront has:
+
+- A striped awning.
+- A doorway.
+- A display window.
+
+The figure stands beside the box with one arm raised.
+
+**On-screen heading:**
+
+```text
+BUSINESS
+GOES INSIDE
+```
+
+Box label:
+
+```text
+LLC
+```
+
+---
+
+## 00:26.900–00:28.733 — Trouble approaches the business
+
+The scene expands to show a closed door on the far left.
+
+The white person stands between the door and the LLC box containing the business.
+
+Several red arrows approach from the right, pointing toward the LLC.
+
+The arrows strike or deflect away from the right-hand boundary of the box. Small red impact marks appear.
+
+**On-screen heading, in red:**
+
+```text
+TROUBLE
+```
+
+Other labels:
+
+```text
+HOME
+LLC
+```
+
+The word `HOME` appears above the door.
+
+---
+
+## 00:28.733–00:30.900 — Liability supposedly stops at the LLC
+
+The red arrows continue hitting the outer edge of the LLC box and bouncing away.
+
+The figure and home remain on the opposite side.
+
+The home door becomes brighter, with a warm glow, while the business remains enclosed in its box.
+
+**On-screen heading:**
+
+```text
+STOPS HERE
+```
+
+Other labels:
+
+```text
+HOME
+LLC
+```
+
+The implied message is that business-related trouble ordinarily does not reach Ryan's personal home.
+
+---
+
+## 00:30.900–00:33.233 — Ryan gets smarter
+
+The home disappears.
+
+The white figure remains on the left, with a smaller LLC box containing the storefront to the right.
+
+The figure raises an arm as though introducing another idea or preparing to add something above the existing box.
+
+**On-screen heading:**
+
+```text
+SMARTER
+```
+
+Box label:
+
+```text
+LLC
+```
+
+---
+
+## 00:33.233–00:34.800 — A second box is added
+
+A second rectangular box appears above the original LLC.
+
+Initially, it has a white outline. It then develops a green outline and a soft green interior glow.
+
+Two short vertical white lines connect the upper and lower boxes.
+
+The upper box is empty at this point. The lower box still contains the storefront.
+
+**On-screen heading:**
+
+```text
+A SECOND BOX
+```
+
+Upper box:
+
+```text
+HOLDING
+```
+
+Lower box:
+
+```text
+LLC
+```
+
+---
+
+## 00:34.800–00:36.133 — The holding company
+
+The two-box diagram remains on screen.
+
+The upper green box is emphasized.
+
+**On-screen heading, in green:**
+
+```text
+HOLDING COMPANY
+```
+
+Box labels:
+
+```text
+HOLDING
+LLC
+```
+
+Ryan stands to the left with one arm raised.
+
+---
+
+## 00:36.133–00:37.567 — The operating company does the work
+
+The storefront inside the lower LLC box is replaced by two outlined interlocking gears.
+
+The gears appear to rotate, with faint gray cloud-like shapes around them, suggesting business operations or machinery.
+
+The upper green holding-company box remains empty.
+
+**On-screen heading:**
+
+```text
+DOES THE WORK
+```
+
+Box labels:
+
+```text
+HOLDING
+LLC
+```
+
+---
+
+## 00:37.567–00:38.433 — The operating company takes the risk
+
+The lower LLC box changes from white to bright red.
+
+Its label also becomes red, and a red arrow appears from the right toward the lower box.
+
+The upper holding-company box remains green.
+
+**On-screen heading, in red:**
+
+```text
+TAKES THE RISK
+```
+
+Box labels:
+
+```text
+HOLDING
+LLC
+```
+
+---
+
+## 00:38.433–00:42.767 — The holding company owns the valuable assets
+
+The lower box returns to white and continues to display the two gears.
+
+The white figure gestures toward the upper holding-company box.
+
+Three asset icons enter the green box sequentially:
+
+- Approximately 00:40.5: a multistory office building.
+- Approximately 00:41.5: a delivery truck.
+- Approximately 00:42.0–00:42.5: a circular star emblem representing the brand.
+
+They settle side by side inside the upper box.
+
+**On-screen heading, in green:**
+
+```text
+OWNS THE
+GOOD STUFF
+```
+
+Box labels:
+
+```text
+HOLDING
+LLC
+```
+
+The completed diagram represents the holding company owning the building, vehicles, and brand while the lower LLC performs business operations.
+
+---
+
+## 00:42.767–00:44.233 — One company can burn
+
+The lower LLC box turns red.
+
+Animated red, orange, and yellow flames rise from the bottom of the box, partially covering the gears.
+
+Gray smoke-like circles appear along the right side of the structure.
+
+The upper box remains green, with its building, truck, and brand emblem apparently unaffected.
+
+The figure watches from the left.
+
+**On-screen heading, in red:**
+
+```text
+ONE CAN BURN
+```
+
+Box labels:
+
+```text
+HOLDING
+LLC
+```
+
+---
+
+## 00:44.233–00:46.333 — The other company remains unaffected
+
+The flames continue in the lower box.
+
+The upper holding-company box and its three assets remain intact and green.
+
+The heading changes from red to green.
+
+**On-screen heading:**
+
+```text
+THE OTHER WON'T
+```
+
+Box labels:
+
+```text
+HOLDING
+LLC
+```
+
+The screen visually claims that financial or legal trouble in the operating company does not necessarily damage the holding company's assets.
+
+---
+
+## 00:46.333–00:48.067 — Where most people supposedly make a mistake
+
+The two-company diagram disappears.
+
+A gray figure is shown sitting on an office-style chair on the left, facing a small pedestal table on the right.
+
+The tabletop is initially empty.
+
+**On-screen heading:**
+
+```text
+MOST BLOW IT
+```
+
+The heading fades as the next illustration begins.
+
+---
+
+## 00:48.067–00:49.833 — Paying for dinner with a company card
+
+A hamburger illustration appears on the table.
+
+The seated figure produces or holds up an oversized red payment card.
+
+The card has:
+
+- A red border and dark-red background.
+- A small yellow chip-like rectangle.
+- The word `COMPANY`.
+
+The hamburger represents the dinner referenced in the narration.
+
+**On-screen heading, in red:**
+
+```text
+COMPANY CARD
+```
+
+Text on the payment card:
+
+```text
+COMPANY
+```
+
+No bank name, credit-card network, card number, price, or merchant is shown.
+
+---
+
+## 00:49.833–00:51.133 — Mixing company and personal money
+
+A gray figure stands centrally between two stacks of rectangular money bundles.
+
+- The left stack is green and labeled as company money.
+- The right stack is light gray or white and labeled as personal money.
+
+The figure spreads its arms toward both piles.
+
+The bundles are scattered and mixed together around the figure. Green and gray bundles end up intermingled.
+
+**On-screen heading, in red:**
+
+```text
+MIXED MONEY
+```
+
+Labels over the money stacks:
+
+```text
+COMPANY
+PERSONAL
+```
+
+The individual bundles do not show readable denominations.
+
+---
+
+## 00:51.133–00:51.833 — The protective wall
+
+A new scene shows two figures separated by a tall white-outlined brick wall.
+
+- On the left is the gray business-owner figure.
+- On the right is a larger muted-purple or mauve figure representing a judge.
+- The judge has a white wig-like shape and holds a raised gavel or hammer.
+
+**On-screen heading:**
+
+```text
+THE WALL?
+```
+
+The wall represents the separation between the person and the business.
+
+---
+
+## 00:51.833–00:54.267 — The judge breaks through the wall
+
+The brick wall disintegrates.
+
+Individual brick outlines turn reddish, separate, and fall downward, eventually disappearing below the figures.
+
+The business owner raises both hands toward their head.
+
+The judge moves leftward through the space where the wall previously stood, holding the gavel above the smaller figure.
+
+**On-screen heading, in red:**
+
+```text
+GONE
+```
+
+The imagery appears to represent the loss of legal separation or liability protection.
+
+---
+
+## 00:54.267–00:56.333 — Ryan pays his taxes
+
+A white figure stands on the left holding a green banknote.
+
+A second gray figure stands behind a counter or service window on the right.
+
+A sign above the window identifies it as a tax-payment location.
+
+The white figure extends the banknote toward the counter.
+
+A green circular check mark appears near the upper-right side of the window, indicating successful payment.
+
+**On-screen heading:**
+
+```text
+PAYS HIS TAXES
+```
+
+Counter sign:
+
+```text
+TAXES
+```
+
+Symbol printed on the green banknote:
+
+```text
+$
+```
+
+No monetary amount, tax rate, tax form, or government agency is specified.
+
+---
+
+## 00:56.333–00:58.333 — Removing the easy target
+
+A single white figure stands under a spotlight.
+
+A large red-and-white concentric bullseye target is positioned over the figure's torso.
+
+The figure moves or removes the target, and it falls or shifts toward the lower right.
+
+A red arrow travels leftward above the person's head instead of striking the original target position.
+
+**On-screen heading:**
+
+```text
+NOT THE
+EASY TARGET
+```
+
+The visual suggests that Ryan has made himself less directly vulnerable.
+
+---
+
+## 00:58.333–01:00.067 — Most people own things directly
+
+A gray figure stands in the middle of the screen with both arms extended.
+
+Three separate assets surround the figure:
+
+- A house above the left hand.
+- A delivery truck above the right hand.
+- A circular star emblem above the head.
+
+Each asset carries a small red tag stating that it belongs to the figure.
+
+**On-screen heading:**
+
+```text
+OWN THINGS
+```
+
+Three separate tags:
+
+```text
+MINE
+MINE
+MINE
+```
+
+---
+
+## 01:00.067–01:01.800 — Rich people allegedly own the entity
+
+The image transitions to a white figure on the left supporting a long horizontal platform.
+
+On the platform sit:
+
+1. A multistory building.
+2. A delivery truck.
+3. The circular star/brand emblem.
+
+A glowing green rectangular outline is drawn around the assets, enclosing all three in one entity.
+
+**On-screen heading:**
+
+```text
+OWN THE THING
+```
+
+The completed green box receives the label:
+
+```text
+HOLDING
+```
+
+---
+
+## 01:01.800–01:03.100 — The entity owns the assets
+
+The green holding-company box is now complete.
+
+The figure supports the entire box rather than separately holding the individual assets.
+
+All three asset illustrations remain inside it.
+
+**On-screen heading, in green:**
+
+```text
+THAT OWNS
+THE THINGS
+```
+
+Box label:
+
+```text
+HOLDING
+```
+
+---
+
+## 01:03.100–01:04.967 — Closing question to the viewer
+
+The holding-company illustration disappears.
+
+Three separate white-outline illustrations are arranged horizontally:
+
+- House on the left.
+- Delivery truck in the middle.
+- Storefront on the right.
+
+Small glowing red hanging tags appear above each asset, identifying the viewer as the owner.
+
+**On-screen heading:**
+
+```text
+WHAT'S IN
+YOUR NAME?
+```
+
+Three separate red tags:
+
+```text
+YOU
+YOU
+YOU
+```
+
+The narration asks what is still in the viewer's own name.
+
+---
+
+## 01:05.000–01:05.877 — Loop back to the opening
+
+The video transitions back into the initial money-counter animation.
+
+At first, the house, truck, and storefront from the preceding scene remain faintly visible.
+
+They are replaced by the original row of five figures, including the glowing white central figure standing on green money platforms.
+
+The dollar amount rapidly increases again.
+
+**On-screen text:**
+
+```text
+EXAMPLE: MADE THIS YEAR
+$671
+```
+
+The amount rises through numerous intermediate values.
+
+The last readable amount obtained from the supplied video is:
+
+```text
+$272,480
+```
+
+The video ends while the counter is still increasing.
+
+The persistent watermark remains:
+
+```text
+Q.
+```
+
+There is no additional closing narration, website, end card, subscription prompt, or identifiable commercial offer.
+
+---
+
+# 3. Complete verbatim spoken transcript with timestamps
+
+The following is the spoken narration in chronological order. Punctuation has been added to reflect the audible phrasing. No substantive wording has been intentionally paraphrased.
+
+| Timestamp | Verbatim narration |
+|---|---|
+| **00:00.000–00:02.600** | Ryan makes more money than anyone he knows. |
+| **00:02.600–00:04.650** | But look him up, and he looks broke. |
+| **00:04.720–00:08.060** | No building in his name, no trucks, no brand. Nothing! |
+| **00:08.230–00:10.000** | And that's exactly how he planned it. |
+| **00:10.150–00:12.700** | Because Ryan learned what rich people figure out early. |
+| **00:12.800–00:14.030** | You don't have to own it. |
+| **00:14.150–00:15.550** | You have to control it. |
+| **00:15.670–00:17.950** | Most people put everything in their own name. |
+| **00:18.080–00:19.700** | So when the business gets sued, |
+| **00:19.700–00:21.450** | it's not just the business on the line. |
+| **00:21.550–00:22.600** | It's everything. |
+| **00:22.750–00:25.160** | So Ryan builds a box, an LLC. |
+| **00:25.250–00:26.600** | The business goes inside. |
+| **00:26.720–00:29.550** | Now when trouble comes, it usually stops at the box, |
+| **00:29.550–00:30.730** | not at his front door. |
+| **00:30.950–00:32.220** | Then he gets smarter. |
+| **00:32.400–00:34.800** | He builds a second box above the first one. |
+| **00:34.880–00:35.900** | A holding company. |
+| **00:36.050–00:38.300** | The bottom box does the work and takes the risk. |
+| **00:38.480–00:40.220** | The top box owns the good stuff. |
+| **00:40.400–00:42.640** | The building, the trucks, the brand. |
+| **00:42.800–00:45.850** | One box can burn, and the other one barely smells the smoke. |
+| **00:46.050–00:47.950** | But here's where most people blow it. |
+| **00:48.080–00:49.760** | They buy dinner with the company card. |
+| **00:49.830–00:50.950** | They mix the money. |
+| **00:51.150–00:52.450** | And the wall? Gone! |
+| **00:52.550–00:54.100** | A judge can walk right through it. |
+| **00:54.200–00:56.300** | And no, he doesn't skip his taxes. |
+| **00:56.350–00:58.150** | He just stops being the easy target. |
+| **00:58.300–00:59.950** | Most people own things. |
+| **01:00.000–01:02.950** | Rich people own the thing that owns the things. |
+| **01:03.050–01:04.700** | So what's still in your name? |
+| **01:04.700–01:05.877** | *[Background music continues; no further clearly intelligible narration.]* |
+
+### Continuous verbatim transcript
+
+> Ryan makes more money than anyone he knows. But look him up, and he looks broke. No building in his name, no trucks, no brand. Nothing! And that's exactly how he planned it.
+>
+> Because Ryan learned what rich people figure out early. You don't have to own it. You have to control it.
+>
+> Most people put everything in their own name. So when the business gets sued, it's not just the business on the line. It's everything.
+>
+> So Ryan builds a box, an LLC. The business goes inside. Now when trouble comes, it usually stops at the box, not at his front door.
+>
+> Then he gets smarter. He builds a second box above the first one. A holding company.
+>
+> The bottom box does the work and takes the risk. The top box owns the good stuff. The building, the trucks, the brand.
+>
+> One box can burn, and the other one barely smells the smoke.
+>
+> But here's where most people blow it. They buy dinner with the company card. They mix the money. And the wall? Gone! A judge can walk right through it.
+>
+> And no, he doesn't skip his taxes. He just stops being the easy target.
+>
+> Most people own things. Rich people own the thing that owns the things.
+>
+> So what's still in your name?
+
+---
+
+# 4. Exact transcription of the animated dollar counters
+
+The monetary figures change nearly every frame. These are intermediate values of an animated counter, not separate income figures, prices, or transactions.
+
+## 4.1 Opening counter — 00:00.000–00:02.567
+
+The fixed heading reads:
+
+```text
+EXAMPLE: MADE THIS YEAR
+```
+
+The following amounts are displayed in order:
+
+| Timestamp | Amount | Timestamp | Amount |
+|---|---:|---|---:|
+| 00:00.000 | $0 | 00:01.133 | $429,059 |
+| 00:00.033 | $1,521 | 00:01.167 | $449,428 |
+| 00:00.067 | $4,611 | 00:01.200 | $470,148 |
+| 00:00.100 | $8,821 | 00:01.233 | $491,217 |
+| 00:00.133 | $13,978 | 00:01.267 | $512,631 |
+| 00:00.167 | $19,975 | 00:01.300 | $534,385 |
+| 00:00.200 | $26,741 | 00:01.333 | $556,477 |
+| 00:00.233 | $34,222 | 00:01.367 | $578,902 |
+| 00:00.267 | $42,373 | 00:01.400 | $601,658 |
+| 00:00.300 | $51,161 | 00:01.433 | $624,742 |
+| 00:00.333 | $60,555 | 00:01.467 | $648,150 |
+| 00:00.367 | $70,530 | 00:01.500 | $671,879 |
+| 00:00.400 | $81,066 | 00:01.533 | $695,927 |
+| 00:00.433 | $92,142 | 00:01.567 | $720,290 |
+| 00:00.467 | $103,742 | 00:01.600 | $744,967 |
+| 00:00.500 | $115,850 | 00:01.633 | $769,954 |
+| 00:00.533 | $128,452 | 00:01.667 | $795,249 |
+| 00:00.567 | $141,536 | 00:01.700 | $820,849 |
+| 00:00.600 | $155,091 | 00:01.733 | $846,752 |
+| 00:00.633 | $169,105 | 00:01.767 | $872,956 |
+| 00:00.667 | $183,569 | 00:01.800 | $899,459 |
+| 00:00.700 | $198,473 | 00:01.833 | $926,257 |
+| 00:00.733 | $213,809 | 00:01.867 | $953,349 |
+| 00:00.767 | $229,570 | 00:01.900 | $980,733 |
+| 00:00.800 | $245,747 | 00:01.933 | $1,008,407 |
+| 00:00.833 | $262,334 | 00:01.967 | $1,036,369 |
+| 00:00.867 | $279,324 | 00:02.000 | $1,064,616 |
+| 00:00.900 | $296,710 | 00:02.033 | $1,093,148 |
+| 00:00.933 | $314,488 | 00:02.067 | $1,121,961 |
+| 00:00.967 | $332,650 | 00:02.100 | $1,151,055 |
+| 00:01.000 | $351,192 | 00:02.133 | $1,180,427 |
+| 00:01.033 | $370,109 | 00:02.167 | $1,210,076 |
+| 00:01.067 | $389,395 | 00:02.200–00:02.533 | **$1,240,000** |
+| 00:01.100 | $409,047 | | |
+
+The final amount, **`$1,240,000`**, is green. The preceding dollar amounts are white.
+
+## 4.2 Personal ownership counter — 00:02.733–00:04.633
+
+The fixed heading reads:
+
+```text
+IN HIS NAME
+```
+
+| Timestamp | Exact display |
+|---|---|
+| 00:02.733–00:02.833 | `$??` |
+| 00:02.867–00:02.967 | `$???` |
+| 00:03.000–00:03.133 | `$?` |
+| 00:03.167–00:03.267 | `$??` |
+| 00:03.300–00:03.400 | `$???` |
+| 00:03.433–00:03.567 | `$?` |
+| 00:03.600–00:03.700 | `$??` |
+| 00:03.733–00:03.833 | `$???` |
+| 00:03.867–00:03.900 | `$?` |
+| 00:03.933–00:04.633 | `$0` |
+
+The question marks are white. The final `$0` is bright red.
+
+The profile card subsequently displays three additional red `0` values, one for each illustrated asset category.
+
+## 4.3 Ending loop counter — 01:05.000–01:05.877
+
+The fixed heading is again:
+
+```text
+EXAMPLE: MADE THIS YEAR
+```
+
+| Timestamp | Amount |
+|---|---:|
+| 01:05.000 | $671 |
+| 01:05.033 | $3,226 |
+| 01:05.067 | $7,016 |
+| 01:05.100 | $11,809 |
+| 01:05.133 | $17,480 |
+| 01:05.167 | $23,947 |
+| 01:05.200 | $31,147 |
+| 01:05.233 | $39,034 |
+| 01:05.267 | $47,571 |
+| 01:05.300 | $56,756 |
+| 01:05.333 | $66,472 |
+| 01:05.367 | $76,786 |
+| 01:05.400 | $87,648 |
+| 01:05.433 | $99,040 |
+| 01:05.467 | $110,947 |
+| 01:05.500 | $123,353 |
+| 01:05.533 | $136,246 |
+| 01:05.567 | $149,613 |
+| 01:05.600 | $163,445 |
+| 01:05.633 | $177,730 |
+| 01:05.667 | $192,459 |
+| 01:05.700 | $207,623 |
+| 01:05.733 | $223,215 |
+| 01:05.767 | $239,227 |
+| 01:05.800 | $255,651 |
+| 01:05.833 | $272,480 |
+
+The supplied clip ends during this second count-up.
+
+---
+
+# 5. Consolidated inventory of all non-counter on-screen text
+
+The following is an ordered inventory of the distinct readable headings, labels, symbols, and annotations, excluding the intermediate monetary amounts already documented.
+
+| Approximate first appearance | Exact text |
+|---|---|
+| 00:00 | `EXAMPLE: MADE THIS YEAR` |
+| 00:00 | `$0` |
+| 00:00 | `Q.` |
+| 00:02.2 | `$1,240,000` |
+| 00:02.7 | `IN HIS NAME` |
+| 00:02.7 | `$??` |
+| 00:02.9 | `$???` |
+| 00:03 | `$?` |
+| 00:03 | `RYAN` |
+| 00:03.9 | `$0` |
+| 00:04.7 | `NOTHING IN`<br>`HIS NAME` |
+| 00:05 | `0` |
+| 00:06.5 | `0` |
+| 00:07 | `0` |
+| 00:09 | `BY DESIGN` |
+| 00:11 | `RICH PEOPLE`<br>`LEARN EARLY` |
+| 00:13 | `DON'T OWN IT` |
+| 00:15 | `CONTROL IT` |
+| 00:16.5 | `ALL IN`<br>`ONE NAME` |
+| 00:16.5 | `BUSINESS` |
+| 00:17 | `SAVINGS` |
+| 00:17 | `CAR` |
+| 00:17 | `HOME` |
+| 00:19 | `SUED` |
+| 00:19.5 | `SUED` |
+| 00:22 | `EVERYTHING` |
+| 00:23.5 | `BUILD A BOX` |
+| 00:24.5 | `LLC` |
+| 00:25.5 | `BUSINESS`<br>`GOES INSIDE` |
+| 00:27 | `HOME` |
+| 00:27.5 | `TROUBLE` |
+| 00:29 | `STOPS HERE` |
+| 00:32 | `SMARTER` |
+| 00:33.5 | `HOLDING` |
+| 00:34 | `A SECOND BOX` |
+| 00:35 | `HOLDING COMPANY` |
+| 00:37 | `DOES THE WORK` |
+| 00:38 | `TAKES THE RISK` |
+| 00:39.5 | `OWNS THE`<br>`GOOD STUFF` |
+| 00:43.5 | `ONE CAN BURN` |
+| 00:44.5 | `THE OTHER WON'T` |
+| 00:47 | `MOST BLOW IT` |
+| 00:49 | `COMPANY CARD` |
+| 00:49 | `COMPANY` |
+| 00:50 | `MIXED MONEY` |
+| 00:50 | `COMPANY` |
+| 00:50 | `PERSONAL` |
+| 00:51.5 | `THE WALL?` |
+| 00:52 | `GONE` |
+| 00:54.5 | `TAXES` |
+| 00:54.5 | `$` |
+| 00:55 | `PAYS HIS TAXES` |
+| 00:57.5 | `NOT THE`<br>`EASY TARGET` |
+| 00:58.5 | `MINE` × 3 |
+| 00:59 | `OWN THINGS` |
+| 01:00.5 | `OWN THE THING` |
+| 01:01.5 | `HOLDING` |
+| 01:02 | `THAT OWNS`<br>`THE THINGS` |
+| 01:03.5 | `WHAT'S IN`<br>`YOUR NAME?` |
+| 01:04–01:04.5 | `YOU` × 3 |
+| 01:05 | `EXAMPLE: MADE THIS YEAR` |
+
+The persistent `Q.` watermark and repeated `LLC` and `HOLDING` labels are not individually relisted for every frame in which they remain visible.
+
+---
+
+# 6. Every specific tool, product, entity, and asset mentioned or depicted
+
+## A. Business structures and financial instruments
+
+| Item | Timestamp | Description or purpose in the video |
+|---|---|---|
+| **LLC** | 00:23–00:46 | The first legal entity or protective “box” containing the operating business. |
+| **Holding company** | 00:33–00:46; 01:01–01:03 | The upper legal entity that purportedly owns the valuable assets. |
+| **Operating business** | Throughout | The business performing work and taking operational risk. |
+| **Company card** | 00:48–00:50 | A generic red payment card used to illustrate personal spending with company funds. |
+| **Company money** | 00:50–00:51 | Business funds, illustrated in green. |
+| **Personal money** | 00:50–00:51 | Personal funds, illustrated in gray. |
+| **Savings** | 00:17–00:23 | A personal asset allegedly exposed to business litigation when everything is held personally. |
+| **Tax payment** | 00:54–00:56 | A green banknote handed to a tax counter. |
+
+The narrator says “LLC” but does not verbally expand the abbreviation as “limited liability company.”
+
+## B. Assets and property
+
+- Office building or commercial building.
+- Delivery trucks.
+- Business brand, represented by a star inside a circle.
+- Business or storefront.
+- Personal savings.
+- Car.
+- Home.
+- House.
+- Cash or bundled money.
+- Ownership or control of a holding company.
+
+## C. Physical objects and visual metaphors
+
+| Object | Function |
+|---|---|
+| Stacks of green rectangular platforms | Increasing earnings or wealth |
+| Magnifying glass | Looking up Ryan's assets |
+| Profile card | Personal ownership record |
+| White and red chess kings | Deliberate strategy |
+| Office chair | Seated business owner |
+| Chess table/desk | Strategic planning |
+| Overhead platform | Burden of direct ownership |
+| Green strings | Control of assets |
+| Four dominoes | Cascading financial exposure |
+| Lawsuit document | Business being sued |
+| Rectangular boxes | Separate legal entities |
+| Storefront | Operating business |
+| Home door | Personal property |
+| Red arrows | Trouble, legal claims, or exposure |
+| Two gears | Business operations |
+| Flames and smoke | Financial or legal failure |
+| Hamburger | Dinner or personal expense |
+| Payment card | Company spending |
+| Bundles of money | Business and personal funds |
+| Brick wall | Legal separation or liability protection |
+| Judge's gavel | Judicial action |
+| Tax counter | Payment of taxes |
+| Green check mark | Successful payment |
+| Bullseye | Being an easy legal or financial target |
+| `MINE` tags | Direct personal ownership |
+| `YOU` tags | The viewer's personal ownership |
+
+## D. Websites, apps, tools, and providers
+
+The video does **not** identify or display:
+
+- Any website or URL.
+- Any social media handle.
+- Any web browser.
+- Any mobile application.
+- Any computer software.
+- Any LLC formation provider.
+- Any registered-agent service.
+- Any accounting software.
+- Any bank or financial institution.
+- Any credit-card brand.
+- Any law firm or attorney.
+- Any government registration portal.
+- Any tax authority by name.
+- Any specific tax form.
+- Any course, book, subscription, or downloadable resource.
+
+The `Q.` watermark is visible, but no full brand name or explanation of what it represents is supplied.
+
+---
+
+# 7. All significant prices, amounts, and numbers
+
+| Number or amount | Meaning |
+|---|---|
+| **$0** | Starting amount of the opening animated earnings counter. |
+| **$1,240,000** | Illustrative amount Ryan supposedly made during the year. This is on-screen only, not spoken aloud. |
+| **$0** | Amount supposedly in Ryan's personal name. |
+| **0** | Number shown beside the personally owned building category. |
+| **0** | Number shown beside the personally owned truck category. |
+| **0** | Number shown beside the personally owned brand category. |
+| **One name** | The arrangement in which people purportedly hold all their assets personally. |
+| **Four exposed categories** | Business, savings, car, and home. |
+| **First box** | The LLC containing the operating business. |
+| **Second box** | The holding company positioned above the LLC. |
+| **Two boxes** | The complete illustrated company structure. |
+| **Three valuable asset categories** | Building, trucks, and brand. |
+| **Three closing assets** | House, truck, and storefront. |
+| **$272,480** | Last readable intermediate value during the ending loop, not a second completed annual earnings claim. |
+
+### Prices and costs
+
+There are **no actual product prices, company-formation fees, legal fees, tax amounts, tax rates, subscription prices, or implementation costs** stated in either the narration or the visible graphics.
+
+The `$1,240,000` figure is explicitly presented as an example of money made during a year. The video does not clarify whether this means:
+
+- Revenue.
+- Gross income.
+- Net income.
+- Profit.
+- Personal compensation.
+- Distributions.
+- Some other financial measure.
+
+No specific calendar year is identified.
+
+---
+
+# 8. Every step or strategy presented by the video
+
+The video's proposed approach can be reconstructed as follows.
+
+## Step 1 — Avoid directly owning everything personally
+
+**Timestamp:** 00:00–00:18
+
+The example suggests that Ryan earns substantial money but does not directly hold the building, trucks, or brand in his own name.
+
+The narrator distinguishes between ownership and control.
+
+> “You don't have to own it. You have to control it.”
+
+## Step 2 — Recognize the danger of putting everything in one name
+
+**Timestamp:** 00:16–00:23
+
+The example presents four vulnerable categories:
+
+1. Business.
+2. Savings.
+3. Car.
+4. Home.
+
+A lawsuit against the business is illustrated as potentially causing all four to fall.
+
+## Step 3 — Create an LLC
+
+**Timestamp:** 00:23–00:25
+
+The first rectangular protective box is created and labeled `LLC`.
+
+> “So Ryan builds a box, an LLC.”
+
+## Step 4 — Put the operating business inside the LLC
+
+**Timestamp:** 00:25–00:27
+
+A storefront is placed inside the LLC box.
+
+> “The business goes inside.”
+
+## Step 5 — Use the LLC to separate business exposure from personal property
+
+**Timestamp:** 00:27–00:31
+
+The LLC is illustrated as stopping approaching trouble before it reaches Ryan's front door.
+
+> “Now when trouble comes, it usually stops at the box, not at his front door.”
+
+## Step 6 — Create a second entity above the first
+
+**Timestamp:** 00:32–00:36
+
+The second box is identified as a holding company.
+
+> “He builds a second box above the first one. A holding company.”
+
+## Step 7 — Assign operations and risk to the lower company
+
+**Timestamp:** 00:36–00:38
+
+The lower box contains gears representing active business operations.
+
+> “The bottom box does the work and takes the risk.”
+
+## Step 8 — Put valuable assets in the holding company
+
+**Timestamp:** 00:38–00:43
+
+The upper green box receives:
+
+1. The building.
+2. The trucks.
+3. The brand.
+
+> “The top box owns the good stuff.”
+
+The illustrated structure is:
+
+```text
+             RYAN
+               │
+               ▼
+      ┌─────────────────┐
+      │ HOLDING COMPANY │
+      │                 │
+      │ • Building      │
+      │ • Trucks        │
+      │ • Brand         │
+      └─────────────────┘
+               │
+               ▼
+      ┌─────────────────┐
+      │       LLC       │
+      │                 │
+      │ • Business      │
+      │ • Operations    │
+      │ • Risk          │
+      └─────────────────┘
+```
+
+The diagram above summarizes the video's concept. The precise legal ownership relationships, documentation, and contractual arrangements are not explained in the clip.
+
+## Step 9 — Keep company and personal finances separate
+
+**Timestamp:** 00:46–00:51
+
+Two mistakes are specifically illustrated:
+
+- Buying personal dinner with the company card.
+- Mixing company funds with personal funds.
+
+The video suggests avoiding these actions to preserve legal separation.
+
+## Step 10 — Preserve the legal wall
+
+**Timestamp:** 00:51–00:54
+
+The wall is shown collapsing after company and personal money are mixed.
+
+A judge then passes through the former barrier.
+
+This appears to be a visual reference to the legal concept commonly called **piercing the corporate veil**, although that exact phrase is not spoken or displayed.
+
+## Step 11 — Continue paying taxes
+
+**Timestamp:** 00:54–00:56
+
+The video explicitly says Ryan does not stop paying taxes.
+
+> “And no, he doesn't skip his taxes.”
+
+## Step 12 — Own the entity that owns the assets
+
+**Timestamp:** 00:58–01:03
+
+The principal takeaway is expressed as:
+
+> “Most people own things. Rich people own the thing that owns the things.”
+
+## Step 13 — Review personal ownership
+
+**Timestamp:** 01:03–01:05
+
+The video closes by asking viewers to consider which assets are still held personally.
+
+> “So what's still in your name?”
+
+---
+
+# 9. Complete list of substantive claims made by the video
+
+The following are the video's claims, including claims made visually rather than verbally.
+
+| # | Timestamp | Claim |
+|---:|---|---|
+| 1 | 00:00 | Ryan makes more money than anyone he knows. |
+| 2 | 00:00–00:02 | Ryan is illustrated as having made $1,240,000 this year. |
+| 3 | 00:02–00:04 | Looking Ryan up makes him appear broke. |
+| 4 | 00:03–00:05 | Ryan is illustrated as having $0 in his own name. |
+| 5 | 00:04–00:08 | Ryan does not personally own a building. |
+| 6 | 00:04–00:08 | Ryan does not personally own trucks. |
+| 7 | 00:04–00:08 | Ryan does not personally own the brand. |
+| 8 | 00:08–00:10 | His apparent lack of personal ownership was deliberately planned. |
+| 9 | 00:10–00:13 | Rich people learn an important ownership principle early. |
+| 10 | 00:12–00:16 | Direct ownership is unnecessary if one has control. |
+| 11 | 00:16–00:18 | Most people put everything in their own name. |
+| 12 | 00:18–00:23 | When a personally exposed business is sued, more than the business itself may be at risk. |
+| 13 | 00:19–00:23 | Savings, car, and home may be jeopardized by business litigation. |
+| 14 | 00:23–00:27 | An LLC can serve as a separate legal container for the operating business. |
+| 15 | 00:27–00:31 | Trouble usually stops at the LLC rather than reaching the owner's personal home. |
+| 16 | 00:32–00:36 | A holding company can be positioned above the operating company. |
+| 17 | 00:36–00:38 | The lower company performs the work. |
+| 18 | 00:36–00:38 | The lower company takes the operational risk. |
+| 19 | 00:38–00:43 | The holding company owns the valuable assets. |
+| 20 | 00:40–00:43 | Those valuable assets can include buildings, trucks, and brands. |
+| 21 | 00:43–00:46 | One company can experience serious trouble while the other remains largely unaffected. |
+| 22 | 00:46–00:48 | Most people allegedly undermine the arrangement through financial mistakes. |
+| 23 | 00:48–00:50 | Buying personal dinner with a company card is presented as one such mistake. |
+| 24 | 00:50–00:51 | Mixing business and personal money is presented as another mistake. |
+| 25 | 00:51–00:54 | Mixing money can destroy the protective legal separation. |
+| 26 | 00:52–00:54 | A judge can disregard that separation. |
+| 27 | 00:54–00:56 | Ryan continues paying his taxes. |
+| 28 | 00:56–00:58 | The arrangement makes Ryan less of an easy target. |
+| 29 | 00:58–01:00 | Most people own assets directly. |
+| 30 | 01:00–01:03 | Rich people instead own an entity that owns the assets. |
+
+---
+
+# 10. Unclear, unspecified, or unverified details
+
+The following information cannot be established from the video and should not be guessed.
+
+### Identity and source
+
+- Ryan's surname is not provided.
+- It is not established whether Ryan is a real person or a fictional example.
+- No photograph or live footage of Ryan appears.
+- The narrator's identity is not provided.
+- It is unclear whether the narration is human-recorded or synthesized.
+- The full identity of the `Q.` watermark or its associated organization is not provided.
+- The background music's title and artist are not identified.
+- Any faint vocal-like sounds in the backing music are not sufficiently clear to transcribe reliably.
+
+### Financial details
+
+- The $1,240,000 figure is illustrative, not supported by displayed financial records.
+- It is not specified whether the amount means revenue, income, profit, or compensation.
+- No actual personal balance sheet is shown.
+- No independent evidence establishes that Ryan has $0 personally.
+- No valuation is given for the building, trucks, brand, LLC, or holding company.
+- No formation costs or operating expenses are provided.
+- No tax savings are quantified or promised through a numerical calculation.
+
+### Legal implementation
+
+The video does not explain:
+
+- Which country, state, or legal jurisdiction applies.
+- How to register either company.
+- Whether the holding company is itself an LLC, corporation, or another entity.
+- The exact ownership percentages.
+- Who legally owns the holding-company interests.
+- How the assets are transferred into the holding company.
+- Whether the operating company rents or leases the building and trucks.
+- Whether the brand is licensed to the operating company.
+- Whether there are intercompany agreements.
+- Whether either company has adequate capitalization.
+- Whether the owner has given personal guarantees.
+- Whether business or liability insurance is maintained.
+- Which accounting and recordkeeping practices are required.
+- Which tax elections, returns, or reporting obligations apply.
+
+### Important distinction about the video's legal claims
+
+The animation presents a simplified explanation of limited liability and asset separation. It does not establish that the illustrated arrangement guarantees protection.
+
+An LLC does not automatically eliminate all personal liability. Likewise, a holding company does not automatically shield every asset from every claim. Personal guarantees, individual wrongdoing, improper transfers, financial commingling, and other circumstances can affect the result. Whether a court disregards an entity's legal separation depends on applicable law and the specific facts.
+
+The video's statement that the wall is simply “gone” after mixing money is a dramatic simplification, not a complete description of the legal standard.
+
+**The central message of the video is that a business owner should distinguish direct personal ownership from control through separate legal entities, isolate operating risk from valuable assets, keep personal and business finances separate, and continue paying applicable taxes.**
