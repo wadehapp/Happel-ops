@@ -1,59 +1,65 @@
 CONTENT BUILD BRIEF: Martínez Taqueria
 Live site: https://martinez-taqueria.apps.grok.bot
 
-Add the following sourced content to the existing page. Follow the order below exactly. Text inside double quotes marked as display text is exact; do not render the surrounding quotation marks unless the text itself is a quotation. If a fact or photo is unavailable, omit it and report the omission. Do not invent anything to fill space.
+Build the existing page according to the structure below. This brief covers only structure, photos and sourced facts.
+COPY
+Place text verbatim from copy/martinez-taqueria.md; if missing, stop and report.
+The copy file is authoritative for all visible text, including the header, headings, navigation, buttons, hero alt text, gallery captions and alt text, hours and review labels, footer, title and meta copy. The hours, prices, item names and quotes in this brief are a data reference for checking facts. If the copy file contradicts a sourced fact here, or the copy breaks the layout at 1440x900 or 390x844, stop and report it to Marketing. Do not write or rewrite any text.
+
+PENDING CONFLICT C4: Marketing wants food photo 122140473074305448 (2048x973) as hero; QC approved keeping the sign (960x944) as hero. This brief temporarily keeps the QC decision. Recommended resolution: Use 122140473074305448 as a full-width food hero, move the existing sign below the intro at 960px wide or smaller, and add 122102478650305448 (2048x1401, https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=122102478650305448) to keep six gallery photos. Get a decision before publishing.
 
 PRESERVE
-- Keep all existing facts unless this brief explicitly replaces a repeated intro line. Keep the existing name, phone number, address, rating, review count, directions link, booking or ordering links, and footer.
-- Phone: (214) 914-6849. Rating line: "4.3 from 172 Google reviews".
+- Keep all existing facts unless this brief explicitly moves or removes a fact. Keep the existing name, phone number, address, rating, review count, directions link, booking or ordering links, and footer.
+- Phone: (214) 914-6849. Rating data: 4.3 from 172 Google reviews.
 - Keep the existing analytics beacon and its behavior unchanged. Do not duplicate or remove it.
-- Keep every existing og: and twitter: meta tag exactly once, with its current value. Keep the existing title, meta description, canonical link and structured data unchanged.
-- Keep the existing color palette, typography and footer, except where this brief explicitly says otherwise.
+- Keep every existing og: and twitter: meta tag exactly once. Keep canonical links and technical metadata unchanged. Set the title, description, og and twitter copy to the corresponding values in the copy file; where the copy file specifies no change, keep the current value.
+- Keep the existing color palette and typography, except where this brief explicitly changes colors.
 
 PAGE, TOP TO BOTTOM
 
 1. Existing header and hero
 Keep the existing hero and its sign image at its native size or smaller. Do not crop or enlarge it.
-Keep the existing name "Martínez Taqueria", the existing Call button and the rating line "4.3 from 172 Google reviews". All three must be fully visible without scrolling at 1440x900 and at 390x844.
+Keep the business name, the existing Call button and the rating line. All three must be fully visible without scrolling at 1440x900 and at 390x844.
+Hero resolution: /sign.jpg is 960px wide, under 1440px. Render it no wider than 960px; do not upscale it.
+Place text verbatim from copy/martinez-taqueria.md; if missing, stop and report.
 
 2. Intro
-Keep the existing intro paragraph, including "El mejor sabor Mexicano". Remove only the repeated phone and address links that follow that paragraph in the intro.
-Add this display text as a quotation: "Deliciosos Tacos, y una varied de platillos De pura delicia mexicana"
+Remove the repeated phone and address links from the intro.
+Place text verbatim from copy/martinez-taqueria.md; if missing, stop and report.
 
-3. Section heading "Menu"
-  - Display list item: "Tacos"
-  - Display list item: "Gorditas"
-  - Display list item: "Sopes"
-  - Display list item: "Burritos"
-  - Display list item: "Quesadillas"
-  - Display list item: "Gringas"
-  - Display list item: "Pollo milanesa"
-  - Display list item: "Flautas"
-  - Display list item: "chilaquiles verdes y rojos"
-  - Display list item: "Tamales"
-  - Display list item: "Huaraches"
-  - Display list item: "Tortas regionales"
-  - Display list item: "Tortas cubanas"
-  - Display list item: "Pambazo"
-  - Display list item: "Cheseburguer"
-  - Display text: "Y muchos platillos más"
-  - Display text: "Pregunte por nuestro especial del día"
-  - Display text: "Tortas con papas incluidos"
-  - Display text: "Quesadillas Maíz"
+3. Menu section
+Place text verbatim from copy/martinez-taqueria.md; if missing, stop and report.
+  - Data: Tacos
+  - Data: Gorditas
+  - Data: Sopes
+  - Data: Burritos
+  - Data: Quesadillas
+  - Data: Gringas
+  - Data: Pollo milanesa
+  - Data: Flautas
+  - Data: chilaquiles verdes y rojos
+  - Data: Tamales
+  - Data: Huaraches
+  - Data: Tortas regionales
+  - Data: Tortas cubanas
+  - Data: Pambazo
+  - Data: Cheseburguer
 
-4. Gallery, heading "Photos"
+4. Gallery
+Place text verbatim from copy/martinez-taqueria.md; if missing, stop and report.
 Final gallery: exactly 6 photos, in this order:
-  1. Photo 122140473074305448: "Torta with fries"
-  2. Photo 122140472744305448: "Plate with rice, vegetables and enchiladas"
-  3. Photo 122140472054305448: "Quesadillas"
-  4. Photo 122140472090305448: "Quesadillas with crema"
-  5. Photo 122140471424305448: "Pambazo"
-  6. Photo 122102478596305448: "Sopes"
+  1. Photo 122140473074305448
+  2. Photo 122140472744305448
+  3. Photo 122140472054305448
+  4. Photo 122140472090305448
+  5. Photo 122140471424305448
+  6. Photo 122102478596305448
 Layout: 3 equal columns above 420px (2 full rows); 1 column at 420px and under.
 These are wide food photos. Use 4:3 tiles and check that the food stays in frame on desktop and mobile, or use object-fit: contain. Never drop to 4 or 5 photos.
 
-5. Section heading "Hours"
-  Display as a table with columns "Day" and "Hours":
+5. Hours section
+Place text verbatim from copy/martinez-taqueria.md; if missing, stop and report.
+  Hours data:
   | Monday | 7:00 AM to 10:00 PM |
   | Tuesday | 7:00 AM to 10:00 PM |
   | Wednesday | 7:00 AM to 10:00 PM |
@@ -61,35 +67,32 @@ These are wide food photos. Use 4:3 tiles and check that the food stays in frame
   | Friday | 7:00 AM to 10:00 PM |
   | Saturday | 7:00 AM to 10:00 PM |
   | Sunday | 7:00 AM to 10:00 PM |
-  Display below the table: "Hours from Google"
+  The visible hours must retain attribution to Google, using the wording in the copy file.
 
-6. Section heading "Reviews"
+6. Reviews section
+Place text verbatim from copy/martinez-taqueria.md; if missing, stop and report.
   - Quote: "Delicious tacos, conveniently located inside the gas station with tables and chairs."
-    Attribution: "Gwan, Google review, Dec 2026"
-  - Quote: "Food was pretty good."
-    Attribution: "Rebecca, Google review, Oct 2026"
+    Attribution: "Gwan, Google review, Dec 24, 2026"
+  - Quote: "Chilaquiles was great!"
+    Attribution: "Dai, Google review, Aug 20, 2025"
 
 7. Visit
-Keep all existing Visit content unchanged, including address, phone, directions, and any booking, ordering or delivery information.
-Keep the existing email link: <a href="mailto:taqueriamartinez@gmail.com">taqueriamartinez@gmail.com</a>. Do not duplicate it.
-Keep: <a href="https://www.facebook.com/p/Taqueria-Martinez-61559163455191/">Facebook</a>
+Place text verbatim from copy/martinez-taqueria.md; if missing, stop and report.
+Keep all existing Visit facts and link destinations, including address, phone, directions, and any booking, ordering or delivery information.
+Keep the email link destination to mailto:taqueriamartinez@gmail.com. Include exactly one email link.
+Keep the Facebook link destination: https://www.facebook.com/p/Taqueria-Martinez-61559163455191/
+Keep the existing delivery fact: delivery is available with a $35 minimum, as stated on the shop sign.
+Place text verbatim from copy/martinez-taqueria.md; if missing, stop and report.
 
-8. Existing footer, unchanged
+8. Footer
+Place text verbatim from copy/martinez-taqueria.md; if missing, stop and report.
 
 DO NOT ADD
-- Do not add prices. Keep "Delivery available with a $35 minimum." in Visit, sourced from the shop sign.
+- Do not add prices.
 
 PHOTOS TO SELF-HOST
-The local paths below are references on another computer. Cloud agents must download each photo from its public Download URL. Save every photo in the site and serve it from the site itself. Do not hotlink. Check each downloaded image visually against its caption and against the photos already on the page.
-  Photo 122140473074305448: caption and alt text: "Torta with fries"
-      Native size: 2048x973
-      Photo page: https://www.facebook.com/photo/?fbid=122140473074305448
-      Download URL: https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=122140473074305448
-      Local reference copy (not accessible to cloud agents): /workspace/operations/orchestration/dallas-demos/photo-candidates/martinez-taqueria/122140473074305448.jpg
-      Access: CRAWLER-ONLY. A normal browser request returned HTML, not an image. It returned the image without login only with the user agent facebookexternalhit/1.1. Do not sign in.
-      Download command: curl -fL -A 'facebookexternalhit/1.1' -o photo 'https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=122140473074305448'
-      Served format: AVIF. The file may be AVIF despite not having an obvious extension; detect the actual format.
-  Photo 122140472744305448: caption and alt text: "Plate with rice, vegetables and enchiladas"
+The local paths below are references on another computer. Cloud agents must download each photo from its public Download URL. Save every photo in the site and serve it from the site itself. Do not hotlink. Check each downloaded image visually against the photos already on the page to avoid duplicates.
+  Photo 122140472744305448 (2048x1317). Caption and alt text: Place text verbatim from copy/martinez-taqueria.md; if missing, stop and report.
       Native size: 2048x1317
       Photo page: https://www.facebook.com/photo/?fbid=122140472744305448
       Download URL: https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=122140472744305448
@@ -97,7 +100,7 @@ The local paths below are references on another computer. Cloud agents must down
       Access: CRAWLER-ONLY. A normal browser request returned HTML, not an image. It returned the image without login only with the user agent facebookexternalhit/1.1. Do not sign in.
       Download command: curl -fL -A 'facebookexternalhit/1.1' -o photo 'https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=122140472744305448'
       Served format: AVIF. The file may be AVIF despite not having an obvious extension; detect the actual format.
-  Photo 122140472054305448: caption and alt text: "Quesadillas"
+  Photo 122140472054305448 (2048x1293). Caption and alt text: Place text verbatim from copy/martinez-taqueria.md; if missing, stop and report.
       Native size: 2048x1293
       Photo page: https://www.facebook.com/photo/?fbid=122140472054305448
       Download URL: https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=122140472054305448
@@ -105,7 +108,7 @@ The local paths below are references on another computer. Cloud agents must down
       Access: CRAWLER-ONLY. A normal browser request returned HTML, not an image. It returned the image without login only with the user agent facebookexternalhit/1.1. Do not sign in.
       Download command: curl -fL -A 'facebookexternalhit/1.1' -o photo 'https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=122140472054305448'
       Served format: AVIF. The file may be AVIF despite not having an obvious extension; detect the actual format.
-  Photo 122140472090305448: caption and alt text: "Quesadillas with crema"
+  Photo 122140472090305448 (1912x1396). Caption and alt text: Place text verbatim from copy/martinez-taqueria.md; if missing, stop and report.
       Native size: 1912x1396
       Photo page: https://www.facebook.com/photo/?fbid=122140472090305448
       Download URL: https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=122140472090305448
@@ -113,7 +116,7 @@ The local paths below are references on another computer. Cloud agents must down
       Access: CRAWLER-ONLY. A normal browser request returned HTML, not an image. It returned the image without login only with the user agent facebookexternalhit/1.1. Do not sign in.
       Download command: curl -fL -A 'facebookexternalhit/1.1' -o photo 'https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=122140472090305448'
       Served format: JPEG. The file may be AVIF despite not having an obvious extension; detect the actual format.
-  Photo 122140471424305448: caption and alt text: "Pambazo"
+  Photo 122140471424305448 (1851x1005). Caption and alt text: Place text verbatim from copy/martinez-taqueria.md; if missing, stop and report.
       Native size: 1851x1005
       Photo page: https://www.facebook.com/photo/?fbid=122140471424305448
       Download URL: https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=122140471424305448
@@ -121,7 +124,7 @@ The local paths below are references on another computer. Cloud agents must down
       Access: CRAWLER-ONLY. A normal browser request returned HTML, not an image. It returned the image without login only with the user agent facebookexternalhit/1.1. Do not sign in.
       Download command: curl -fL -A 'facebookexternalhit/1.1' -o photo 'https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=122140471424305448'
       Served format: AVIF. The file may be AVIF despite not having an obvious extension; detect the actual format.
-  Photo 122102478596305448: caption and alt text: "Sopes"
+  Photo 122102478596305448 (1741x1435). Caption and alt text: Place text verbatim from copy/martinez-taqueria.md; if missing, stop and report.
       Native size: 1741x1435
       Photo page: https://www.facebook.com/photo/?fbid=122102478596305448
       Download URL: https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=122102478596305448
@@ -129,6 +132,14 @@ The local paths below are references on another computer. Cloud agents must down
       Access: CRAWLER-ONLY. A normal browser request returned HTML, not an image. It returned the image without login only with the user agent facebookexternalhit/1.1. Do not sign in.
       Download command: curl -fL -A 'facebookexternalhit/1.1' -o photo 'https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=122102478596305448'
       Served format: JPEG. The file may be AVIF despite not having an obvious extension; detect the actual format.
+  Photo 122140473074305448 (2048x973). Caption and alt text: Place text verbatim from copy/martinez-taqueria.md; if missing, stop and report.
+      Native size: 2048x973
+      Photo page: https://www.facebook.com/photo/?fbid=122140473074305448
+      Download URL: https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=122140473074305448
+      Local reference copy (not accessible to cloud agents): /workspace/operations/orchestration/dallas-demos/photo-candidates/martinez-taqueria/122140473074305448.jpg
+      Access: CRAWLER-ONLY. A normal browser request returned HTML, not an image. It returned the image without login only with the user agent facebookexternalhit/1.1. Do not sign in.
+      Download command: curl -fL -A 'facebookexternalhit/1.1' -o photo 'https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=122140473074305448'
+      Served format: AVIF. The file may be AVIF despite not having an obvious extension; detect the actual format.
 If a listed photo cannot be downloaded, stop and report it rather than substituting another photo or leaving an incomplete row.
 
 SOURCE RECORD
@@ -137,7 +148,7 @@ Create CONTENT_SOURCES.md in the root of the repository (or update it if it alre
 # Content sources: Martínez Taqueria
 
 - Existing page facts, including name, address, phone and rating: existing live site https://martinez-taqueria.apps.grok.bot.
-- Intro quotation: https://www.facebook.com/p/Taqueria-Martinez-61559163455191/ (Facebook post)
+- Intro: https://www.facebook.com/p/Taqueria-Martinez-61559163455191/
 - Menu: Tacos: https://www.facebook.com/p/Taqueria-Martinez-61559163455191/ (Facebook post).
 - Menu: Gorditas: https://www.facebook.com/p/Taqueria-Martinez-61559163455191/ (Facebook post).
 - Menu: Sopes: https://www.facebook.com/p/Taqueria-Martinez-61559163455191/ (Facebook post).
@@ -153,44 +164,36 @@ Create CONTENT_SOURCES.md in the root of the repository (or update it if it alre
 - Menu: Tortas cubanas: https://www.facebook.com/p/Taqueria-Martinez-61559163455191/ (Facebook post).
 - Menu: Pambazo: https://www.facebook.com/p/Taqueria-Martinez-61559163455191/ (Facebook post).
 - Menu: Cheseburguer: https://www.facebook.com/p/Taqueria-Martinez-61559163455191/ (Facebook post).
-- Menu: Y muchos platillos más: https://www.facebook.com/p/Taqueria-Martinez-61559163455191/ (Facebook post)
-- Menu: Pregunte por nuestro especial del día: https://www.facebook.com/p/Taqueria-Martinez-61559163455191/ (Facebook post)
-- Menu: Tortas con papas incluidos: https://www.facebook.com/p/Taqueria-Martinez-61559163455191/ (Facebook post)
-- Menu: Quesadillas Maíz: https://www.facebook.com/p/Taqueria-Martinez-61559163455191/ (Facebook post)
+- Menu content: https://www.facebook.com/p/Taqueria-Martinez-61559163455191/ (Facebook post)
+- Menu content: https://www.facebook.com/p/Taqueria-Martinez-61559163455191/ (Facebook post)
+- Menu content: https://www.facebook.com/p/Taqueria-Martinez-61559163455191/ (Facebook post)
+- Menu content: https://www.facebook.com/p/Taqueria-Martinez-61559163455191/ (Facebook post)
 - Hours: Monday 7:00 AM to 10:00 PM; Tuesday 7:00 AM to 10:00 PM; Wednesday 7:00 AM to 10:00 PM; Thursday 7:00 AM to 10:00 PM; Friday 7:00 AM to 10:00 PM; Saturday 7:00 AM to 10:00 PM; Sunday 7:00 AM to 10:00 PM: Google Places API (New), place id ChIJ5ytAHSWgToYROaZKJhXlCI4, https://maps.google.com/?cid=10234682032198952505&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA, fetched Jan 1, 2027, regularOpeningHours
-- Review: Gwan, Google review, Dec 2026: "Delicious tacos, conveniently located inside the gas station with tables and chairs.": Google Places API (New), place id ChIJ5ytAHSWgToYROaZKJhXlCI4, https://maps.google.com/?cid=10234682032198952505&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA, fetched Jan 1, 2027; review https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pCWFptdEtOME5pYkVFeFFqQldPVlF4UnpKV2JIYxAB!2m1!1s0x864ea0251d402be7:0x8e08e515264aa639; published 2026-12-24T20:05:44.720091579Z
-- Review: Rebecca, Google review, Oct 2026: "Food was pretty good.": Google Places API (New), place id ChIJ5ytAHSWgToYROaZKJhXlCI4, https://maps.google.com/?cid=10234682032198952505&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA, fetched Jan 1, 2027; review https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21oTFEwWk1SRXRHUjBsTGJHRjNVMng1VjA1YU9YYxAB!2m1!1s0x864ea0251d402be7:0x8e08e515264aa639; published 2026-10-15T04:43:11.450408901Z
+- Review: Gwan, Google review, Dec 24, 2026: "Delicious tacos, conveniently located inside the gas station with tables and chairs.": Google Places API (New), place id ChIJ5ytAHSWgToYROaZKJhXlCI4, https://maps.google.com/?cid=10234682032198952505&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA, fetched Jan 1, 2027; review https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pCWFptdEtOME5pYkVFeFFqQldPVlF4UnpKV2JIYxAB!2m1!1s0x864ea0251d402be7:0x8e08e515264aa639; published 2026-12-24T20:05:44.720091579Z
+- Review: Dai, Google review, Aug 20, 2025: "Chilaquiles was great!": Google Places API (New), place id ChIJ5ytAHSWgToYROaZKJhXlCI4, https://maps.google.com/?cid=10234682032198952505&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA, fetched Jan 1, 2027; review https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21WRlFVTkNZMDk2YldaTmJYbE9URVpwZUdGTVVsRRAB!2m1!1s0x864ea0251d402be7:0x8e08e515264aa639; published 2025-08-20T22:53:51.790004516Z
 - Visit email: taqueriamartinez@gmail.com: ARTEX Data leads.csv, owner_email; contact source https://www.facebook.com/p/Taqueria-Martinez-61559163455191/
 - Visit Facebook: https://www.facebook.com/p/Taqueria-Martinez-61559163455191/: Business Facebook page
-- Gallery photo "Torta with fries": https://www.facebook.com/photo/?fbid=122140473074305448; download https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=122140473074305448
-- Gallery photo "Plate with rice, vegetables and enchiladas": https://www.facebook.com/photo/?fbid=122140472744305448; download https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=122140472744305448
-- Gallery photo "Quesadillas": https://www.facebook.com/photo/?fbid=122140472054305448; download https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=122140472054305448
-- Gallery photo "Quesadillas with crema": https://www.facebook.com/photo/?fbid=122140472090305448; download https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=122140472090305448
-- Gallery photo "Pambazo": https://www.facebook.com/photo/?fbid=122140471424305448; download https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=122140471424305448
-- Gallery photo "Sopes": https://www.facebook.com/photo/?fbid=122102478596305448; download https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=122102478596305448
-- Existing delivery note "Delivery available with a $35 minimum.": shop sign shown on https://martinez-taqueria.apps.grok.bot/sign.jpg.
+- Gallery photo 122140472744305448: https://www.facebook.com/photo/?fbid=122140472744305448; download https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=122140472744305448
+- Gallery photo 122140472054305448: https://www.facebook.com/photo/?fbid=122140472054305448; download https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=122140472054305448
+- Gallery photo 122140472090305448: https://www.facebook.com/photo/?fbid=122140472090305448; download https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=122140472090305448
+- Gallery photo 122140471424305448: https://www.facebook.com/photo/?fbid=122140471424305448; download https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=122140471424305448
+- Gallery photo 122102478596305448: https://www.facebook.com/photo/?fbid=122102478596305448; download https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=122102478596305448
+- Gallery photo 122140473074305448: https://www.facebook.com/photo/?fbid=122140473074305448; download https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=122140473074305448
+- Delivery available with a $35 minimum: shop sign shown on https://martinez-taqueria.apps.grok.bot/sign.jpg.
 --- END CONTENT_SOURCES.md ---
 
-REFERENCE: METADATA TO PRESERVE
-- <meta property="og:title" content="Martínez Taqueria | Dallas">
-- <meta property="og:type" content="website">
-- <meta property="og:url" content="https://martinez-taqueria.apps.grok.bot/">
-- <meta property="og:description" content="Martínez Taqueria is a restaurant at 6666 Skillman St, Dallas, TX 75231. Call (214) 914-6849. Rated 4.3 from 172 Google reviews.">
-- <meta property="og:image" content="https://martinez-taqueria.apps.grok.bot/og.jpg">
-- <meta property="og:image:width" content="1200">
-- <meta property="og:image:height" content="630">
-- <meta name="twitter:card" content="summary_large_image">
-- <meta name="twitter:title" content="Martínez Taqueria | Dallas">
-- <meta name="twitter:description" content="Martínez Taqueria is a restaurant at 6666 Skillman St, Dallas, TX 75231. Call (214) 914-6849. Rated 4.3 from 172 Google reviews.">
-- <meta name="twitter:image" content="https://martinez-taqueria.apps.grok.bot/og.jpg">
-- <meta name="description" content="Martínez Taqueria is a restaurant at 6666 Skillman St, Dallas, TX 75231. Call (214) 914-6849. Rated 4.3 from 172 Google reviews.">
-- <title>Martínez Taqueria | Dallas</title>
+METADATA
+Place text verbatim from copy/martinez-taqueria.md; if missing, stop and report.
+Metadata fields present on the current page, each to appear exactly once: og:title, og:type, og:url, og:description, og:image, og:image:width, og:image:height, twitter:card, twitter:title, twitter:description, twitter:image, description.
 
 RULES AND CHECKS
 - No em dashes or en dashes anywhere in the page text.
-- No invented copy. Use only the text given here and existing text. Review quotes must be verbatim, with reviewer first name, "Google review" and date.
+- No invented copy. Place text verbatim from copy/martinez-taqueria.md; if missing, stop and report.
+- Review quotes must be verbatim, with reviewer first name, "Google review" and date.
 - Use only the business's own photos. Never use Google Maps or Google Places photos.
 - Every link and button must have a tap target of at least 44px by 44px.
 - Gallery: 3 across above 420px, 1 column at 420px and under. The only exception is a 2-photo gallery, which is a deliberate 2-up above 420px. Remove conflicting responsive rules that create other column counts. Never leave an orphan tile in the last row.
 - No horizontal scrolling. Allow long email addresses to wrap within their link.
-- Check 1440x900 and 390x844: the business name, Call button and rating line "4.3 from 172 Google reviews" must be on the first screen without scrolling.
+- Check 1440x900 and 390x844: the business name, Call button and rating line must be on the first screen without scrolling.
+- If copy from the copy file breaks the layout at 1440x900 or 390x844, send it back to Marketing; do not rewrite it.
+- Done check: live visible text and meta tags match copy/martinez-taqueria.md. Compare the published page at 1440x900 and 390x844, including headings, captions, buttons, image alt text, footer, title, description, and og and twitter text.

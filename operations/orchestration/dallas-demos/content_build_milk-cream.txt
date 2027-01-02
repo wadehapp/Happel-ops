@@ -1,26 +1,33 @@
 CONTENT BUILD BRIEF: Milk Cream
 Live site: https://milk-cream.apps.grok.bot
 
-Add the following sourced content to the existing page. Follow the order below exactly. Text inside double quotes marked as display text is exact; do not render the surrounding quotation marks unless the text itself is a quotation. If a fact or photo is unavailable, omit it and report the omission. Do not invent anything to fill space.
+Build the existing page according to the structure below. This brief covers only structure, photos and sourced facts.
+COPY
+Place text verbatim from copy/milk-cream.md; if missing, stop and report.
+The copy file is authoritative for all visible text, including the header, headings, navigation, buttons, hero alt text, gallery captions and alt text, hours and review labels, footer, title and meta copy. The hours, prices, item names and quotes in this brief are a data reference for checking facts. If the copy file contradicts a sourced fact here, or the copy breaks the layout at 1440x900 or 390x844, stop and report it to Marketing. Do not write or rewrite any text.
 
 PRESERVE
-- Keep all existing facts unless this brief explicitly replaces a repeated intro line. Keep the existing name, phone number, address, rating, review count, directions link, booking or ordering links, and footer.
-- Phone: (214) 434-1739. Rating line: "4.6 from 1,296 Google reviews".
+- Keep all existing facts unless this brief explicitly moves or removes a fact. Keep the existing name, phone number, address, rating, review count, directions link, booking or ordering links, and footer.
+- Phone: (214) 434-1739. Rating data: 4.6 from 1,296 Google reviews.
 - Keep the existing analytics beacon and its behavior unchanged. Do not duplicate or remove it.
-- Keep every existing og: and twitter: meta tag exactly once, with its current value. Keep the existing title, meta description, canonical link and structured data unchanged.
-- Keep the existing color palette, typography and footer, except where this brief explicitly says otherwise.
+- Keep every existing og: and twitter: meta tag exactly once. Keep canonical links and technical metadata unchanged. Set the title, description, og and twitter copy to the corresponding values in the copy file; where the copy file specifies no change, keep the current value.
+- Keep the existing color palette and typography, except where this brief explicitly changes colors.
 
 PAGE, TOP TO BOTTOM
 
 1. Existing header and hero
 Keep the existing hero unchanged.
-Keep the existing name "Milk Cream", the existing Call button and the rating line "4.6 from 1,296 Google reviews". All three must be fully visible without scrolling at 1440x900 and at 390x844.
+Keep the business name, the existing Call button and the rating line. All three must be fully visible without scrolling at 1440x900 and at 390x844.
+Hero resolution: /logo.png is 500px wide, under 1440px. Render it no wider than 500px; do not upscale it.
+Place text verbatim from copy/milk-cream.md; if missing, stop and report.
 
 2. Intro
-Keep the existing intro unchanged: "Milk • Cream is a dessert shop at 1929 Greenville Ave, Dallas, TX 75206 . Cookie butter ice cream is a best selling flavor."
+Retain the existing fact that cookie butter ice cream is a best selling flavor.
+Place text verbatim from copy/milk-cream.md; if missing, stop and report.
 
-3. Section heading "Hours"
-  Display as a table with columns "Day" and "Hours":
+3. Hours section
+Place text verbatim from copy/milk-cream.md; if missing, stop and report.
+  Hours data:
   | Monday | 1:00 PM to 11:00 PM |
   | Tuesday | 1:00 PM to 11:00 PM |
   | Wednesday | 1:00 PM to 11:00 PM |
@@ -28,25 +35,29 @@ Keep the existing intro unchanged: "Milk • Cream is a dessert shop at 1929 Gre
   | Friday | 1:00 PM to 12:00 AM |
   | Saturday | 1:00 PM to 12:00 AM |
   | Sunday | 1:00 PM to 11:00 PM |
-  Display below the table: "Hours from Google"
+  The visible hours must retain attribution to Google, using the wording in the copy file.
 
-4. Section heading "Reviews"
+4. Reviews section
+Place text verbatim from copy/milk-cream.md; if missing, stop and report.
   - Quote: "Great customer service, very fast!"
-    Attribution: "Hennessy, Google review, Dec 2026"
+    Attribution: "Hennessy, Google review, Dec 14, 2026"
   - Quote: "The place was clean, the staff was friendly, and the strawberry cheesecake flavor was delicious!"
-    Attribution: "Karley, Google review, Sep 2026"
+    Attribution: "Karley, Google review, Sep 17, 2026"
   - Quote: "Super kind staff and tasty desserts!!"
-    Attribution: "Dylan, Google review, Jul 2026"
+    Attribution: "Dylan, Google review, Jul 20, 2026"
 
 5. Visit
-Keep all existing Visit content unchanged, including address, phone, directions, and any booking, ordering or delivery information.
-Keep the existing email link: <a href="mailto:eat@milkncream.com">eat@milkncream.com</a>. Do not duplicate it.
-Keep: <a href="https://www.facebook.com/Milk-Cream-1701500420159072/">Facebook</a>
+Place text verbatim from copy/milk-cream.md; if missing, stop and report.
+Keep all existing Visit facts and link destinations, including address, phone, directions, and any booking, ordering or delivery information.
+Keep the email link destination to mailto:eat@milkncream.com. Include exactly one email link.
+Keep the Facebook link destination: https://www.facebook.com/Milk-Cream-1701500420159072/
+Place text verbatim from copy/milk-cream.md; if missing, stop and report.
 
-6. Existing footer, unchanged
+6. Footer
+Place text verbatim from copy/milk-cream.md; if missing, stop and report.
 
 DO NOT ADD
-- No sourced menu, About text or business photos are available.
+- No sourced menu, about section or business photos are available. Do not use Google's editorial summary.
 - Do not add a gallery or any new photos.
 
 PHOTOS TO SELF-HOST
@@ -58,34 +69,27 @@ Create CONTENT_SOURCES.md in the root of the repository (or update it if it alre
 # Content sources: Milk Cream
 
 - Existing page facts, including name, address, phone and rating: existing live site https://milk-cream.apps.grok.bot.
+- Cookie butter ice cream: https://www.facebook.com/Milk-Cream-1701500420159072/, Facebook post June 25, 2026
 - Hours: Monday 1:00 PM to 11:00 PM; Tuesday 1:00 PM to 11:00 PM; Wednesday 1:00 PM to 11:00 PM; Thursday 1:00 PM to 11:00 PM; Friday 1:00 PM to 12:00 AM; Saturday 1:00 PM to 12:00 AM; Sunday 1:00 PM to 11:00 PM: Google Places API (New), place id ChIJ1f-TCUqfToYR3t-vUQEQOi0, https://maps.google.com/?cid=3258934878207467486&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA, fetched Jan 1, 2027, regularOpeningHours
-- Review: Hennessy, Google review, Dec 2026: "Great customer service, very fast!": Google Places API (New), place id ChIJ1f-TCUqfToYR3t-vUQEQOi0, https://maps.google.com/?cid=3258934878207467486&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA, fetched Jan 1, 2027; review https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21OcVVtNUdORFF0V2tvdFZFRlhZM0ZOTUhZM2FsRRAB!2m1!1s0x864e9f4a0993ffd5:0x2d3a100151afdfde; published 2026-12-15T03:47:47.711614877Z
-- Review: Karley, Google review, Sep 2026: "The place was clean, the staff was friendly, and the strawberry cheesecake flavor was delicious!": Google Places API (New), place id ChIJ1f-TCUqfToYR3t-vUQEQOi0, https://maps.google.com/?cid=3258934878207467486&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA, fetched Jan 1, 2027; review https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25VeFozZHlUbTVHWlhOdlEyZE1aV3BpZG5CTk4yYxAB!2m1!1s0x864e9f4a0993ffd5:0x2d3a100151afdfde; published 2026-09-17T19:28:46.841178302Z
-- Review: Dylan, Google review, Jul 2026: "Super kind staff and tasty desserts!!": Google Places API (New), place id ChIJ1f-TCUqfToYR3t-vUQEQOi0, https://maps.google.com/?cid=3258934878207467486&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA, fetched Jan 1, 2027; review https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21FNWEyeFNSWFZUZW1jMVQwZHNTME5OZVcxTVgxRRAB!2m1!1s0x864e9f4a0993ffd5:0x2d3a100151afdfde; published 2026-07-20T20:06:28.004170462Z
+- Review: Hennessy, Google review, Dec 14, 2026: "Great customer service, very fast!": Google Places API (New), place id ChIJ1f-TCUqfToYR3t-vUQEQOi0, https://maps.google.com/?cid=3258934878207467486&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA, fetched Jan 1, 2027; review https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21OcVVtNUdORFF0V2tvdFZFRlhZM0ZOTUhZM2FsRRAB!2m1!1s0x864e9f4a0993ffd5:0x2d3a100151afdfde; published 2026-12-15T03:47:47.711614877Z
+- Review: Karley, Google review, Sep 17, 2026: "The place was clean, the staff was friendly, and the strawberry cheesecake flavor was delicious!": Google Places API (New), place id ChIJ1f-TCUqfToYR3t-vUQEQOi0, https://maps.google.com/?cid=3258934878207467486&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA, fetched Jan 1, 2027; review https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25VeFozZHlUbTVHWlhOdlEyZE1aV3BpZG5CTk4yYxAB!2m1!1s0x864e9f4a0993ffd5:0x2d3a100151afdfde; published 2026-09-17T19:28:46.841178302Z
+- Review: Dylan, Google review, Jul 20, 2026: "Super kind staff and tasty desserts!!": Google Places API (New), place id ChIJ1f-TCUqfToYR3t-vUQEQOi0, https://maps.google.com/?cid=3258934878207467486&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA, fetched Jan 1, 2027; review https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21FNWEyeFNSWFZUZW1jMVQwZHNTME5OZVcxTVgxRRAB!2m1!1s0x864e9f4a0993ffd5:0x2d3a100151afdfde; published 2026-07-20T20:06:28.004170462Z
 - Visit email: eat@milkncream.com: ARTEX Data leads.csv, owner_email; contact source https://www.facebook.com/Milk-Cream-1701500420159072/
 - Visit Facebook: https://www.facebook.com/Milk-Cream-1701500420159072/: Business Facebook page
 --- END CONTENT_SOURCES.md ---
 
-REFERENCE: METADATA TO PRESERVE
-- <meta property="og:title" content="Milk • Cream | Dallas">
-- <meta property="og:type" content="website">
-- <meta property="og:url" content="https://milk-cream.apps.grok.bot/">
-- <meta property="og:description" content="Milk • Cream is a dessert shop at 1929 Greenville Ave, Dallas, TX 75206. Call (214) 434-1739. Rated 4.6 from 1296 Google reviews.">
-- <meta property="og:image" content="https://milk-cream.apps.grok.bot/og.jpg">
-- <meta property="og:image:width" content="1200">
-- <meta property="og:image:height" content="630">
-- <meta name="twitter:card" content="summary_large_image">
-- <meta name="twitter:title" content="Milk • Cream | Dallas">
-- <meta name="twitter:description" content="Milk • Cream is a dessert shop at 1929 Greenville Ave, Dallas, TX 75206. Call (214) 434-1739. Rated 4.6 from 1296 Google reviews.">
-- <meta name="twitter:image" content="https://milk-cream.apps.grok.bot/og.jpg">
-- <meta name="description" content="Milk • Cream is a dessert shop at 1929 Greenville Ave, Dallas, TX 75206. Call (214) 434-1739. Rated 4.6 from 1296 Google reviews.">
-- <title>Milk • Cream | Dallas</title>
+METADATA
+Place text verbatim from copy/milk-cream.md; if missing, stop and report.
+Metadata fields present on the current page, each to appear exactly once: og:title, og:type, og:url, og:description, og:image, og:image:width, og:image:height, twitter:card, twitter:title, twitter:description, twitter:image, description.
 
 RULES AND CHECKS
 - No em dashes or en dashes anywhere in the page text.
-- No invented copy. Use only the text given here and existing text. Review quotes must be verbatim, with reviewer first name, "Google review" and date.
+- No invented copy. Place text verbatim from copy/milk-cream.md; if missing, stop and report.
+- Review quotes must be verbatim, with reviewer first name, "Google review" and date.
 - Use only the business's own photos. Never use Google Maps or Google Places photos.
 - Every link and button must have a tap target of at least 44px by 44px.
 - Gallery: 3 across above 420px, 1 column at 420px and under. The only exception is a 2-photo gallery, which is a deliberate 2-up above 420px. Remove conflicting responsive rules that create other column counts. Never leave an orphan tile in the last row.
 - No horizontal scrolling. Allow long email addresses to wrap within their link.
-- Check 1440x900 and 390x844: the business name, Call button and rating line "4.6 from 1,296 Google reviews" must be on the first screen without scrolling.
+- Check 1440x900 and 390x844: the business name, Call button and rating line must be on the first screen without scrolling.
+- If copy from the copy file breaks the layout at 1440x900 or 390x844, send it back to Marketing; do not rewrite it.
+- Done check: live visible text and meta tags match copy/milk-cream.md. Compare the published page at 1440x900 and 390x844, including headings, captions, buttons, image alt text, footer, title, description, and og and twitter text.

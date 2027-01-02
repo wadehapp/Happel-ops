@@ -1,35 +1,43 @@
 CONTENT BUILD BRIEF: Bishop Barbers
 Live site: https://bishop-barbers.apps.grok.bot
 
-Add the following sourced content to the existing page. Follow the order below exactly. Text inside double quotes marked as display text is exact; do not render the surrounding quotation marks unless the text itself is a quotation. If a fact or photo is unavailable, omit it and report the omission. Do not invent anything to fill space.
+Build the existing page according to the structure below. This brief covers only structure, photos and sourced facts.
+COPY
+Place text verbatim from copy/bishop-barbers.md; if missing, stop and report.
+The copy file is authoritative for all visible text, including the header, headings, navigation, buttons, hero alt text, gallery captions and alt text, hours and review labels, footer, title and meta copy. The hours, prices, item names and quotes in this brief are a data reference for checking facts. If the copy file contradicts a sourced fact here, or the copy breaks the layout at 1440x900 or 390x844, stop and report it to Marketing. Do not write or rewrite any text.
 
 PRESERVE
-- Keep all existing facts unless this brief explicitly replaces a repeated intro line. Keep the existing name, phone number, address, rating, review count, directions link, booking or ordering links, and footer.
-- Phone: (469) 720-6711. Rating line: "4.4 from 185 Google reviews".
+- Keep all existing facts unless this brief explicitly moves or removes a fact. Keep the existing name, phone number, address, rating, review count, directions link, booking or ordering links, and footer.
+- Phone: (469) 720-6711. Rating data: 4.4 from 185 Google reviews.
 - Keep the existing analytics beacon and its behavior unchanged. Do not duplicate or remove it.
-- Keep every existing og: and twitter: meta tag exactly once, with its current value. Keep the existing title, meta description, canonical link and structured data unchanged.
-- Keep the existing color palette, typography and footer, except where this brief explicitly says otherwise.
+- Keep every existing og: and twitter: meta tag exactly once. Keep canonical links and technical metadata unchanged. Set the title, description, og and twitter copy to the corresponding values in the copy file; where the copy file specifies no change, keep the current value.
+- Keep the existing color palette and typography, except where this brief explicitly changes colors.
 
 PAGE, TOP TO BOTTOM
 
 1. Existing header and hero
 Keep the existing hero unchanged.
-Keep the existing name "Bishop Barbers", the existing Call button and the rating line "4.4 from 185 Google reviews". All three must be fully visible without scrolling at 1440x900 and at 390x844.
+Keep the business name, the existing Call button and the rating line. All three must be fully visible without scrolling at 1440x900 and at 390x844.
+Hero resolution: /hero-banner.jpg is 1536px wide. Never render it wider than its native width.
+Place text verbatim from copy/bishop-barbers.md; if missing, stop and report.
 
 2. Intro
-Display text: "Bishop Barbers is a barbershop at 514 Jefferson Blvd, Dallas, TX 75208, the shop that doesn’t turn walk-ins away."
+Replace the intro that repeats the address and phone with the business's walk-ins statement.
 Do not use the phone number 214-721-2432 from the Facebook post.
+Place text verbatim from copy/bishop-barbers.md; if missing, stop and report.
 
-3. Gallery, heading "The shop"
+3. Gallery
+Place text verbatim from copy/bishop-barbers.md; if missing, stop and report.
 Keep the existing section id "shop" and navigation link.
 Final gallery: exactly 3 photos, in this order:
-  1. Keep existing /photos/storefront.jpg (alt: "Bishop Barbers storefront at 514 Jefferson Blvd, with the shop sign and barber pole"). Use its current filename if it has changed.
-  2. Keep existing /photos/pole.jpg (alt: "Barber pole outside Bishop Barbers"). Use its current filename if it has changed.
-  3. Keep existing /photos/entrance.jpg (alt: "Entrance to Bishop Barbers with 514 on the door"). Use its current filename if it has changed.
+  1. Keep existing /photos/storefront.jpg. Use its current filename if it has changed.
+  2. Keep existing /photos/pole.jpg. Use its current filename if it has changed.
+  3. Keep existing /photos/entrance.jpg. Use its current filename if it has changed.
 Layout: 3 equal columns above 420px (1 full row); 1 column at 420px and under.
 
-4. Section heading "Hours"
-  Display as a table with columns "Day" and "Hours":
+4. Hours section
+Place text verbatim from copy/bishop-barbers.md; if missing, stop and report.
+  Hours data:
   | Monday | 12:00 PM to 8:00 PM |
   | Tuesday | 8:00 AM to 9:00 PM |
   | Wednesday | 8:00 AM to 9:00 PM |
@@ -37,18 +45,22 @@ Layout: 3 equal columns above 420px (1 full row); 1 column at 420px and under.
   | Friday | 8:00 AM to 9:00 PM |
   | Saturday | 8:00 AM to 9:00 PM |
   | Sunday | 12:00 PM to 7:00 PM |
-  Display below the table: "Hours from Google"
+  The visible hours must retain attribution to Google, using the wording in the copy file.
 
-5. Section heading "Reviews"
+5. Reviews section
+Place text verbatim from copy/bishop-barbers.md; if missing, stop and report.
   - Quote: "Love the environment and the service ."
-    Attribution: "Lulu, Google review, Feb 2024"
+    Attribution: "Lulu, Google review, Feb 13, 2024"
 
 6. Visit
-Keep all existing Visit content unchanged, including address, phone, directions, and any booking, ordering or delivery information.
-Keep the existing email link: <a href="mailto:bishopbarbers@yahoo.com">bishopbarbers@yahoo.com</a>. Do not duplicate it.
-Keep: <a href="https://www.facebook.com/p/Bishop-Barbers-100063502752872/">Facebook</a>
+Place text verbatim from copy/bishop-barbers.md; if missing, stop and report.
+Keep all existing Visit facts and link destinations, including address, phone, directions, and any booking, ordering or delivery information.
+Keep the email link destination to mailto:bishopbarbers@yahoo.com. Include exactly one email link.
+Keep the Facebook link destination: https://www.facebook.com/p/Bishop-Barbers-100063502752872/
+Place text verbatim from copy/bishop-barbers.md; if missing, stop and report.
 
-7. Existing footer, unchanged
+7. Footer
+Place text verbatim from copy/bishop-barbers.md; if missing, stop and report.
 
 DO NOT ADD
 - Do not use Facebook photo 10159497980383163 (posted by visitor Chad West), flyers, or photos from other businesses.
@@ -62,9 +74,9 @@ Create CONTENT_SOURCES.md in the root of the repository (or update it if it alre
 # Content sources: Bishop Barbers
 
 - Existing page facts, including name, address, phone and rating: existing live site https://bishop-barbers.apps.grok.bot.
-- Intro: https://www.facebook.com/p/Bishop-Barbers-100063502752872/ (Facebook post); existing address from the live page
+- Intro walk-ins statement: https://www.facebook.com/p/Bishop-Barbers-100063502752872/, Facebook posts 6049744538378015 and 610973184362768
 - Hours: Monday 12:00 PM to 8:00 PM; Tuesday 8:00 AM to 9:00 PM; Wednesday 8:00 AM to 9:00 PM; Thursday 8:00 AM to 9:00 PM; Friday 8:00 AM to 9:00 PM; Saturday 8:00 AM to 9:00 PM; Sunday 12:00 PM to 7:00 PM: Google Places API (New), place id ChIJ09c--o6ZToYRullaL-y-UnA, https://maps.google.com/?cid=8093741401954212282&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA, fetched Jan 1, 2027, regularOpeningHours
-- Review: Lulu, Google review, Feb 2024: "Love the environment and the service .": Google Places API (New), place id ChIJ09c--o6ZToYRullaL-y-UnA, https://maps.google.com/?cid=8093741401954212282&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA, fetched Jan 1, 2027; review https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSUNkOUxlU2VBEAE!2m1!1s0x864e998efa3ed7d3:0x7052beec2f5a59ba; published 2024-02-14T05:18:18.607923Z
+- Review: Lulu, Google review, Feb 13, 2024: "Love the environment and the service .": Google Places API (New), place id ChIJ09c--o6ZToYRullaL-y-UnA, https://maps.google.com/?cid=8093741401954212282&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA, fetched Jan 1, 2027; review https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSUNkOUxlU2VBEAE!2m1!1s0x864e998efa3ed7d3:0x7052beec2f5a59ba; published 2024-02-14T05:18:18.607923Z
 - Visit email: bishopbarbers@yahoo.com: ARTEX Data leads.csv, owner_email; contact source https://www.facebook.com/p/Bishop-Barbers-100063502752872/
 - Visit Facebook: https://www.facebook.com/p/Bishop-Barbers-100063502752872/: Business Facebook page
 - Gallery photo retained /photos/storefront.jpg: Existing live site https://bishop-barbers.apps.grok.bot/photos/storefront.jpg
@@ -72,26 +84,18 @@ Create CONTENT_SOURCES.md in the root of the repository (or update it if it alre
 - Gallery photo retained /photos/entrance.jpg: Existing live site https://bishop-barbers.apps.grok.bot/photos/entrance.jpg
 --- END CONTENT_SOURCES.md ---
 
-REFERENCE: METADATA TO PRESERVE
-- <meta property="og:title" content="Bishop Barbers | Dallas">
-- <meta property="og:type" content="website">
-- <meta property="og:url" content="https://bishop-barbers.apps.grok.bot/">
-- <meta property="og:description" content="Bishop Barbers is a barbershop at 514 Jefferson Blvd, Dallas, TX 75208. Call (469) 720-6711. Rated 4.4 from 185 Google reviews.">
-- <meta property="og:image" content="https://bishop-barbers.apps.grok.bot/og.jpg">
-- <meta property="og:image:width" content="1200">
-- <meta property="og:image:height" content="630">
-- <meta name="twitter:card" content="summary_large_image">
-- <meta name="twitter:title" content="Bishop Barbers | Dallas">
-- <meta name="twitter:description" content="Bishop Barbers is a barbershop at 514 Jefferson Blvd, Dallas, TX 75208. Call (469) 720-6711. Rated 4.4 from 185 Google reviews.">
-- <meta name="twitter:image" content="https://bishop-barbers.apps.grok.bot/og.jpg">
-- <meta name="description" content="Bishop Barbers is a barbershop at 514 Jefferson Blvd, Dallas, TX 75208. Call (469) 720-6711. Rated 4.4 from 185 Google reviews.">
-- <title>Bishop Barbers | Dallas</title>
+METADATA
+Place text verbatim from copy/bishop-barbers.md; if missing, stop and report.
+Metadata fields present on the current page, each to appear exactly once: og:title, og:type, og:url, og:description, og:image, og:image:width, og:image:height, twitter:card, twitter:title, twitter:description, twitter:image, description.
 
 RULES AND CHECKS
 - No em dashes or en dashes anywhere in the page text.
-- No invented copy. Use only the text given here and existing text. Review quotes must be verbatim, with reviewer first name, "Google review" and date.
+- No invented copy. Place text verbatim from copy/bishop-barbers.md; if missing, stop and report.
+- Review quotes must be verbatim, with reviewer first name, "Google review" and date.
 - Use only the business's own photos. Never use Google Maps or Google Places photos.
 - Every link and button must have a tap target of at least 44px by 44px.
 - Gallery: 3 across above 420px, 1 column at 420px and under. The only exception is a 2-photo gallery, which is a deliberate 2-up above 420px. Remove conflicting responsive rules that create other column counts. Never leave an orphan tile in the last row.
 - No horizontal scrolling. Allow long email addresses to wrap within their link.
-- Check 1440x900 and 390x844: the business name, Call button and rating line "4.4 from 185 Google reviews" must be on the first screen without scrolling.
+- Check 1440x900 and 390x844: the business name, Call button and rating line must be on the first screen without scrolling.
+- If copy from the copy file breaks the layout at 1440x900 or 390x844, send it back to Marketing; do not rewrite it.
+- Done check: live visible text and meta tags match copy/bishop-barbers.md. Compare the published page at 1440x900 and 390x844, including headings, captions, buttons, image alt text, footer, title, description, and og and twitter text.

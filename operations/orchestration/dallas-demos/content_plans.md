@@ -1,10 +1,14 @@
 # Dallas demos: sourced content plans (BUI-58)
 
-Prepared Fri Jan 1, 2027, about 5:17 to 5:30 PM MT. Research only. No site was edited or republished. Revised after the Quality Control review of Jan 1, 2027.
+Prepared Fri Jan 1, 2027, about 5:17 to 5:30 PM MT. Research only. No site was edited or republished. Revised after the Quality Control review of Jan 1, 2027 and Marketing Bot's owner reviews (owner_reviews.md).
 
 Gallery rule for every site: 3 across above 420px, 1 column at 420px and under. A gallery of 2 photos is a deliberate 2-up above 420px and 1 column at 420px and under. Every row must be full.
 
 Rule (Wade): "the length of the websites are a little small. they can be a bit longer with more content if its available. if its not dont fake it". Standard: /workspace/operations/design-standard/DEMO_DESIGN_STANDARD.md, section "Page length".
+
+Copy rule (Wade): Marketing Bot writes all visible site text and meta copy to copy/<slug>.md. This plan and the build briefs cover only structure, photos and sourced facts. Place text verbatim from copy/<slug>.md; if missing, stop and report. Any wording still mentioned in source notes below is a reference only and is not instructions for visible text.
+
+Conflicts between Marketing's changes and QC decisions are listed in plan_conflicts.md. Where there is a direct conflict, the plan and brief temporarily keep the QC decision and mark the item as pending.
 
 ## How sources were gathered
 
@@ -25,7 +29,7 @@ Live now: hero banner (storefront sign), intro that repeats the address and phon
 
 Sections to add, top to bottom:
 
-1. Intro, replace the repeated contact line with the shop's own words. Source: Bishop Barbers Facebook post, https://www.facebook.com/p/Bishop-Barbers-100063502752872/ (logged out): "Bishop Barbers 514 W Jefferson Dallas, Texas the shop that doesn’t turn walk-ins away". Use only that phrase, for example: "Bishop Barbers is a barbershop at 514 Jefferson Blvd, Dallas, TX 75208, the shop that doesn’t turn walk-ins away." Leave out the post's phone number 214-721-2432, which differs from leads.csv.
+1. Intro: replace the repeated contact line with the shop's walk-ins statement. Sources: Bishop Barbers Facebook post 6049744538378015 and post 610973184362768 ("walk-ins available"), https://www.facebook.com/p/Bishop-Barbers-100063502752872/. The recorded actor of 6049744538378015 is Bishop Barbers; its video URL is under facebook.com/liegea.lopez/. Leave out the post's phone number 214-721-2432, which differs from leads.csv.
 2. Gallery: keep exactly the 3 current exterior photos, shown as one full row of 3 above 420px (including 421 to 699px) and 1 column at 420px and under. Do not add any photo, including visitor photos.
 3. Hours (Google Places API, place id ChIJ09c--o6ZToYRullaL-y-UnA, fetched 5:17 PM MT):
    - Monday 12:00 PM to 8:00 PM
@@ -51,18 +55,20 @@ Dead ends: facebook.com/p/Bishop-Barbers-100063502752872/ and its /photos tab wi
 
 ## 2. dallas-auto-body-repair
 
+Conflict with QC: see plan_conflicts.md, C3, duplicate white sedan.
+
 Live now: full-width shop photo, intro with services from the Facebook intro, gallery of 3 similar parked-car exteriors, Visit. Keep phone (972) 243-4009.
 
 Sections to add, top to bottom:
 
-1. Services, from the shop's Facebook intro (https://www.facebook.com/DallasAutoBodyRepair, logged out): "Auto collision repairs, hail damage PDR, Conventional Hail damage repairs, minor refinishing". From its posts: "We work with insurance or no insurance coverage." and "Tow services are also available." No prices are listed, so show names only.
-2. Gallery, 6 varied photos from the shop's own Facebook posts, in 3x2 (3 across above 420px, 1 column at 420px and under):
-   - 717405623719758, 1440x1080, red Bronco with front damage in front of the shop (Apr 28, 2023)
-   - 4928948597184784, 1200x1200, white Lexus with rear collision damage (Jan 10, 2022)
+1. Intro: add the towing service to the existing intro. Source: Facebook post 4893444044068573, "Tow services are also available." Do not add a separate Services section, because the existing intro already covers collision repairs, hail damage PDR, conventional hail repairs, minor refinishing, and work with or without insurance (Facebook intro and post 742333427893644). No prices are listed.
+2. Gallery, 6 own Facebook photos in this order, in 3x2 (3 across above 420px, 1 column at 420px and under):
    - 5343392412407065, 960x960, teal BMW with hood open in the shop (May 27, 2022)
-   - 613767200750268, 1440x1794, white sedan on the shop's flatbed tow truck (Dec 17, 2022)
    - 742333364560317, 1440x1086, clean interior with white seats (Jun 2, 2023)
    - 659954626131525, 1440x1080, white Dodge Charger at the open bay (Feb 9, 2023)
+   - 613767200750268, 1440x1794, white sedan on the shop's flatbed tow truck (Dec 17, 2022)
+   - 717405623719758, 1440x1080, red Bronco with front damage in front of the shop (Apr 28, 2023)
+   - 4928948597184784, 1200x1200, white Lexus with rear collision damage (Jan 10, 2022)
    This replaces the current 3 gallery photos: exactly 6 own photos. The Lexus shows the rear of a damaged car, which differs from the other photos that mostly show the front or interior. Alternate: 5092342720845370 (1440x1440, silver sedan with front damage beside the shop sign). Both the chosen photo and the alternate are posted by Dallas Auto Body Repair.
 3. Hours (Google Places API, place id ChIJPco8u3ydToYR9hRpQrSpiKM, fetched 5:17 PM MT):
    - Monday to Friday 8:00 AM to 6:00 PM
@@ -75,12 +81,14 @@ Sections to add, top to bottom:
 5. Visit: keep mailto:songbry@gmail.com (leads.csv) and keep Facebook link https://www.facebook.com/DallasAutoBodyRepair.
 
 Not added:
-- About section: the Facebook intro is already used for services. Post lines like "making your car look better than before is just our specialty" are slogans, so skip them.
+- About section: the Facebook intro is already used in the existing intro. Post lines like "making your car look better than before is just our specialty" are slogans, so skip them.
 - Prices: none listed.
 
 Dead ends: dallasautobodyrepair.com, listed on the Facebook page, returns 404 "deployment could not be found". Facebook with a browser user agent went to login.
 
 ## 3. miguel-barber
+
+Conflict with QC: see plan_conflicts.md, C5, hero presentation.
 
 Live now: hero 1080x470 (a crop of shop.jpg), intro repeating contact info, 3 gallery photos (shop.jpg repeats the hero, fade-back, fade-side), Visit without email.
 
@@ -115,6 +123,8 @@ Dead ends: Instagram with a browser user agent went to login. The Booksy result 
 
 ## 4. jmajor-cutz
 
+Conflict with QC: see plan_conflicts.md, C1, hero image; C2, booksy_5 gallery option (resolved by using ig_6).
+
 Live now: portrait hero 1083x1274 (fade and beard) on a brown band, intro, 6 gallery tiles where cut-fade-beard duplicates the hero, Visit without email. The live files are now .jpg (compression pass).
 
 Sections to add or change, top to bottom:
@@ -124,10 +134,10 @@ Sections to add or change, top to bottom:
 3. Services with prices, from Booksy (same URL) and Square https://book.squareup.com/appointments/tso4dokgq41rm5/location/L9BPFGEK3DPY5:
    - MAJOR HAIRCUT (Haircut Line Up Fade Razor) $55
    - MAJOR HAIRCUT/BEARD $65
-   - Kids Cut / Line Up / Taper W/Braids or Locs $25.00+ on Booksy. Square shows price_description "25-50$". Show "$25 and up".
+   - Kids Cut / Line Up / Taper W/Braids or Locs $25.00+ on Booksy. Square shows price_description "25-50$". Show "$25 to $50".
    - Booksy note: "All the services that are not a full cut range between 25-50$ including kids haircut".
 4. Amenities stated on Booksy: "Mobile service", "Parking space", "Credit cards accepted", "Child-friendly".
-5. About, in the shop's own words from Booksy: "Licensed Professional", "PLEASE COME WITH HAIR WASHED AND DRY", "Please call or text when booking same day".
+5. About, in the shop's own words from Booksy: "Licensed Professional". Move the booking rules "PLEASE COME WITH HAIR WASHED AND DRY" and "Please call or text when booking same day" next to Book online in Visit.
 6. Reviews (Google Places API, place id ChIJQ--kVnaZToYRKYAngiwIv9w, fetched 5:17 PM MT):
    - Benjamin, Google review, Oct 2025: "I had a great first experience, J major is a master at his craft, great conversation, positive energy I will definitely become a regular".
    - Do not use the Google review by Matthew, which praises "Miguel".
@@ -140,25 +150,27 @@ Dead ends: Instagram @jmajorcutz (logged out, crawler user agent) has only portr
 
 ## 5. martinez-taqueria
 
+Conflict with QC: see plan_conflicts.md, C4, hero image.
+
 Live now: sign at native size on a brown and red band, intro that repeats the phone and address, no gallery, Visit with "Delivery available with a $35 minimum."
 
 Sections to add, top to bottom:
 
-1. Intro: remove the repeated phone and address (QC item 2). Optional replacement in the shop's own words, from its Facebook post: "Deliciosos Tacos, y una varied de platillos De pura delicia mexicana". Keep "El mejor sabor Mexicano".
-2. Menu, dish names only, from the same Facebook post (https://www.facebook.com/p/Taqueria-Martinez-61559163455191/, logged out): Tacos, Gorditas, Sopes, Burritos, Quesadillas, Gringas, Pollo milanesa, Flautas, chilaquiles verdes y rojos, Tamales, Huaraches, Tortas regionales, Tortas cubanas, Pambazo, Cheeseburger (spelled "Cheseburguer" on the page), "Y muchos platillos más", "Pregunte por nuestro especial del día". Other posts: "Tortas con papas incluidos", "Quesadillas Maíz". No prices are posted, so list names only.
+1. Intro: remove the repeated phone and address (QC item 2). The intro text comes from copy/martinez-taqueria.md. Available sourced wording: "El mejor sabor Mexicano" and "Deliciosos Tacos, y una varied de platillos De pura delicia mexicana".
+2. Menu, dish names only, from Facebook post 122102478872305448 (https://www.facebook.com/p/Taqueria-Martinez-61559163455191/, logged out): Tacos, Gorditas, Sopes, Burritos, Quesadillas, Gringas, Pollo milanesa, Flautas, chilaquiles verdes y rojos, Tamales, Huaraches, Tortas regionales, Tortas cubanas, Pambazo, Cheeseburger (spelled "Cheseburguer" on the page), "Y muchos platillos más", "Pregunte por nuestro especial del día". Other posts: "Tortas con papas incluidos", "Quesadillas Maíz". No prices are posted, so list names only.
 3. Gallery, real food photos posted by Taqueria Martinez on its Facebook page, shown at native size or smaller, in full rows (exactly 6 photos, 3x2 above 420px, 1 column at 420px and under; keep the food in frame):
-   - 122140473074305448, 2048x973, torta with fries
    - 122140472744305448, 2048x1317, plate with rice and enchiladas
    - 122140472054305448, 2048x1293, quesadillas
    - 122140472090305448, 1912x1396, quesadillas with crema
    - 122140471424305448, 1851x1005, pambazo
    - 122102478596305448, 1741x1435, three sopes
+   - 122140473074305448, 2048x973, torta with fries
    Alternates: 122102478650305448 (2048x1401, torta with fries), 122102478692305448 (1559x1435, plate with rice and beans), 122102478476305448 (945x943, sopes). Do not use 122102478512305448 (1176x1315), which is the sign, or the menu board 122102481008305448 (928x652).
 4. Hours (Google Places API, place id ChIJ5ytAHSWgToYROaZKJhXlCI4, fetched 5:17 PM MT): Monday to Sunday 7:00 AM to 10:00 PM. The sign photo shows "Open 7am" with the rest cut off, which is consistent.
 5. Delivery: the sign says "Delivery Available (minimum $35)", already shown in Visit. Google lists delivery: false, so keep the sign as the source.
 6. Reviews (same Google source):
    - Gwan, Google review, Dec 2026: "Delicious tacos, conveniently located inside the gas station with tables and chairs."
-   - Rebecca, Google review, Oct 2026: "Food was pretty good."
+   - Dai, Google review, Aug 2025: "Chilaquiles was great!"
 7. Visit: keep mailto:taqueriamartinez@gmail.com (leads.csv) and keep Facebook link https://www.facebook.com/p/Taqueria-Martinez-61559163455191/.
 
 Not added: prices (none posted). About text beyond the Facebook post.
@@ -181,10 +193,14 @@ Add:
    - Dylan, Google review, Jul 2026: "Super kind staff and tasty desserts!!"
 3. Visit: keep mailto:eat@milkncream.com (leads.csv) and keep Facebook link https://www.facebook.com/Milk-Cream-1701500420159072/.
 
+Source note: the existing intro fact that cookie butter ice cream is a best selling flavor comes from the Milk • Cream Facebook post of June 25, 2026, https://www.facebook.com/Milk-Cream-1701500420159072/. Keep that fact.
+
 Not added: gallery and hero photo. About. Menu.
 Dead ends: Facebook page went to login with browser, facebookexternalhit and bingbot user agents. Instagram @milkncream shows 0 posts. milkncream.com returns 404.
 
 ## 7. blade-21-barbershop
+
+Conflict with QC: see plan_conflicts.md, C10, duplicate gallery photos (resolved by the existing six-photo set).
 
 Live now: hero shop floor, gallery of 2 cuts, Visit.
 
@@ -192,8 +208,8 @@ Add:
 1. Gallery: exactly 6 photos in 3x2. Keep the current 2 tiles (cut-fade.jpg, which is 428132509581040, and cut-locs.jpg, which is 428132689581022) and add these 4: 173554424997975 (1440x1467, a woman photographing a client's haircut), 173337381686346 (1440x1718, fade), 165899945763423 (1536x1536, fade seen from the side), 164522422567842 (1440x1795, two men inside the barbershop). The sixth photo, 164522422567842, is owned by the Blade 21 Barbershop Facebook page according to its saved photo grid. Do not add the 2 current tiles again. Source: https://www.facebook.com/p/Blade-21-Barbershop-100071528840134/.
 2. Hours (Google Places API, place id ChIJ14XI7IIfTIYRK4A_C89BRVA, fetched 5:17 PM MT): Monday to Sunday 10:00 AM to 7:00 PM.
 3. Reviews (same source):
-   - Michael, Google review, Nov 2026: "Nice and  Clean place!"
    - James, Google review, Nov 2026: "Did a last mintute walk in and Mohamed took care of me!"
+   - Michael, Google review, Nov 2026: "Nice and  Clean place!"
 4. Visit: add mailto:info@blade-21-barbershop.com (leads.csv) and add Facebook link https://www.facebook.com/p/Blade-21-Barbershop-100071528840134/.
 
 Not added: services with prices (none listed). About: do not use the Facebook intro "Experience the essence of Texas grooming with Blade 21, your premium barber service in Dallas." It is marketing copy.
@@ -215,6 +231,8 @@ Not added: gallery. The photos on the Facebook timeline were posted by visitors 
 Dead ends: none beyond the visitor-posted photos.
 
 ## 9. gbg-auto-repair
+
+Conflict with QC: see plan_conflicts.md, C6, inspection prices.
 
 Live now: hero storefront, intro, services list (9 items), 2 shop photos, Visit.
 
@@ -242,10 +260,13 @@ Not added: services with prices. Booksy lists no services. Note Booksy shows pho
 
 ## 11. saquic-taco
 
+Conflict with QC: see plan_conflicts.md, C8, menu item name; C9, gallery count.
+
 Live now: tacos hero, intro, gallery of 3 (two pizzas, interior), Visit.
 
 Add:
-1. Menu with prices, from the shop's Square ordering page https://saquic-taco.square.site/?location=L76XDMXRJ7MQG (rendered logged out, saved as content-sources/own/saquic_order_dom.html):
+1. Intro: replace the repeated contact line with the business's own Facebook intro: "At Saquic Taco we offer meals of excellent quality The key to our success is simple: providing quality consistent food that taste great every single time."
+2. Menu with prices, from the shop's Square ordering page https://saquic-taco.square.site/?location=L76XDMXRJ7MQG (rendered logged out, saved as content-sources/own/saquic_order_dom.html):
    - street taco $2.99 to $3.99
    - Street quesadilla $11.95 to $13.95
    - Pepperoni $12.99 to $22.99
@@ -255,7 +276,6 @@ Add:
    - Italian Sausage Marinara $14.95
    - Side French Fries $3.95
    Other categories (Elote, Saquic taco, Burger, Salad, Dessert, Drinks) did not load in the capture.
-2. About, Facebook intro: "At Saquic Taco we offer meals of excellent quality The key to our success is simple: providing quality consistent food that taste great every single time."
 3. Hours: Google (place id ChIJ2xjlCACfToYRQqXJmE_J9cY) says 11:00 AM to 4:00 AM daily. A Facebook holiday post says "11 a.m at 4 a.m". These agree, so hours can be added.
 4. Gallery: exactly 6 photos in 3x2 = current 3 + 3 own Facebook food photos: 500058675995739 (736x920, pepperoni pizza slice), 339013372100271 (736x920, pepperoni and vegetable pizza), 317607710907504 (736x919, tacos). Source: https://www.facebook.com/p/Saquic-Taco-100079748317594/. Do not use 531459639522309, which is a Halloween promotional graphic, or 330102852991323 (336x400, too small). Most other posts are holiday graphics.
 5. Reviews (Google source): James, Google review, Jun 2026: "The tacos were packed with flavor, especially the carne asada which had a nice char and tasted fresh."
@@ -266,18 +286,23 @@ Dead ends: saquictaco.com is an unrelated parked store.
 
 ## 12. del-norte-bakery
 
+Conflict with QC: see plan_conflicts.md, C11, misidentified photos.
+
 Live now: cover hero, intro, gallery of 4, Visit.
 
 Add:
-1. Gallery: exactly 6 photos in 3x2 = current 4 + 2 own Facebook photos: 1668617338600220 (1440x1440, two tier white birthday cake) and 1772414148220538 (1440x1128, cake with an American flag). Source: https://www.facebook.com/bakerydelnorte/.
-2. Hours (Google Places API, place id ChIJu7V3JlKZToYRF7NY9krfFQ0): Monday 7:00 AM to 6:30 PM, Tuesday 7:00 AM to 1:00 PM, Wednesday to Saturday 7:00 AM to 6:30 PM, Sunday 7:00 AM to 1:00 PM.
-3. About, Facebook intro: "Bienvenidos! Del Norte Bakery is a family-owned and operated bakery." (already partly on the page).
+1. Intro: keep the fact that Del Norte Bakery is a family-owned bakery specializing in cakes. Source: Facebook intro, https://www.facebook.com/bakerydelnorte/. Do not add a separate About section that repeats the intro.
+2. Gallery: exactly 6 photos in 3x2 = current 4 + 2 own Facebook photos: 1668617338600220 (1440x1440, two tier white birthday cake) and 1772414148220538 (1440x1128, cake with an American flag). Source: https://www.facebook.com/bakerydelnorte/.
+3. Hours (Google Places API, place id ChIJu7V3JlKZToYRF7NY9krfFQ0): Monday 7:00 AM to 6:30 PM, Tuesday 7:00 AM to 1:00 PM, Wednesday to Saturday 7:00 AM to 6:30 PM, Sunday 7:00 AM to 1:00 PM.
 4. Reviews (Google source): Leslie, Google review, Jun 2022: "Del Norte Bakery is absolutely fantastic."
 5. Visit: add mailto:Luciadelnortebakery@gmail.com (leads.csv) and keep Facebook link https://www.facebook.com/bakerydelnorte/.
 
 Not added: prices (none listed).
 
+
 ## 13. la-roca-bakery
+
+Conflict with QC: see plan_conflicts.md, C7, hours.
 
 Live now: cake case hero, gallery of 6. Already full.
 
@@ -310,8 +335,11 @@ Dead ends: atlasplumbing.com did not connect.
 Live now: cover banner, intro, gallery of 6. Already the standard.
 
 Add:
-1. Hours (Google Places API, place id ChIJgypjP4KZToYRi3jTCMCc3Ic): Monday to Thursday 9:00 AM to 9:00 PM, Friday and Saturday 9:00 AM to 10:00 PM, Sunday 9:00 AM to 9:00 PM.
-2. Reviews: only one clearly positive review was returned. Kevin, Google review, Jun 2026: "Great food. Great flavor. Great staff. I would recommend this place." The other four returned reviews are 2 or 3 stars, so use one quote or none.
-3. Visit: keep mailto:Abuelataqueria2503@gmail.com (leads.csv) and keep Facebook link https://www.facebook.com/100090234818358/.
+1. Intro: remove the sentence that describes where the dish list was found.
+2. Menu, dish names only, from the restaurant's cover photo (existing hero): tacos, burritos, quesadillas, tortas, gorditas, sopes, pupusas, platillos, desayunos. No prices or dine-in amenity are added.
+3. Hours (Google Places API, place id ChIJgypjP4KZToYRi3jTCMCc3Ic): Monday to Thursday 9:00 AM to 9:00 PM, Friday and Saturday 9:00 AM to 10:00 PM, Sunday 9:00 AM to 9:00 PM.
+4. Reviews: only one clearly positive review was returned. Kevin, Google review, Jun 2026: "Great food. Great flavor. Great staff. I would recommend this place." The other four returned reviews are 2 or 3 stars, so use one quote or none.
+5. Visit: keep mailto:Abuelataqueria2503@gmail.com (leads.csv) and keep Facebook link https://www.facebook.com/100090234818358/.
 
 Dead ends: the Facebook page went to login with browser, facebookexternalhit and bingbot user agents.
+

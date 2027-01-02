@@ -722,5 +722,53 @@
    "format": "JPEG",
    "final": "https://scontent-den2-1.cdninstagram.com/v/t51.82787-15/828616049_18439433716135042_7400122881713302948_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=Mzk5Njg3MTgyMTA3MjI2MzQ3OTE4NDM5NDMzNzEwMTM1MDQy.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEzMjAuc2RyLnZpZGVvX3VzZXJfc2VsZWN0ZWRfdGh1bWJuYWlsLkMzLiFBYkNRcEFOV2ZvVyJ9&_nc_ohc=qVKTkoZoNl4Q7kNvwHvtJQ-&_nc_oc=Adr1YqBk5drnfN4IjuiYkVRJzSE8ZxSEyRyDsU_Dxw6t7_4lUR6XKF-qxVQzsAgosH97-fj1ukHti_EbRGZuLPmK&_nc_zt=23&_nc_ht=scontent-den2-1.cdninstagram.com&_nc_gid=lFwVlve1DLdtzHrYf5vG7A&_nc_ss=7b70f&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQZCqDyFKHK0qnATojNsq4XCwyEZtYavRidPt73-AqiKEQ&oe=6B3E0BBD"
   }
+ },
+ {
+  "slug": "del-norte-bakery",
+  "id": "1746449247483695",
+  "caption": "Croissants and pastries",
+  "kind": "facebook",
+  "local": "/workspace/operations/orchestration/dallas-demos/photo-candidates/del-norte-bakery/1746449247483695.jpg",
+  "page": "https://www.facebook.com/photo/?fbid=1746449247483695",
+  "url": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1746449247483695",
+  "native": "1440x1440",
+  "browser": {
+   "status": "200",
+   "content_type": "text/html;",
+   "size": null,
+   "format": null,
+   "final": "charset=\"utf-8\" https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1746449247483695"
+  },
+  "crawler": {
+   "status": "200",
+   "content_type": "image/jpeg",
+   "size": "1440x1440",
+   "format": "JPEG",
+   "final": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1746449247483695"
+  }
+ },
+ {
+  "slug": "saquic-taco",
+  "id": "410644744937133",
+  "caption": "Inside the restaurant",
+  "kind": "facebook",
+  "local": "/workspace/operations/orchestration/dallas-demos/photo-candidates/saquic-taco/410644744937133.jpg",
+  "page": "https://www.facebook.com/photo/?fbid=410644744937133",
+  "url": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=410644744937133",
+  "native": "949x949",
+  "browser": {
+   "status": "200",
+   "content_type": "text/html;",
+   "size": null,
+   "format": null,
+   "final": "charset=\"utf-8\" https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=410644744937133"
+  },
+  "crawler": {
+   "status": "200",
+   "content_type": "image/jpeg",
+   "size": "949x949",
+   "format": "AVIF",
+   "final": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=410644744937133"
+  }
  }
 ]
